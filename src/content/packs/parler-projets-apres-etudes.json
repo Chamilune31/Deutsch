@@ -1,0 +1,74 @@
+{
+  "id": "parler-projets-apres-etudes",
+  "section": "oral",
+  "title": "Parler de ses projets après les études",
+  "level": "A2",
+  "topic": "Études et avenir",
+  "release": 8,
+  "summary": "Parler de ses projets pour après les études : stage, travail, ville de rêve, avec möchte, vorhaben … zu et wenn.",
+  "tags": ["Projets", "zu + infinitif", "Subordonnées"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Exprimer un projet"
+    },
+    {
+      "type": "table",
+      "head": ["Structure", "Exemple", "Sens"],
+      "rows": [
+        ["möchte + infinitif (à la fin)", "Ich **möchte** im Ausland **arbeiten**.", "J'aimerais travailler à l'étranger."],
+        ["vorhaben, … zu + infinitif", "Ich **habe vor**, einen Master **zu machen**.", "J'ai l'intention de faire un master."],
+        ["Mein Traum ist es, … zu + infinitif", "Mein Traum ist es, eine Firma **zu gründen**.", "Mon rêve, c'est de créer une entreprise."],
+        ["werden + infinitif (Futur I)", "In fünf Jahren **werde** ich in Berlin **wohnen**.", "Dans cinq ans, j'habiterai à Berlin."],
+        ["Ich hoffe, dass … (verbe à la fin)", "Ich hoffe, dass das **klappt**.", "J'espère que ça va marcher."]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Situer dans le temps"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Nach dem Studium möchte** ich ein Praktikum machen.", "fr": "Après mes études, j'aimerais faire un stage." },
+        { "de": "**Wenn** ich mit dem Studium fertig **bin**, **suche** ich eine Stelle.", "fr": "Quand j'aurai fini mes études, je chercherai un poste." },
+        { "de": "Ich weiß noch nicht genau, **wo** ich später **wohnen will**.", "fr": "Je ne sais pas encore exactement où je veux habiter plus tard." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Deux pièges pour un francophone : 1) *nach* + **datif** : *nach **dem** Studium* (et non ~~nach das Studium~~). 2) Après une subordonnée en *wenn*, la principale commence par le **verbe** : *Wenn ich fertig bin, **suche** ich eine Stelle* (et non ~~Wenn ich fertig bin, ich suche~~). Enfin, pour un projet, l'allemand utilise souvent le **présent** + une indication de temps : *In zwei Jahren **bin** ich fertig.*"
+    }
+  ],
+  "task": {
+    "prompt": "Ton examinatrice te demande : « **Was möchten Sie nach dem Studium machen?** » Parle de tes projets pendant environ **1 minute 30**.",
+    "points": [
+      "Ce que tu étudies et quand tu auras fini",
+      "Ce que tu veux faire juste après (stage, master, premier emploi, voyage…)",
+      "Où tu aimerais vivre et travailler, et pourquoi",
+      "Un rêve pour plus tard (dans 5 ou 10 ans)"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 90,
+    "phrases": [
+      { "de": "Ich studiere … und bin im … Jahr.", "fr": "J'étudie… et je suis en … année." },
+      { "de": "In … Jahren bin ich mit dem Studium fertig.", "fr": "Dans… ans, j'aurai fini mes études." },
+      { "de": "Nach dem Studium möchte ich …", "fr": "Après mes études, j'aimerais…" },
+      { "de": "Ich habe vor, … zu …", "fr": "J'ai l'intention de…" },
+      { "de": "Am liebsten möchte ich in … arbeiten, weil …", "fr": "Ce que je préférerais, c'est travailler à/en…, parce que…" },
+      { "de": "Ich weiß noch nicht genau, ob / wo …", "fr": "Je ne sais pas encore exactement si / où…" },
+      { "de": "Mein Traum ist es, … zu …", "fr": "Mon rêve, c'est de…" },
+      { "de": "Ich hoffe, dass das klappt!", "fr": "J'espère que ça va marcher !" }
+    ],
+    "model": "Ich studiere BWL an einer Business School in Lyon. Ich bin jetzt im dritten Jahr, und in zwei Jahren bin ich mit dem Studium fertig.\nNach dem Studium möchte ich zuerst ein Praktikum im Ausland machen, am liebsten in Deutschland oder in Österreich. Deshalb lerne ich gerade Deutsch!\nDanach habe ich vor, in einer internationalen Firma im Marketing zu arbeiten. Ich finde Marketing spannend, weil man kreativ sein kann.\nIch weiß noch nicht genau, wo ich später wohnen will. Vielleicht in Berlin, vielleicht auch wieder in Frankreich, nah bei meiner Familie.\nMein Traum ist es, in zehn Jahren meine eigene Firma zu gründen. Ich hoffe, dass das klappt!",
+    "modelFr": "J'étudie la gestion dans une école de commerce à Lyon. Je suis en troisième année, et dans deux ans j'aurai fini mes études. Après mes études, j'aimerais d'abord faire un stage à l'étranger, de préférence en Allemagne ou en Autriche. C'est pour ça que j'apprends l'allemand en ce moment ! Ensuite, j'ai l'intention de travailler dans le marketing dans une entreprise internationale. Je trouve le marketing passionnant, parce qu'on peut être créatif. Je ne sais pas encore exactement où je veux habiter plus tard. Peut-être à Berlin, peut-être aussi de nouveau en France, près de ma famille. Mon rêve, c'est de créer ma propre entreprise dans dix ans. J'espère que ça va marcher !",
+    "criteria": [
+      "J'ai dit ce que j'étudie et quand j'aurai fini",
+      "J'ai utilisé au moins deux structures de projet (möchte, habe vor … zu, Mein Traum ist es … zu)",
+      "J'ai donné une raison avec weil (verbe à la fin)",
+      "J'ai dit nach dem Studium (datif) et mis le verbe en 2e position après une indication de temps",
+      "J'ai parlé environ 1 minute 30 sans lire mes notes"
+    ]
+  },
+  "createdAt": "2026-11-28"
+}

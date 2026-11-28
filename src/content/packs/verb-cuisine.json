@@ -1,0 +1,134 @@
+{
+  "id": "verb-cuisine",
+  "section": "verbes",
+  "title": "Cuisine et repas",
+  "level": "A2",
+  "topic": "Cuisine",
+  "summary": "kochen, backen, schneiden, essen, trinken, nehmen : cuisiner, passer à table et commander au restaurant.",
+  "release": 8,
+  "createdAt": "2026-11-28",
+  "tags": ["Verbes forts", "Restaurant"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Six verbes pour parler de cuisine et de repas. Quatre sont **forts** : leur voyelle change au Präteritum et leur participe se termine en **-en** (*getrunken, gegessen, genommen, geschnitten*)."
+    },
+    {
+      "type": "table",
+      "head": ["Infinitif", "du / er (présent)", "Präteritum", "Perfekt"],
+      "rows": [
+        ["essen", "du isst / er isst", "aß", "hat gegessen"],
+        ["nehmen", "du nimmst / er nimmt", "nahm", "hat genommen"],
+        ["trinken", "du trinkst / er trinkt", "trank", "hat getrunken"],
+        ["schneiden", "du schneidest / er schneidet", "schnitt", "hat geschnitten"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*essen* et *nehmen* changent de voyelle (**e → i**) avec *du* et *er/sie/es* : *du **isst**, er **nimmt***. Attention à l'orthographe : *du isst* s'écrit avec **ss** (et non ~~du ißt~~ ni ~~du est~~), et *nehmen* perd son **h** : *du ~~nehmst~~ **nimmst***."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **nehme** die Gemüsesuppe, bitte.", "fr": "Je prends la soupe de légumes, s'il vous plaît." },
+        { "de": "Was **trinkst** du?", "fr": "Qu'est-ce que tu bois ?" },
+        { "de": "Heute **koche** ich für dich.", "fr": "Aujourd'hui, c'est moi qui cuisine pour toi." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*backen* (faire cuire au four, faire un gâteau) est un verbe hybride : présent et Präteritum **réguliers** (*du backst, sie backte*), mais participe **fort** : *ge**backen***. On entend parfois les anciennes formes *du bäckst, er bäckt*."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "kochen",
+      "fr": "cuisiner, faire cuire",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gekocht",
+      "praesens": ["koche", "kochst", "kocht", "kochen", "kocht", "kochen"],
+      "praeteritum": ["kochte", "kochtest", "kochte", "kochten", "kochtet", "kochten"],
+      "example": { "de": "Am Wochenende koche ich gern für meine Freunde.", "fr": "Le week-end, j'aime cuisiner pour mes amis." },
+      "ctx": [
+        { "t": "praesens", "de": "Am Sonntag [koche] ich für meine Mitbewohner.", "fr": "Dimanche, je cuisine pour mes colocataires." },
+        { "t": "perfekt", "de": "Gestern [haben] wir zusammen Spaghetti [gekocht].", "fr": "Hier, nous avons fait des spaghettis ensemble." }
+      ]
+    },
+    {
+      "inf": "backen",
+      "fr": "faire cuire au four, faire (un gâteau)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gebacken",
+      "praesens": ["backe", "backst", "backt", "backen", "backt", "backen"],
+      "praeteritum": ["backte", "backtest", "backte", "backten", "backtet", "backten"],
+      "example": { "de": "Für deinen Geburtstag backe ich einen Schokoladenkuchen.", "fr": "Pour ton anniversaire, je fais un gâteau au chocolat." },
+      "note": "Participe fort (gebacken), mais présent et Präteritum réguliers. Formes anciennes : du bäckst, er bäckt, er buk.",
+      "ctx": [
+        { "t": "praesens", "de": "Meine Oma [backt] jedes Jahr Weihnachtsplätzchen.", "fr": "Ma grand-mère fait des biscuits de Noël chaque année." },
+        { "t": "perfekt", "de": "[Hast] du den Kuchen selbst [gebacken]?", "fr": "Tu as fait le gâteau toi-même ?" }
+      ]
+    },
+    {
+      "inf": "schneiden",
+      "fr": "couper",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "geschnitten",
+      "praesens": ["schneide", "schneidest", "schneidet", "schneiden", "schneidet", "schneiden"],
+      "praeteritum": ["schnitt", "schnittst", "schnitt", "schnitten", "schnittet", "schnitten"],
+      "example": { "de": "Ich schneide die Tomaten in kleine Stücke.", "fr": "Je coupe les tomates en petits morceaux." },
+      "note": "Radical en -d : on ajoute un e (du schneidest, er schneidet). Au Präteritum et au participe, le i est bref et le t doublé : schnitt, geschnitten.",
+      "ctx": [
+        { "t": "praesens", "de": "[Schneidest] du bitte die Zwiebeln?", "fr": "Tu coupes les oignons, s'il te plaît ?" },
+        { "t": "perfekt", "de": "Er [hat] das Brot in dünne Scheiben [geschnitten].", "fr": "Il a coupé le pain en tranches fines." }
+      ]
+    },
+    {
+      "inf": "essen",
+      "fr": "manger",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gegessen",
+      "praesens": ["esse", "isst", "isst", "essen", "esst", "essen"],
+      "praeteritum": ["aß", "aßest", "aß", "aßen", "aßt", "aßen"],
+      "example": { "de": "Was isst du heute Mittag?", "fr": "Qu'est-ce que tu manges ce midi ?" },
+      "note": "Participe avec un g en plus : gegessen. Le nom das Essen signifie « le repas, la nourriture ».",
+      "ctx": [
+        { "t": "praesens", "de": "Mittags [isst] sie meistens in der Mensa.", "fr": "Le midi, elle mange la plupart du temps au restaurant universitaire." },
+        { "t": "perfekt", "de": "Wir [haben] gestern bei einem Italiener [gegessen].", "fr": "Hier, nous avons mangé chez un italien." }
+      ]
+    },
+    {
+      "inf": "trinken",
+      "fr": "boire",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "getrunken",
+      "praesens": ["trinke", "trinkst", "trinkt", "trinken", "trinkt", "trinken"],
+      "praeteritum": ["trank", "trankst", "trank", "tranken", "trankt", "tranken"],
+      "example": { "de": "Ich trinke morgens immer einen Tee.", "fr": "Le matin, je bois toujours un thé." },
+      "note": "Série i – a – u : trinken, trank, getrunken (comme singen, sang, gesungen).",
+      "ctx": [
+        { "t": "praesens", "de": "Was [trinkst] du? – Einen Orangensaft, bitte.", "fr": "Qu'est-ce que tu bois ? – Un jus d'orange, s'il te plaît." },
+        { "t": "praeteritum", "de": "Früher [trank] er jeden Morgen drei Tassen Kaffee.", "fr": "Avant, il buvait trois tasses de café chaque matin." }
+      ]
+    },
+    {
+      "inf": "nehmen",
+      "fr": "prendre",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "genommen",
+      "praesens": ["nehme", "nimmst", "nimmt", "nehmen", "nehmt", "nehmen"],
+      "praeteritum": ["nahm", "nahmst", "nahm", "nahmen", "nahmt", "nahmen"],
+      "example": { "de": "Ich nehme ein Wasser ohne Kohlensäure.", "fr": "Je prends une eau plate." },
+      "note": "Au restaurant, pour commander : Ich nehme … / Ich hätte gern …",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [nehme] den Salat und ein Glas Wasser.", "fr": "Je prends la salade et un verre d'eau." },
+        { "t": "perfekt", "de": "Sie [hat] das letzte Stück Kuchen [genommen].", "fr": "Elle a pris le dernier morceau de gâteau." }
+      ]
+    }
+  ]
+}

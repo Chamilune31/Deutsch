@@ -1,0 +1,77 @@
+{
+  "id": "ecrire-carte-postale",
+  "section": "ecriture",
+  "title": "Carte postale de vacances à une amie",
+  "level": "A2",
+  "topic": "Vacances",
+  "release": 8,
+  "summary": "Une carte postale à une amie : dire où tu es, raconter ce que tu as fait au Perfekt, décrire le temps et annoncer ton retour.",
+  "tags": ["Carte postale", "Perfekt", "Prépositions de lieu"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan de la carte"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Saluer** : *Liebe Anna,* (une femme) / *Lieber Tom,* (un homme) / *Hallo ihr Lieben,* (plusieurs personnes). La ligne suivante commence par une **minuscule**.",
+        "**Dire où tu es** (au présent) : *viele Grüße aus Wien! Ich bin seit Montag hier.*",
+        "**Raconter ce que tu as fait** (au Perfekt) : *Gestern **habe** ich das Schloss **besichtigt**.*",
+        "**Décrire le temps et ton impression** : *Das Wetter ist super. Die Stadt gefällt mir sehr.*",
+        "**Annoncer la suite** et conclure : *Morgen fahre ich nach Salzburg. Am Sonntag komme ich zurück. Bis bald! Liebe Grüße*"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Dire où l'on est"
+    },
+    {
+      "type": "table",
+      "head": ["Lieu", "Où ? (datif)", "Sens"],
+      "rows": [
+        ["das Meer", "am Meer", "au bord de la mer"],
+        ["die Berge (pl.)", "in den Bergen", "à la montagne"],
+        ["der See", "am See", "au bord du lac"],
+        ["das Land", "auf dem Land", "à la campagne"],
+        ["Wien, Italien (ville, pays neutre)", "in Wien, in Italien", "à Vienne, en Italie"],
+        ["die Schweiz, die Türkei (pays féminins)", "in der Schweiz, in der Türkei", "en Suisse, en Turquie"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich bin mit meiner Familie **am Meer**.", "fr": "Je suis au bord de la mer avec ma famille." },
+        { "de": "Gestern **sind** wir in den Bergen **gewandert**.", "fr": "Hier, nous avons fait de la randonnée à la montagne." },
+        { "de": "Heute **habe** ich viele Fotos **gemacht**.", "fr": "Aujourd'hui, j'ai pris beaucoup de photos." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Au Perfekt, les verbes de **déplacement** prennent **sein** : *wir **sind** gewandert, ich **bin** geschwommen, wir **sind** nach Salzburg gefahren* (et non ~~wir haben gewandert~~). Et attention : *der See* (le lac) ≠ *die See* (la mer, surtout *die Nordsee, die Ostsee*)."
+    }
+  ],
+  "task": {
+    "prompt": "Tu passes une semaine de vacances dans le nord de l'Allemagne, à Hambourg. Écris une carte postale à ton amie allemande Anna (environ **60 mots**).",
+    "points": [
+      "Dis où tu es et avec qui",
+      "Raconte ce que tu as fait (au moins deux activités, au Perfekt)",
+      "Parle du temps et de la nourriture",
+      "Dis ce que tu vas faire demain et quand tu rentres"
+    ],
+    "minWords": 60,
+    "phrases": [
+      { "de": "Liebe Anna, viele Grüße aus …!", "fr": "Chère Anna, bien le bonjour de… !" },
+      { "de": "Ich bin seit … mit … in …", "fr": "Je suis à… avec… depuis…" },
+      { "de": "Gestern habe ich … besichtigt.", "fr": "Hier, j'ai visité…" },
+      { "de": "Wir sind viel spazieren gegangen.", "fr": "Nous nous sommes beaucoup promenés." },
+      { "de": "Das Wetter ist schön / leider nicht so gut.", "fr": "Il fait beau / malheureusement pas très beau." },
+      { "de": "Das Essen ist lecker. Ich habe … probiert.", "fr": "La nourriture est délicieuse. J'ai goûté…" },
+      { "de": "Morgen fahren wir nach …", "fr": "Demain, nous allons à…" },
+      { "de": "Am … komme ich zurück. Bis bald! Liebe Grüße", "fr": "Je rentre le… À bientôt ! Bises" }
+    ],
+    "model": "Liebe Anna,\nviele Grüße aus Hamburg! Ich bin seit Montag mit meiner Schwester hier. Die Stadt ist wunderschön!\nGestern haben wir eine Hafenrundfahrt gemacht, und am Abend sind wir in ein Konzert in der Elbphilharmonie gegangen. Heute haben wir am Hafen ein Fischbrötchen probiert – sehr lecker!\nDas Wetter ist windig, aber sonnig.\nMorgen fahren wir mit dem Zug nach Lübeck. Am Sonntag komme ich nach Hause zurück.\nBis bald!\nLiebe Grüße\nChloé",
+    "modelFr": "Chère Anna, bien le bonjour de Hambourg ! Je suis ici avec ma sœur depuis lundi. La ville est magnifique ! Hier, nous avons fait un tour du port en bateau, et le soir nous sommes allées à un concert à l'Elbphilharmonie. Aujourd'hui, nous avons goûté un sandwich au poisson sur le port : très bon ! Il y a du vent, mais aussi du soleil. Demain, nous allons à Lübeck en train. Je rentre à la maison dimanche. À bientôt ! Bises, Chloé"
+  },
+  "createdAt": "2026-11-28"
+}

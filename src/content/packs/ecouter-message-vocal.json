@@ -1,0 +1,154 @@
+{
+  "id": "ecouter-message-vocal",
+  "section": "ecoute",
+  "title": "Message vocal : changement de programme",
+  "level": "A2",
+  "topic": "Rendez-vous",
+  "release": 8,
+  "summary": "Une amie annule l'heure du rendez-vous dans un message vocal : comprendre la raison, la nouvelle heure, le lieu et ce qu'on doit faire.",
+  "tags": ["Message vocal", "Verbes séparables", "Proposer un rendez-vous"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Un message vocal pour changer un plan suit presque toujours le même ordre : **le problème** (*leider*), **la raison**, **une nouvelle proposition** (heure, lieu) et **une demande** (rappeler, répondre). Pendant l'écoute, note surtout les **heures**, les **lieux** et les **personnes**."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["Ich muss leider unseren Plan ändern.", "Je dois malheureusement changer notre programme."],
+        ["Deshalb kann ich nicht um zwei.", "C'est pour ça que je ne peux pas à deux heures."],
+        ["Wie wäre es mit sechs Uhr?", "Que dirais-tu de six heures ?"],
+        ["Wir treffen uns am besten vor dem Rathaus.", "Le mieux, c'est qu'on se retrouve devant la mairie."],
+        ["Ruf mich kurz an!", "Appelle-moi vite fait !"],
+        ["Sechs Uhr passt mir gut.", "Six heures, ça me va bien."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ihr Zug **kommt** schon heute **an**, nicht erst morgen.", "fr": "Son train arrive dès aujourd'hui, pas seulement demain." },
+        { "de": "Ich **hole** sie um drei Uhr vom Bahnhof **ab**.", "fr": "Je vais la chercher à la gare à trois heures." },
+        { "de": "Dann **kommt** meine Schwester einfach **mit**.", "fr": "Ma sœur n'a qu'à venir avec nous." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les messages vocaux sont pleins de **verbes séparables** (*ankommen, abholen, mitkommen, anrufen*) : la particule arrive **à la fin** de la phrase, alors attends-la avant de deviner le sens ! Et retiens le couple **schon** (déjà, plus tôt que prévu) / **erst** (seulement, pas avant) : *schon heute* ≠ *erst morgen*."
+    }
+  ],
+  "listening": {
+    "title": "Eine Sprachnachricht von Mia",
+    "situation": "Samedi matin. Chloé et son amie Mia avaient prévu d'aller au marché de Noël à 14 h. Chloé reçoit un message vocal de Mia, puis lui répond.",
+    "lines": [
+      { "who": "Mia", "de": "Hallo Chloé, hier ist Mia! Du, ich muss leider unseren Plan für heute ändern." },
+      { "who": "Mia", "de": "Meine Schwester hat mich gerade angerufen. Ihr Zug kommt schon heute Nachmittag an und nicht erst morgen." },
+      { "who": "Mia", "de": "Ich hole sie um drei Uhr vom Bahnhof ab. Deshalb kann ich nicht um zwei mit dir zum Weihnachtsmarkt gehen." },
+      { "who": "Mia", "de": "Aber wir können uns trotzdem treffen! Wie wäre es mit sechs Uhr? Dann kommt meine Schwester einfach mit." },
+      { "who": "Mia", "de": "Wir treffen uns am besten vor dem Rathaus, beim großen Weihnachtsbaum." },
+      { "who": "Mia", "de": "Ach ja, und zieh dich warm an! Heute Abend soll es minus zwei Grad werden." },
+      { "who": "Mia", "de": "Ruf mich kurz an oder schick mir eine Nachricht, okay? Bis später!" },
+      { "who": "Chloé", "de": "Hallo Mia, kein Problem! Ich habe deine Nachricht gerade gehört." },
+      { "who": "Chloé", "de": "Sechs Uhr passt mir gut. Ich freue mich, deine Schwester kennenzulernen!" },
+      { "who": "Chloé", "de": "Ich bringe meinen Mitbewohner Tom mit, wenn das okay ist. Bis heute Abend am Rathaus!" }
+    ],
+    "glossary": [
+      { "de": "die Sprachnachricht, -en", "fr": "le message vocal" },
+      { "de": "ändern", "fr": "changer, modifier" },
+      { "de": "ankommen", "fr": "arriver" },
+      { "de": "abholen", "fr": "aller chercher (quelqu'un)" },
+      { "de": "der Weihnachtsmarkt, -märkte", "fr": "le marché de Noël" },
+      { "de": "trotzdem", "fr": "quand même" },
+      { "de": "das Rathaus, -häuser", "fr": "la mairie, l'hôtel de ville" },
+      { "de": "sich warm anziehen", "fr": "s'habiller chaudement" },
+      { "de": "kennenlernen", "fr": "faire la connaissance de" },
+      { "de": "mitbringen", "fr": "amener, apporter" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum ändert Mia den Plan?",
+      "options": ["Ihre Schwester kommt früher an.", "Sie ist krank.", "Sie muss arbeiten."],
+      "answer": 0,
+      "why": "*Ihr Zug kommt schon heute Nachmittag an und nicht erst morgen.* La sœur de Mia arrive plus tôt que prévu."
+    },
+    {
+      "type": "mcq",
+      "q": "Mias Schwester kommt morgen an.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "Elle arrive **schon heute Nachmittag** (dès cet après-midi), **nicht erst morgen** (et pas seulement demain)."
+    },
+    {
+      "type": "mcq",
+      "q": "Um wie viel Uhr holt Mia ihre Schwester vom Bahnhof ab?",
+      "options": ["Um zwei Uhr", "Um drei Uhr", "Um sechs Uhr"],
+      "answer": 1,
+      "why": "*Ich hole sie um drei Uhr vom Bahnhof ab.* Deux heures, c'était l'heure prévue pour le marché ; six heures, c'est la nouvelle heure du rendez-vous."
+    },
+    {
+      "type": "mcq",
+      "q": "Wo treffen sich die Freundinnen?",
+      "options": ["Am Bahnhof", "Im Café", "Vor dem Rathaus"],
+      "answer": 2,
+      "why": "*Wir treffen uns am besten vor dem Rathaus, beim großen Weihnachtsbaum.* *vor* + datif : *vor dem Rathaus* (où ? → datif)."
+    },
+    {
+      "type": "dictation",
+      "text": "Ich hole sie um drei Uhr vom Bahnhof ab.",
+      "fr": "Je vais la chercher à la gare à trois heures.",
+      "why": "Écoute plusieurs fois : la particule *ab* de *abholen* est tout à la fin ; *vom* = *von dem*."
+    },
+    {
+      "type": "dictation",
+      "text": "Wir treffen uns am besten vor dem Rathaus.",
+      "fr": "Le mieux, c'est qu'on se retrouve devant la mairie.",
+      "why": "Écoute plusieurs fois : *sich treffen* (réfléchi : *wir treffen uns*) ; *Rathaus* s'écrit en un mot, avec un *th*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Um wie viel Uhr wollten Chloé und Mia zuerst zum Weihnachtsmarkt gehen?",
+      "options": ["Um sechs Uhr", "Um zwei Uhr", "Um drei Uhr"],
+      "answer": 1,
+      "why": "*Deshalb kann ich nicht um zwei mit dir zum Weihnachtsmarkt gehen.* Le rendez-vous était prévu à 14 h."
+    },
+    {
+      "type": "mcq",
+      "q": "Mias Schwester geht auch mit auf den Weihnachtsmarkt.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Wie wäre es mit sechs Uhr? Dann kommt meine Schwester einfach mit.* *mitkommen* = venir avec."
+    },
+    {
+      "type": "mcq",
+      "q": "Was soll Chloé machen?",
+      "options": ["Mias Schwester vom Bahnhof abholen", "Sich warm anziehen und Mia kurz antworten", "Einen Tisch im Restaurant reservieren"],
+      "answer": 1,
+      "why": "*Zieh dich warm an! … Ruf mich kurz an oder schick mir eine Nachricht.* C'est Mia qui va chercher sa sœur."
+    },
+    {
+      "type": "mcq",
+      "q": "Chloé kommt allein zum Rathaus.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Ich bringe meinen Mitbewohner Tom mit, wenn das okay ist.* Chloé vient avec son colocataire."
+    },
+    {
+      "type": "gap",
+      "q": "Heute Abend soll es minus zwei ___ werden.",
+      "answers": ["Grad"],
+      "hint": "l'unité de température",
+      "why": "*minus zwei Grad* = moins deux degrés. *Grad* ne prend pas de -e au pluriel après un nombre. *Es soll … werden* = il paraît qu'il va faire…"
+    },
+    {
+      "type": "dictation",
+      "text": "Ich freue mich, deine Schwester kennenzulernen!",
+      "fr": "Je suis contente de faire la connaissance de ta sœur !",
+      "why": "Écoute plusieurs fois : *kennenzulernen* s'écrit en un seul mot, avec *zu* au milieu (verbe séparable + *zu*)."
+    }
+  ],
+  "createdAt": "2026-11-28"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "lire-velo-ville",
+  "section": "lecture",
+  "title": "Article : les Allemands et le vélo en ville",
+  "level": "B1",
+  "topic": "Ville",
+  "release": 8,
+  "summary": "Un article de journal sur le vélo en ville : comprendre les raisons, les problèmes et les solutions, repérer les connecteurs et le passif.",
+  "tags": ["Article de presse", "Transports", "Passif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Un article de presse suit souvent le même chemin : **un constat** (chiffres, tendance), **les raisons**, **les problèmes**, **les solutions**, puis **une conclusion**. Avant de répondre aux questions, essaie de résumer chaque paragraphe en une phrase : cela t'aide à retrouver vite la bonne information."
+    },
+    {
+      "type": "table",
+      "head": ["Mot de liaison", "Sens", "Ce qu'il annonce"],
+      "rows": [
+        ["laut (+ datif)", "selon, d'après", "une source, un chiffre"],
+        ["außerdem", "de plus, en outre", "un argument en plus"],
+        ["trotzdem", "malgré tout, pourtant", "une opposition, un problème"],
+        ["inzwischen", "désormais, entre-temps", "un changement"],
+        ["sogar", "même", "une information surprenante"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Le passif dans les articles"
+    },
+    {
+      "type": "p",
+      "text": "Les journalistes utilisent beaucoup le **passif** (*werden* + participe II) pour présenter des faits sans dire qui agit. On le traduit souvent par « on » ou par un passif français."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "In vielen Städten **werden** neue Radwege **gebaut**.", "fr": "Dans beaucoup de villes, on construit de nouvelles pistes cyclables." },
+        { "de": "Jedes Jahr **werden** viele Fahrräder **gestohlen**.", "fr": "Chaque année, beaucoup de vélos sont volés." },
+        { "de": "**Trotzdem ist** nicht alles perfekt.", "fr": "Pourtant, tout n'est pas parfait." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Après *trotzdem*, *außerdem* ou *inzwischen* en tête de phrase, le **verbe vient tout de suite** : *Trotzdem **ist** nicht alles perfekt* (et non ~~Trotzdem nicht alles ist perfekt~~). Et ne confonds pas *trotzdem* (pourtant, adverbe) avec *obwohl* (bien que), qui envoie le verbe à la fin."
+    }
+  ],
+  "reading": {
+    "title": "Immer mehr Deutsche fahren Rad – aber nicht überall gern",
+    "kind": "Article de journal",
+    "paragraphs": [
+      "In vielen deutschen Städten sieht man morgens mehr Fahrräder als früher. Laut einer neuen Umfrage fährt inzwischen fast jeder dritte Deutsche mindestens einmal pro Woche mit dem Rad zur Arbeit, zur Uni oder zum Einkaufen. Besonders beliebt ist das Fahrrad in Münster und Freiburg: Dort werden fast 40 Prozent aller Wege mit dem Rad zurückgelegt.",
+      "Warum steigen so viele Menschen aufs Rad? Für die meisten ist es einfach praktisch: In der Stadt ist man mit dem Fahrrad oft schneller als mit dem Auto, weil man nicht im Stau steht und keinen Parkplatz suchen muss. Außerdem ist Radfahren billig und gesund. Seit einigen Jahren sind auch E-Bikes sehr beliebt. Mit ihnen fahren auch ältere Menschen oder Pendler längere Strecken, zum Beispiel zwanzig Kilometer zur Arbeit.",
+      "Trotzdem ist nicht alles perfekt. Viele Radfahrer beschweren sich über zu schmale Radwege und gefährliche Kreuzungen. „Ich fahre jeden Tag zur Uni, aber auf der Hauptstraße habe ich oft Angst, weil die Autos so nah an mir vorbeifahren“, erzählt Lena, 22, Studentin in Köln. Auch Fahrraddiebstahl ist ein großes Problem: Jedes Jahr werden in Deutschland Hunderttausende Fahrräder gestohlen.",
+      "Die Städte reagieren: In Berlin, Hamburg und anderen Städten werden neue, breitere Radwege gebaut, und an vielen Bahnhöfen gibt es inzwischen sichere Fahrradparkhäuser. Manche Arbeitgeber bieten ihren Mitarbeitern sogar ein Dienstrad an, das sie auch privat nutzen dürfen.",
+      "Ob das reicht? Verkehrsexperten sind sich einig: Wenn mehr Menschen ihr Auto stehen lassen sollen, müssen die Städte noch viel mehr investieren."
+    ],
+    "glossary": [
+      { "de": "die Umfrage, -n", "fr": "le sondage" },
+      { "de": "inzwischen", "fr": "désormais, entre-temps" },
+      { "de": "einen Weg zurücklegen", "fr": "parcourir un trajet" },
+      { "de": "aufs Rad steigen", "fr": "se mettre au vélo" },
+      { "de": "der Stau, -s", "fr": "l'embouteillage" },
+      { "de": "der Pendler, -", "fr": "la personne qui fait la navette (domicile-travail)" },
+      { "de": "die Strecke, -n", "fr": "le trajet, la distance" },
+      { "de": "sich beschweren über (+ acc.)", "fr": "se plaindre de" },
+      { "de": "der Radweg, -e", "fr": "la piste cyclable" },
+      { "de": "die Kreuzung, -en", "fr": "le carrefour" },
+      { "de": "der Diebstahl", "fr": "le vol" },
+      { "de": "stehlen (gestohlen)", "fr": "voler, dérober" },
+      { "de": "das Dienstrad, -räder", "fr": "le vélo de fonction" },
+      { "de": "sich einig sein", "fr": "être d'accord" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wie oft fährt fast jeder dritte Deutsche mit dem Rad?",
+      "options": ["Jeden Tag", "Mindestens einmal pro Woche", "Nur am Wochenende"],
+      "answer": 1,
+      "why": "*… fährt inzwischen fast jeder dritte Deutsche mindestens einmal pro Woche mit dem Rad …* *mindestens* = au moins."
+    },
+    {
+      "type": "mcq",
+      "q": "In Münster und Freiburg fahren die Menschen kaum Fahrrad.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "Au contraire : *Besonders beliebt ist das Fahrrad in Münster und Freiburg* — presque 40 % des trajets s'y font à vélo. *kaum* = presque pas."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum ist man in der Stadt mit dem Rad oft schneller als mit dem Auto?",
+      "options": ["Weil es mehr Radwege als Straßen gibt", "Weil E-Bikes sehr schnell fahren", "Weil man nicht im Stau steht und keinen Parkplatz suchen muss"],
+      "answer": 2,
+      "why": "*… weil man nicht im Stau steht und keinen Parkplatz suchen muss.* La raison suit *weil*, avec le verbe à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Mit E-Bikes fahren auch Pendler längere Strecken.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Mit ihnen fahren auch ältere Menschen oder Pendler längere Strecken, zum Beispiel zwanzig Kilometer zur Arbeit.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Warum hat Lena auf der Hauptstraße oft Angst?",
+      "options": ["Weil die Autos sehr nah an ihr vorbeifahren", "Weil sie schon einmal einen Unfall hatte", "Weil ihr Fahrrad gestohlen wurde"],
+      "answer": 0,
+      "why": "*… habe ich oft Angst, weil die Autos so nah an mir vorbeifahren.* Le texte ne parle ni d'accident ni de vol à propos de Lena."
+    },
+    {
+      "type": "gap",
+      "q": "Jedes Jahr werden in Deutschland Hunderttausende Fahrräder ___.",
+      "answers": ["gestohlen"],
+      "hint": "passif : werden + participe II de stehlen",
+      "why": "Passif : *werden* + participe II à la fin. *stehlen* est un verbe fort : *stahl, gestohlen*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was machen viele Städte gegen die Probleme?",
+      "options": ["Sie verbieten Autos im Stadtzentrum", "Sie bauen breitere Radwege und sichere Fahrradparkhäuser", "Sie verkaufen billige E-Bikes"],
+      "answer": 1,
+      "why": "*… werden neue, breitere Radwege gebaut, und an vielen Bahnhöfen gibt es inzwischen sichere Fahrradparkhäuser.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Ein Dienstrad darf man nur für den Weg zur Arbeit benutzen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*… ein Dienstrad …, das sie auch privat nutzen dürfen.* *privat* = pour leur usage personnel."
+    },
+    {
+      "type": "mcq",
+      "q": "Worüber beschweren sich viele Radfahrer?",
+      "options": ["Über zu teure Fahrräder", "Über zu viele E-Bikes", "Über zu schmale Radwege und gefährliche Kreuzungen"],
+      "answer": 2,
+      "why": "*Viele Radfahrer beschweren sich über zu schmale Radwege und gefährliche Kreuzungen.* *sich beschweren über* + accusatif."
+    },
+    {
+      "type": "mcq",
+      "q": "Laut den Verkehrsexperten haben die Städte schon genug getan.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*… müssen die Städte noch viel mehr investieren.* Les experts pensent que ce n'est pas suffisant."
+    },
+    {
+      "type": "mcq",
+      "q": "Was bedeutet im Text „das Auto stehen lassen“?",
+      "options": ["Das Auto nicht benutzen", "Das Auto falsch parken", "Das Auto verkaufen"],
+      "answer": 0,
+      "why": "*sein Auto stehen lassen* = laisser sa voiture au garage, ne pas la prendre — et donc se déplacer autrement, par exemple à vélo."
+    },
+    {
+      "type": "gap",
+      "q": "In Münster werden fast 40 Prozent aller Wege mit dem Rad ___.",
+      "answers": ["zurückgelegt"],
+      "hint": "participe II de zurücklegen (parcourir)",
+      "why": "Passif : *werden … zurückgelegt*. Verbe séparable : le *ge-* se place entre la particule et le verbe (*zurück**ge**legt*)."
+    }
+  ],
+  "createdAt": "2026-11-28"
+}

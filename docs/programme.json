@@ -70,13 +70,10 @@
       "verb-etudes-travail",
       "verb-mixtes",
       "verb-inseparables",
-      "verb-separables-sortir"
+      "verb-separables-sortir",
+      "verb-cuisine"
     ],
     "a_venir": [
-      {
-        "topic": "Cuisine : kochen, backen, schneiden, essen, trinken, nehmen",
-        "level": "A2"
-      },
       {
         "topic": "Position et mouvement : liegen/legen, stehen/stellen, sitzen/setzen, hängen",
         "level": "B1"
@@ -163,13 +160,10 @@
       "lire-offre-stage",
       "lire-semaine-quatre-jours",
       "lire-festival-ete",
-      "lire-mail-seminaire"
+      "lire-mail-seminaire",
+      "lire-velo-ville"
     ],
     "a_venir": [
-      {
-        "topic": "Article : les Allemands et le vélo en ville",
-        "level": "B1"
-      },
       {
         "topic": "Annonce : un job d'été dans un hôtel",
         "level": "A2"
@@ -198,13 +192,10 @@
       "ecouter-entretien-stage",
       "ecouter-bulletin-meteo",
       "ecouter-article-defectueux",
-      "ecouter-podcast-sommeil"
+      "ecouter-podcast-sommeil",
+      "ecouter-message-vocal"
     ],
     "a_venir": [
-      {
-        "topic": "Message vocal d'une amie : changement de programme",
-        "level": "A2"
-      },
       {
         "topic": "Au bureau des objets trouvés",
         "level": "A2"
@@ -232,13 +223,10 @@
       "ecrire-plainte-hotel",
       "ecrire-forum-langue-etranger",
       "ecrire-excuse-absence",
-      "ecrire-reponse-coloc"
+      "ecrire-reponse-coloc",
+      "ecrire-carte-postale"
     ],
     "a_venir": [
-      {
-        "topic": "Carte postale de vacances à une amie",
-        "level": "A2"
-      },
       {
         "topic": "Demander conseil à un ami qui vit en Allemagne",
         "level": "A2"
@@ -266,13 +254,10 @@
       "parler-week-end-vienne",
       "parler-ville-campagne",
       "parler-souvenir-voyage",
-      "parler-sport-ecole"
+      "parler-sport-ecole",
+      "parler-projets-apres-etudes"
     ],
     "a_venir": [
-      {
-        "topic": "Parler de ses projets après les études",
-        "level": "A2"
-      },
       {
         "topic": "Décrire une photo : faire les courses au marché",
         "level": "A2"
