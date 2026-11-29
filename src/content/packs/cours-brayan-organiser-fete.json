@@ -1,0 +1,422 @@
+{
+  "id": "cours-brayan-organiser-fete",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "Organiser une fête : possessifs, wissen et « Wie du weißt, … »",
+  "topic": "Organiser ensemble",
+  "tags": ["Possessifs", "Ordre des mots", "Verbes à préposition", "Expressions"],
+  "summary": "Proposer une fête pour la prof : Wie du ja weißt, sind wir… — les possessifs (unser, euer, sein / ihr), wissen, darüber nachdenken et les petits mots de la conversation.",
+  "source": "Notes du cours du 29/11/2026",
+  "createdAt": "2026-11-29",
+  "lesson": [
+    {
+      "type": "h",
+      "text": "La situation : organiser quelque chose ensemble"
+    },
+    {
+      "type": "p",
+      "text": "Le cours s'appuie sur une tâche classique de l'**oral B1** (*gemeinsam etwas planen*) : avec un camarade, tu organises une fête pour votre professeure à la fin du cours. Il faut **présenter le projet**, **demander l'avis** de l'autre et **proposer une date** en la justifiant."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Wie du ja weißt**, ist unser Deutschkurs bald zu Ende. Wir wollen ein Fest für **unsere** Lehrerin organisieren.", "fr": "Comme tu le sais, notre cours d'allemand se termine bientôt. Nous voulons organiser une fête pour notre professeure." },
+        { "de": "**Hast** du schon **darüber nachgedacht**? – Ja, ich **habe darüber nachgedacht**.", "fr": "Tu y as déjà réfléchi ? – Oui, j'y ai réfléchi." },
+        { "de": "Wir können es am Samstag um 14 Uhr machen, **weil** wir alle frei **haben**.", "fr": "On peut le faire samedi à 14 h, parce que nous sommes tous libres." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« À la fin du cours » : à l'écrit, dis ***am Ende des Deutschkurses*** (génitif) ; à l'oral, on entend *am Ende vom Deutschkurs*. Évite ~~am Ende von dem Deutschkurs~~ (on contracte *von dem* en *vom*). Et attention : *Wir sind am Ende* tout seul veut dire « on est à bout, épuisés » ! Le plus simple : *Unser Kurs ist bald **zu Ende**.*"
+    },
+    {
+      "type": "h",
+      "text": "Commencer par « Wie du weißt, … » : le verbe juste après la virgule"
+    },
+    {
+      "type": "p",
+      "text": "*Wie du ja weißt* est une **subordonnée** : son verbe (*weißt*) va à la fin. Comme elle occupe la **1re place** de la phrase, la principale commence directement par son **verbe conjugué**, puis le sujet. On obtient le schéma « verbe, virgule, verbe »."
+    },
+    {
+      "type": "table",
+      "head": ["Subordonnée (1re place)", "Verbe", "Suite"],
+      "rows": [
+        ["Wie du ja weißt,", "sind", "wir bald am Ende des Kurses."],
+        ["Wie ihr wisst,", "hat", "unsere Lehrerin am Freitag Geburtstag."],
+        ["Weil alle frei haben,", "machen", "wir das Fest am Samstag."],
+        ["Wenn du Zeit hast,", "kannst", "du einen Kuchen backen."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Erreur typique : ~~Wie du weißt, wir sind am Ende~~. Après la virgule, **le verbe d'abord** : *Wie du weißt, **sind wir** …* La petite particule ***ja*** (« comme tu le sais bien ») rappelle une information connue ; elle n'a rien à voir avec le *ja* de « oui »."
+    },
+    {
+      "type": "h",
+      "text": "Le verbe wissen (savoir)"
+    },
+    {
+      "type": "table",
+      "head": ["Personne", "Présent", "Präteritum"],
+      "rows": [
+        ["ich", "weiß", "wusste"],
+        ["du", "weißt", "wusstest"],
+        ["er / sie / es", "weiß", "wusste"],
+        ["wir", "wissen", "wussten"],
+        ["ihr", "wisst", "wusstet"],
+        ["sie / Sie", "wissen", "wussten"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Au singulier, *wissen* se conjugue comme un modal : **pas de -t** à *ich* et *er* (*ich weiß, er weiß*). Perfekt : *ich habe **gewusst***. On l'emploie surtout avec une proposition : *Ich weiß, **dass** …* / *Weißt du, **ob** …?* / *Ich weiß nicht, **wann** …*"
+    },
+    {
+      "type": "tip",
+      "text": "**wissen** = savoir une information ; **kennen** = connaître une personne, un lieu, un livre. *Ich **weiß**, wo sie wohnt* mais *Ich **kenne** ihre Wohnung*. On ne dit pas ~~Ich weiß Berlin~~."
+    },
+    {
+      "type": "h",
+      "text": "Les possessifs"
+    },
+    {
+      "type": "table",
+      "head": ["Personne", "Possessif", "Exemple"],
+      "rows": [
+        ["ich", "mein", "mein Kurs, meine Lehrerin"],
+        ["du", "dein", "dein Geschenk, deine Idee"],
+        ["er / es", "sein", "sein Bruder, seine Schwester"],
+        ["sie (elle)", "ihr", "ihr Bruder, ihre Schwester"],
+        ["wir", "unser", "unser Kurs, unsere Lehrerin"],
+        ["ihr", "euer", "euer Fest, eure Lehrerin"],
+        ["sie (ils) / Sie", "ihr / Ihr", "ihre Kinder, Ihre Adresse"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Les possessifs prennent les **mêmes terminaisons que ein / kein** : rien au masculin et au neutre nominatif, **-e** au féminin et au pluriel, **-en** au masculin accusatif, **-em / -er / -em / -en** au datif."
+    },
+    {
+      "type": "table",
+      "head": ["Cas", "masc. (der Kurs)", "fém. (die Lehrerin)", "neutre (das Fest)", "pluriel"],
+      "rows": [
+        ["Nominatif", "unser Kurs", "unsere Lehrerin", "unser Fest", "unsere Freunde"],
+        ["Accusatif", "unseren Kurs", "unsere Lehrerin", "unser Fest", "unsere Freunde"],
+        ["Datif", "unserem Kurs", "unserer Lehrerin", "unserem Fest", "unseren Freunden"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Gros piège pour un francophone : en français, *son / sa* s'accorde avec l'objet ; en allemand, on choisit d'après le **possesseur**. « Marie et **son** frère » = *Marie und **ihr** Bruder* (à elle) ; « Paul et **sa** sœur » = *Paul und **seine** Schwester* (à lui). Et *euer* perd son **e** dès qu'il a une terminaison : *eure Lehrerin* (et non ~~euere~~)."
+    },
+    {
+      "type": "h",
+      "text": "darüber nachdenken (y réfléchir)"
+    },
+    {
+      "type": "p",
+      "text": "*nachdenken* (réfléchir) est **séparable** et se construit avec ***über* + accusatif** : *Ich denke **über** das Fest **nach**.* Pour remplacer une chose déjà mentionnée, on dit ***darüber*** (« y, à ça »). Au Perfekt : *Ich habe darüber nach**ge**dacht* (verbe mixte : *denken, dachte, gedacht*)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **denke** noch über deine Idee **nach**.", "fr": "Je réfléchis encore à ton idée." },
+        { "de": "Hast du **darüber** nachgedacht?", "fr": "Tu y as réfléchi ?" },
+        { "de": "**Worüber** denkst du nach?", "fr": "À quoi est-ce que tu réfléchis ?" }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les petits mots du cours"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens", "Attention"],
+      "rows": [
+        ["Ach so!", "Ah d'accord, je vois !", "on a **compris** ; ce n'est pas « ah bon ? » (surprise = *Echt? / Wirklich?*)"],
+        ["Danke, gleichfalls! / ebenfalls!", "Merci, à toi / vous aussi !", "réponse à un souhait : *Schönes Wochenende!*"],
+        ["trainieren", "s'entraîner", "**pas réfléchi** : *Ich trainiere* (et non ~~ich trainiere mich~~)"],
+        ["vertrauen (+ datif)", "faire confiance à", "*Ich vertraue **dir*** (et non ~~dich~~)"],
+        ["das Geschäft", "le magasin ; l'affaire", "*Das Geschäft ist am Sonntag zu.*"],
+        ["billig", "bon marché, pas cher", "peut sonner « cheap » ; plus neutre : *günstig*"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Kurs fällt heute aus. – **Ach so**, danke!", "fr": "Le cours est annulé aujourd'hui. – Ah d'accord, merci !" },
+        { "de": "Schönes Wochenende! – Danke, **gleichfalls**!", "fr": "Bon week-end ! – Merci, à toi aussi !" },
+        { "de": "Wir **vertrauen** unserer Lehrerin.", "fr": "Nous faisons confiance à notre professeure." }
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "wissen",
+      "fr": "savoir",
+      "kinds": ["mixte"],
+      "aux": "haben",
+      "partizip": "gewusst",
+      "praesens": ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"],
+      "praeteritum": ["wusste", "wusstest", "wusste", "wussten", "wusstet", "wussten"],
+      "example": { "de": "Wie du ja weißt, ist unser Kurs bald zu Ende.", "fr": "Comme tu le sais, notre cours se termine bientôt." },
+      "note": "Pas de -t à ich et er : ich weiß, er weiß.",
+      "ctx": [
+        { "t": "praesens", "de": "Wie ihr ja [wisst], hat unsere Lehrerin bald Geburtstag.", "fr": "Comme vous le savez, notre professeure a bientôt son anniversaire." },
+        { "t": "praeteritum", "de": "Ich [wusste] nicht, dass der Kurs schon im Dezember endet.", "fr": "Je ne savais pas que le cours se terminait déjà en décembre." }
+      ]
+    },
+    {
+      "inf": "nachdenken",
+      "fr": "réfléchir (über + acc. : à)",
+      "kinds": ["mixte", "separable"],
+      "aux": "haben",
+      "partizip": "nachgedacht",
+      "sep": "nach",
+      "praesens": ["denke", "denkst", "denkt", "denken", "denkt", "denken"],
+      "praeteritum": ["dachte", "dachtest", "dachte", "dachten", "dachtet", "dachten"],
+      "example": { "de": "Ich habe lange darüber nachgedacht.", "fr": "J'y ai longuement réfléchi." },
+      "note": "nachdenken über + accusatif ; darüber = y, à ça.",
+      "ctx": [
+        { "t": "perfekt", "de": "[Hast] du schon darüber [nachgedacht]?", "fr": "Tu y as déjà réfléchi ?" },
+        { "t": "praesens", "de": "Ich [denke] noch über deine Idee [nach].", "fr": "Je réfléchis encore à ton idée." }
+      ]
+    },
+    {
+      "inf": "organisieren",
+      "fr": "organiser",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "organisiert",
+      "praesens": ["organisiere", "organisierst", "organisiert", "organisieren", "organisiert", "organisieren"],
+      "praeteritum": ["organisierte", "organisiertest", "organisierte", "organisierten", "organisiertet", "organisierten"],
+      "example": { "de": "Wir wollen ein Fest für unsere Lehrerin organisieren.", "fr": "Nous voulons organiser une fête pour notre professeure." },
+      "note": "Verbes en -ieren : pas de ge- au participe (organisiert, trainiert).",
+      "ctx": [
+        { "t": "praesens", "de": "Wir [organisieren] ein kleines Fest für unsere Lehrerin.", "fr": "Nous organisons une petite fête pour notre professeure." },
+        { "t": "perfekt", "de": "Wer [hat] die Party letztes Jahr [organisiert]?", "fr": "Qui a organisé la fête l'année dernière ?" }
+      ]
+    },
+    {
+      "inf": "trainieren",
+      "fr": "s'entraîner",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "trainiert",
+      "praesens": ["trainiere", "trainierst", "trainiert", "trainieren", "trainiert", "trainieren"],
+      "praeteritum": ["trainierte", "trainiertest", "trainierte", "trainierten", "trainiertet", "trainierten"],
+      "example": { "de": "Ich trainiere dreimal pro Woche.", "fr": "Je m'entraîne trois fois par semaine." },
+      "note": "Pas réfléchi en allemand : ich trainiere (et non « ich trainiere mich »).",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Bruder [trainiert] jeden Abend im Fitnessstudio.", "fr": "Mon frère s'entraîne tous les soirs à la salle de sport." },
+        { "t": "perfekt", "de": "Gestern [haben] wir zwei Stunden [trainiert].", "fr": "Hier, nous nous sommes entraînés pendant deux heures." }
+      ]
+    },
+    {
+      "inf": "vertrauen",
+      "fr": "faire confiance à",
+      "kinds": ["regulier", "datif"],
+      "aux": "haben",
+      "partizip": "vertraut",
+      "praesens": ["vertraue", "vertraust", "vertraut", "vertrauen", "vertraut", "vertrauen"],
+      "praeteritum": ["vertraute", "vertrautest", "vertraute", "vertrauten", "vertrautet", "vertrauten"],
+      "example": { "de": "Ich vertraue dir.", "fr": "Je te fais confiance." },
+      "note": "vertrauen + datif (ich vertraue dir, ihm, ihr). Préfixe ver- inséparable : pas de ge- (vertraut).",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [vertraue] meiner besten Freundin.", "fr": "Je fais confiance à ma meilleure amie." },
+        { "t": "perfekt", "de": "Wir [haben] unserer Lehrerin immer [vertraut].", "fr": "Nous avons toujours fait confiance à notre professeure." }
+      ]
+    }
+  ],
+  "vocab": [
+    { "de": "Fest", "fr": "la fête", "article": "das", "plural": "Feste", "ex": { "de": "Wir planen ein Fest für unsere Lehrerin.", "fr": "Nous préparons une fête pour notre professeure." } },
+    { "de": "Lehrerin", "fr": "la professeure", "article": "die", "plural": "Lehrerinnen", "ex": { "de": "Unsere Lehrerin heißt Frau Weber.", "fr": "Notre professeure s'appelle Mme Weber." } },
+    { "de": "Geschenk", "fr": "le cadeau", "article": "das", "plural": "Geschenke", "ex": { "de": "Wir kaufen zusammen ein Geschenk.", "fr": "Nous achetons un cadeau ensemble." } },
+    { "de": "Geschäft", "fr": "le magasin ; l'affaire", "article": "das", "plural": "Geschäfte", "ex": { "de": "Das Geschäft ist am Sonntag geschlossen.", "fr": "Le magasin est fermé le dimanche." } },
+    { "de": "billig", "fr": "bon marché, pas cher", "ex": { "de": "Die Getränke im Supermarkt sind billig.", "fr": "Les boissons au supermarché ne sont pas chères." } },
+    { "de": "frei", "fr": "libre (frei haben : être en congé, ne pas travailler)", "ex": { "de": "Am Samstag haben wir alle frei.", "fr": "Samedi, nous sommes tous libres." } },
+    { "de": "Ach so", "fr": "ah d'accord, je vois", "ex": { "de": "Ach so, jetzt verstehe ich!", "fr": "Ah d'accord, maintenant je comprends !" } },
+    { "de": "gleichfalls", "fr": "pareillement, à toi / vous aussi", "ex": { "de": "Schönes Wochenende! – Danke, gleichfalls!", "fr": "Bon week-end ! – Merci, à toi aussi !" } },
+    { "de": "ebenfalls", "fr": "également, à vous aussi", "ex": { "de": "Ich wünsche Ihnen ebenfalls einen schönen Tag.", "fr": "Je vous souhaite également une bonne journée." } }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wie du ja weißt, ___",
+      "options": ["sind wir bald am Ende des Kurses.", "wir sind bald am Ende des Kurses.", "wir bald am Ende des Kurses sind."],
+      "answer": 0,
+      "tag": "Ordre des mots",
+      "why": "*Wie du ja weißt* occupe la 1re place : la principale commence par le **verbe conjugué** (*sind*), puis le sujet (*wir*)."
+    },
+    {
+      "type": "conjugation",
+      "verb": "wissen",
+      "fr": "savoir",
+      "tense": "praesens",
+      "forms": ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"],
+      "ask": [0, 1, 2, 4],
+      "tag": "wissen",
+      "why": "Au singulier, *wissen* change de voyelle et n'a **pas de -t** à *ich* et *er* : *ich weiß, du weißt, er weiß* ; *ihr wisst*."
+    },
+    {
+      "type": "gap",
+      "q": "___ du, wann unser Kurs zu Ende ist?",
+      "answers": ["Weißt"],
+      "hint": "wissen, avec du",
+      "tag": "wissen",
+      "why": "Question fermée : le verbe en 1re position. *du weißt* (avec ß après la diphtongue *ei*)."
+    },
+    {
+      "type": "mcq",
+      "q": "Wir planen ein Fest für ___ Lehrerin.",
+      "options": ["unser", "unsere", "unseren"],
+      "answer": 1,
+      "tag": "Possessifs",
+      "why": "*für* + accusatif ; *die Lehrerin* est féminin : *unsere* (comme *eine*)."
+    },
+    {
+      "type": "mcq",
+      "q": "Marie besucht am Wochenende ___ Bruder.",
+      "options": ["seinen", "ihren", "ihr"],
+      "answer": 1,
+      "tag": "Possessifs",
+      "why": "Le frère **de Marie** → *ihr* (possesseur féminin). *der Bruder* est COD masculin → accusatif *ihren*."
+    },
+    {
+      "type": "cloze",
+      "text": "[Hast] du schon darüber [nachgedacht]?",
+      "hint": "nachdenken au Perfekt, avec du",
+      "tag": "nachdenken",
+      "why": "Perfekt avec *haben* ; *nachdenken* est séparable et mixte : *nach-ge-dacht*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Wir können es am Samstag machen, weil wir alle frei haben.", "Weil wir alle frei haben, können wir es am Samstag machen."],
+      "tag": "Ordre des mots",
+      "why": "Après *weil*, le verbe conjugué (*haben*) va à la fin. Si la subordonnée commence la phrase, la principale commence par le verbe : *…, **können** wir …*"
+    },
+    {
+      "type": "mcq",
+      "q": "Ton ami te dit : « Der Kurs fällt morgen aus, die Lehrerin ist krank. » Tu as compris et tu réponds :",
+      "options": ["Gleichfalls!", "Ach so!", "Billig!"],
+      "answer": 1,
+      "tag": "Expressions",
+      "why": "*Ach so!* = « Ah d'accord, je vois ! » : on montre qu'on a compris. *Gleichfalls* répond à un souhait."
+    },
+    {
+      "type": "gap",
+      "q": "Du kannst mir alles sagen, ich vertraue ___.",
+      "answers": ["dir"],
+      "hint": "toi",
+      "tag": "Verbes + datif",
+      "why": "*vertrauen* se construit avec le **datif** : *ich vertraue dir* (et non ~~dich~~)."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Bon week-end ! – Merci, à toi aussi !",
+      "answers": ["Schönes Wochenende! – Danke, gleichfalls!", "Schönes Wochenende! – Danke, ebenfalls!", "Ein schönes Wochenende! – Danke, gleichfalls!", "Ein schönes Wochenende! – Danke, ebenfalls!", "Schönes Wochenende! – Danke, dir auch!"],
+      "tag": "Expressions",
+      "why": "Pour renvoyer un souhait : *Danke, gleichfalls!* ou *Danke, ebenfalls!* (ou tout simplement *Danke, dir auch!*)."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Que veut dire « Ach so! » ?",
+      "options": ["Ah d'accord, je vois !", "Ah bon ?! (surprise)", "Merci, à toi aussi !"],
+      "answer": 0,
+      "tag": "Expressions",
+      "why": "*Ach so!* exprime qu'on a **compris**. Pour la surprise (« ah bon ? »), on dit plutôt *Echt?* ou *Wirklich?*"
+    },
+    {
+      "type": "mcq",
+      "q": "Je m'entraîne le samedi.",
+      "options": ["Ich trainiere mich am Samstag.", "Ich mich trainiere am Samstag.", "Ich trainiere am Samstag."],
+      "answer": 2,
+      "tag": "Expressions",
+      "why": "*trainieren* n'est **pas réfléchi** en allemand, contrairement à « s'entraîner »."
+    },
+    {
+      "type": "cloze",
+      "text": "Wie ihr ja [wisst], [ist] unser Kurs bald zu Ende.",
+      "hint": "wissen (ihr), puis sein",
+      "tag": "Ordre des mots",
+      "why": "*ihr wisst* ; la subordonnée *Wie ihr ja wisst* est en 1re place, donc la principale commence par le verbe *ist*."
+    },
+    {
+      "type": "mcq",
+      "q": "Habt ihr ___ Lehrerin schon ein Geschenk gekauft?",
+      "options": ["eure", "euer", "eurer"],
+      "answer": 2,
+      "tag": "Possessifs",
+      "why": "*jemandem etwas kaufen* : la personne qui reçoit est au **datif**. *die Lehrerin* au datif → *eurer* (comme *einer*)."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'y ai réfléchi.",
+      "answers": ["Ich habe darüber nachgedacht."],
+      "tag": "nachdenken",
+      "why": "« y » = *darüber* (car *nachdenken über*). Perfekt : *habe … nachgedacht*, participe à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Paul ruft heute Abend ___ Mutter an.",
+      "options": ["ihre", "seine", "seinen"],
+      "answer": 1,
+      "tag": "Possessifs",
+      "why": "La mère **de Paul** → *sein* (possesseur masculin). *die Mutter* est féminin → *seine*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Wie du ja weißt, wollen wir ein Fest organisieren.", "Wir wollen ein Fest organisieren, wie du ja weißt."],
+      "tag": "Ordre des mots",
+      "why": "Subordonnée en tête → verbe de la principale juste après la virgule (*wollen wir*), infinitif à la fin."
+    },
+    {
+      "type": "gap",
+      "q": "Das ___ an der Ecke verkauft billige Getränke.",
+      "answers": ["Geschäft"],
+      "hint": "le magasin",
+      "tag": "Vocabulaire",
+      "why": "*das Geschäft, die Geschäfte* = le magasin (et aussi l'affaire, le commerce)."
+    },
+    {
+      "type": "mcq",
+      "q": "« Einen schönen Tag noch! » – « Danke, ___ »",
+      "options": ["ach so!", "ebenfalls!", "billig!"],
+      "answer": 1,
+      "tag": "Expressions",
+      "why": "*ebenfalls* (ou *gleichfalls*) renvoie le souhait : « merci, à vous aussi »."
+    },
+    {
+      "type": "conjugation",
+      "verb": "wissen",
+      "fr": "savoir",
+      "tense": "praeteritum",
+      "forms": ["wusste", "wusstest", "wusste", "wussten", "wusstet", "wussten"],
+      "ask": [1, 3, 4],
+      "tag": "wissen",
+      "why": "Au Präteritum, *wissen* devient *wusste* (voyelle u, terminaisons en -te comme un verbe faible)."
+    },
+    {
+      "type": "cloze",
+      "text": "Wir [können] es am Samstag um 14 Uhr machen, weil wir alle frei [haben].",
+      "hint": "können (wir), puis haben",
+      "tag": "Ordre des mots",
+      "why": "Modal *können* en 2e position, infinitif *machen* à la fin ; après *weil*, le verbe conjugué *haben* à la fin."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je ne sais pas si elle a le temps.",
+      "answers": ["Ich weiß nicht, ob sie Zeit hat."],
+      "tag": "wissen",
+      "why": "« si » dans une question indirecte = *ob* (jamais ~~wenn~~), verbe à la fin. *wissen* (une information), pas *kennen*."
+    }
+  ]
+}
