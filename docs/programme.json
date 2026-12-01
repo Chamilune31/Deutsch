@@ -13,13 +13,10 @@
       "gram-perfekt",
       "gram-negation",
       "gram-wortstellung",
-      "gram-zu-infinitiv"
+      "gram-zu-infinitiv",
+      "gram-praeteritum"
     ],
     "a_venir": [
-      {
-        "topic": "Le Präteritum pour raconter à l'écrit",
-        "level": "B1"
-      },
       {
         "topic": "Verbes à préposition et da- / wo- (warten auf, sich freuen über…)",
         "level": "B1"
@@ -71,13 +68,10 @@
       "verb-mixtes",
       "verb-inseparables",
       "verb-separables-sortir",
-      "verb-cuisine"
+      "verb-cuisine",
+      "verb-position-mouvement"
     ],
     "a_venir": [
-      {
-        "topic": "Position et mouvement : liegen/legen, stehen/stellen, sitzen/setzen, hängen",
-        "level": "B1"
-      },
       {
         "topic": "Argent : kaufen, bezahlen, kosten, sparen, leihen, ausgeben",
         "level": "A2"
@@ -113,13 +107,10 @@
       "vocab-famille",
       "vocab-vetements",
       "vocab-ville",
-      "vocab-sentiments"
+      "vocab-sentiments",
+      "vocab-medias-numerique"
     ],
     "a_venir": [
-      {
-        "topic": "Médias et numérique",
-        "level": "B1"
-      },
       {
         "topic": "Argent et banque",
         "level": "B1"
@@ -161,13 +152,10 @@
       "lire-semaine-quatre-jours",
       "lire-festival-ete",
       "lire-mail-seminaire",
-      "lire-velo-ville"
+      "lire-velo-ville",
+      "lire-job-ete-hotel"
     ],
     "a_venir": [
-      {
-        "topic": "Annonce : un job d'été dans un hôtel",
-        "level": "A2"
-      },
       {
         "topic": "Courrier de l'université : s'inscrire aux examens",
         "level": "B1"
@@ -193,13 +181,10 @@
       "ecouter-bulletin-meteo",
       "ecouter-article-defectueux",
       "ecouter-podcast-sommeil",
-      "ecouter-message-vocal"
+      "ecouter-message-vocal",
+      "ecouter-objets-trouves"
     ],
     "a_venir": [
-      {
-        "topic": "Au bureau des objets trouvés",
-        "level": "A2"
-      },
       {
         "topic": "À la banque : ouvrir un compte",
         "level": "A2"
@@ -224,13 +209,10 @@
       "ecrire-forum-langue-etranger",
       "ecrire-excuse-absence",
       "ecrire-reponse-coloc",
-      "ecrire-carte-postale"
+      "ecrire-carte-postale",
+      "ecrire-conseil-ami-allemagne"
     ],
     "a_venir": [
-      {
-        "topic": "Demander conseil à un ami qui vit en Allemagne",
-        "level": "A2"
-      },
       {
         "topic": "Mail au propriétaire : signaler un problème dans l'appartement",
         "level": "B1"
@@ -255,13 +237,10 @@
       "parler-ville-campagne",
       "parler-souvenir-voyage",
       "parler-sport-ecole",
-      "parler-projets-apres-etudes"
+      "parler-projets-apres-etudes",
+      "parler-photo-marche"
     ],
     "a_venir": [
-      {
-        "topic": "Décrire une photo : faire les courses au marché",
-        "level": "A2"
-      },
       {
         "topic": "Planifier ensemble un cadeau pour une collègue",
         "level": "B1"

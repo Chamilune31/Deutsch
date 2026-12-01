@@ -1,0 +1,157 @@
+{
+  "id": "lire-job-ete-hotel",
+  "section": "lecture",
+  "title": "Annonce : un job d'été dans un hôtel",
+  "level": "A2",
+  "topic": "Travail",
+  "release": 9,
+  "summary": "Une offre de job d'été dans un hôtel au bord du lac de Constance : repérer les postes, les conditions, les exigences et comment postuler.",
+  "tags": ["Petite annonce", "Job étudiant", "Hôtel"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Une offre d'emploi allemande est presque toujours construite en cinq blocs. Repère-les avant de lire les questions : tu sauras tout de suite où chercher chaque information."
+    },
+    {
+      "type": "table",
+      "head": ["Bloc", "Formule typique", "Ce qu'on y trouve"],
+      "rows": [
+        ["Qui recrute ?", "Wir sind … / Wir suchen …", "l'entreprise, le poste, les dates"],
+        ["Les tâches", "Ihre Aufgaben: …", "ce que tu vas faire"],
+        ["Ce qu'on t'offre", "Das bieten wir: …", "salaire, horaires, logement, avantages"],
+        ["Ce qu'on attend", "Das erwarten wir: … / Ihr Profil: …", "âge, langues, expérience, qualités"],
+        ["Comment postuler", "Interesse? Schicken Sie …", "documents, date limite, contact"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Erfahrung ist **nicht nötig**.", "fr": "L'expérience n'est pas nécessaire." },
+        { "de": "Grundkenntnisse in Deutsch **reichen**.", "fr": "Des connaissances de base en allemand suffisent." },
+        { "de": "Sie können **mindestens** sechs Wochen arbeiten.", "fr": "Vous pouvez travailler au moins six semaines." },
+        { "de": "Schicken Sie Ihre Bewerbung **bis zum** 15. April.", "fr": "Envoyez votre candidature d'ici le 15 avril." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les questions de l'examen piègent souvent sur les **petits mots** : *mindestens* (au moins) ≠ *höchstens* (au maximum) ; *nötig* (nécessaire) ≠ *wichtig* (important) ; *nur* (seulement) ≠ *auch* (aussi). Et *(m/w/d)* après un poste signifie *männlich / weiblich / divers* : l'offre s'adresse à tout le monde."
+    }
+  ],
+  "reading": {
+    "title": "Sommerjobs im Hotel Seeblick",
+    "kind": "Petite annonce",
+    "paragraphs": [
+      "**Hotel Seeblick – Konstanz am Bodensee**",
+      "Wir sind ein familiengeführtes Hotel mit 40 Zimmern, direkt am See. Unsere Gäste kommen aus der ganzen Welt. Für die Sommersaison vom 1. Juli bis zum 31. August suchen wir freundliche und zuverlässige Aushilfen (m/w/d).",
+      "**Ihre Aufgaben:**\n• Rezeption: Gäste begrüßen, Telefon, Reservierungen, Fragen beantworten\n• Frühstücksservice: Buffet vorbereiten, Kaffee servieren, Tische abräumen\n• Zimmerreinigung: Zimmer aufräumen und putzen",
+      "**Das bieten wir:**\n• 13,50 Euro pro Stunde\n• 30 Stunden pro Woche, auch am Wochenende\n• ein kostenloses Zimmer im Personalhaus für Mitarbeiter von außerhalb\n• ein kostenloses Mittagessen\n• ein nettes, internationales Team",
+      "**Das erwarten wir:**\n• Sie sind mindestens 18 Jahre alt.\n• Für die Rezeption brauchen Sie gute Deutsch- und Englischkenntnisse. Für den Frühstücksservice und die Zimmerreinigung reichen Grundkenntnisse in Deutsch.\n• Sie können mindestens sechs Wochen bei uns arbeiten.\n• Erfahrung ist nicht nötig. Wichtig sind für uns Pünktlichkeit und gute Laune!",
+      "---",
+      "Interesse? Dann schicken Sie bitte bis zum 15. April Ihren Lebenslauf und ein kurzes Anschreiben per E-Mail an Frau Keller. Sie beantwortet auch gern Ihre Fragen am Telefon (Montag bis Freitag, 9 bis 17 Uhr). Wir freuen uns auf Sie!"
+    ],
+    "glossary": [
+      { "de": "familiengeführt", "fr": "tenu par une famille" },
+      { "de": "die Saison, -s", "fr": "la saison (touristique)" },
+      { "de": "zuverlässig", "fr": "fiable" },
+      { "de": "die Aushilfe, -n", "fr": "l'extra, le / la saisonnier(-ère)" },
+      { "de": "begrüßen", "fr": "accueillir, saluer" },
+      { "de": "abräumen", "fr": "débarrasser (la table)" },
+      { "de": "kostenlos", "fr": "gratuit" },
+      { "de": "das Personalhaus", "fr": "le logement du personnel" },
+      { "de": "von außerhalb", "fr": "venant d'ailleurs (pas de la région)" },
+      { "de": "die Kenntnisse (pl.)", "fr": "les connaissances" },
+      { "de": "reichen", "fr": "suffire" },
+      { "de": "nötig", "fr": "nécessaire" },
+      { "de": "das Anschreiben, -", "fr": "la lettre de motivation" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Für welchen Zeitraum sucht das Hotel Aushilfen?",
+      "options": ["Im Juli und im August", "Von April bis August", "Nur im August"],
+      "answer": 0,
+      "why": "*Für die Sommersaison vom 1. Juli bis zum 31. August …* Le 15 avril est seulement la date limite de candidature."
+    },
+    {
+      "type": "mcq",
+      "q": "Das Hotel sucht nur Mitarbeiter für die Rezeption.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "L'hôtel cherche des extras pour trois services : la réception, le petit-déjeuner et le ménage des chambres."
+    },
+    {
+      "type": "mcq",
+      "q": "Was macht man im Frühstücksservice?",
+      "options": ["Man begrüßt die Gäste und macht Reservierungen.", "Man bereitet das Buffet vor und serviert Kaffee.", "Man räumt die Zimmer auf."],
+      "answer": 1,
+      "why": "*Frühstücksservice: Buffet vorbereiten, Kaffee servieren, Tische abräumen.* Accueillir les clients, c'est la réception ; ranger les chambres, c'est la *Zimmerreinigung*."
+    },
+    {
+      "type": "mcq",
+      "q": "Mitarbeiter von außerhalb müssen für ihr Zimmer nichts bezahlen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*ein kostenloses Zimmer im Personalhaus für Mitarbeiter von außerhalb* : *kostenlos* = gratuit."
+    },
+    {
+      "type": "gap",
+      "q": "Man verdient 13,50 Euro pro ___.",
+      "answers": ["Stunde"],
+      "hint": "le salaire est horaire",
+      "why": "*13,50 Euro pro Stunde* = 13,50 € de l'heure."
+    },
+    {
+      "type": "mcq",
+      "q": "Man arbeitet nur von Montag bis Freitag.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*30 Stunden pro Woche, **auch am Wochenende*** : on travaille aussi le week-end. Du lundi au vendredi, ce sont les horaires de téléphone de Frau Keller."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Für welche Arbeit braucht man gute Englischkenntnisse?",
+      "options": ["Für die Zimmerreinigung", "Für die Rezeption", "Für den Frühstücksservice"],
+      "answer": 1,
+      "why": "*Für die Rezeption brauchen Sie gute Deutsch- und Englischkenntnisse.* Pour les deux autres services, des bases en allemand suffisent."
+    },
+    {
+      "type": "mcq",
+      "q": "Man muss schon in einem Hotel gearbeitet haben.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Erfahrung ist nicht nötig* : l'expérience n'est pas nécessaire. Ce qui compte : *Pünktlichkeit und gute Laune*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie lange muss man mindestens im Hotel arbeiten?",
+      "options": ["Zwei Wochen", "Sechs Wochen", "Die ganze Saison"],
+      "answer": 1,
+      "why": "*Sie können mindestens sechs Wochen bei uns arbeiten.* *mindestens* = au moins."
+    },
+    {
+      "type": "gap",
+      "q": "Die Bewerbung muss man bis zum 15. ___ schicken.",
+      "answers": ["April"],
+      "hint": "un mois",
+      "why": "*… schicken Sie bitte bis zum 15. April Ihren Lebenslauf …* *bis zum* = d'ici le, au plus tard le."
+    },
+    {
+      "type": "mcq",
+      "q": "Was bekommen die Mitarbeiter kostenlos?",
+      "options": ["Das Mittagessen", "Das Frühstück und das Abendessen", "Eine Schifffahrt auf dem See"],
+      "answer": 0,
+      "why": "*ein kostenloses Mittagessen* : seul le déjeuner est offert (et la chambre, pour ceux qui viennent d'ailleurs)."
+    },
+    {
+      "type": "mcq",
+      "q": "Lena ist 20, spricht nur ein bisschen Deutsch und kann im Juli und August arbeiten. Welche Arbeit passt zu ihr?",
+      "options": ["Die Rezeption", "Die Zimmerreinigung", "Keine Arbeit im Hotel"],
+      "answer": 1,
+      "why": "Elle a plus de 18 ans et peut rester plus de six semaines. Avec un allemand de base, la réception n'est pas possible, mais *für die Zimmerreinigung reichen Grundkenntnisse in Deutsch*."
+    }
+  ],
+  "createdAt": "2026-12-01"
+}

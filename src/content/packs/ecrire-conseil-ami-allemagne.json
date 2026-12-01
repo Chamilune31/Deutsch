@@ -1,0 +1,75 @@
+{
+  "id": "ecrire-conseil-ami-allemagne",
+  "section": "ecriture",
+  "title": "Demander conseil à un ami qui vit en Allemagne",
+  "level": "A2",
+  "topic": "Études à l'étranger",
+  "release": 9,
+  "summary": "Un mail amical pour annoncer un semestre en Allemagne et demander des conseils : questions indirectes, Könntest du…?, propositions.",
+  "tags": ["Mail amical", "Questions indirectes", "Konjunktiv II"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Saluer** et prendre des nouvelles : *Lieber Jonas, wie geht es dir?*",
+        "**Annoncer la nouvelle** : *Ich habe tolle Neuigkeiten: Ab Februar mache ich ein Auslandssemester in Leipzig!*",
+        "**Demander des conseils** (deux ou trois questions précises) : logement, affaires à emporter, quartiers, transports…",
+        "**Proposer quelque chose** : *Wenn ich da bin, können wir zusammen einen Kaffee trinken.*",
+        "**Conclure** : *Ich freue mich auf deine Antwort. Liebe Grüße*"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Poser une question poliment"
+    },
+    {
+      "type": "table",
+      "head": ["Structure", "Exemple", "Sens"],
+      "rows": [
+        ["Question directe", "Was soll ich **mitnehmen**?", "Qu'est-ce que je dois emporter ?"],
+        ["Weißt du, wo/wie/ob … (verbe à la fin)", "Weißt du, wie ich ein Zimmer **finden kann**?", "Tu sais comment je peux trouver une chambre ?"],
+        ["Könntest du … ?", "**Könntest** du mir ein paar Tipps **geben**?", "Tu pourrais me donner quelques conseils ?"],
+        ["Was würdest du … ?", "Was **würdest** du mir **empfehlen**?", "Qu'est-ce que tu me conseillerais ?"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Weißt du, **ob** man dort ein Fahrrad **braucht**?", "fr": "Tu sais si on a besoin d'un vélo là-bas ?" },
+        { "de": "Kannst du mir sagen, **welche** Stadtteile schön **sind**?", "fr": "Tu peux me dire quels quartiers sont sympas ?" },
+        { "de": "**Wenn** ich da **bin**, **lade** ich dich zum Essen ein.", "fr": "Quand je serai là, je t'invite à manger." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dans une question indirecte (après *Weißt du, …* ou *Kannst du mir sagen, …*), le **verbe conjugué va à la fin** : *Weißt du, wo ich ein Zimmer **finden kann**?* (et non ~~wo kann ich ein Zimmer finden~~). Pour une question oui/non, on utilise **ob** (si) : *Weißt du, **ob** es dort kalt **ist**?* — jamais ~~wenn~~ dans ce sens."
+    }
+  ],
+  "task": {
+    "prompt": "En février, tu vas faire un semestre d'échange à Leipzig. Ton ami Jonas habite à Leipzig depuis deux ans. Écris-lui un mail (environ **80 mots**).",
+    "points": [
+      "Annonce-lui la nouvelle (quand, pour combien de temps)",
+      "Demande-lui comment trouver un logement",
+      "Demande-lui ce que tu dois emporter (vêtements, documents…)",
+      "Propose-lui de vous voir quand tu seras là-bas"
+    ],
+    "minWords": 80,
+    "phrases": [
+      { "de": "Lieber Jonas, wie geht es dir?", "fr": "Cher Jonas, comment vas-tu ?" },
+      { "de": "Ich habe tolle Neuigkeiten:", "fr": "J'ai une super nouvelle :" },
+      { "de": "Ab Februar mache ich ein Auslandssemester in …", "fr": "À partir de février, je fais un semestre à l'étranger à…" },
+      { "de": "Könntest du mir ein paar Tipps geben?", "fr": "Tu pourrais me donner quelques conseils ?" },
+      { "de": "Weißt du, wie / wo ich … kann?", "fr": "Tu sais comment / où je peux… ?" },
+      { "de": "Was soll ich mitnehmen?", "fr": "Qu'est-ce que je dois emporter ?" },
+      { "de": "Wenn ich da bin, können wir …", "fr": "Quand je serai là, on pourra…" },
+      { "de": "Ich freue mich auf deine Antwort.", "fr": "J'attends ta réponse avec impatience." }
+    ],
+    "model": "Lieber Jonas,\nwie geht es dir? Ich habe tolle Neuigkeiten: Ab Februar mache ich ein Auslandssemester in Leipzig! Ich bleibe fünf Monate dort.\nDu wohnst ja schon seit zwei Jahren in Leipzig. Könntest du mir ein paar Tipps geben? Weißt du, wie ich schnell ein WG-Zimmer finden kann? Und welche Stadtteile sind schön und nicht zu teuer?\nWas soll ich mitnehmen? Ist der Winter in Leipzig sehr kalt?\nWenn ich da bin, können wir zusammen einen Kaffee trinken. Ich lade dich ein!\nIch freue mich auf deine Antwort.\nLiebe Grüße\nChloé",
+    "modelFr": "Cher Jonas, comment vas-tu ? J'ai une super nouvelle : à partir de février, je fais un semestre à l'étranger à Leipzig ! J'y reste cinq mois. Tu habites à Leipzig depuis deux ans déjà. Tu pourrais me donner quelques conseils ? Tu sais comment je peux trouver rapidement une chambre en colocation ? Et quels quartiers sont sympas et pas trop chers ? Qu'est-ce que je dois emporter ? Est-ce que l'hiver est très froid à Leipzig ? Quand je serai là, on pourra boire un café ensemble. C'est moi qui t'invite ! J'attends ta réponse avec impatience. Bises, Chloé"
+  },
+  "createdAt": "2026-12-01"
+}

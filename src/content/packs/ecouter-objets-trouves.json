@@ -1,0 +1,159 @@
+{
+  "id": "ecouter-objets-trouves",
+  "section": "ecoute",
+  "title": "Au bureau des objets trouvés",
+  "level": "A2",
+  "topic": "Services",
+  "release": 9,
+  "summary": "Chloé a oublié son sac à dos dans le tram : comprendre où et quand, la description de l'objet, son contenu et les démarches au bureau des objets trouvés.",
+  "tags": ["Décrire un objet", "Accusatif", "Heures"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Au bureau des objets trouvés (*das Fundbüro*), l'employé pose toujours les mêmes questions : **où** et **quand** tu as perdu l'objet, **à quoi il ressemble** et **ce qu'il y avait dedans**. Pendant l'écoute, note les **couleurs**, les **heures** et les **objets**."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["Ich habe meinen Rucksack / meine Tasche / mein Handy verloren.", "J'ai perdu mon sac à dos / mon sac / mon portable."],
+        ["Ich habe ihn in der Straßenbahn vergessen.", "Je l'ai oublié dans le tram."],
+        ["Wie sieht er denn aus?", "À quoi ressemble-t-il ?"],
+        ["Er ist dunkelblau und ziemlich klein.", "Il est bleu foncé et assez petit."],
+        ["Was war drin?", "Qu'est-ce qu'il y avait dedans ?"],
+        ["Ich schaue mal nach.", "Je vais regarder / vérifier."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich bin am Hauptbahnhof **ausgestiegen**.", "fr": "Je suis descendue à la gare centrale." },
+        { "de": "Es war **gegen halb zehn**.", "fr": "C'était vers neuf heures et demie." },
+        { "de": "Vorne hat er **eine rote Tasche**.", "fr": "Devant, il a une poche rouge." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Deux pièges : 1) *halb zehn* = **9 h 30** (une demi-heure *avant* dix heures), pas 10 h 30 ! 2) Après *verlieren* et *vergessen*, l'objet est à l'**accusatif** : *mein**en** Rucksack* (der), *mein**e** Tasche* (die), *mein Handy* (das). Et *die Tasche* veut dire à la fois « le sac » et « la poche »."
+    }
+  ],
+  "listening": {
+    "title": "Im Fundbüro",
+    "situation": "Lundi matin. Hier soir, Chloé a oublié son sac à dos dans le tram. Elle va au bureau des objets trouvés de la ville.",
+    "lines": [
+      { "who": "Mitarbeiter", "de": "Guten Morgen! Was kann ich für Sie tun?" },
+      { "who": "Chloé", "de": "Guten Morgen! Ich habe gestern Abend meinen Rucksack in der Straßenbahn vergessen." },
+      { "who": "Mitarbeiter", "de": "Oh, das ist ärgerlich. Mit welcher Linie sind Sie denn gefahren, und wann ungefähr?" },
+      { "who": "Chloé", "de": "Mit der Linie vier, so gegen halb zehn. Ich bin am Hauptbahnhof ausgestiegen." },
+      { "who": "Mitarbeiter", "de": "Gut. Und wie sieht der Rucksack aus?" },
+      { "who": "Chloé", "de": "Er ist dunkelblau und ziemlich klein. Vorne hat er eine rote Tasche." },
+      { "who": "Mitarbeiter", "de": "Und was war drin?" },
+      { "who": "Chloé", "de": "Mein Laptop, ein Buch aus der Bibliothek und eine grüne Trinkflasche. Zum Glück habe ich mein Portemonnaie noch!" },
+      { "who": "Mitarbeiter", "de": "Moment, ich schaue mal nach … Ist das Ihr Rucksack?" },
+      { "who": "Chloé", "de": "Ja, genau, das ist er! Vielen Dank!" },
+      { "who": "Mitarbeiter", "de": "Gern geschehen. Ich brauche nur noch Ihren Ausweis, und Sie müssen hier unterschreiben. Das kostet drei Euro Gebühr." },
+      { "who": "Chloé", "de": "Kein Problem. Hier sind mein Ausweis und drei Euro." }
+    ],
+    "glossary": [
+      { "de": "das Fundbüro, -s", "fr": "le bureau des objets trouvés" },
+      { "de": "die Straßenbahn, -en", "fr": "le tramway" },
+      { "de": "ärgerlich", "fr": "embêtant, agaçant" },
+      { "de": "ungefähr / gegen", "fr": "environ / vers" },
+      { "de": "aussteigen (ist ausgestiegen)", "fr": "descendre (d'un véhicule)" },
+      { "de": "aussehen", "fr": "avoir l'air, ressembler" },
+      { "de": "der Rucksack, -säcke", "fr": "le sac à dos" },
+      { "de": "die Trinkflasche, -n", "fr": "la gourde" },
+      { "de": "das Portemonnaie, -s", "fr": "le porte-monnaie" },
+      { "de": "nachschauen", "fr": "vérifier, aller voir" },
+      { "de": "der Ausweis, -e", "fr": "la pièce d'identité" },
+      { "de": "unterschreiben", "fr": "signer" },
+      { "de": "die Gebühr, -en", "fr": "les frais, la taxe" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Was hat Chloé in der Straßenbahn vergessen?",
+      "options": ["Ihren Rucksack", "Ihr Portemonnaie", "Ihren Ausweis"],
+      "answer": 0,
+      "why": "*Ich habe gestern Abend meinen Rucksack in der Straßenbahn vergessen.* Son porte-monnaie, elle l'a encore (*zum Glück*)."
+    },
+    {
+      "type": "mcq",
+      "q": "Wann hat Chloé den Rucksack vergessen?",
+      "options": ["Heute Morgen", "Gestern Abend gegen halb zehn", "Gestern Nachmittag"],
+      "answer": 1,
+      "why": "*gestern Abend* … *so gegen halb zehn* : hier soir vers 21 h 30 (*halb zehn* = 9 h 30)."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie sieht der Rucksack aus?",
+      "options": ["Groß und schwarz", "Dunkelblau und klein, vorne mit einer roten Tasche", "Rot, mit einer blauen Tasche"],
+      "answer": 1,
+      "why": "*Er ist dunkelblau und ziemlich klein. Vorne hat er eine rote Tasche.* Ici, *die Tasche* = la poche."
+    },
+    {
+      "type": "mcq",
+      "q": "Chloé ist am Hauptbahnhof ausgestiegen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Ich bin am Hauptbahnhof ausgestiegen.* *aussteigen* (descendre) prend *sein* au Perfekt."
+    },
+    {
+      "type": "dictation",
+      "text": "Ich habe meinen Rucksack in der Straßenbahn vergessen.",
+      "fr": "J'ai oublié mon sac à dos dans le tram.",
+      "why": "Écoute plusieurs fois : *meinen* (accusatif masculin) ; *Straßenbahn* s'écrit en un mot, avec *ß*."
+    },
+    {
+      "type": "dictation",
+      "text": "Wie sieht der Rucksack aus?",
+      "fr": "À quoi ressemble le sac à dos ?",
+      "why": "*aussehen* est séparable : *sieht … aus*, la particule est à la fin de la question."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was war nicht im Rucksack?",
+      "options": ["Ein Laptop", "Ein Buch aus der Bibliothek", "Das Portemonnaie"],
+      "answer": 2,
+      "why": "*Mein Laptop, ein Buch aus der Bibliothek und eine grüne Trinkflasche. Zum Glück habe ich mein Portemonnaie noch!*"
+    },
+    {
+      "type": "mcq",
+      "q": "Der Mitarbeiter findet den Rucksack nicht.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Ist das Ihr Rucksack? – Ja, genau, das ist er!* Le sac à dos était bien au bureau des objets trouvés."
+    },
+    {
+      "type": "mcq",
+      "q": "Was braucht der Mitarbeiter von Chloé?",
+      "options": ["Ihren Ausweis und ihre Unterschrift", "Ihre Telefonnummer", "Ihre Fahrkarte"],
+      "answer": 0,
+      "why": "*Ich brauche nur noch Ihren Ausweis, und Sie müssen hier unterschreiben.*"
+    },
+    {
+      "type": "gap",
+      "q": "Chloé ist mit der Linie ___ gefahren.",
+      "answers": ["vier", "4"],
+      "hint": "le numéro du tram",
+      "why": "*Mit der Linie vier, so gegen halb zehn.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie viel muss Chloé bezahlen?",
+      "options": ["Nichts", "Drei Euro", "Dreizehn Euro"],
+      "answer": 1,
+      "why": "*Das kostet drei Euro Gebühr.* Attention à ne pas confondre *drei* (3) et *dreizehn* (13)."
+    },
+    {
+      "type": "dictation",
+      "text": "Zum Glück habe ich mein Portemonnaie noch.",
+      "fr": "Heureusement, j'ai encore mon porte-monnaie.",
+      "why": "*Zum Glück* en tête → verbe en 2ᵉ position (*habe ich*). *Portemonnaie* vient du français et garde son orthographe."
+    }
+  ],
+  "createdAt": "2026-12-01"
+}

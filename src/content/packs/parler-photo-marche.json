@@ -1,0 +1,86 @@
+{
+  "id": "parler-photo-marche",
+  "section": "oral",
+  "title": "Décrire une photo : faire les courses au marché",
+  "level": "A2",
+  "topic": "Courses",
+  "release": 9,
+  "summary": "Décrire une scène de marché (qui est où, qui fait quoi), faire des suppositions, puis parler de ses propres habitudes de courses.",
+  "tags": ["Décrire une photo", "Prépositions de lieu", "Courses"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "La photo"
+    },
+    {
+      "type": "p",
+      "text": "Imagine la photo suivante : un **marché en plein air**, en matinée, avec beaucoup de monde. **Au premier plan**, un stand de fruits et légumes : des tomates, des pommes, des salades. **Derrière le stand**, un vendeur avec un tablier vert pèse des pommes de terre. **Devant le stand**, une jeune femme avec un panier choisit des tomates ; **à côté d'elle**, un petit garçon mange une pomme. **À droite**, une vieille dame paie avec un billet. **À l'arrière-plan**, on voit d'autres stands, des fleurs et une église. Le ciel est bleu et les gens portent des vestes légères."
+    },
+    {
+      "type": "h",
+      "text": "Le vocabulaire du marché"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["der Stand, die Stände", "le stand"],
+        ["der Verkäufer / die Kundin", "le vendeur / la cliente"],
+        ["das Obst / das Gemüse", "les fruits / les légumes"],
+        ["der Korb, die Körbe", "le panier"],
+        ["die Schürze, -n", "le tablier"],
+        ["der Geldschein, -e", "le billet (de banque)"],
+        ["wiegen", "peser"],
+        ["aussuchen", "choisir"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Situer les personnes"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Im Vordergrund** gibt es einen Stand mit Obst und Gemüse.", "fr": "Au premier plan, il y a un stand de fruits et légumes." },
+        { "de": "**Hinter dem** Stand steht ein Verkäufer.", "fr": "Derrière le stand se tient un vendeur." },
+        { "de": "**Neben ihr** isst ein kleiner Junge einen Apfel.", "fr": "À côté d'elle, un petit garçon mange une pomme." },
+        { "de": "**Im Hintergrund** sieht man eine Kirche.", "fr": "À l'arrière-plan, on voit une église." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour situer (*wo?*), les prépositions mixtes prennent le **datif** : *hinter **dem** Stand, vor **der** Kirche, **auf dem** Markt*. Mais pour un déplacement (*wohin?*), c'est l'**accusatif** : *Ich gehe **auf den** Markt.* Et après *Es gibt…*, toujours l'accusatif : *Es gibt **einen** Stand.* N'oublie pas : après *Im Vordergrund* ou *Rechts*, le verbe vient tout de suite (*Rechts **bezahlt** eine alte Dame*)."
+    }
+  ],
+  "task": {
+    "prompt": "Décris la photo présentée dans la leçon (un marché en plein air) pendant environ **1 minute 30**, puis dis où tu fais tes courses et si tu aimes aller au marché.",
+    "points": [
+      "Ce qu'on voit en général (lieu, ambiance)",
+      "Qui est où et qui fait quoi",
+      "Une supposition (jour, saison, liens entre les personnes)",
+      "Tes habitudes : marché ou supermarché ? Pourquoi ?"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 90,
+    "phrases": [
+      { "de": "Auf dem Foto sieht man einen Markt im Freien.", "fr": "Sur la photo, on voit un marché en plein air." },
+      { "de": "Im Vordergrund gibt es einen Stand mit …", "fr": "Au premier plan, il y a un stand de…" },
+      { "de": "Hinter / Vor dem Stand steht …", "fr": "Derrière / Devant le stand se tient…" },
+      { "de": "Die Frau sucht Tomaten aus.", "fr": "La femme choisit des tomates." },
+      { "de": "Vielleicht ist das ihr Sohn.", "fr": "C'est peut-être son fils." },
+      { "de": "Ich glaube, es ist Frühling, denn …", "fr": "Je crois que c'est le printemps, car…" },
+      { "de": "Meistens kaufe ich im Supermarkt ein, weil …", "fr": "La plupart du temps, je fais mes courses au supermarché, parce que…" },
+      { "de": "Auf dem Markt ist das Obst frischer, aber auch teurer.", "fr": "Au marché, les fruits sont plus frais, mais aussi plus chers." }
+    ],
+    "model": "Auf dem Foto sieht man einen Markt im Freien. Es sind viele Leute da. Vielleicht ist es Samstagvormittag.\nIm Vordergrund gibt es einen Stand mit Obst und Gemüse: Tomaten, Äpfel und Salat. Hinter dem Stand steht ein Verkäufer mit einer grünen Schürze. Er wiegt Kartoffeln. Vor dem Stand steht eine junge Frau mit einem Korb. Sie sucht Tomaten aus. Neben ihr isst ein kleiner Junge einen Apfel. Vielleicht ist das ihr Sohn. Rechts bezahlt eine alte Dame mit einem Geldschein.\nIm Hintergrund sieht man andere Stände, Blumen und eine Kirche. Der Himmel ist blau, und die Leute tragen leichte Jacken. Ich glaube, es ist Frühling.\nIch selbst gehe nicht oft auf den Markt, weil ich unter der Woche keine Zeit habe. Meistens kaufe ich im Supermarkt ein. Aber am Wochenende gehe ich manchmal mit meiner Mitbewohnerin auf den Markt. Auf dem Markt ist das Obst frischer, und man kann es oft probieren!",
+    "modelFr": "Sur la photo, on voit un marché en plein air. Il y a beaucoup de monde. C'est peut-être samedi matin. Au premier plan, il y a un stand de fruits et légumes : des tomates, des pommes et de la salade. Derrière le stand se tient un vendeur avec un tablier vert. Il pèse des pommes de terre. Devant le stand, il y a une jeune femme avec un panier. Elle choisit des tomates. À côté d'elle, un petit garçon mange une pomme. C'est peut-être son fils. À droite, une vieille dame paie avec un billet. À l'arrière-plan, on voit d'autres stands, des fleurs et une église. Le ciel est bleu et les gens portent des vestes légères. Je crois que c'est le printemps. Moi, je ne vais pas souvent au marché, parce que je n'ai pas le temps en semaine. La plupart du temps, je fais mes courses au supermarché. Mais le week-end, je vais parfois au marché avec ma colocataire. Au marché, les fruits sont plus frais, et on peut souvent les goûter !",
+    "criteria": [
+      "J'ai situé les personnes et les choses (im Vordergrund, hinter dem Stand, rechts, im Hintergrund)",
+      "J'ai dit ce que font au moins trois personnes",
+      "J'ai fait au moins une supposition (vielleicht, ich glaube, …)",
+      "J'ai distingué auf dem Markt (wo?) et auf den Markt (wohin?)",
+      "J'ai parlé de mes habitudes avec une raison (weil + verbe à la fin)"
+    ]
+  },
+  "createdAt": "2026-12-01"
+}

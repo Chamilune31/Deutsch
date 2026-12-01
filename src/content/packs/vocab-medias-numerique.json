@@ -1,0 +1,51 @@
+{
+  "id": "vocab-medias-numerique",
+  "section": "vocabulaire",
+  "title": "Médias et numérique",
+  "level": "B1",
+  "topic": "Médias",
+  "summary": "Internet, applis, réseaux sociaux et journaux : le vocabulaire pour parler de sa vie numérique.",
+  "release": 9,
+  "createdAt": "2026-12-01",
+  "tags": ["Numérique", "Anglicismes"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Les médias et le numérique sont un thème classique de l'oral et de l'écrit au B1 (*Wie viel Zeit verbringst du am Bildschirm?*). Beaucoup de mots viennent de l'anglais, mais ils suivent la grammaire allemande : un genre, un pluriel, une conjugaison."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich habe gestern ein Foto **gepostet**.", "fr": "Hier, j'ai publié une photo." },
+        { "de": "Ich **lade** die App **herunter**.", "fr": "Je télécharge l'appli." },
+        { "de": "Hast du die Datei schon **heruntergeladen**?", "fr": "Tu as déjà téléchargé le fichier ?" },
+        { "de": "Ich lese die Zeitung lieber **online**.", "fr": "Je préfère lire le journal en ligne." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les verbes empruntés à l'anglais sont **réguliers** : *posten → ich poste, ich habe gepostet* ; *chatten → wir haben gechattet*. *herunterladen* est **séparable** et se conjugue comme *laden* : *du lädst … herunter, ich habe … heruntergeladen*."
+    },
+    {
+      "type": "tip",
+      "text": "*die Sendung* = l'émission (à la télé, à la radio) ; *die Nachrichten* (pluriel) = les informations, le journal télévisé. Et *die Werbung* = la publicité en général (sans pluriel) ; une annonce publicitaire précise = *die Anzeige*."
+    }
+  ],
+  "vocab": [
+    { "de": "Internet", "fr": "Internet", "article": "das", "plural": "-", "ex": { "de": "Ohne Internet kann ich nicht für die Uni arbeiten.", "fr": "Sans Internet, je ne peux pas travailler pour la fac." } },
+    { "de": "Laptop", "fr": "l'ordinateur portable", "article": "der", "plural": "Laptops", "ex": { "de": "Mein Laptop ist leider kaputt.", "fr": "Mon ordinateur portable est malheureusement en panne." } },
+    { "de": "App", "fr": "l'application, l'appli", "article": "die", "plural": "Apps", "ex": { "de": "Mit dieser App lerne ich jeden Tag Vokabeln.", "fr": "Avec cette appli, j'apprends du vocabulaire tous les jours." } },
+    { "de": "Bildschirm", "fr": "l'écran", "article": "der", "plural": "Bildschirme", "ex": { "de": "Ich sitze jeden Tag zu lange vor dem Bildschirm.", "fr": "Je passe trop de temps devant l'écran chaque jour." } },
+    { "de": "Datei", "fr": "le fichier", "article": "die", "plural": "Dateien", "ex": { "de": "Kannst du mir die Datei per E-Mail schicken?", "fr": "Tu peux m'envoyer le fichier par mail ?" } },
+    { "de": "Passwort", "fr": "le mot de passe", "article": "das", "plural": "Passwörter", "ex": { "de": "Ich habe mein Passwort schon wieder vergessen.", "fr": "J'ai encore oublié mon mot de passe." } },
+    { "de": "Verbindung", "fr": "la connexion", "article": "die", "plural": "Verbindungen", "ex": { "de": "Im Zug ist die Verbindung oft schlecht.", "fr": "Dans le train, la connexion est souvent mauvaise." } },
+    { "de": "Zeitung", "fr": "le journal", "article": "die", "plural": "Zeitungen", "ex": { "de": "Mein Vater liest jeden Morgen die Zeitung.", "fr": "Mon père lit le journal tous les matins." } },
+    { "de": "Sendung", "fr": "l'émission", "article": "die", "plural": "Sendungen", "ex": { "de": "Die Sendung beginnt um acht Uhr.", "fr": "L'émission commence à huit heures." } },
+    { "de": "Werbung", "fr": "la publicité", "article": "die", "plural": "-", "ex": { "de": "In dieser App gibt es zu viel Werbung.", "fr": "Il y a trop de publicité dans cette appli." } },
+    { "de": "Beitrag", "fr": "la publication, le post (aussi : la contribution)", "article": "der", "plural": "Beiträge", "ex": { "de": "Ihr Beitrag hat viele Kommentare bekommen.", "fr": "Sa publication a reçu beaucoup de commentaires." } },
+    { "de": "herunterladen", "fr": "télécharger", "ex": { "de": "Hier kannst du das Formular herunterladen.", "fr": "Ici, tu peux télécharger le formulaire." } },
+    { "de": "speichern", "fr": "enregistrer, sauvegarder", "ex": { "de": "Vergiss nicht, das Dokument zu speichern!", "fr": "N'oublie pas d'enregistrer le document !" } },
+    { "de": "posten", "fr": "publier (sur les réseaux sociaux)", "ex": { "de": "Ich möchte dieses Foto nicht posten.", "fr": "Je ne veux pas publier cette photo." } },
+    { "de": "online", "fr": "en ligne", "ex": { "de": "Meine Bücher kaufe ich meistens online.", "fr": "J'achète mes livres surtout en ligne." } }
+  ]
+}

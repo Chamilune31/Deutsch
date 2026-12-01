@@ -1,0 +1,227 @@
+{
+  "id": "verb-position-mouvement",
+  "section": "verbes",
+  "title": "Position et mouvement : liegen/legen, stehen/stellen, sitzen/setzen",
+  "level": "B1",
+  "topic": "Position et mouvement",
+  "summary": "Être posé ou poser quelque chose : trois paires de verbes avec wo? + datif et wohin? + accusatif, plus hängen.",
+  "release": 9,
+  "createdAt": "2026-12-01",
+  "tags": ["Wechselpräpositionen", "Verbes forts", "Datif", "Accusatif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Là où le français dit simplement « être » ou « mettre », l'allemand précise la **position** : couché (*liegen*), debout (*stehen*), assis (*sitzen*). Chaque fois, il existe **deux verbes** : un verbe **fort** pour la position (*wo?* → **datif**) et un verbe **faible** pour l'action de placer (*wohin?* → **accusatif**)."
+    },
+    {
+      "type": "table",
+      "head": ["Position (wo? + datif)", "Action (wohin? + accusatif)", "Sens"],
+      "rows": [
+        ["liegen – lag – hat gelegen", "legen – legte – hat gelegt", "être posé à plat / poser à plat"],
+        ["stehen – stand – hat gestanden", "stellen – stellte – hat gestellt", "être debout / mettre debout"],
+        ["sitzen – saß – hat gesessen", "sich setzen – setzte sich – hat sich gesetzt", "être assis / s'asseoir"],
+        ["hängen – hing – hat gehangen", "hängen – hängte – hat gehängt", "être accroché / accrocher"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Das Buch **liegt** auf **dem** Tisch.", "fr": "Le livre est (posé) sur la table." },
+        { "de": "Ich **lege** das Buch auf **den** Tisch.", "fr": "Je pose le livre sur la table." },
+        { "de": "Die Flasche **steht** im Kühlschrank.", "fr": "La bouteille est dans le frigo." },
+        { "de": "Ich **stelle** die Flasche in **den** Kühlschrank.", "fr": "Je mets la bouteille au frigo." },
+        { "de": "Anna **sitzt** auf **dem** Sofa.", "fr": "Anna est assise sur le canapé." },
+        { "de": "Anna **setzt sich** auf **das** Sofa.", "fr": "Anna s'assoit sur le canapé." },
+        { "de": "Das Foto **hängt** an **der** Wand. – Ich **hänge** das Foto an **die** Wand.", "fr": "La photo est accrochée au mur. – J'accroche la photo au mur." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Le truc : verbe **fort** (*liegen, stehen, sitzen*) = pas de mouvement, pas de COD, question **wo?** → **datif**. Verbe **faible** (*legen, stellen, setzen*) = on déplace quelque chose, question **wohin?** → **accusatif**. Les objets plats ou couchés (livre, téléphone, clés) *liegen* ; les objets debout (bouteille, verre, meuble) *stehen*."
+    },
+    {
+      "type": "tip",
+      "text": "Attention au participe : *gelegen* (de *liegen*) ≠ *gelegt* (de *legen*). Et *sich setzen* est réfléchi : *ich setze **mich***, *wir haben **uns** gesetzt*. Dans le sud de l'Allemagne, en Autriche et en Suisse, *liegen, stehen, sitzen* prennent souvent **sein** au Perfekt (*ich bin gesessen*) ; en allemand standard du nord, on dit *ich habe gesessen*."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "liegen",
+      "fr": "être couché, être posé (à plat)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gelegen",
+      "praesens": ["liege", "liegst", "liegt", "liegen", "liegt", "liegen"],
+      "praeteritum": ["lag", "lagst", "lag", "lagen", "lagt", "lagen"],
+      "example": { "de": "Mein Handy liegt auf dem Schreibtisch.", "fr": "Mon portable est sur le bureau." },
+      "note": "Position : wo? + datif. Aussi pour une ville : Konstanz liegt am Bodensee.",
+      "ctx": [
+        { "t": "praesens", "de": "Deine Schlüssel [liegen] auf dem Küchentisch.", "fr": "Tes clés sont sur la table de la cuisine." },
+        { "t": "praeteritum", "de": "Gestern [lag] ich den ganzen Tag krank im Bett.", "fr": "Hier, je suis restée au lit toute la journée, malade." }
+      ]
+    },
+    {
+      "inf": "legen",
+      "fr": "poser, mettre (à plat)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gelegt",
+      "praesens": ["lege", "legst", "legt", "legen", "legt", "legen"],
+      "praeteritum": ["legte", "legtest", "legte", "legten", "legtet", "legten"],
+      "example": { "de": "Ich lege die Zeitung auf den Tisch.", "fr": "Je pose le journal sur la table." },
+      "note": "Action : wohin? + accusatif.",
+      "ctx": [
+        { "t": "praesens", "de": "Beim Lernen [lege] ich mein Handy immer in die Schublade.", "fr": "Quand je révise, je mets toujours mon portable dans le tiroir." },
+        { "t": "perfekt", "de": "Wohin [hast] du meinen Laptop [gelegt]?", "fr": "Où as-tu mis mon ordinateur portable ?" }
+      ]
+    },
+    {
+      "inf": "stehen",
+      "fr": "être debout, se trouver (debout)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gestanden",
+      "praesens": ["stehe", "stehst", "steht", "stehen", "steht", "stehen"],
+      "praeteritum": ["stand", "standst", "stand", "standen", "standet", "standen"],
+      "example": { "de": "Die Milch steht im Kühlschrank.", "fr": "Le lait est dans le frigo." },
+      "note": "Position : wo? + datif. Aussi : Was steht in der Zeitung? (Qu'est-ce qu'il y a dans le journal ?)",
+      "ctx": [
+        { "t": "praesens", "de": "Auf meinem Schreibtisch [steht] eine kleine Pflanze.", "fr": "Il y a une petite plante sur mon bureau." },
+        { "t": "perfekt", "de": "Wir [haben] eine halbe Stunde in der Schlange [gestanden].", "fr": "Nous avons fait la queue pendant une demi-heure." }
+      ]
+    },
+    {
+      "inf": "stellen",
+      "fr": "mettre, poser (debout)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gestellt",
+      "praesens": ["stelle", "stellst", "stellt", "stellen", "stellt", "stellen"],
+      "praeteritum": ["stellte", "stelltest", "stellte", "stellten", "stelltet", "stellten"],
+      "example": { "de": "Ich stelle die Blumen auf den Tisch.", "fr": "Je mets les fleurs sur la table." },
+      "note": "Action : wohin? + accusatif. Expression : eine Frage stellen (poser une question).",
+      "ctx": [
+        { "t": "praesens", "de": "[Stellst] du bitte die Gläser in den Schrank?", "fr": "Tu peux ranger les verres dans le placard, s'il te plaît ?" },
+        { "t": "perfekt", "de": "Ich [habe] den Wein schon in den Kühlschrank [gestellt].", "fr": "J'ai déjà mis le vin au frigo." }
+      ]
+    },
+    {
+      "inf": "sitzen",
+      "fr": "être assis",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gesessen",
+      "praesens": ["sitze", "sitzt", "sitzt", "sitzen", "sitzt", "sitzen"],
+      "praeteritum": ["saß", "saßt", "saß", "saßen", "saßt", "saßen"],
+      "example": { "de": "In der Vorlesung sitze ich immer vorne.", "fr": "En cours magistral, je suis toujours assise devant." },
+      "note": "Position : wo? + datif. du sitzt (pas de s en plus).",
+      "ctx": [
+        { "t": "praesens", "de": "In der Bibliothek [sitzt] mein Kommilitone immer neben mir.", "fr": "À la bibliothèque, mon camarade de promo est toujours assis à côté de moi." },
+        { "t": "praeteritum", "de": "Gestern Abend [saßen] wir lange auf dem Balkon.", "fr": "Hier soir, nous sommes restés longtemps assis sur le balcon." }
+      ]
+    },
+    {
+      "inf": "setzen",
+      "fr": "s'asseoir (sich setzen)",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "gesetzt",
+      "praesens": ["setze", "setzt", "setzt", "setzen", "setzt", "setzen"],
+      "praeteritum": ["setzte", "setztest", "setzte", "setzten", "setztet", "setzten"],
+      "example": { "de": "Darf ich mich zu dir setzen?", "fr": "Je peux m'asseoir à côté de toi ?" },
+      "note": "Action : wohin? + accusatif. Réfléchi : ich setze mich, du setzt dich.",
+      "ctx": [
+        { "t": "praesens", "de": "Im Zug [setze] ich [mich] immer ans Fenster.", "fr": "Dans le train, je m'assois toujours côté fenêtre." },
+        { "t": "perfekt", "de": "Wir [haben uns] in die erste Reihe [gesetzt].", "fr": "Nous nous sommes assis au premier rang." }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Mein Handy ___ auf dem Bett.",
+      "options": ["liegt", "legt", "stellt"],
+      "answer": 0,
+      "why": "Position, pas de COD, *auf **dem** Bett* (datif) → **liegt**. *legen* demande un COD : *Ich lege das Handy auf das Bett.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Ich ___ die Vase auf den Tisch.",
+      "options": ["stehe", "stelle", "liege"],
+      "answer": 1,
+      "why": "On déplace la vase (COD), *auf **den** Tisch* (accusatif, wohin?) et elle sera debout → **stelle**."
+    },
+    {
+      "type": "gap",
+      "q": "Die Kinder sitzen auf ___ Sofa.",
+      "answers": ["dem"],
+      "hint": "das Sofa ; sitzen = position",
+      "why": "*sitzen* → *wo?* → datif : *das Sofa* → *auf **dem** Sofa*."
+    },
+    {
+      "type": "gap",
+      "q": "Setz dich bitte auf ___ Stuhl!",
+      "answers": ["den"],
+      "hint": "der Stuhl ; sich setzen = mouvement",
+      "why": "*sich setzen* → *wohin?* → accusatif : *der Stuhl* → *auf **den** Stuhl*."
+    },
+    {
+      "type": "cloze",
+      "text": "Gestern [habe] ich das Bild an die Wand [gehängt]. Jetzt [hängt] es über dem Sofa.",
+      "hint": "hängen (accrocher) au Perfekt, puis hängen (être accroché) au présent",
+      "why": "Action (COD *das Bild*, *an **die** Wand*) → *ich habe … **gehängt*** (faible). Position (*über **dem** Sofa*) → *es **hängt***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "La bouteille est dans le frigo.",
+      "answers": ["Die Flasche steht im Kühlschrank.", "Die Flasche ist im Kühlschrank.", "Die Flasche liegt im Kühlschrank.", "Die Flasche befindet sich im Kühlschrank."],
+      "why": "Une bouteille debout → *Die Flasche **steht** im Kühlschrank* (*im* = *in dem*, datif). *liegt* est possible si elle est couchée ; *ist* se dit aussi à l'oral."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wohin hast du meine Brille ___?",
+      "options": ["gelegt", "gelegen", "gestanden"],
+      "answer": 0,
+      "why": "*Wohin?* → action → *legen* → participe **gelegt**. *gelegen* est le participe de *liegen* (position)."
+    },
+    {
+      "type": "mcq",
+      "q": "Gestern Abend ___ wir lange im Café.",
+      "options": ["setzten uns", "saßen", "setzten"],
+      "answer": 1,
+      "why": "Être assis longtemps = position → *sitzen* au Präteritum : *wir **saßen***."
+    },
+    {
+      "type": "gap",
+      "q": "Die Schlüssel liegen unter ___ Zeitung.",
+      "answers": ["der"],
+      "hint": "die Zeitung ; position",
+      "why": "*liegen* → *wo?* → datif : *die Zeitung* → *unter **der** Zeitung*."
+    },
+    {
+      "type": "gap",
+      "q": "Ich stelle das Fahrrad in ___ Keller.",
+      "answers": ["den"],
+      "hint": "der Keller ; mouvement",
+      "why": "*stellen* → *wohin?* → accusatif : *der Keller* → *in **den** Keller*."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je m'assois à côté de toi.",
+      "answers": ["Ich setze mich neben dich.", "Ich setze mich zu dir."],
+      "why": "*sich setzen* (mouvement) + *neben* + accusatif : *neben **dich***. *zu dir* (datif, car *zu* prend toujours le datif) est aussi correct."
+    },
+    {
+      "type": "mcq",
+      "q": "Das Poster ___ jetzt an der Wand.",
+      "options": ["hängt", "hängte", "gehängt"],
+      "answer": 0,
+      "why": "*jetzt* + *an **der** Wand* (datif) → position au présent : *es **hängt***. *hängte* est le Präteritum de *hängen* (accrocher qch)."
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "gram-praeteritum",
+  "section": "grammaire",
+  "title": "Le Präteritum pour raconter à l'écrit",
+  "level": "B1",
+  "topic": "Präteritum",
+  "summary": "machte, ging, war, konnte : le temps du récit écrit, avec les verbes faibles, forts, mixtes et modaux.",
+  "release": 9,
+  "createdAt": "2026-12-01",
+  "tags": ["Verbes forts", "Récit", "als"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À l'oral, on raconte le passé surtout au **Perfekt** (*Ich bin nach Berlin gefahren*). À l'écrit (récit, article, biographie, conte, rapport), on emploie surtout le **Präteritum** (*Ich **fuhr** nach Berlin*). Les deux ont le même sens : « je suis allée / j'allais »."
+    },
+    {
+      "type": "tip",
+      "text": "Même à l'oral, on dit presque toujours **war**, **hatte** et les modaux au Präteritum (**konnte, musste, wollte**) : *Gestern **war** ich müde, ich **hatte** keine Zeit* plutôt que ~~ich bin müde gewesen~~."
+    },
+    {
+      "type": "h",
+      "text": "Verbes faibles : radical + -te"
+    },
+    {
+      "type": "table",
+      "head": ["Pronom", "machen", "arbeiten", "sein", "haben"],
+      "rows": [
+        ["ich", "mach**te**", "arbeit**ete**", "war", "hatte"],
+        ["du", "mach**test**", "arbeit**etest**", "warst", "hattest"],
+        ["er/sie/es", "mach**te**", "arbeit**ete**", "war", "hatte"],
+        ["wir", "mach**ten**", "arbeit**eten**", "waren", "hatten"],
+        ["ihr", "mach**tet**", "arbeit**etet**", "wart", "hattet"],
+        ["sie/Sie", "mach**ten**", "arbeit**eten**", "waren", "hatten"]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "**ich** et **er/sie/es** ont toujours la même forme : *ich machte, sie machte ; ich war, er war*.",
+        "Radical terminé par **-t** ou **-d** : on ajoute un **e** pour pouvoir prononcer : *arbeit**e**te, wartete, redete*."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Verbes forts : la voyelle change, pas de -te"
+    },
+    {
+      "type": "table",
+      "head": ["Infinitif", "ich / er", "wir / sie", "Perfekt"],
+      "rows": [
+        ["gehen", "ging", "gingen", "ist gegangen"],
+        ["kommen", "kam", "kamen", "ist gekommen"],
+        ["fahren", "fuhr", "fuhren", "ist gefahren"],
+        ["bleiben", "blieb", "blieben", "ist geblieben"],
+        ["sehen", "sah", "sahen", "hat gesehen"],
+        ["finden", "fand", "fanden", "hat gefunden"],
+        ["schreiben", "schrieb", "schrieben", "hat geschrieben"],
+        ["nehmen", "nahm", "nahmen", "hat genommen"],
+        ["sprechen", "sprach", "sprachen", "hat gesprochen"],
+        ["treffen", "traf", "trafen", "hat getroffen"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les verbes forts n'ont **aucune terminaison** à *ich* et *er* : *ich **ging***, *er **kam*** (et non ~~ich gingte~~, ~~er kamte~~). Il faut les apprendre par cœur, comme les verbes irréguliers anglais (*go – went – gone*)."
+    },
+    {
+      "type": "h",
+      "text": "Verbes mixtes et modaux"
+    },
+    {
+      "type": "table",
+      "head": ["Infinitif", "Präteritum", "Remarque"],
+      "rows": [
+        ["denken", "dachte", "voyelle qui change **et** -te"],
+        ["bringen", "brachte", "voyelle qui change **et** -te"],
+        ["wissen", "wusste", "ich wusste, du wusstest"],
+        ["kennen", "kannte", "ich kannte, wir kannten"],
+        ["können", "konnte", "**sans** Umlaut"],
+        ["müssen", "musste", "**sans** Umlaut"],
+        ["dürfen", "durfte", "**sans** Umlaut"],
+        ["wollen", "wollte", "régulier"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Piège : au Präteritum, les modaux **perdent leur Umlaut** : *ich **konnte*** = je pouvais. Avec l'Umlaut, *ich **könnte*** est le **Konjunktiv II** = je pourrais. Même chose pour *musste* (je devais) / *müsste* (je devrais)."
+    },
+    {
+      "type": "h",
+      "text": "Un petit récit"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Letzten Sommer **fuhr** ich mit meiner Freundin nach Berlin.", "fr": "L'été dernier, je suis allée à Berlin avec mon amie." },
+        { "de": "Wir **wohnten** in einem kleinen Hotel und **besichtigten** jeden Tag ein Museum.", "fr": "Nous logions dans un petit hôtel et nous visitions un musée chaque jour." },
+        { "de": "Am letzten Tag **regnete** es, deshalb **blieben** wir im Café.", "fr": "Le dernier jour, il a plu, alors nous sommes restées au café." },
+        { "de": "Der Zug **kam** pünktlich in Paris **an**.", "fr": "Le train est arrivé à l'heure à Paris." },
+        { "de": "**Als** ich zehn Jahre alt **war**, **lernte** ich schwimmen.", "fr": "Quand j'avais dix ans, j'ai appris à nager." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Verbes séparables : au Präteritum aussi, la particule va **à la fin** : *Der Zug **kam** pünktlich **an***. Dans une subordonnée, elle se recolle : *…, weil der Zug pünktlich **ankam***. Et pour un événement unique du passé, « quand » se dit **als** (+ verbe à la fin), pas *wenn*."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Gestern ___ ich keine Zeit.",
+      "options": ["hatte", "hat", "hätte"],
+      "answer": 0,
+      "why": "Passé de *haben* avec *ich* → **hatte**. *hat* est le présent (er hat) ; *hätte* est le Konjunktiv II (j'aurais)."
+    },
+    {
+      "type": "gap",
+      "q": "Letztes Jahr ___ wir in Hamburg.",
+      "answers": ["waren"],
+      "hint": "sein, au Präteritum",
+      "why": "*sein* au Präteritum : ich war, du warst, er war, **wir waren**, ihr wart, sie waren."
+    },
+    {
+      "type": "mcq",
+      "q": "Er ___ seiner Mutter einen langen Brief. (schreiben)",
+      "options": ["schrieb", "schreibte", "schriebte"],
+      "answer": 0,
+      "why": "*schreiben* est un verbe fort : *schreiben – **schrieb** – geschrieben*. Pas de *-te*, et aucune terminaison avec *er*."
+    },
+    {
+      "type": "cloze",
+      "text": "Am Montag [fuhr] Lisa nach München. Dort [traf] sie ihre Freundin Anna.",
+      "hint": "fahren, treffen au Präteritum",
+      "why": "Deux verbes forts : *fahren – **fuhr*** et *treffen – **traf***. Après *Am Montag* et *Dort*, le verbe reste en 2ᵉ position."
+    },
+    {
+      "type": "gap",
+      "q": "Am Abend ___ wir lange Karten. (spielen)",
+      "answers": ["spielten"],
+      "hint": "verbe faible, avec wir",
+      "why": "Verbe faible : radical *spiel-* + **-ten** pour *wir* → *wir **spielten***."
+    },
+    {
+      "type": "mcq",
+      "q": "Als Kind ___ ich nicht gut schwimmen.",
+      "options": ["konnte", "könnte", "kann"],
+      "answer": 0,
+      "why": "Passé de *können* → **konnte**, sans Umlaut. *könnte* (avec Umlaut) est le Konjunktiv II : « je pourrais »."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Elle travaillait dans une banque. (Präteritum)",
+      "answers": ["Sie arbeitete in einer Bank.", "Sie arbeitete bei einer Bank."],
+      "why": "*arbeiten* : radical en **-t** → on ajoute un *e* : *sie **arbeitete***. *in einer Bank* : *in* + datif (où ?)."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Der Zug kam um acht Uhr an", "Um acht Uhr kam der Zug an"],
+      "why": "*ankommen* est séparable : *kam* en 2ᵉ position, la particule *an* tout à la fin."
+    }
+  ],
+  "exam": [
+    {
+      "type": "cloze",
+      "text": "Gestern [stand] ich früh [auf] und [ging] zu Fuß zur Uni.",
+      "hint": "aufstehen, gehen au Präteritum",
+      "why": "*aufstehen – **stand … auf*** (séparable : particule à la fin) ; *gehen – **ging*** (verbe fort)."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich ___ nicht, dass du krank warst. (wissen)",
+      "options": ["wusste", "wisste", "weißte"],
+      "answer": 0,
+      "why": "*wissen* est un verbe mixte : la voyelle change **et** on ajoute *-te* : *ich **wusste***."
+    },
+    {
+      "type": "gap",
+      "q": "Die Studenten ___ lange auf den Bus. (warten)",
+      "answers": ["warteten"],
+      "hint": "radical en -t",
+      "why": "Radical terminé par **-t** → on ajoute un *e* : *wart-**e**-ten* → *sie **warteten***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Nous sommes allés au cinéma et nous avons vu un film. (Präteritum)",
+      "answers": [
+        "Wir gingen ins Kino und sahen einen Film.",
+        "Wir gingen ins Kino und wir sahen einen Film."
+      ],
+      "why": "Deux verbes forts : *gehen – **gingen*** et *sehen – **sahen***. *ins Kino* = *in das Kino* (où va-t-on ? → accusatif)."
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle phrase est au Präteritum ?",
+      "options": ["Sie hat den Bus genommen.", "Sie nahm den Bus.", "Sie nimmt den Bus."],
+      "answer": 1,
+      "why": "*nahm* est le Präteritum de *nehmen*. *hat … genommen* est le Perfekt, *nimmt* le présent."
+    },
+    {
+      "type": "gap",
+      "q": "Zum Geburtstag ___ er mir Blumen. (bringen)",
+      "answers": ["brachte"],
+      "hint": "verbe mixte",
+      "why": "*bringen* est un verbe mixte : *bringen – **brachte** – gebracht*."
+    },
+    {
+      "type": "mcq",
+      "q": "Präteritum de « klingeln » : Plötzlich ___ das Telefon.",
+      "options": ["klingelte", "klingelten", "klang"],
+      "answer": 0,
+      "why": "*klingeln* (sonner) est faible : *es **klingelte***. *klingelten* est le pluriel ; *klang* vient d'un autre verbe, *klingen* (avoir l'air, résonner)."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": [
+        "Als ich in Berlin wohnte, lernte ich viel Deutsch",
+        "Ich lernte viel Deutsch, als ich in Berlin wohnte"
+      ],
+      "why": "*als* (événement ou période unique du passé) envoie le verbe à la fin : *als ich in Berlin **wohnte***. Si la subordonnée est en tête, la principale commence par le verbe : *…, **lernte** ich*."
+    }
+  ]
+}
