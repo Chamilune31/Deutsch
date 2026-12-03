@@ -1,0 +1,1251 @@
+{
+  "id": "cours-brayan-zu-infinitif-buts",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "zu + infinitif, um … zu / damit, deshalb / trotzdem / sonst",
+  "topic": "Infinitif et connecteurs",
+  "tags": [
+    "Infinitif avec zu",
+    "But",
+    "Connecteurs"
+  ],
+  "summary": "Ich habe Lust, ins Kino zu gehen : placer zu, exprimer un but avec um … zu ou damit, et relier deux phrases avec deshalb, trotzdem et sonst.",
+  "source": "Supports Brayan (Preply A2, leçons 12.1, 13.1 et 14.1), reçus le 03/12/2026",
+  "createdAt": "2026-12-03",
+  "lesson": [
+    {
+      "type": "h",
+      "text": "1. zu + infinitif (Lektion 12)"
+    },
+    {
+      "type": "p",
+      "text": "Après certains verbes et expressions, le deuxième verbe est à l'**infinitif avec *zu***, placé **tout à la fin** de la phrase. On sépare les deux parties par une **virgule** : *Ich plane, Deutsch **zu lernen**.*"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Construction",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "planen, versuchen, hoffen, vergessen… + zu",
+          "Ich plane, Deutsch zu lernen."
+        ],
+        [
+          "Lust / Zeit haben + zu",
+          "Ich habe Lust, ins Kino zu gehen."
+        ],
+        [
+          "es ist wichtig / schwer / schön + zu",
+          "Es ist wichtig, regelmäßig zu üben."
+        ],
+        [
+          "verbe séparable : zu au milieu",
+          "Sie versucht, früh aufzustehen."
+        ],
+        [
+          "modal + infinitif **sans** zu",
+          "Ich muss heute arbeiten."
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Es ist wichtig, regelmäßig **zu üben**.",
+          "fr": "Il est important de s'entraîner régulièrement."
+        },
+        {
+          "de": "Er hat vergessen, mich **anzurufen**.",
+          "fr": "Il a oublié de m'appeler."
+        },
+        {
+          "de": "Wir hoffen, bald eine Wohnung **zu finden**.",
+          "fr": "Nous espérons trouver bientôt un appartement."
+        },
+        {
+          "de": "Ich habe vor, im Sommer nach Berlin **zu fahren**.",
+          "fr": "J'ai prévu d'aller à Berlin cet été."
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Où se place zu ?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type de verbe",
+        "Infinitif",
+        "zu + infinitif"
+      ],
+      "rows": [
+        [
+          "simple",
+          "kommen",
+          "zu kommen"
+        ],
+        [
+          "inséparable (be-, ver-, er-…)",
+          "besuchen",
+          "zu besuchen"
+        ],
+        [
+          "séparable : zu entre préfixe et verbe, **en un seul mot**",
+          "anrufen",
+          "anzurufen"
+        ],
+        [
+          "séparable",
+          "aufstehen",
+          "aufzustehen"
+        ],
+        [
+          "séparable",
+          "einkaufen",
+          "einzukaufen"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "**Après un verbe modal, jamais de zu** : *Ich muss / kann / will / darf / soll / möchte arbeiten.* Pas non plus de zu après *werden* ni après *gehen* (*Ich gehe einkaufen*)."
+    },
+    {
+      "type": "tip",
+      "text": "*vorhaben* est lui-même séparable : dans la principale, **vor** part à la fin de sa partie (*Sie hat **vor**, nach Köln **zu ziehen***). Le *zu* appartient au deuxième verbe, pas à *vorhaben*."
+    },
+    {
+      "type": "tip",
+      "text": "Mets toujours la **virgule** avant le groupe en *zu*. Elle n'est pas toujours obligatoire, mais elle l'est avec *um … zu* et avec un mot comme *es* ; en la mettant toujours, tu ne te trompes jamais."
+    },
+    {
+      "type": "h",
+      "text": "2. Exprimer un but : um … zu et damit (Lektion 13)"
+    },
+    {
+      "type": "p",
+      "text": "Pour répondre à la question **Wozu ?** (dans quel but ?), on a deux structures. Elles ne s'emploient pas dans les mêmes cas : tout dépend du **sujet**."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Structure",
+        "Quand ?",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "um … zu",
+          "même sujet ; zu + infinitif à la fin",
+          "Ich lerne viel, um die Prüfung zu bestehen."
+        ],
+        [
+          "damit",
+          "sujets différents ; verbe conjugué à la fin",
+          "Ich spreche langsam, damit du mich verstehst."
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Sie spart Geld, **um** ein Auto **zu kaufen**.",
+          "fr": "Elle économise pour acheter une voiture."
+        },
+        {
+          "de": "Ich erkläre es noch einmal, **damit** alle es **verstehen**.",
+          "fr": "Je l'explique encore une fois pour que tout le monde comprenne."
+        },
+        {
+          "de": "Wir fahren früh los, **um** pünktlich **anzukommen**.",
+          "fr": "Nous partons tôt pour arriver à l'heure."
+        },
+        {
+          "de": "Wir schließen das Fenster, **damit** es nicht kalt **wird**.",
+          "fr": "Nous fermons la fenêtre pour qu'il ne fasse pas froid."
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "En français, « pour que » se construit avec le **subjonctif** (*pour que tu comprennes*). En allemand, **damit + indicatif** : *damit du verstehst*. Pas de subjonctif à chercher."
+    },
+    {
+      "type": "tip",
+      "text": "Avec un verbe séparable, *zu* s'insère dans le verbe : *um pünktlich **anzukommen***. Si le sujet est le même, préfère *um … zu* ; *damit* reste possible mais sonne moins naturel."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Réponse",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Warum ? (pourquoi, la cause)",
+          "weil + verbe à la fin",
+          "Ich lerne, weil ich eine Prüfung habe."
+        ],
+        [
+          "Wozu ? (dans quel but)",
+          "um … zu / damit",
+          "Ich lerne, um die Prüfung zu bestehen."
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "3. deshalb, trotzdem, sonst (Lektion 14)"
+    },
+    {
+      "type": "p",
+      "text": "Ces trois mots relient **deux phrases** (ce ne sont pas des conjonctions de subordination). Ils occupent la **première place**, et le **verbe conjugué reste en deuxième position**, juste derrière eux : *Deshalb **bleibe** ich zu Hause.* Le sujet vient après le verbe."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mot",
+        "Sens",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "deshalb",
+          "c'est pourquoi",
+          "Ich bin krank. Deshalb bleibe ich zu Hause."
+        ],
+        [
+          "trotzdem",
+          "malgré cela",
+          "Es regnet. Trotzdem gehen wir raus."
+        ],
+        [
+          "sonst",
+          "sinon",
+          "Beeil dich, sonst verpasst du den Bus."
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Je suis malade. C'est pourquoi je reste à la maison. / Il pleut. Malgré cela, nous sortons. / Dépêche-toi, sinon tu rates le bus.*"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Der Bus kommt nicht. **Deshalb nehme** ich ein Taxi.",
+          "fr": "Le bus ne vient pas. C'est pourquoi je prends un taxi."
+        },
+        {
+          "de": "Sie ist müde. **Trotzdem lernt** sie weiter.",
+          "fr": "Elle est fatiguée. Malgré cela, elle continue d'apprendre."
+        },
+        {
+          "de": "Ich muss früh aufstehen, **sonst komme** ich zu spät.",
+          "fr": "Je dois me lever tôt, sinon j'arrive en retard."
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Ne pas confondre : weil / deshalb et obwohl / trotzdem"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Même idée",
+        "Verbe",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "weil (subordonnée)",
+          "à la fin",
+          "Ich bleibe zu Hause, weil ich krank bin."
+        ],
+        [
+          "deshalb (deux phrases)",
+          "en 2e position",
+          "Ich bin krank. Deshalb bleibe ich zu Hause."
+        ],
+        [
+          "obwohl (subordonnée)",
+          "à la fin",
+          "Wir gehen raus, obwohl es regnet."
+        ],
+        [
+          "trotzdem (deux phrases)",
+          "en 2e position",
+          "Es regnet. Trotzdem gehen wir raus."
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Piège : *~~Deshalb ich bleibe zu Hause~~*, *~~Trotzdem wir gehen raus~~*. Comme en français « C'est pourquoi **je reste** », le verbe passe **avant** le sujet. *Deswegen* et *darum* se disent comme *deshalb*."
+    },
+    {
+      "type": "tip",
+      "text": "*sonst* vient surtout après un **ordre ou un conseil** (*Beeil dich, sonst …*). Au magasin, *Sonst noch etwas ?* veut dire « Et avec ça ? »."
+    },
+    {
+      "type": "h",
+      "text": "À corriger et à compléter dans tes supports"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Consigne copiée de la leçon précédente.** Dans la Übung 2 de la Lektion 12, l'exemple *Ich bin krank. (weil) → Ich bleibe zu Hause, weil ich krank bin* parle de *weil*, pas de *zu* + infinitif. Pour cette leçon, l'exercice consiste à ajouter *zu* : *Er versucht, pünktlich **zu kommen***.",
+        "**Captures coupées.** La Übung 2 du thème de la Lektion 12 et celle de la Lektion 13 s'arrêtent en bas de page, et la page d'exercices de la Lektion 14 ne figure pas dans tes captures. J'ai donc écrit mes propres exercices pour les trois leçons ; le corrigé ci-dessous couvre ce qui est visible.",
+        "**Lektion 13, exercice f)** : *Ich schreibe es auf, ___ ich es nicht vergesse* demande **damit**, car la suite est une phrase complète avec son propre sujet. Avec *um*, il faudrait écrire *…, um es nicht zu vergessen*.",
+        "**« Ich habe vor, Deutsch ___ lernen »** : on ajoute *zu* devant *lernen*, pas devant *vorhaben*. Le *vor* reste à la fin de la principale."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Corrigé des exercices du support"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Exercice",
+        "Réponses"
+      ],
+      "rows": [
+        [
+          "12 – Übung 1 (sur la fiche)",
+          "a) Ich habe vor, Deutsch **zu** lernen. b) Sie versucht, früh **aufzustehen**."
+        ],
+        [
+          "12 – Übung 2 (sur la fiche)",
+          "a) Ich muss **gehen**. b) Er hat keine Zeit, **zu kochen**."
+        ],
+        [
+          "12 – Thème zu + infinitif",
+          "a) zu kommen b) zu kaufen c) zu lernen d) zu besuchen e) zu studieren f) zu trinken g) anzurufen h) zu ziehen"
+        ],
+        [
+          "13 – Übung 1 (sur la fiche)",
+          "a) damit b) um"
+        ],
+        [
+          "13 – Übung 2 (sur la fiche)",
+          "a) Wir fahren früh los, um pünktlich **anzukommen**."
+        ],
+        [
+          "13 – Thème um zu / damit",
+          "a) um b) damit c) um d) damit e) um f) damit g) um h) damit"
+        ],
+        [
+          "14 – Übung 1 (sur la fiche)",
+          "a) Ich habe Hunger. **Deshalb mache** ich ein Sandwich. b) Es ist spät. **Deshalb gehen** wir nach Hause."
+        ],
+        [
+          "14 – Übung 2 (sur la fiche)",
+          "a) trotzdem b) sonst"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**Phrases libres (Übung 3), exemples de réponses :**"
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Ich habe vor, nächstes Jahr die B1-Prüfung zu machen.",
+          "fr": "J'ai prévu de passer l'examen B1 l'année prochaine."
+        },
+        {
+          "de": "Ich versuche, jeden Tag zehn Minuten zu lernen.",
+          "fr": "J'essaie d'apprendre dix minutes par jour."
+        },
+        {
+          "de": "Ich hoffe, bald besser zu sprechen.",
+          "fr": "J'espère parler bientôt mieux."
+        },
+        {
+          "de": "Ich lerne viel, um die Prüfung zu bestehen.",
+          "fr": "J'apprends beaucoup pour réussir l'examen."
+        },
+        {
+          "de": "Ich spreche langsam, damit du mich verstehst.",
+          "fr": "Je parle lentement pour que tu me comprennes."
+        },
+        {
+          "de": "Ich bin müde. Deshalb gehe ich früh ins Bett.",
+          "fr": "Je suis fatiguée. C'est pourquoi je vais tôt au lit."
+        },
+        {
+          "de": "Es regnet. Trotzdem gehe ich spazieren.",
+          "fr": "Il pleut. Malgré cela, je vais me promener."
+        },
+        {
+          "de": "Beeil dich, sonst verpasst du den Zug.",
+          "fr": "Dépêche-toi, sinon tu rates le train."
+        }
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "vorhaben",
+      "fr": "avoir l'intention, prévoir",
+      "kinds": [
+        "separable",
+        "mixte"
+      ],
+      "aux": "haben",
+      "partizip": "vorgehabt",
+      "praesens": [
+        "habe",
+        "hast",
+        "hat",
+        "haben",
+        "habt",
+        "haben"
+      ],
+      "praeteritum": [
+        "hatte",
+        "hattest",
+        "hatte",
+        "hatten",
+        "hattet",
+        "hatten"
+      ],
+      "example": {
+        "de": "Hast du am Wochenende etwas vor?",
+        "fr": "Tu as quelque chose de prévu ce week-end ?"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Am Wochenende [habe] ich viel [vor].",
+          "fr": "Ce week-end, j'ai beaucoup de projets."
+        },
+        {
+          "t": "praeteritum",
+          "de": "Gestern [hatte] sie [vor], früh ins Bett zu gehen.",
+          "fr": "Hier, elle avait prévu d'aller tôt au lit."
+        }
+      ],
+      "sep": "vor",
+      "note": "vorhaben + zu + infinitif : *Ich habe vor, … zu …*"
+    },
+    {
+      "inf": "versuchen",
+      "fr": "essayer",
+      "kinds": [
+        "regulier"
+      ],
+      "aux": "haben",
+      "partizip": "versucht",
+      "praesens": [
+        "versuche",
+        "versuchst",
+        "versucht",
+        "versuchen",
+        "versucht",
+        "versuchen"
+      ],
+      "praeteritum": [
+        "versuchte",
+        "versuchtest",
+        "versuchte",
+        "versuchten",
+        "versuchtet",
+        "versuchten"
+      ],
+      "example": {
+        "de": "Ich versuche, jeden Tag Deutsch zu lernen.",
+        "fr": "J'essaie d'apprendre l'allemand tous les jours."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Sie [versucht], früh aufzustehen.",
+          "fr": "Elle essaie de se lever tôt."
+        },
+        {
+          "t": "perfekt",
+          "de": "Er [hat] gestern [versucht], dich anzurufen.",
+          "fr": "Il a essayé de t'appeler hier."
+        }
+      ]
+    },
+    {
+      "inf": "hoffen",
+      "fr": "espérer",
+      "kinds": [
+        "regulier"
+      ],
+      "aux": "haben",
+      "partizip": "gehofft",
+      "praesens": [
+        "hoffe",
+        "hoffst",
+        "hofft",
+        "hoffen",
+        "hofft",
+        "hoffen"
+      ],
+      "praeteritum": [
+        "hoffte",
+        "hofftest",
+        "hoffte",
+        "hofften",
+        "hofftet",
+        "hofften"
+      ],
+      "example": {
+        "de": "Wir hoffen, bald eine Wohnung zu finden.",
+        "fr": "Nous espérons trouver bientôt un appartement."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Wir [hoffen], bald eine Wohnung zu finden.",
+          "fr": "Nous espérons trouver bientôt un appartement."
+        },
+        {
+          "t": "praeteritum",
+          "de": "Ich [hoffte], dich bald zu sehen.",
+          "fr": "J'espérais te voir bientôt."
+        }
+      ]
+    },
+    {
+      "inf": "vergessen",
+      "fr": "oublier",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "haben",
+      "partizip": "vergessen",
+      "praesens": [
+        "vergesse",
+        "vergisst",
+        "vergisst",
+        "vergessen",
+        "vergesst",
+        "vergessen"
+      ],
+      "praeteritum": [
+        "vergaß",
+        "vergaßt",
+        "vergaß",
+        "vergaßen",
+        "vergaßt",
+        "vergaßen"
+      ],
+      "example": {
+        "de": "Er hat vergessen, mich anzurufen.",
+        "fr": "Il a oublié de m'appeler."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Ich [vergesse] oft, genug Wasser zu trinken.",
+          "fr": "J'oublie souvent de boire assez d'eau."
+        },
+        {
+          "t": "perfekt",
+          "de": "Er [hat] [vergessen], mich anzurufen.",
+          "fr": "Il a oublié de m'appeler."
+        }
+      ]
+    },
+    {
+      "inf": "anrufen",
+      "fr": "appeler (au téléphone)",
+      "kinds": [
+        "fort",
+        "separable"
+      ],
+      "aux": "haben",
+      "partizip": "angerufen",
+      "praesens": [
+        "rufe",
+        "rufst",
+        "ruft",
+        "rufen",
+        "ruft",
+        "rufen"
+      ],
+      "praeteritum": [
+        "rief",
+        "riefst",
+        "rief",
+        "riefen",
+        "rieft",
+        "riefen"
+      ],
+      "example": {
+        "de": "Ich rufe dich heute Abend an.",
+        "fr": "Je t'appelle ce soir."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Ich [rufe] dich heute Abend [an].",
+          "fr": "Je t'appelle ce soir."
+        },
+        {
+          "t": "perfekt",
+          "de": "Gestern [habe] ich meine Mutter [angerufen].",
+          "fr": "Hier, j'ai appelé ma mère."
+        }
+      ],
+      "sep": "an",
+      "note": "Avec zu : *anzurufen* (Ich verspreche, dich anzurufen)."
+    },
+    {
+      "inf": "versprechen",
+      "fr": "promettre",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "haben",
+      "partizip": "versprochen",
+      "praesens": [
+        "verspreche",
+        "versprichst",
+        "verspricht",
+        "versprechen",
+        "versprecht",
+        "versprechen"
+      ],
+      "praeteritum": [
+        "versprach",
+        "versprachst",
+        "versprach",
+        "versprachen",
+        "verspracht",
+        "versprachen"
+      ],
+      "example": {
+        "de": "Ich verspreche, dich morgen anzurufen.",
+        "fr": "Je promets de t'appeler demain."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Ich [verspreche], pünktlich zu kommen.",
+          "fr": "Je promets d'arriver à l'heure."
+        },
+        {
+          "t": "praeteritum",
+          "de": "Er [versprach], mir zu helfen.",
+          "fr": "Il a promis de m'aider."
+        }
+      ]
+    },
+    {
+      "inf": "verpassen",
+      "fr": "rater, manquer",
+      "kinds": [
+        "regulier"
+      ],
+      "aux": "haben",
+      "partizip": "verpasst",
+      "praesens": [
+        "verpasse",
+        "verpasst",
+        "verpasst",
+        "verpassen",
+        "verpasst",
+        "verpassen"
+      ],
+      "praeteritum": [
+        "verpasste",
+        "verpasstest",
+        "verpasste",
+        "verpassten",
+        "verpasstet",
+        "verpassten"
+      ],
+      "example": {
+        "de": "Beeil dich, sonst verpasst du den Bus.",
+        "fr": "Dépêche-toi, sinon tu rates le bus."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Beeil dich, sonst [verpasst] du den Bus.",
+          "fr": "Dépêche-toi, sinon tu rates le bus."
+        },
+        {
+          "t": "perfekt",
+          "de": "Wir [haben] den Zug leider [verpasst].",
+          "fr": "Nous avons malheureusement raté le train."
+        }
+      ]
+    },
+    {
+      "inf": "beeilen",
+      "fr": "se dépêcher",
+      "kinds": [
+        "regulier",
+        "reflechi"
+      ],
+      "aux": "haben",
+      "partizip": "beeilt",
+      "praesens": [
+        "beeile",
+        "beeilst",
+        "beeilt",
+        "beeilen",
+        "beeilt",
+        "beeilen"
+      ],
+      "praeteritum": [
+        "beeilte",
+        "beeiltest",
+        "beeilte",
+        "beeilten",
+        "beeiltet",
+        "beeilten"
+      ],
+      "example": {
+        "de": "Beeil dich, sonst verpasst du den Bus.",
+        "fr": "Dépêche-toi, sinon tu rates le bus."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Ich [beeile] [mich], damit ich nicht zu spät komme.",
+          "fr": "Je me dépêche pour ne pas arriver en retard."
+        },
+        {
+          "t": "perfekt",
+          "de": "Wir [haben uns] sehr [beeilt], um pünktlich anzukommen.",
+          "fr": "Nous nous sommes beaucoup dépêchés pour arriver à l'heure."
+        }
+      ],
+      "refl": true,
+      "note": "Impératif : *Beeil dich !* (tu) ; *Beeilt euch !* (vous)."
+    }
+  ],
+  "vocab": [
+    {
+      "de": "Lust",
+      "fr": "l'envie",
+      "article": "die",
+      "plural": "-",
+      "ex": {
+        "de": "Ich habe keine Lust auf Kino.",
+        "fr": "Je n'ai pas envie d'aller au cinéma."
+      }
+    },
+    {
+      "de": "Plan",
+      "fr": "le projet, le plan",
+      "article": "der",
+      "plural": "Pläne",
+      "ex": {
+        "de": "Hast du einen Plan für heute?",
+        "fr": "Tu as un programme pour aujourd'hui ?"
+      }
+    },
+    {
+      "de": "Ziel",
+      "fr": "le but, l'objectif",
+      "article": "das",
+      "plural": "Ziele",
+      "ex": {
+        "de": "Mein Ziel ist die B1-Prüfung.",
+        "fr": "Mon objectif est l'examen B1."
+      }
+    },
+    {
+      "de": "Prüfung",
+      "fr": "l'examen",
+      "article": "die",
+      "plural": "Prüfungen",
+      "ex": {
+        "de": "Die Prüfung ist nächste Woche.",
+        "fr": "L'examen est la semaine prochaine."
+      }
+    },
+    {
+      "de": "Bescheid",
+      "fr": "l'information (Bescheid wissen / sagen : être / tenir au courant)",
+      "article": "der",
+      "plural": "Bescheide",
+      "ex": {
+        "de": "Sag mir bitte Bescheid, wenn du kommst.",
+        "fr": "Dis-moi quand tu viens."
+      }
+    },
+    {
+      "de": "Geld",
+      "fr": "l'argent",
+      "article": "das",
+      "plural": "-",
+      "ex": {
+        "de": "Sie spart Geld für eine Reise.",
+        "fr": "Elle économise de l'argent pour un voyage."
+      }
+    },
+    {
+      "de": "Taxi",
+      "fr": "le taxi",
+      "article": "das",
+      "plural": "Taxis",
+      "ex": {
+        "de": "Wir nehmen ein Taxi zum Bahnhof.",
+        "fr": "Nous prenons un taxi pour la gare."
+      }
+    },
+    {
+      "de": "pünktlich",
+      "fr": "ponctuel, à l'heure",
+      "ex": {
+        "de": "Er kommt immer pünktlich.",
+        "fr": "Il arrive toujours à l'heure."
+      }
+    },
+    {
+      "de": "regelmäßig",
+      "fr": "régulièrement",
+      "ex": {
+        "de": "Ich übe regelmäßig Deutsch.",
+        "fr": "Je m'entraîne régulièrement en allemand."
+      }
+    },
+    {
+      "de": "wichtig",
+      "fr": "important",
+      "ex": {
+        "de": "Es ist wichtig, genug zu schlafen.",
+        "fr": "Il est important de dormir assez."
+      }
+    },
+    {
+      "de": "bestehen",
+      "fr": "réussir (un examen)",
+      "ex": {
+        "de": "Sie hofft, die Prüfung zu bestehen.",
+        "fr": "Elle espère réussir l'examen."
+      }
+    },
+    {
+      "de": "deshalb",
+      "fr": "c'est pourquoi",
+      "ex": {
+        "de": "Ich bin müde und deshalb gehe ich früh ins Bett.",
+        "fr": "Je suis fatiguée et c'est pourquoi je vais tôt au lit."
+      }
+    },
+    {
+      "de": "trotzdem",
+      "fr": "malgré cela, quand même",
+      "ex": {
+        "de": "Es ist kalt, aber ich spiele trotzdem draußen.",
+        "fr": "Il fait froid, mais je joue quand même dehors."
+      }
+    },
+    {
+      "de": "sonst",
+      "fr": "sinon",
+      "ex": {
+        "de": "Beeil dich, sonst verpasst du den Bus.",
+        "fr": "Dépêche-toi, sinon tu rates le bus."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "gap",
+      "q": "Wir hoffen, bald eine Wohnung ___ finden.",
+      "answers": [
+        "zu"
+      ],
+      "why": "hoffen + zu + infinitif : *zu finden* à la fin.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "gap",
+      "q": "Sie versucht, früh ___ (aufstehen).",
+      "answers": [
+        "aufzustehen"
+      ],
+      "why": "Verbe séparable : zu entre le préfixe et le verbe, en un mot → *aufzustehen*.",
+      "tag": "zu + infinitif",
+      "hint": "aufstehen avec zu"
+    },
+    {
+      "type": "mcq",
+      "q": "Ich muss heute ___.",
+      "options": [
+        "zu arbeiten",
+        "arbeiten",
+        "arbeitet zu"
+      ],
+      "answer": 1,
+      "why": "Après un modal (*müssen*), l'infinitif est **sans** zu.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "mcq",
+      "q": "Er hat keine Zeit, ___.",
+      "options": [
+        "kochen",
+        "zu kochen",
+        "zu kocht"
+      ],
+      "answer": 1,
+      "why": "*Zeit haben* + zu + infinitif : *zu kochen*.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "gap",
+      "q": "Ich habe vergessen, dich ___ (anrufen).",
+      "answers": [
+        "anzurufen"
+      ],
+      "why": "*anrufen* est séparable : *an-zu-rufen* → *anzurufen*.",
+      "tag": "zu + infinitif",
+      "hint": "anrufen avec zu"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Ich habe Lust, ins Kino zu gehen"
+      ],
+      "why": "*Lust haben* + zu + infinitif : *zu gehen* à la fin, après une virgule.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'espère te voir bientôt.",
+      "answers": [
+        "Ich hoffe, dich bald zu sehen.",
+        "Ich hoffe, dich bald wiederzusehen.",
+        "Ich hoffe, dass ich dich bald sehe."
+      ],
+      "why": "*hoffen* + zu + infinitif : *dich bald zu sehen*.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "cloze",
+      "text": "Sie hat [vor], früh [aufzustehen], aber ich muss nicht früh [aufstehen].",
+      "hint": "vorhaben, aufstehen avec zu, puis après un modal",
+      "why": "Avec *zu* : *aufzustehen*. Après *müssen* : *aufstehen*, sans zu. Et *vor* reste à la fin de la principale.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "mcq",
+      "q": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+      "options": [
+        "damit",
+        "um",
+        "dass"
+      ],
+      "answer": 1,
+      "why": "Même sujet (ich…ich) → *um … zu*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "mcq",
+      "q": "Ich spreche langsam, ___ du mich verstehst.",
+      "options": [
+        "um",
+        "weil",
+        "damit"
+      ],
+      "answer": 2,
+      "why": "Sujets différents (ich / du) → *damit*, verbe conjugué à la fin.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "gap",
+      "q": "Wir fahren früh los, ___ pünktlich anzukommen.",
+      "answers": [
+        "um"
+      ],
+      "why": "Même sujet (wir) → *um … zu*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "gap",
+      "q": "Wir schließen das Fenster, ___ es nicht kalt wird.",
+      "answers": [
+        "damit"
+      ],
+      "why": "Sujets différents (wir / es) → *damit*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Sie nimmt ein Taxi, um pünktlich anzukommen"
+      ],
+      "why": "*um … zu* : *um* après la virgule, *zu* glissé dans *anzukommen*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je parle lentement pour que tu me comprennes.",
+      "answers": [
+        "Ich spreche langsam, damit du mich verstehst.",
+        "Ich spreche langsam, damit du mich verstehen kannst."
+      ],
+      "why": "« pour que » = *damit* + indicatif, verbe à la fin.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Elle économise de l'argent pour acheter une voiture.",
+      "answers": [
+        "Sie spart Geld, um ein Auto zu kaufen.",
+        "Sie spart Geld, um sich ein Auto zu kaufen."
+      ],
+      "why": "Même sujet → *um … zu kaufen*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "mcq",
+      "q": "Es regnet. ___ gehen wir raus.",
+      "options": [
+        "Deshalb",
+        "Sonst",
+        "Trotzdem"
+      ],
+      "answer": 2,
+      "why": "Malgré la pluie → *Trotzdem* (contraste).",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "mcq",
+      "q": "Beeil dich, ___ verpasst du den Bus.",
+      "options": [
+        "deshalb",
+        "trotzdem",
+        "sonst"
+      ],
+      "answer": 2,
+      "why": "Conséquence négative d'un conseil → *sonst* (sinon).",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "gap",
+      "q": "Ich bin krank. ___ bleibe ich zu Hause.",
+      "answers": [
+        "Deshalb",
+        "Deswegen",
+        "Darum"
+      ],
+      "why": "Cause → conséquence : *Deshalb* + verbe en 2e position.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Deshalb nehme ich ein Taxi",
+        "Ich nehme deshalb ein Taxi"
+      ],
+      "why": "*Deshalb* en tête → le verbe suit tout de suite. *deshalb* peut aussi se placer après le verbe.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Il est fatigué. Malgré cela, il continue d'apprendre.",
+      "answers": [
+        "Er ist müde. Trotzdem lernt er weiter."
+      ],
+      "why": "*Trotzdem* en première place, puis le verbe : *lernt er weiter*.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "mcq",
+      "q": "Après *deshalb*, le verbe conjugué part à la fin de la phrase.",
+      "options": [
+        "Richtig",
+        "Falsch"
+      ],
+      "answer": 1,
+      "why": "Faux : *deshalb* n'envoie pas le verbe à la fin, il reste en 2e position. C'est *weil* qui l'envoie à la fin.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe Hunger. [Deshalb] [mache] ich ein Sandwich.",
+      "hint": "mot de conséquence, puis verbe",
+      "why": "Après *Deshalb*, verbe en 2e position, sujet ensuite.",
+      "tag": "deshalb / trotzdem / sonst"
+    }
+  ],
+  "exam": [
+    {
+      "type": "gap",
+      "q": "Ich habe Lust, ein Eis ___ essen.",
+      "answers": [
+        "zu"
+      ],
+      "why": "*Lust haben* + zu + infinitif.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "gap",
+      "q": "Paul plant, in Deutschland ___ studieren.",
+      "answers": [
+        "zu"
+      ],
+      "why": "*planen* + zu + infinitif.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "gap",
+      "q": "Ich verspreche, dich morgen ___ (anrufen).",
+      "answers": [
+        "anzurufen"
+      ],
+      "why": "*anrufen* séparable → *anzurufen*.",
+      "tag": "zu + infinitif",
+      "hint": "anrufen avec zu"
+    },
+    {
+      "type": "mcq",
+      "q": "Wir müssen jetzt ___.",
+      "options": [
+        "zu gehen",
+        "gehen",
+        "geht zu"
+      ],
+      "answer": 1,
+      "why": "Après *müssen*, infinitif sans zu.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "mcq",
+      "q": "Sie hat keine Lust, ___.",
+      "options": [
+        "schwimmen",
+        "zu schwimmt",
+        "zu schwimmen"
+      ],
+      "answer": 2,
+      "why": "*keine Lust haben* + zu + infinitif.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'essaie de me lever tôt.",
+      "answers": [
+        "Ich versuche, früh aufzustehen."
+      ],
+      "why": "*versuchen* + zu ; *aufstehen* → *aufzustehen*.",
+      "tag": "zu + infinitif"
+    },
+    {
+      "type": "gap",
+      "q": "Er trainiert, ___ fit zu bleiben.",
+      "answers": [
+        "um"
+      ],
+      "why": "Même sujet → *um … zu*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "gap",
+      "q": "Ich rufe dich an, ___ du Bescheid weißt.",
+      "answers": [
+        "damit"
+      ],
+      "why": "Sujets différents (ich / du) → *damit*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "mcq",
+      "q": "Sie lernt Deutsch, ___ in Deutschland zu studieren.",
+      "options": [
+        "damit",
+        "um",
+        "weil"
+      ],
+      "answer": 1,
+      "why": "Même sujet et but → *um … zu*.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Er arbeitet am Wochenende, um mehr Geld zu verdienen"
+      ],
+      "why": "*um … zu verdienen* : l'infinitif avec *zu* à la fin.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je note tout pour ne rien oublier.",
+      "answers": [
+        "Ich schreibe alles auf, um nichts zu vergessen.",
+        "Ich schreibe alles auf, damit ich nichts vergesse."
+      ],
+      "why": "Même sujet : *um … zu* ; *damit ich … vergesse* est aussi correct.",
+      "tag": "um … zu / damit"
+    },
+    {
+      "type": "gap",
+      "q": "Es ist kalt. ___ gehen wir spazieren.",
+      "answers": [
+        "Trotzdem"
+      ],
+      "why": "Contraste (malgré le froid) → *Trotzdem*.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "gap",
+      "q": "Beeil dich, ___ bist du zu spät.",
+      "answers": [
+        "sonst"
+      ],
+      "why": "*sonst* = sinon, après un conseil.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle phrase est correcte ?",
+      "options": [
+        "Es regnet. Trotzdem wir gehen raus.",
+        "Es regnet. Trotzdem gehen wir raus.",
+        "Es regnet. Trotzdem wir raus gehen."
+      ],
+      "answer": 1,
+      "why": "Après *Trotzdem*, le verbe vient avant le sujet.",
+      "tag": "deshalb / trotzdem / sonst"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je suis fatiguée. C'est pourquoi je vais tôt au lit.",
+      "answers": [
+        "Ich bin müde. Deshalb gehe ich früh ins Bett.",
+        "Ich bin müde. Deswegen gehe ich früh ins Bett.",
+        "Ich bin müde. Darum gehe ich früh ins Bett."
+      ],
+      "why": "*Deshalb* + verbe en 2e position.",
+      "tag": "deshalb / trotzdem / sonst"
+    }
+  ]
+}
