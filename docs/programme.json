@@ -14,13 +14,10 @@
       "gram-negation",
       "gram-wortstellung",
       "gram-zu-infinitiv",
-      "gram-praeteritum"
+      "gram-praeteritum",
+      "gram-verbes-prepositions"
     ],
     "a_venir": [
-      {
-        "topic": "Verbes à préposition et da- / wo- (warten auf, sich freuen über…)",
-        "level": "B1"
-      },
       {
         "topic": "als, wenn, nachdem, bevor : les subordonnées de temps",
         "level": "B1"
@@ -69,13 +66,10 @@
       "verb-inseparables",
       "verb-separables-sortir",
       "verb-cuisine",
-      "verb-position-mouvement"
+      "verb-position-mouvement",
+      "verb-argent"
     ],
     "a_venir": [
-      {
-        "topic": "Argent : kaufen, bezahlen, kosten, sparen, leihen, ausgeben",
-        "level": "A2"
-      },
       {
         "topic": "Émotions : lachen, weinen, hoffen, sich ärgern, sich langweilen",
         "level": "B1"
@@ -108,13 +102,10 @@
       "vocab-vetements",
       "vocab-ville",
       "vocab-sentiments",
-      "vocab-medias-numerique"
+      "vocab-medias-numerique",
+      "vocab-argent-banque"
     ],
     "a_venir": [
-      {
-        "topic": "Argent et banque",
-        "level": "B1"
-      },
       {
         "topic": "Fêtes et traditions en Allemagne",
         "level": "A2"
@@ -153,13 +144,10 @@
       "lire-festival-ete",
       "lire-mail-seminaire",
       "lire-velo-ville",
-      "lire-job-ete-hotel"
+      "lire-job-ete-hotel",
+      "lire-inscription-examens"
     ],
     "a_venir": [
-      {
-        "topic": "Courrier de l'université : s'inscrire aux examens",
-        "level": "B1"
-      },
       {
         "topic": "Forum : conseils pour un premier appartement",
         "level": "B1"
@@ -182,13 +170,10 @@
       "ecouter-article-defectueux",
       "ecouter-podcast-sommeil",
       "ecouter-message-vocal",
-      "ecouter-objets-trouves"
+      "ecouter-objets-trouves",
+      "ecouter-ouvrir-compte"
     ],
     "a_venir": [
-      {
-        "topic": "À la banque : ouvrir un compte",
-        "level": "A2"
-      },
       {
         "topic": "Interview radio : une étudiante Erasmus à Berlin",
         "level": "B1"
@@ -210,13 +195,10 @@
       "ecrire-excuse-absence",
       "ecrire-reponse-coloc",
       "ecrire-carte-postale",
-      "ecrire-conseil-ami-allemagne"
+      "ecrire-conseil-ami-allemagne",
+      "ecrire-mail-proprietaire"
     ],
     "a_venir": [
-      {
-        "topic": "Mail au propriétaire : signaler un problème dans l'appartement",
-        "level": "B1"
-      },
       {
         "topic": "Forum : faut-il interdire les voitures en centre-ville ?",
         "level": "B1"
@@ -238,13 +220,10 @@
       "parler-souvenir-voyage",
       "parler-sport-ecole",
       "parler-projets-apres-etudes",
-      "parler-photo-marche"
+      "parler-photo-marche",
+      "parler-cadeau-collegue"
     ],
     "a_venir": [
-      {
-        "topic": "Planifier ensemble un cadeau pour une collègue",
-        "level": "B1"
-      },
       {
         "topic": "Présenter : travailler pendant ses études ?",
         "level": "B1"

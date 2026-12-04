@@ -1,0 +1,202 @@
+{
+  "id": "gram-verbes-prepositions",
+  "section": "grammaire",
+  "title": "Verbes à préposition et da- / wo-",
+  "level": "B1",
+  "topic": "Verbes à préposition",
+  "summary": "warten auf, sich freuen über, denken an… : apprendre le verbe avec sa préposition et son cas, puis remplacer une chose par darauf, daran… et poser la question avec worauf, woran…",
+  "release": 10,
+  "createdAt": "2026-12-04",
+  "tags": ["Accusatif", "Datif", "Pronoms", "Questions"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Beaucoup de verbes allemands sont suivis d'une **préposition fixe**, souvent différente du français (*attendre quelqu'un* → *warten **auf** + accusatif*). C'est la préposition qui impose le **cas**. Le plus efficace : apprendre chaque verbe comme un bloc **verbe + préposition + cas**."
+    },
+    {
+      "type": "table",
+      "head": ["Verbe + préposition", "Cas", "Sens"],
+      "rows": [
+        ["warten auf", "accusatif", "attendre"],
+        ["sich freuen auf", "accusatif", "se réjouir de (quelque chose à venir)"],
+        ["sich freuen über", "accusatif", "être content de (quelque chose de présent ou passé)"],
+        ["sich ärgern über", "accusatif", "s'énerver à cause de"],
+        ["sprechen über / mit", "accusatif / datif", "parler de / avec"],
+        ["denken an", "accusatif", "penser à"],
+        ["sich interessieren für", "accusatif", "s'intéresser à"],
+        ["sich kümmern um", "accusatif", "s'occuper de"],
+        ["sich bewerben um", "accusatif", "postuler pour (un poste)"],
+        ["teilnehmen an", "datif", "participer à"],
+        ["Angst haben vor", "datif", "avoir peur de"],
+        ["fragen nach", "datif", "demander (le chemin, des nouvelles)"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich warte **auf den** Bus.", "fr": "J'attends le bus." },
+        { "de": "Ich freue mich **auf die** Ferien.", "fr": "Je me réjouis des vacances (à venir)." },
+        { "de": "Ich freue mich **über das** Geschenk.", "fr": "Je suis contente du cadeau." },
+        { "de": "Sie interessiert sich **für** Marketing.", "fr": "Elle s'intéresse au marketing." },
+        { "de": "Morgen nehme ich **an einem** Workshop teil.", "fr": "Demain, je participe à un atelier." },
+        { "de": "Hast du Angst **vor der** Prüfung?", "fr": "Tu as peur de l'examen ?" }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Avec ces verbes, *auf* et *über* sont presque toujours suivis de l'**accusatif** : la logique *wo? / wohin?* ne s'applique pas ici. Attention aussi à *an* : *denken an* + **accusatif** (*an **den** Urlaub*), mais *teilnehmen an* + **datif** (*an **dem** Kurs* → *am Kurs*). Et *sich freuen **auf*** (à venir) ≠ *sich freuen **über*** (déjà là)."
+    },
+    {
+      "type": "h",
+      "text": "Reprendre une chose : da- + préposition"
+    },
+    {
+      "type": "p",
+      "text": "Pour reprendre une **chose** ou une **idée**, on ne dit pas ~~auf es~~ mais **da + préposition** : *dafür, damit, davor, danach*. Si la préposition commence par une voyelle, on ajoute un **-r-** : *dar**auf**, dar**über**, dar**an**, dar**um***."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Wartest du auf den Bus? – Ja, ich warte **darauf**.", "fr": "Tu attends le bus ? – Oui, je l'attends." },
+        { "de": "Interessierst du dich für Politik? – Nein, **dafür** interessiere ich mich nicht.", "fr": "Tu t'intéresses à la politique ? – Non, ça ne m'intéresse pas." },
+        { "de": "Ich freue mich **darauf**, dich bald zu sehen.", "fr": "Je me réjouis de te voir bientôt." },
+        { "de": "Er ärgert sich **darüber**, dass der Zug Verspätung hat.", "fr": "Il est énervé que le train ait du retard." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour une **personne**, on garde la préposition + le pronom : *Wartest du auf Lena? – Ja, ich warte **auf sie*** (et non ~~darauf~~). *Ich denke oft **an dich**.* Le *da-* annonce aussi une subordonnée ou un infinitif : *Ich freue mich **darauf**, **dass** du kommst.*"
+    },
+    {
+      "type": "h",
+      "text": "Poser la question : wo- + préposition"
+    },
+    {
+      "type": "table",
+      "head": ["Préposition", "Question sur une chose", "Question sur une personne"],
+      "rows": [
+        ["auf + acc.", "**Worauf** wartest du?", "**Auf wen** wartest du?"],
+        ["an + acc.", "**Woran** denkst du?", "**An wen** denkst du?"],
+        ["über + acc.", "**Worüber** sprecht ihr?", "**Über wen** sprecht ihr?"],
+        ["für + acc.", "**Wofür** interessierst du dich?", "**Für wen** ist das Geschenk?"],
+        ["vor + dat.", "**Wovor** hast du Angst?", "**Vor wem** hast du Angst?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pièges pour francophones : « attendre quelque chose » n'a pas de COD direct en allemand → *warten **auf** etwas* ; « penser à » → *denken **an*** + accusatif (pas de datif) ; « demander le chemin » → *nach dem Weg **fragen***. À l'oral, on entend *Auf was wartest du?*, mais à l'écrit et à l'examen, utilise *worauf*."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Ich warte schon seit zwanzig Minuten ___ Bus.",
+      "options": ["auf den", "auf dem", "für den"],
+      "answer": 0,
+      "why": "*warten auf* + **accusatif** ; *der Bus* → *auf **den** Bus*. *für* ne s'emploie pas avec *warten*."
+    },
+    {
+      "type": "gap",
+      "q": "Interessierst du dich ___ Fußball?",
+      "answers": ["für"],
+      "hint": "s'intéresser à…",
+      "why": "*sich interessieren **für*** + accusatif. Le *à* français ne se traduit jamais par *an* ici."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich freue mich schon ___ die Sommerferien.",
+      "options": ["über", "auf", "an"],
+      "answer": 1,
+      "why": "Les vacances sont **à venir** → *sich freuen **auf*** + accusatif. *sich freuen über* = être content de quelque chose qui est déjà là."
+    },
+    {
+      "type": "cloze",
+      "text": "Hast du Angst [vor] [der] Prüfung? – Ja, ich habe große Angst [davor].",
+      "hint": "avoir peur de + datif ; die Prüfung",
+      "why": "*Angst haben **vor*** + **datif** : *vor **der** Prüfung*. Pour reprendre la chose : *da + vor* → ***davor*** (pas de *-r-*, car *vor* commence par une consonne)."
+    },
+    {
+      "type": "gap",
+      "q": "Wartest du auf Lena? – Ja, ich warte auf ___.",
+      "answers": ["sie"],
+      "hint": "Lena est une personne",
+      "why": "Pour une **personne**, on garde *préposition + pronom* : *auf **sie*** (accusatif de *sie*). *darauf* ne s'emploie que pour une chose."
+    },
+    {
+      "type": "mcq",
+      "q": "___ denkst du gerade? – An meine Präsentation morgen.",
+      "options": ["Woran", "Worauf", "An wen"],
+      "answer": 0,
+      "why": "*denken **an*** ; la réponse est une **chose** (*meine Präsentation*) → *wo + r + an* = ***Woran***. *An wen* serait pour une personne."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je m'occupe de mon frère.",
+      "answers": ["Ich kümmere mich um meinen Bruder."],
+      "why": "*sich kümmern **um*** + accusatif : *um **meinen** Bruder* (der Bruder → meinen). N'oublie pas le pronom réfléchi *mich*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Ich nehme morgen an einem Workshop teil.", "Morgen nehme ich an einem Workshop teil."],
+      "why": "*teilnehmen an* + **datif** (*an einem Workshop*) ; *teilnehmen* est séparable : *nehme … teil*, la particule va à la fin."
+    }
+  ],
+  "exam": [
+    {
+      "type": "cloze",
+      "text": "Worüber habt ihr gesprochen? – Wir haben [über] [den] neuen Film gesprochen.",
+      "hint": "sprechen über + accusatif ; der Film",
+      "why": "*sprechen **über*** + **accusatif** : *über **den** neuen Film* (der Film → den)."
+    },
+    {
+      "type": "mcq",
+      "q": "Sie hat sich sehr ___ dein Geschenk gefreut.",
+      "options": ["über", "auf", "für"],
+      "answer": 0,
+      "why": "Le cadeau est **déjà reçu** → *sich freuen **über*** + accusatif. *sich freuen auf* serait pour un cadeau qu'elle attend encore."
+    },
+    {
+      "type": "gap",
+      "q": "Ich bewerbe mich ___ einen Praktikumsplatz in einer Bank.",
+      "answers": ["um"],
+      "hint": "postuler pour un poste",
+      "why": "*sich bewerben **um*** + accusatif (le poste). L'entreprise, elle, est introduite par *bei* : *Ich bewerbe mich bei einer Bank.*"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je pense souvent à mes parents.",
+      "answers": ["Ich denke oft an meine Eltern.", "Oft denke ich an meine Eltern."],
+      "why": "*denken **an*** + **accusatif** : *an meine Eltern* (pluriel accusatif : *meine*)."
+    },
+    {
+      "type": "mcq",
+      "q": "Hast du an die Bücher für die Bibliothek gedacht? – Ja, ich habe ___ gedacht.",
+      "options": ["daran", "darüber", "dafür"],
+      "answer": 0,
+      "why": "Le verbe est *denken **an*** et il s'agit de **choses** (les livres) → *da + r + an* = ***daran***."
+    },
+    {
+      "type": "gap",
+      "q": "___ wartest du? – Auf meine Freundin.",
+      "answers": ["Auf wen"],
+      "hint": "question sur une personne",
+      "why": "La réponse est une **personne** → *préposition + wen* (accusatif) : ***Auf wen*** *wartest du?* Pour une chose, on dirait *Worauf*."
+    },
+    {
+      "type": "mcq",
+      "q": "Der Kunde ärgert sich ___, dass die Lieferung zu spät kommt.",
+      "options": ["darüber", "worüber", "über es"],
+      "answer": 0,
+      "why": "*sich ärgern **über*** ; *darüber* annonce la subordonnée *dass…*. ~~über es~~ n'existe pas pour une chose, et *worüber* sert à poser une question."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Ich freue mich darauf, dich bald zu sehen."],
+      "why": "*sich freuen **auf*** : *darauf* annonce l'infinitif avec *zu* placé après la virgule (*dich bald zu sehen*)."
+    }
+  ]
+}

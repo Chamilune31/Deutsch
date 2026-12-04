@@ -1,0 +1,51 @@
+{
+  "id": "vocab-argent-banque",
+  "section": "vocabulaire",
+  "title": "L'argent et la banque",
+  "level": "B1",
+  "topic": "Argent et banque",
+  "summary": "Ouvrir un compte, retirer de l'argent, faire un virement, comparer les prix : le vocabulaire de la banque et du budget au quotidien.",
+  "release": 10,
+  "createdAt": "2026-12-04",
+  "tags": ["Banque", "Budget", "Vie pratique"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "En arrivant en Allemagne, l'une des premières démarches est d'**ouvrir un compte** (*ein Konto eröffnen*) : il faut un compte allemand pour le loyer, le salaire d'un job ou l'abonnement de téléphone. Attention : dans beaucoup de petits commerces, on paie encore souvent **en espèces** (*bar*)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich möchte ein Konto **eröffnen**.", "fr": "Je voudrais ouvrir un compte." },
+        { "de": "Ich muss noch Geld **abheben**.", "fr": "Je dois encore retirer de l'argent." },
+        { "de": "Kannst du mir die zwanzig Euro **überweisen**?", "fr": "Tu peux me virer les vingt euros ?" },
+        { "de": "Zahlen Sie **bar** oder **mit Karte**?", "fr": "Vous payez en espèces ou par carte ?" }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*der Geldautomat* est un nom **faible** : il prend **-en** à tous les cas sauf au nominatif singulier (*Ich suche **einen Geldautomaten***). *das Konto* a un pluriel irrégulier : *die **Konten***. Et *die Bank* (la banque) fait *die **Banken***, alors que *die Bank* (le banc) fait *die **Bänke***."
+    },
+    {
+      "type": "tip",
+      "text": "Faux ami : *der Kredit* = le **prêt** (un crédit à rembourser), pas le crédit de téléphone (*das Guthaben*). Et *günstig* veut dire « avantageux, bon marché » : c'est plus poli que *billig*, qui peut sonner comme « de mauvaise qualité »."
+    }
+  ],
+  "vocab": [
+    { "de": "Konto", "fr": "le compte (bancaire)", "article": "das", "plural": "Konten", "ex": { "de": "Für meinen Job brauche ich ein deutsches Konto.", "fr": "Pour mon job, j'ai besoin d'un compte allemand." } },
+    { "de": "Bargeld", "fr": "l'argent liquide, les espèces", "article": "das", "plural": "-", "ex": { "de": "Hast du Bargeld dabei? Im Café kann man nur bar bezahlen.", "fr": "Tu as du liquide sur toi ? Au café, on ne peut payer qu'en espèces."} },
+    { "de": "Geldautomat", "fr": "le distributeur de billets", "article": "der", "plural": "Geldautomaten", "ex": { "de": "Der nächste Geldautomat ist am Bahnhof.", "fr": "Le distributeur le plus proche est à la gare." } },
+    { "de": "Kreditkarte", "fr": "la carte de crédit", "article": "die", "plural": "Kreditkarten", "ex": { "de": "Im Hotel kann man mit Kreditkarte bezahlen.", "fr": "À l'hôtel, on peut payer par carte de crédit." } },
+    { "de": "Münze", "fr": "la pièce (de monnaie)", "article": "die", "plural": "Münzen", "ex": { "de": "Für den Einkaufswagen brauchst du eine Münze.", "fr": "Pour le caddie, tu as besoin d'une pièce." } },
+    { "de": "Überweisung", "fr": "le virement", "article": "die", "plural": "Überweisungen", "ex": { "de": "Die Überweisung dauert ein bis zwei Tage.", "fr": "Le virement prend un à deux jours." } },
+    { "de": "Kontoauszug", "fr": "le relevé de compte", "article": "der", "plural": "Kontoauszüge", "ex": { "de": "Den Kontoauszug kann ich online herunterladen.", "fr": "Je peux télécharger le relevé de compte en ligne." } },
+    { "de": "Gebühr", "fr": "les frais, la commission", "article": "die", "plural": "Gebühren", "ex": { "de": "Für Studenten kostet das Konto keine Gebühr.", "fr": "Pour les étudiants, le compte est sans frais." } },
+    { "de": "Kredit", "fr": "le prêt, le crédit", "article": "der", "plural": "Kredite", "ex": { "de": "Für das Auto hat er einen Kredit aufgenommen.", "fr": "Il a contracté un prêt pour la voiture." } },
+    { "de": "Quittung", "fr": "le reçu, le ticket de caisse", "article": "die", "plural": "Quittungen", "ex": { "de": "Können Sie mir bitte eine Quittung geben?", "fr": "Pouvez-vous me donner un reçu, s'il vous plaît ?" } },
+    { "de": "Rabatt", "fr": "la remise, la réduction", "article": "der", "plural": "Rabatte", "ex": { "de": "Mit dem Studentenausweis bekommst du zehn Prozent Rabatt.", "fr": "Avec la carte d'étudiant, tu as dix pour cent de réduction." } },
+    { "de": "Taschengeld", "fr": "l'argent de poche", "article": "das", "plural": "-", "ex": { "de": "Als Kind habe ich mein Taschengeld immer gespart.", "fr": "Enfant, j'économisais toujours mon argent de poche." } },
+    { "de": "abheben", "fr": "retirer (de l'argent)", "ex": { "de": "Am Automaten kann ich rund um die Uhr Geld abheben.", "fr": "Au distributeur, je peux retirer de l'argent à toute heure." } },
+    { "de": "überweisen", "fr": "virer (de l'argent)", "ex": { "de": "Ich muss die Miete bis zum Ersten überweisen.", "fr": "Je dois virer le loyer avant le premier du mois." } },
+    { "de": "günstig", "fr": "avantageux, bon marché", "ex": { "de": "In der Mensa isst man gut und günstig.", "fr": "Au restaurant universitaire, on mange bien et pour pas cher." } }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "parler-cadeau-collegue",
+  "section": "oral",
+  "title": "Planifier ensemble un cadeau pour une collègue",
+  "level": "B1",
+  "topic": "Planifier",
+  "release": 10,
+  "summary": "Une collègue quitte l'entreprise : choisir un cadeau à deux, répartir le budget et les tâches, et trouver un compromis avec Wie wäre es mit…?, Wir könnten…, Ich fände … besser.",
+  "tags": ["Gemeinsam planen", "Konjunktiv II", "Travail", "Verbes à préposition"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans cette partie de l'oral B1, tu planifies quelque chose **avec un partenaire**. Le jury n'attend pas une solution parfaite : il évalue si tu **proposes**, si tu **réagis** à ce que dit l'autre (accord, doute, contre-proposition) et si vous **arrivez à une décision**. Parle à peu près autant que ton partenaire."
+    },
+    {
+      "type": "table",
+      "head": ["Pour…", "Allemand", "Sens"],
+      "rows": [
+        ["proposer", "Wie wäre es mit einem Gutschein?", "Que dirais-tu d'un bon cadeau ?"],
+        ["proposer", "Wir könnten ihr einen Kurs schenken.", "On pourrait lui offrir un cours."],
+        ["être d'accord", "Gute Idee! / Einverstanden!", "Bonne idée ! / D'accord !"],
+        ["douter", "Hm, ich weiß nicht. Das ist ein bisschen teuer.", "Hum, je ne sais pas. C'est un peu cher."],
+        ["contre-proposer", "Ich fände einen Kurs persönlicher.", "Je trouverais un cours plus personnel."],
+        ["répartir les tâches", "Ich kümmere mich um die Karte.", "Je m'occupe de la carte."],
+        ["conclure", "Dann machen wir es so.", "Alors, faisons comme ça."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Wir **sollten** die anderen Kollegen fragen, **ob** sie sich **beteiligen**.", "fr": "On devrait demander aux autres collègues s'ils participent." },
+        { "de": "**Wenn** jeder zehn Euro **gibt**, **reicht** das bestimmt.", "fr": "Si chacun donne dix euros, ça suffira sûrement." },
+        { "de": "**Darüber** freut sie sich bestimmt.", "fr": "Elle en sera sûrement contente." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*Wie wäre es mit* est suivi du **datif** : *mit **einem** Gutschein, mit **einer** Pflanze, mit **einem** Kuchen*. Pour proposer poliment, le **Konjunktiv II** est ton meilleur ami : *wir **könnten**, wir **sollten**, ich **fände**, das **wäre***."
+    },
+    {
+      "type": "tip",
+      "text": "Profite de cette tâche pour réutiliser les **verbes à préposition** : *sich kümmern **um*** (s'occuper de), *sich freuen **über*** (être content de), *sich beteiligen **an*** (participer à, financièrement). Pour reprendre une idée : *Was hältst du **davon**?* (Qu'en penses-tu ?)."
+    }
+  ],
+  "task": {
+    "prompt": "Tu fais un stage dans une entreprise. Ta collègue Julia, qui t'a beaucoup aidée, quitte l'entreprise à la fin du mois. Avec un autre stagiaire, vous organisez un cadeau pour elle. Joue le dialogue en parlant des points ci-dessous (environ **2 minutes**).",
+    "points": [
+      "Quel cadeau ? (fais une proposition et réagis à celle de l'autre)",
+      "Combien d'argent ? Qui participe ?",
+      "Qui s'occupe de quoi (acheter le cadeau, la carte, collecter l'argent) ?",
+      "Quand et comment lui remettre le cadeau ?"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "phrases": [
+      { "de": "Wollen wir ihr zusammen etwas schenken?", "fr": "On lui offre quelque chose ensemble ?" },
+      { "de": "Wie wäre es mit …?", "fr": "Que dirais-tu de… ?" },
+      { "de": "Wir könnten …", "fr": "On pourrait…" },
+      { "de": "Hm, ich weiß nicht. Ich fände … besser.", "fr": "Hum, je ne sais pas. Je trouverais… mieux." },
+      { "de": "Was hältst du davon?", "fr": "Qu'en penses-tu ?" },
+      { "de": "Wenn jeder … Euro gibt, …", "fr": "Si chacun donne… euros, …" },
+      { "de": "Ich kümmere mich um …", "fr": "Je m'occupe de…" },
+      { "de": "Einverstanden, dann machen wir es so.", "fr": "D'accord, alors faisons comme ça." }
+    ],
+    "model": "A: Du, Julia verlässt Ende des Monats die Firma. Wollen wir ihr zusammen etwas schenken?\nB: Ja, unbedingt! Sie hat uns im Praktikum so viel geholfen. Was könnten wir ihr denn kaufen?\nA: Wie wäre es mit einem Gutschein für ein Restaurant? Sie geht doch gern essen.\nB: Hm, ich weiß nicht. Ein Gutschein ist ein bisschen unpersönlich. Sie macht so gern Yoga. Ich fände einen Yogakurs besser.\nA: Gute Idee! Aber so ein Kurs ist ziemlich teuer. Wir sollten die anderen Kollegen fragen, ob sie sich beteiligen.\nB: Einverstanden. Wenn jeder zehn Euro gibt, reicht das bestimmt. Ich schreibe heute allen eine E-Mail und sammle das Geld.\nA: Super. Dann kümmere ich mich um die Karte. Alle können etwas hineinschreiben.\nB: Und wann geben wir ihr das Geschenk?\nA: Ich schlage vor, an ihrem letzten Tag in der Mittagspause. Wir könnten auch einen Kuchen mitbringen. Was hältst du davon?\nB: Perfekt! Darüber freut sie sich bestimmt. Dann machen wir es so.",
+    "modelFr": "A : Dis, Julia quitte l'entreprise à la fin du mois. On lui offre quelque chose ensemble ? B : Oui, absolument ! Elle nous a tellement aidés pendant le stage. Qu'est-ce qu'on pourrait lui acheter ? A : Que dirais-tu d'un bon pour un restaurant ? Elle aime bien aller au restaurant. B : Hum, je ne sais pas. Un bon cadeau, c'est un peu impersonnel. Elle adore le yoga. Je trouverais un cours de yoga mieux. A : Bonne idée ! Mais un cours comme ça, c'est assez cher. On devrait demander aux autres collègues s'ils participent. B : D'accord. Si chacun donne dix euros, ça suffira sûrement. J'écris un mail à tout le monde aujourd'hui et je collecte l'argent. A : Super. Alors je m'occupe de la carte. Tout le monde pourra écrire un mot dedans. B : Et quand est-ce qu'on lui donne le cadeau ? A : Je propose le jour de son départ, pendant la pause déjeuner. On pourrait aussi apporter un gâteau. Qu'en penses-tu ? B : Parfait ! Elle en sera sûrement contente. Alors, faisons comme ça.",
+    "criteria": [
+      "J'ai fait au moins deux propositions (Wie wäre es mit …? / Wir könnten …)",
+      "J'ai réagi à une proposition avec un doute ou une contre-proposition",
+      "J'ai parlé du budget et de qui participe",
+      "J'ai réparti les tâches (Ich kümmere mich um …)",
+      "Nous sommes arrivés à une décision claire à la fin"
+    ]
+  },
+  "createdAt": "2026-12-04"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "verb-argent",
+  "section": "verbes",
+  "title": "L'argent : kaufen, bezahlen, kosten, sparen, leihen, ausgeben",
+  "level": "A2",
+  "topic": "Argent",
+  "summary": "Six verbes pour parler de ses achats et de son budget d'étudiante, avec leurs constructions : jemandem etwas leihen, Geld für etwas ausgeben, Wie viel kostet…?",
+  "release": 10,
+  "createdAt": "2026-12-04",
+  "tags": ["Budget", "Verbes séparables", "Verbes forts", "Datif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour parler d'argent au quotidien, six verbes suffisent presque. Quatre sont **réguliers** (*kaufen, bezahlen, kosten, sparen*) ; deux sont **forts** (*leihen, ausgeben*). Retiens surtout leurs **constructions**, qui diffèrent souvent du français."
+    },
+    {
+      "type": "table",
+      "head": ["Construction", "Exemple", "Sens"],
+      "rows": [
+        ["etwas kosten", "Das Ticket **kostet** zwölf Euro.", "Le billet coûte douze euros."],
+        ["etwas bezahlen / mit Karte bezahlen", "Ich **bezahle** den Kaffee. – **Kann** ich mit Karte **bezahlen**?", "Je paie le café. – Je peux payer par carte ?"],
+        ["Geld für etwas ausgeben", "Ich **gebe** viel Geld **für** Bücher **aus**.", "Je dépense beaucoup d'argent en livres."],
+        ["für etwas sparen", "Ich **spare für** ein Auslandssemester.", "J'économise pour un semestre à l'étranger."],
+        ["jemandem etwas leihen", "**Leihst** du **mir** dein Fahrrad?", "Tu me prêtes ton vélo ?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*leihen* veut dire **prêter** (*Ich leihe **dir** mein Buch* : datif pour la personne). Pour **emprunter**, on dit *sich etwas leihen* ou *(sich) etwas ausleihen* : *Ich leihe mir ein Buch in der Bibliothek aus.* Et on dit *mit Karte* ou *bar bezahlen* (payer par carte / en espèces), sans article."
+    },
+    {
+      "type": "tip",
+      "text": "*ausgeben* est **séparable** et se conjugue comme *geben* : *du gibst … aus, er gibt … aus*, Perfekt *ausgegeben*. Ne confonds pas *ausgeben* (dépenser) et *verbringen* (passer du temps) : on *gibt Geld aus*, mais on *verbringt Zeit*."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "kaufen",
+      "fr": "acheter",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gekauft",
+      "praesens": ["kaufe", "kaufst", "kauft", "kaufen", "kauft", "kaufen"],
+      "praeteritum": ["kaufte", "kauftest", "kaufte", "kauften", "kauftet", "kauften"],
+      "example": { "de": "Ich kaufe mein Gemüse auf dem Markt.", "fr": "J'achète mes légumes au marché." },
+      "note": "Avec *sich* (datif) pour soi-même : Ich kaufe mir einen Mantel. Faire les courses = einkaufen.",
+      "ctx": [
+        { "t": "praesens", "de": "Im Supermarkt [kaufe] ich meistens die Eigenmarke, weil sie billiger ist.", "fr": "Au supermarché, j'achète surtout la marque distributeur, parce qu'elle est moins chère." },
+        { "t": "perfekt", "de": "Ich [habe] mir gestern neue Kopfhörer [gekauft].", "fr": "Hier, je me suis acheté de nouveaux écouteurs." }
+      ]
+    },
+    {
+      "inf": "bezahlen",
+      "fr": "payer",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "bezahlt",
+      "praesens": ["bezahle", "bezahlst", "bezahlt", "bezahlen", "bezahlt", "bezahlen"],
+      "praeteritum": ["bezahlte", "bezahltest", "bezahlte", "bezahlten", "bezahltet", "bezahlten"],
+      "example": { "de": "Kann ich hier mit Karte bezahlen?", "fr": "Est-ce que je peux payer par carte ici ?" },
+      "note": "Préfixe inséparable be- : pas de ge- au participe (bezahlt). Au restaurant : Zusammen oder getrennt? (Ensemble ou séparément ?)",
+      "ctx": [
+        { "t": "praesens", "de": "[Bezahlst] du bar oder mit Karte?", "fr": "Tu paies en espèces ou par carte ?" },
+        { "t": "perfekt", "de": "Ich [habe] die Stromrechnung schon online [bezahlt].", "fr": "J'ai déjà payé la facture d'électricité en ligne." }
+      ]
+    },
+    {
+      "inf": "kosten",
+      "fr": "coûter",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gekostet",
+      "praesens": ["koste", "kostest", "kostet", "kosten", "kostet", "kosten"],
+      "praeteritum": ["kostete", "kostetest", "kostete", "kosteten", "kostetet", "kosteten"],
+      "example": { "de": "Wie viel kostet das Semesterticket?", "fr": "Combien coûte l'abonnement de transport étudiant ?" },
+      "note": "Radical en -t : on ajoute un -e- (es kostet, es kostete). Was kostet…? = Wie viel kostet…?",
+      "ctx": [
+        { "t": "praesens", "de": "Ein Zimmer im Studentenwohnheim [kostet] ungefähr 350 Euro im Monat.", "fr": "Une chambre en résidence étudiante coûte environ 350 euros par mois." },
+        { "t": "praeteritum", "de": "Früher [kostete] ein Döner nur drei Euro.", "fr": "Avant, un kebab ne coûtait que trois euros." }
+      ]
+    },
+    {
+      "inf": "sparen",
+      "fr": "économiser, épargner",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gespart",
+      "praesens": ["spare", "sparst", "spart", "sparen", "spart", "sparen"],
+      "praeteritum": ["sparte", "spartest", "sparte", "sparten", "spartet", "sparten"],
+      "example": { "de": "Mit dem Fahrrad spare ich viel Geld.", "fr": "Avec le vélo, j'économise beaucoup d'argent." },
+      "note": "für etwas sparen (économiser pour quelque chose). Aussi : Zeit sparen (gagner du temps).",
+      "ctx": [
+        { "t": "praesens", "de": "Wir [sparen] für eine Reise nach Wien.", "fr": "Nous économisons pour un voyage à Vienne." },
+        { "t": "perfekt", "de": "Im Sommer [habe] ich mit meinem Job 800 Euro [gespart].", "fr": "Cet été, j'ai économisé 800 euros grâce à mon job." }
+      ]
+    },
+    {
+      "inf": "leihen",
+      "fr": "prêter (sich etwas leihen : emprunter)",
+      "kinds": ["fort", "datif"],
+      "aux": "haben",
+      "partizip": "geliehen",
+      "praesens": ["leihe", "leihst", "leiht", "leihen", "leiht", "leihen"],
+      "praeteritum": ["lieh", "liehst", "lieh", "liehen", "lieht", "liehen"],
+      "example": { "de": "Ich leihe dir gern mein Fahrrad.", "fr": "Je te prête volontiers mon vélo." },
+      "note": "jemandem (datif) etwas (accusatif) leihen. Emprunter : sich etwas leihen / ausleihen.",
+      "ctx": [
+        { "t": "praesens", "de": "[Leihst] du mir bitte deinen Taschenrechner?", "fr": "Tu me prêtes ta calculatrice, s'il te plaît ?" },
+        { "t": "perfekt", "de": "Meine Schwester [hat] mir hundert Euro [geliehen].", "fr": "Ma sœur m'a prêté cent euros." }
+      ]
+    },
+    {
+      "inf": "ausgeben",
+      "fr": "dépenser",
+      "kinds": ["fort", "separable"],
+      "sep": "aus",
+      "aux": "haben",
+      "partizip": "ausgegeben",
+      "praesens": ["gebe", "gibst", "gibt", "geben", "gebt", "geben"],
+      "praeteritum": ["gab", "gabst", "gab", "gaben", "gabt", "gaben"],
+      "example": { "de": "Für Kleidung gebe ich nicht viel Geld aus.", "fr": "Je ne dépense pas beaucoup d'argent en vêtements." },
+      "note": "Geld für etwas (accusatif) ausgeben. e → i : du gibst … aus, er gibt … aus.",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Mitbewohner [gibt] sein ganzes Geld für Konzerte [aus].", "fr": "Mon colocataire dépense tout son argent en concerts." },
+        { "t": "perfekt", "de": "Wie viel [hast] du im Urlaub [ausgegeben]?", "fr": "Combien as-tu dépensé pendant les vacances ?" }
+      ]
+    }
+  ]
+}

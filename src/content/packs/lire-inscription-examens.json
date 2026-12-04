@@ -1,0 +1,159 @@
+{
+  "id": "lire-inscription-examens",
+  "section": "lecture",
+  "title": "Mail de l'université : s'inscrire aux examens",
+  "level": "B1",
+  "topic": "Études",
+  "release": 10,
+  "summary": "Un mail du service des examens : repérer les dates d'inscription et de désinscription, les règles en cas de maladie et ce qu'il faut apporter le jour J.",
+  "tags": ["Mail formel", "Université", "Dates"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Les mails administratifs de l'université sont pleins de **dates** et de **conditions**. À l'examen B1, les questions portent souvent sur ces détails : *jusqu'à quand ?*, *à partir de quand ?*, *qu'est-ce qui est obligatoire ?*, *que se passe-t-il si… ?* Avant de lire, souligne mentalement chaque date et chaque *wer…* / *ohne…*."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["sich (zu einer Prüfung) anmelden / abmelden", "s'inscrire / se désinscrire (d'un examen)"],
+        ["Die Prüfung findet am … statt.", "L'examen a lieu le…"],
+        ["bis zum 15. Dezember", "jusqu'au 15 décembre (dernier délai)"],
+        ["vom 2. bis zum 13. Februar", "du 2 au 13 février"],
+        ["innerhalb von drei Werktagen", "dans un délai de trois jours ouvrables"],
+        ["Wer …, (der) muss …", "Celui qui…, doit… / Quiconque…"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Ohne** Anmeldung dürfen Sie **an keiner** Prüfung teilnehmen.", "fr": "Sans inscription, vous ne pouvez participer à aucun examen." },
+        { "de": "**Wer** krank ist, **muss** ein Attest abgeben.", "fr": "Quiconque est malade doit remettre un certificat médical." },
+        { "de": "Eine Abmeldung ist **nur noch** mit Attest möglich.", "fr": "Une désinscription n'est plus possible qu'avec un certificat." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les notes allemandes vont **à l'envers** des notes françaises : **1,0** est la meilleure note, **4,0** la note minimale pour réussir, et **5,0** = *nicht bestanden* (échoué). Et attention : *eine Prüfung **bestehen*** = **réussir** un examen (pas « passer ») ; « passer un examen » se dit *eine Prüfung **machen** / **schreiben***."
+    }
+  ],
+  "reading": {
+    "title": "Anmeldung zu den Prüfungen im Wintersemester",
+    "kind": "Mail de l'administration",
+    "paragraphs": [
+      "**Von:** Prüfungsamt – Fakultät für Wirtschaftswissenschaften\n**An:** alle Studierenden im Bachelor BWL\n**Betreff:** Anmeldung zu den Prüfungen im Wintersemester",
+      "Liebe Studierende,",
+      "die Anmeldung zu den Prüfungen des Wintersemesters ist vom 1. bis zum 15. Dezember möglich. Bitte melden Sie sich online im Studierendenportal an. Ohne Anmeldung dürfen Sie an keiner Prüfung teilnehmen, auch wenn Sie die Vorlesung regelmäßig besucht haben.",
+      "Die Prüfungen finden vom 2. bis zum 13. Februar statt. Den genauen Prüfungsplan mit Uhrzeiten und Räumen veröffentlichen wir Mitte Januar im Portal. Bringen Sie zu jeder Prüfung Ihren Studierendenausweis und einen Lichtbildausweis mit. Handys müssen ausgeschaltet in der Tasche bleiben.",
+      "Bis zum 20. Januar können Sie sich ohne Angabe von Gründen wieder abmelden. Danach ist eine Abmeldung nur noch mit einem ärztlichen Attest möglich. Wer am Prüfungstag krank ist, muss das Attest innerhalb von drei Werktagen beim Prüfungsamt abgeben. Wer ohne Abmeldung oder Attest nicht zur Prüfung kommt, bekommt die Note „nicht bestanden“ (5,0).",
+      "Studierende mit einer Behinderung oder einer chronischen Krankheit können mehr Zeit für die Prüfung beantragen. Bitte schreiben Sie uns dafür bis zum 15. Dezember eine E-Mail.",
+      "---",
+      "Bei Fragen erreichen Sie uns per E-Mail oder in unserer Sprechstunde: dienstags und donnerstags von 10 bis 12 Uhr in Raum B 104. Bitte beachten Sie: Vom 23. Dezember bis zum 6. Januar ist das Prüfungsamt geschlossen.",
+      "Wir wünschen Ihnen viel Erfolg!\nIhr Prüfungsamt"
+    ],
+    "glossary": [
+      { "de": "das Prüfungsamt", "fr": "le service des examens" },
+      { "de": "die Studierenden", "fr": "les étudiant(e)s" },
+      { "de": "BWL (Betriebswirtschaftslehre)", "fr": "la gestion, les études de commerce" },
+      { "de": "sich anmelden / sich abmelden", "fr": "s'inscrire / se désinscrire" },
+      { "de": "stattfinden", "fr": "avoir lieu" },
+      { "de": "veröffentlichen", "fr": "publier" },
+      { "de": "der Lichtbildausweis, -e", "fr": "la pièce d'identité avec photo" },
+      { "de": "ohne Angabe von Gründen", "fr": "sans donner de raison" },
+      { "de": "das ärztliche Attest", "fr": "le certificat médical" },
+      { "de": "der Werktag, -e", "fr": "le jour ouvrable" },
+      { "de": "nicht bestanden", "fr": "échoué, non validé" },
+      { "de": "beantragen", "fr": "demander (officiellement)" },
+      { "de": "die Sprechstunde, -n", "fr": "la permanence, les heures de bureau" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Bis wann kann man sich zu den Prüfungen anmelden?",
+      "options": ["Bis zum 15. Dezember", "Bis zum 20. Januar", "Bis zum 2. Februar"],
+      "answer": 0,
+      "why": "*Die Anmeldung … ist vom 1. bis zum 15. Dezember möglich.* Le 20 janvier est la date limite pour se **désinscrire**, le 2 février le début des examens."
+    },
+    {
+      "type": "mcq",
+      "q": "Wer die Vorlesung regelmäßig besucht hat, muss sich nicht anmelden.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Ohne Anmeldung dürfen Sie an keiner Prüfung teilnehmen, **auch wenn** Sie die Vorlesung regelmäßig besucht haben.* L'inscription est obligatoire pour tout le monde."
+    },
+    {
+      "type": "mcq",
+      "q": "Wann erfahren die Studierenden die Uhrzeiten und Räume der Prüfungen?",
+      "options": ["Anfang Dezember", "Mitte Januar", "Am 2. Februar"],
+      "answer": 1,
+      "why": "*Den genauen Prüfungsplan mit Uhrzeiten und Räumen veröffentlichen wir **Mitte Januar** im Portal.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was muss man zu jeder Prüfung mitbringen?",
+      "options": ["Ein ärztliches Attest", "Den Studierendenausweis und einen Lichtbildausweis", "Den ausgedruckten Prüfungsplan"],
+      "answer": 1,
+      "why": "*Bringen Sie zu jeder Prüfung Ihren Studierendenausweis und einen Lichtbildausweis mit.* L'attestation n'est nécessaire qu'en cas de maladie."
+    },
+    {
+      "type": "gap",
+      "q": "Die Prüfungen finden vom 2. bis zum 13. ___ statt.",
+      "answers": ["Februar"],
+      "hint": "le mois des examens",
+      "why": "*Die Prüfungen finden vom 2. bis zum 13. Februar statt.* *stattfinden* (avoir lieu) est séparable : *finden … statt*."
+    },
+    {
+      "type": "mcq",
+      "q": "Bis zum 20. Januar kann man sich ohne Grund wieder abmelden.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Bis zum 20. Januar können Sie sich **ohne Angabe von Gründen** wieder abmelden.*"
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was passiert, wenn man ohne Abmeldung und ohne Attest nicht zur Prüfung kommt?",
+      "options": ["Man kann die Prüfung eine Woche später schreiben.", "Nichts, man meldet sich einfach im nächsten Semester an.", "Man bekommt die Note 5,0."],
+      "answer": 2,
+      "why": "*Wer ohne Abmeldung oder Attest nicht zur Prüfung kommt, bekommt die Note „nicht bestanden“ (5,0).*"
+    },
+    {
+      "type": "mcq",
+      "q": "Bis wann muss man das Attest abgeben, wenn man am Prüfungstag krank ist?",
+      "options": ["Vor der Prüfung", "Innerhalb von drei Werktagen", "Bis zum 20. Januar"],
+      "answer": 1,
+      "why": "*Wer am Prüfungstag krank ist, muss das Attest **innerhalb von drei Werktagen** beim Prüfungsamt abgeben.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was können Studierende mit einer chronischen Krankheit beantragen?",
+      "options": ["Mehr Zeit für die Prüfung", "Eine bessere Note", "Einen anderen Prüfungstermin im März"],
+      "answer": 0,
+      "why": "*Studierende mit einer Behinderung oder einer chronischen Krankheit können **mehr Zeit** für die Prüfung beantragen.*"
+    },
+    {
+      "type": "gap",
+      "q": "Die Sprechstunde ist dienstags und ___ von 10 bis 12 Uhr.",
+      "answers": ["donnerstags"],
+      "hint": "un autre jour de la semaine",
+      "why": "*dienstags und donnerstags von 10 bis 12 Uhr in Raum B 104.* Le *-s* final (*dienstags*) signifie « tous les mardis »."
+    },
+    {
+      "type": "mcq",
+      "q": "In den Weihnachtsferien ist das Prüfungsamt geöffnet.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Vom 23. Dezember bis zum 6. Januar ist das Prüfungsamt **geschlossen**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Die Note 5,0 bedeutet …",
+      "options": ["die beste Note.", "eine mittlere Note.", "dass man nicht bestanden hat."],
+      "answer": 2,
+      "why": "En Allemagne, **1,0** est la meilleure note et **5,0** = *nicht bestanden* (échoué). Le mail le dit : *die Note „nicht bestanden“ (5,0)*."
+    }
+  ],
+  "createdAt": "2026-12-04"
+}

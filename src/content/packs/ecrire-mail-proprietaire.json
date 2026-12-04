@@ -1,0 +1,81 @@
+{
+  "id": "ecrire-mail-proprietaire",
+  "section": "ecriture",
+  "title": "Mail au propriétaire : signaler un problème",
+  "level": "B1",
+  "topic": "Logement",
+  "release": 10,
+  "summary": "Un mail formel pour signaler une panne de chauffage : décrire le problème avec seit, expliquer les conséquences, demander poliment une réparation (Könnten Sie…?) et proposer des disponibilités.",
+  "tags": ["Mail formel", "Logement", "Konjunktiv II", "seit"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formule d'appel** : *Sehr geehrter Herr Wagner, / Sehr geehrte Frau Wagner,* (puis minuscule à la ligne suivante)",
+        "**Se situer et dire pourquoi on écrit** : *ich wohne seit September in Ihrer Wohnung in der … und schreibe Ihnen, weil …*",
+        "**Décrire le problème** (quoi, où, depuis quand) : *Seit Montag funktioniert die Heizung nicht mehr.*",
+        "**Expliquer les conséquences** : *Ich kann kaum schlafen und lernen.*",
+        "**Demander une solution et proposer des disponibilités** : *Könnten Sie bitte einen Handwerker schicken? Ich bin ab 15 Uhr zu Hause.*",
+        "**Conclure** : *Vielen Dank im Voraus. Mit freundlichen Grüßen* (sans virgule) + prénom et nom"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Décrire un problème"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["Die Heizung / Die Dusche funktioniert nicht (mehr).", "Le chauffage / La douche ne fonctionne plus."],
+        ["Das Fenster lässt sich nicht schließen.", "La fenêtre ne se ferme pas."],
+        ["Der Wasserhahn in der Küche tropft.", "Le robinet de la cuisine fuit."],
+        ["An der Wand im Bad ist Schimmel.", "Il y a de la moisissure sur le mur de la salle de bains."],
+        ["Der Kühlschrank ist kaputt.", "Le frigo est en panne."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Seit drei Tagen funktioniert** die Heizung nicht.", "fr": "Depuis trois jours, le chauffage ne marche pas." },
+        { "de": "**Könnten Sie** bitte so schnell wie möglich einen Handwerker **schicken**?", "fr": "Pourriez-vous envoyer un artisan le plus vite possible ?" },
+        { "de": "Ich **wäre** Ihnen sehr **dankbar**, wenn Sie sich bald **melden würden**.", "fr": "Je vous serais très reconnaissante de me répondre rapidement." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Avec *seit*, l'allemand utilise le **présent** comme le français : *Seit Montag **funktioniert** die Heizung nicht* (et non ~~hat … nicht funktioniert~~). *seit* est suivi du **datif** : *seit **einer** Woche, seit drei Tag**en***. Après *Seit Montag* en tête de phrase, le verbe vient en 2ᵉ position."
+    },
+    {
+      "type": "tip",
+      "text": "Dans un mail formel, on vouvoie avec **Sie**, et tous les pronoms et possessifs de politesse prennent une majuscule : *Ihre Wohnung, Ihnen, Ihre Hilfe*. Pour demander poliment, préfère *Könnten Sie…?* (Konjunktiv II) à *Können Sie…?*."
+    }
+  ],
+  "task": {
+    "prompt": "Tu loues un appartement à Monsieur Wagner. Depuis lundi, le chauffage ne fonctionne plus et il fait très froid. Écris-lui un mail (environ **100 mots**).",
+    "points": [
+      "Présente-toi brièvement et dis pourquoi tu écris",
+      "Décris le problème (quoi, où, depuis quand)",
+      "Explique les conséquences pour toi",
+      "Demande une réparation rapide et indique quand tu es disponible"
+    ],
+    "minWords": 100,
+    "phrases": [
+      { "de": "Sehr geehrter Herr Wagner,", "fr": "Monsieur, (Cher Monsieur Wagner,)" },
+      { "de": "ich schreibe Ihnen, weil …", "fr": "je vous écris parce que…" },
+      { "de": "Seit Montag funktioniert … nicht mehr.", "fr": "Depuis lundi, … ne fonctionne plus." },
+      { "de": "In der Wohnung sind es nur noch 14 Grad.", "fr": "Il ne fait plus que 14 degrés dans l'appartement." },
+      { "de": "Könnten Sie bitte so schnell wie möglich …?", "fr": "Pourriez-vous, s'il vous plaît, … le plus vite possible ?" },
+      { "de": "Ich bin diese Woche jeden Tag ab … Uhr zu Hause.", "fr": "Cette semaine, je suis chez moi tous les jours à partir de… heures." },
+      { "de": "Vielen Dank im Voraus für Ihre Hilfe.", "fr": "Merci d'avance pour votre aide." },
+      { "de": "Mit freundlichen Grüßen", "fr": "Cordialement / Veuillez agréer…" }
+    ],
+    "model": "Sehr geehrter Herr Wagner,\nich wohne seit September in Ihrer Wohnung in der Lindenstraße 12 und schreibe Ihnen, weil ich ein Problem habe. Seit Montag funktioniert die Heizung im Wohnzimmer und im Schlafzimmer nicht mehr. Die Heizkörper bleiben kalt, obwohl ich sie ganz aufgedreht habe. Draußen ist es nachts unter null Grad, und in der Wohnung sind es nur noch 14 Grad. So kann ich leider kaum schlafen und für meine Prüfungen lernen.\nKönnten Sie bitte so schnell wie möglich einen Handwerker schicken? Ich bin diese Woche jeden Tag ab 15 Uhr zu Hause. Vormittags kann meine Nachbarin, Frau Schulz, die Tür öffnen.\nVielen Dank im Voraus für Ihre Hilfe.\nMit freundlichen Grüßen\nChloé Martin",
+    "modelFr": "Monsieur Wagner, j'habite depuis septembre dans votre appartement au 12, Lindenstraße, et je vous écris parce que j'ai un problème. Depuis lundi, le chauffage ne fonctionne plus dans le salon ni dans la chambre. Les radiateurs restent froids, bien que je les aie ouverts au maximum. Dehors, il fait moins de zéro degré la nuit, et dans l'appartement, il ne fait plus que 14 degrés. Dans ces conditions, je n'arrive malheureusement presque pas à dormir ni à réviser mes examens. Pourriez-vous envoyer un artisan le plus vite possible ? Cette semaine, je suis chez moi tous les jours à partir de 15 heures. Le matin, ma voisine, Madame Schulz, peut ouvrir la porte. Merci d'avance pour votre aide. Cordialement, Chloé Martin"
+  },
+  "createdAt": "2026-12-04"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "ecouter-ouvrir-compte",
+  "section": "ecoute",
+  "title": "À la banque : ouvrir un compte",
+  "level": "A2",
+  "topic": "Banque",
+  "release": 10,
+  "summary": "Chloé ouvre un compte étudiant à Hambourg : comprendre les documents demandés, les frais, l'arrivée de la carte et les conditions pour retirer de l'argent.",
+  "tags": ["Banque", "Démarches", "Verbes séparables"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À la banque, la conseillère explique trois choses : **ce que coûte** le compte, **les documents** à fournir et **comment fonctionne la carte**. Pendant l'écoute, note les **documents**, les **délais** (*in einer Woche, nächsten Dienstag*) et les **prix**."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["Ich möchte ein Konto eröffnen.", "Je voudrais ouvrir un compte."],
+        ["Was brauchen Sie von mir?", "De quoi avez-vous besoin ?"],
+        ["der Reisepass / der Personalausweis", "le passeport / la carte d'identité"],
+        ["die Immatrikulationsbescheinigung", "le certificat de scolarité (de l'université)"],
+        ["die Meldebescheinigung", "l'attestation de domicile (délivrée par la mairie)"],
+        ["Das bringe ich später vorbei.", "Je l'apporterai plus tard."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Das Konto **kostet keine Gebühren**.", "fr": "Le compte est sans frais." },
+        { "de": "Die Karte **kommt** in ungefähr einer Woche **per Post**.", "fr": "La carte arrive par la poste dans environ une semaine." },
+        { "de": "An anderen Automaten **zahlen Sie zwei Euro pro Abhebung**.", "fr": "Aux autres distributeurs, vous payez deux euros par retrait." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "En Allemagne, quand on emménage, il faut **déclarer son adresse** à la mairie (*sich beim Bürgeramt anmelden*) dans les deux semaines : on reçoit alors la *Meldebescheinigung*, souvent demandée par la banque. Attention au mot *die Anmeldung* : il désigne ici cette déclaration, pas une inscription à un cours. Et *vorbeibringen* est séparable : *Ich **bringe** sie später **vorbei**.*"
+    }
+  ],
+  "listening": {
+    "title": "Ein Konto für Studierende",
+    "situation": "Chloé vient d'arriver à Hambourg pour son semestre d'échange. Elle va dans une agence bancaire pour ouvrir un compte.",
+    "lines": [
+      { "who": "Beraterin", "de": "Guten Tag! Was kann ich für Sie tun?" },
+      { "who": "Chloé", "de": "Guten Tag! Ich bin Studentin aus Frankreich und möchte ein Konto eröffnen." },
+      { "who": "Beraterin", "de": "Gern. Wir haben ein Konto speziell für Studierende. Es kostet keine Gebühren, bis Sie dreißig sind." },
+      { "who": "Chloé", "de": "Super! Was brauchen Sie von mir?" },
+      { "who": "Beraterin", "de": "Ihren Reisepass oder Personalausweis, Ihre Immatrikulationsbescheinigung und Ihre Meldebescheinigung." },
+      { "who": "Chloé", "de": "Den Ausweis und die Bescheinigung von der Uni habe ich dabei. Aber beim Bürgeramt habe ich erst nächsten Dienstag einen Termin." },
+      { "who": "Beraterin", "de": "Kein Problem. Dann eröffnen wir das Konto heute, und Sie bringen die Meldebescheinigung später vorbei." },
+      { "who": "Chloé", "de": "Sehr gut. Bekomme ich auch eine Karte?" },
+      { "who": "Beraterin", "de": "Ja, die Karte kommt in ungefähr einer Woche per Post. Die PIN schicken wir Ihnen in einem extra Brief." },
+      { "who": "Chloé", "de": "Und kann ich überall kostenlos Geld abheben?" },
+      { "who": "Beraterin", "de": "An unseren Automaten ja. An anderen Automaten zahlen Sie zwei Euro pro Abhebung. Aber mit der Karte können Sie fast überall bezahlen." },
+      { "who": "Chloé", "de": "Perfekt, dann machen wir das so. Vielen Dank!" }
+    ],
+    "glossary": [
+      { "de": "die Beraterin, -nen", "fr": "la conseillère" },
+      { "de": "ein Konto eröffnen", "fr": "ouvrir un compte" },
+      { "de": "die Gebühr, -en", "fr": "les frais" },
+      { "de": "die Bescheinigung, -en", "fr": "l'attestation, le certificat" },
+      { "de": "dabeihaben", "fr": "avoir sur soi" },
+      { "de": "das Bürgeramt, -ämter", "fr": "le service municipal (mairie)" },
+      { "de": "vorbeibringen", "fr": "apporter, déposer" },
+      { "de": "die PIN", "fr": "le code (de la carte)" },
+      { "de": "Geld abheben", "fr": "retirer de l'argent" },
+      { "de": "der Automat, -en", "fr": "le distributeur" },
+      { "de": "die Abhebung, -en", "fr": "le retrait" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum geht Chloé zur Bank?",
+      "options": ["Sie möchte ein Konto eröffnen.", "Sie hat ihre Karte verloren.", "Sie braucht einen Kredit."],
+      "answer": 0,
+      "why": "*Ich bin Studentin aus Frankreich und **möchte ein Konto eröffnen**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Das Studentenkonto kostet keine Gebühren, bis man dreißig Jahre alt ist.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Es kostet keine Gebühren, **bis Sie dreißig sind**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Welches Dokument hat Chloé heute nicht dabei?",
+      "options": ["Ihren Ausweis", "Die Bescheinigung von der Uni", "Die Meldebescheinigung"],
+      "answer": 2,
+      "why": "*Den Ausweis und die Bescheinigung von der Uni habe ich dabei. Aber beim Bürgeramt habe ich erst nächsten Dienstag einen Termin.* Elle n'a donc pas encore la *Meldebescheinigung*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wann bekommt Chloé ihre Karte?",
+      "options": ["Sofort in der Bank", "In ungefähr einer Woche per Post", "Nächsten Dienstag beim Bürgeramt"],
+      "answer": 1,
+      "why": "*Die Karte kommt in ungefähr einer Woche per Post.* Mardi prochain, c'est son rendez-vous au *Bürgeramt*."
+    },
+    {
+      "type": "dictation",
+      "text": "Ich möchte ein Konto eröffnen.",
+      "fr": "Je voudrais ouvrir un compte.",
+      "why": "*möchte* + infinitif à la fin (*eröffnen*). *eröffnen* s'écrit avec *ö* et deux *f*."
+    },
+    {
+      "type": "dictation",
+      "text": "Die Karte kommt in ungefähr einer Woche.",
+      "fr": "La carte arrive dans environ une semaine.",
+      "why": "*in* + datif pour un délai : *in einer Woche* (die Woche → einer). *ungefähr* = environ."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wie bekommt Chloé ihre PIN?",
+      "options": ["Per SMS", "In einem extra Brief", "Direkt heute in der Bank"],
+      "answer": 1,
+      "why": "*Die PIN schicken wir Ihnen in einem extra Brief.* Pour des raisons de sécurité, le code n'arrive pas avec la carte."
+    },
+    {
+      "type": "mcq",
+      "q": "Chloé kann das Konto heute noch nicht eröffnen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Kein Problem. Dann eröffnen wir das Konto **heute**, und Sie bringen die Meldebescheinigung später vorbei.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was kostet eine Abhebung an den Automaten von anderen Banken?",
+      "options": ["Nichts", "Zwölf Euro", "Zwei Euro"],
+      "answer": 2,
+      "why": "*An anderen Automaten zahlen Sie zwei Euro pro Abhebung.* Aux distributeurs de sa banque, c'est gratuit."
+    },
+    {
+      "type": "gap",
+      "q": "Chloé hat erst nächsten ___ einen Termin beim Bürgeramt.",
+      "answers": ["Dienstag"],
+      "hint": "un jour de la semaine",
+      "why": "*Aber beim Bürgeramt habe ich erst **nächsten Dienstag** einen Termin.* *erst* = seulement, pas avant."
+    },
+    {
+      "type": "mcq",
+      "q": "Was macht Chloé später mit der Meldebescheinigung?",
+      "options": ["Sie schickt sie per E-Mail.", "Sie bringt sie in der Bank vorbei.", "Nichts, die Bank braucht sie nicht."],
+      "answer": 1,
+      "why": "*… und Sie bringen die Meldebescheinigung später vorbei.* *vorbeibringen* = passer déposer."
+    },
+    {
+      "type": "dictation",
+      "text": "Kann ich überall kostenlos Geld abheben?",
+      "fr": "Est-ce que je peux retirer de l'argent gratuitement partout ?",
+      "why": "Question oui/non : le verbe modal *kann* en tête, l'infinitif *abheben* à la fin. *kostenlos* = gratuit."
+    }
+  ],
+  "createdAt": "2026-12-04"
+}
