@@ -1,0 +1,156 @@
+{
+  "id": "ecouter-erasmus-berlin",
+  "section": "ecoute",
+  "title": "Interview radio : une étudiante Erasmus à Berlin",
+  "level": "B1",
+  "topic": "Études à l'étranger",
+  "release": 11,
+  "summary": "Camille, étudiante bordelaise, raconte son semestre Erasmus à Berlin à la radio du campus : pourquoi Berlin, la recherche de logement, les différences à l'université et sa stratégie pour parler allemand.",
+  "tags": ["Interview", "Erasmus", "Université", "Perfekt"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans une interview, ce sont les **questions de l'animateur** qui structurent l'écoute : *Seit wann…?*, *Warum…?*, *Was war am schwierigsten?*, *Gibt es Unterschiede…?* Avant d'écouter, lis les questions de l'exercice et devine le type de réponse attendu (une date, une raison, un lieu…)."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["sich für etwas entscheiden", "choisir, se décider pour quelque chose"],
+        ["In Berlin ist immer etwas los.", "À Berlin, il se passe toujours quelque chose."],
+        ["die Wohnungssuche", "la recherche d'appartement"],
+        ["die WG (Wohngemeinschaft)", "la colocation"],
+        ["sich trauen, etwas zu tun", "oser faire quelque chose"],
+        ["Jetzt geht es schon besser.", "Maintenant, ça va déjà mieux."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich habe drei Wochen in einem Hostel gewohnt, **bevor** ich ein Zimmer **gefunden habe**.", "fr": "J'ai habité trois semaines dans une auberge de jeunesse avant de trouver une chambre." },
+        { "de": "Am Anfang habe ich **mich** kaum **getraut**, etwas **zu** sagen.", "fr": "Au début, j'osais à peine dire quelque chose." },
+        { "de": "Viele antworten auf Englisch, **wenn** sie meinen Akzent **hören**.", "fr": "Beaucoup répondent en anglais quand ils entendent mon accent." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Avec *seit*, l'allemand utilise le **présent** : *Ich **bin** seit September hier* = Je suis ici depuis septembre (et non ~~ich war~~ ou ~~ich bin gewesen~~). Retiens aussi *Erasmus-Semester* : en Allemagne, on compte en **semestres**, et *das Wintersemester* va d'octobre à mars."
+    }
+  ],
+  "listening": {
+    "title": "Ein Semester in Berlin",
+    "situation": "Sur la radio de l'université, l'animateur reçoit Camille, une étudiante française qui passe un semestre Erasmus à Berlin.",
+    "lines": [
+      { "who": "Moderator", "de": "Willkommen bei Campus Radio! Heute ist Camille bei uns. Sie kommt aus Bordeaux und macht gerade ein Erasmus-Semester in Berlin. Hallo, Camille!" },
+      { "who": "Camille", "de": "Hallo! Danke für die Einladung." },
+      { "who": "Moderator", "de": "Seit wann bist du in Berlin, und was studierst du hier?" },
+      { "who": "Camille", "de": "Ich bin seit September hier und studiere BWL. Ich bleibe bis Ende Februar, also sechs Monate." },
+      { "who": "Moderator", "de": "Warum hast du dich für Berlin entschieden?" },
+      { "who": "Camille", "de": "Ich wollte unbedingt mein Deutsch verbessern. Und in Berlin ist immer etwas los: Konzerte, Museen, Ausstellungen." },
+      { "who": "Moderator", "de": "Was war am Anfang am schwierigsten?" },
+      { "who": "Camille", "de": "Ganz klar die Wohnungssuche! Ich habe drei Wochen in einem Hostel gewohnt, bevor ich ein Zimmer in einer WG gefunden habe. Jetzt wohne ich mit zwei Deutschen in Kreuzberg." },
+      { "who": "Moderator", "de": "Und wie ist es an der Uni? Gibt es große Unterschiede zu Frankreich?" },
+      { "who": "Camille", "de": "Ja, die Kurse sind kleiner, und die Studierenden diskutieren viel mehr mit den Professoren. Am Anfang habe ich mich kaum getraut, etwas zu sagen. Aber jetzt geht es schon besser." },
+      { "who": "Moderator", "de": "Sprichst du im Alltag Deutsch oder eher Englisch?" },
+      { "who": "Camille", "de": "Viele Berliner antworten sofort auf Englisch, wenn sie meinen Akzent hören. Deshalb sage ich immer: Bitte auf Deutsch, ich möchte üben! Nach dem Studium möchte ich gern ein Praktikum in einer deutschen Firma machen." }
+    ],
+    "glossary": [
+      { "de": "die Einladung, -en", "fr": "l'invitation" },
+      { "de": "BWL (Betriebswirtschaftslehre)", "fr": "la gestion, les études de commerce" },
+      { "de": "unbedingt", "fr": "absolument" },
+      { "de": "verbessern", "fr": "améliorer" },
+      { "de": "die Ausstellung, -en", "fr": "l'exposition" },
+      { "de": "das Hostel, -s", "fr": "l'auberge de jeunesse" },
+      { "de": "der Unterschied, -e", "fr": "la différence" },
+      { "de": "sich trauen", "fr": "oser" },
+      { "de": "der Alltag", "fr": "la vie quotidienne" },
+      { "de": "üben", "fr": "s'entraîner, pratiquer" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Woher kommt Camille?",
+      "options": ["Aus Paris", "Aus Bordeaux", "Aus Lyon"],
+      "answer": 1,
+      "why": "*Sie kommt **aus Bordeaux** und macht gerade ein Erasmus-Semester in Berlin.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie lange bleibt Camille insgesamt in Berlin?",
+      "options": ["Drei Wochen", "Sechs Monate", "Ein Jahr"],
+      "answer": 1,
+      "why": "*Ich bin seit September hier … Ich bleibe bis Ende Februar, **also sechs Monate**.* Les trois semaines, c'est le temps passé à l'auberge de jeunesse."
+    },
+    {
+      "type": "mcq",
+      "q": "Camille wohnt in einem Studentenwohnheim.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Jetzt wohne ich mit zwei Deutschen in Kreuzberg* : elle vit **en colocation** (*in einer WG*), pas en résidence étudiante."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum hat Camille Berlin gewählt?",
+      "options": ["Ihre Familie wohnt in Berlin.", "Sie wollte ihr Deutsch verbessern, und in Berlin ist immer etwas los.", "Die Kurse in Berlin sind kostenlos."],
+      "answer": 1,
+      "why": "*Ich wollte unbedingt mein Deutsch verbessern. Und in Berlin ist immer etwas los: Konzerte, Museen, Ausstellungen.*"
+    },
+    {
+      "type": "dictation",
+      "text": "Ich bin seit September hier.",
+      "fr": "Je suis ici depuis septembre.",
+      "why": "*seit* + **présent** en allemand : *ich **bin** seit…* (comme en français)."
+    },
+    {
+      "type": "dictation",
+      "text": "Jetzt wohne ich mit zwei Deutschen in Kreuzberg.",
+      "fr": "Maintenant, j'habite avec deux Allemands à Kreuzberg.",
+      "why": "*Jetzt* en tête → verbe en 2ᵉ position (*wohne*), puis le sujet. *mit* + datif pluriel : *mit zwei Deutsche**n***."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was war am Anfang am schwierigsten für Camille?",
+      "options": ["Die Kurse an der Uni", "Das Essen", "Die Wohnungssuche"],
+      "answer": 2,
+      "why": "*Ganz klar **die Wohnungssuche**!*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wo hat Camille in den ersten drei Wochen gewohnt?",
+      "options": ["In einem Hostel", "Bei einer Gastfamilie", "In einer WG"],
+      "answer": 0,
+      "why": "*Ich habe drei Wochen **in einem Hostel** gewohnt, bevor ich ein Zimmer in einer WG gefunden habe.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was ist an der Uni in Berlin anders als in Frankreich?",
+      "options": ["Die Kurse sind größer.", "Die Studierenden diskutieren mehr mit den Professoren.", "Es gibt keine Prüfungen."],
+      "answer": 1,
+      "why": "*Die Kurse sind **kleiner**, und die Studierenden **diskutieren viel mehr** mit den Professoren.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Viele Berliner sprechen Englisch mit Camille, wenn sie ihren Akzent hören.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Viele Berliner antworten sofort auf Englisch, wenn sie meinen Akzent hören.*"
+    },
+    {
+      "type": "gap",
+      "q": "Nach dem Studium möchte Camille ein ___ in einer deutschen Firma machen.",
+      "answers": ["Praktikum"],
+      "hint": "un stage",
+      "why": "*Nach dem Studium möchte ich gern ein **Praktikum** in einer deutschen Firma machen.* *ein Praktikum machen* = faire un stage."
+    },
+    {
+      "type": "dictation",
+      "text": "Bitte auf Deutsch, ich möchte üben!",
+      "fr": "En allemand, s'il vous plaît, je voudrais m'entraîner !",
+      "why": "*auf Deutsch* = en allemand (avec *auf*). *üben* s'écrit avec *ü*."
+    }
+  ],
+  "createdAt": "2026-12-07"
+}

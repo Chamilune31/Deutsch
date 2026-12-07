@@ -1,0 +1,90 @@
+{
+  "id": "ecrire-forum-voitures-centre-ville",
+  "section": "ecriture",
+  "title": "Forum : faut-il interdire les voitures en centre-ville ?",
+  "level": "B1",
+  "topic": "Opinion",
+  "release": 11,
+  "summary": "Donner son avis sur un centre-ville sans voitures : peser le pour et le contre avec einerseits / andererseits, enchaîner les arguments avec außerdem, trotzdem, deshalb, et conclure clairement.",
+  "tags": ["Forum", "Opinion", "Environnement", "Connecteurs"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan de ta contribution"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ton avis en une phrase** : *Ich bin der Meinung, dass eine autofreie Innenstadt eine gute Idee ist.*",
+        "**Les arguments pour** : *Einerseits ist die Luft sauberer. Außerdem …*",
+        "**Les arguments contre** : *Andererseits … / Dagegen spricht, dass …*",
+        "**Un exemple concret** (ta ville, un voyage) : *In meiner Heimatstadt gibt es …*",
+        "**Conclure** : *Deshalb finde ich, dass … / Zusammenfassend kann man sagen, dass …*"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les connecteurs et la place du verbe"
+    },
+    {
+      "type": "table",
+      "head": ["Connecteur", "Sens", "Place du verbe", "Exemple"],
+      "rows": [
+        ["einerseits … andererseits", "d'un côté … de l'autre", "2ᵉ position", "Einerseits **ist** die Luft sauberer, andererseits **brauchen** manche Leute ihr Auto."],
+        ["außerdem", "de plus", "2ᵉ position", "Außerdem **ist** es ruhiger."],
+        ["trotzdem", "quand même, pourtant", "2ᵉ position", "Trotzdem **finde** ich die Idee gut."],
+        ["deshalb", "c'est pourquoi", "2ᵉ position", "Deshalb **sollte** man mehr Busse anbieten."],
+        ["weil / dass / obwohl", "parce que / que / bien que", "à la fin", "…, obwohl viele Geschäfte Angst **haben**."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tu as revu *deshalb* et *trotzdem* avec Brayan le 3 décembre : après ces connecteurs (et après *außerdem*), le **verbe vient tout de suite**, avant le sujet : *Deshalb **finde ich**…* (et non ~~Deshalb ich finde~~). Après *weil*, *dass*, *obwohl*, il part **à la fin**."
+    },
+    {
+      "type": "h",
+      "text": "Le vocabulaire du sujet"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Innenstadt, -städte", "le centre-ville"],
+        ["autofrei", "sans voitures"],
+        ["die Fußgängerzone, -n", "la zone piétonne"],
+        ["der Verkehr / der Stau, -s", "la circulation / l'embouteillage"],
+        ["die Abgase (pl.)", "les gaz d'échappement"],
+        ["die öffentlichen Verkehrsmittel", "les transports en commun"],
+        ["der Fußgänger / der Radfahrer", "le piéton / le cycliste"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*statt* (au lieu de) : *Statt mit dem Auto fahren viele mit der Straßenbahn.* Pour proposer une solution poliment, utilise le Konjunktiv II : *Man **sollte** …, die Stadt **könnte** …*"
+    }
+  ],
+  "task": {
+    "prompt": "Sur le forum d'un magazine, on discute : « **Autofreie Innenstadt – eine gute Idee?** » Écris ton opinion (environ **100 mots**).",
+    "points": [
+      "Donne ton avis général",
+      "Cite au moins deux avantages d'un centre-ville sans voitures",
+      "Cite au moins un inconvénient ou une objection",
+      "Donne un exemple de ta ville ou d'un voyage",
+      "Conclus avec une proposition"
+    ],
+    "minWords": 100,
+    "phrases": [
+      { "de": "Ich bin der Meinung, dass …", "fr": "Je suis d'avis que…" },
+      { "de": "Einerseits …, andererseits …", "fr": "D'un côté…, de l'autre…" },
+      { "de": "Ein wichtiges Argument dafür ist, dass …", "fr": "Un argument important en faveur de cela, c'est que…" },
+      { "de": "Dagegen spricht, dass …", "fr": "Ce qui parle contre, c'est que…" },
+      { "de": "In meiner Heimatstadt gibt es …", "fr": "Dans ma ville natale, il y a…" },
+      { "de": "Statt mit dem Auto könnte man …", "fr": "Au lieu de prendre la voiture, on pourrait…" },
+      { "de": "Trotzdem finde ich …", "fr": "Je trouve quand même…" },
+      { "de": "Deshalb finde ich, dass man … sollte.", "fr": "C'est pourquoi je trouve qu'on devrait…" }
+    ],
+    "model": "Ich bin der Meinung, dass eine autofreie Innenstadt eine gute Idee ist.\nEinerseits ist die Luft sauberer, und es ist viel ruhiger. Außerdem haben Fußgänger und Radfahrer mehr Platz, und Kinder können sicher spielen. Andererseits ist es für ältere Menschen schwieriger, in die Stadt zu kommen. Dagegen spricht auch, dass viele Geschäfte Angst haben, Kunden zu verlieren.\nIn meiner Heimatstadt gibt es seit einigen Jahren eine große Fußgängerzone. Die Leute kommen jetzt mit der Straßenbahn oder mit dem Fahrrad, und die Innenstadt ist trotzdem sehr lebendig.\nDeshalb finde ich, dass man die Innenstädte autofrei machen sollte. Gleichzeitig muss die Stadt aber mehr Busse und Bahnen anbieten.",
+    "modelFr": "Je suis d'avis qu'un centre-ville sans voitures est une bonne idée. D'un côté, l'air est plus propre et c'est beaucoup plus calme. De plus, les piétons et les cyclistes ont plus de place, et les enfants peuvent jouer en sécurité. De l'autre, il est plus difficile pour les personnes âgées de venir en ville. Ce qui parle aussi contre, c'est que beaucoup de magasins ont peur de perdre des clients. Dans ma ville natale, il y a depuis quelques années une grande zone piétonne. Les gens viennent maintenant en tram ou à vélo, et le centre-ville reste quand même très animé. C'est pourquoi je trouve qu'on devrait rendre les centres-villes sans voitures. Mais en même temps, la ville doit proposer plus de bus et de trains."
+  },
+  "createdAt": "2026-12-07"
+}

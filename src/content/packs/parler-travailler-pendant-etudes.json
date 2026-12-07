@@ -1,0 +1,78 @@
+{
+  "id": "parler-travailler-pendant-etudes",
+  "section": "oral",
+  "title": "Présenter : travailler pendant ses études ?",
+  "level": "B1",
+  "topic": "Présentation",
+  "release": 11,
+  "summary": "Une présentation de 3 minutes sur les petits boulots étudiants : raconter son expérience, décrire la situation en France, peser avantages et inconvénients et donner son avis.",
+  "tags": ["Études", "Travail", "Argumenter"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour la présentation de l'oral B1, garde toujours le même plan en cinq parties : **sujet et plan**, **ton expérience**, **la situation dans ton pays**, **avantages et inconvénients**, **ton opinion**. Ce sujet est idéal pour une étudiante en école de commerce : tu peux parler de tes jobs, de tes stages et de ton CV."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["neben dem Studium jobben / arbeiten", "travailler à côté des études"],
+        ["der Nebenjob, -s / der Minijob, -s", "le petit boulot (Minijob : salaire plafonné, presque sans charges)"],
+        ["Geld verdienen", "gagner de l'argent (en travaillant)"],
+        ["die Berufserfahrung", "l'expérience professionnelle"],
+        ["der Lebenslauf, -läufe", "le CV"],
+        ["unabhängig von + datif", "indépendant de"],
+        ["die Werkstudentin / der Werkstudent", "étudiante / étudiant salarié(e) dans une entreprise"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Letzten Sommer **habe** ich zwei Monate in einem Café **gearbeitet**.", "fr": "L'été dernier, j'ai travaillé deux mois dans un café." },
+        { "de": "**Wenn** man zu viele Stunden **arbeitet**, **hat** man weniger Zeit zum Lernen.", "fr": "Quand on travaille trop d'heures, on a moins de temps pour étudier." },
+        { "de": "Am besten findet man einen Job, **der** etwas mit dem Studium zu tun **hat**.", "fr": "Le mieux, c'est de trouver un job qui a un rapport avec ses études." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Gagner » se traduit de deux façons : *Geld **verdienen*** (en travaillant) mais *im Lotto / ein Spiel **gewinnen*** (au jeu, dans une compétition). On ne dit donc jamais ~~Ich gewinne 300 Euro im Monat~~ pour un salaire."
+    },
+    {
+      "type": "tip",
+      "text": "Pour peser le pour et le contre, alterne les deux structures : *Einerseits **hat** ein Job viele Vorteile* (verbe en 2ᵉ position) et *Ein Nachteil ist, dass man weniger Zeit **hat*** (verbe à la fin après *dass*). Le jury apprécie qu'on varie les phrases."
+    }
+  ],
+  "task": {
+    "prompt": "Présente le sujet « **Neben dem Studium jobben – sinnvoll oder nicht?** » pendant environ **3 minutes**.",
+    "points": [
+      "Présente le sujet et le plan",
+      "Ton expérience : as-tu déjà travaillé pendant tes études ou l'été ? Quel job ?",
+      "La situation dans ton pays (combien d'étudiants travaillent, quels jobs, pourquoi)",
+      "Avantages et inconvénients d'un job étudiant",
+      "Ton opinion pour conclure"
+    ],
+    "prepSeconds": 120,
+    "speakSeconds": 180,
+    "phrases": [
+      { "de": "Ich möchte heute über das Thema „Jobben neben dem Studium“ sprechen.", "fr": "Je voudrais parler aujourd'hui du sujet « travailler à côté des études »." },
+      { "de": "Zuerst erzähle ich von …, dann …, am Ende sage ich meine Meinung.", "fr": "D'abord je parle de…, puis…, à la fin je donne mon avis." },
+      { "de": "Letzten Sommer habe ich als … gearbeitet.", "fr": "L'été dernier, j'ai travaillé comme…" },
+      { "de": "In Frankreich arbeiten viele Studierende, weil …", "fr": "En France, beaucoup d'étudiants travaillent parce que…" },
+      { "de": "Einerseits verdient man eigenes Geld, andererseits …", "fr": "D'un côté, on gagne son propre argent, de l'autre…" },
+      { "de": "Ein großer Nachteil ist, dass …", "fr": "Un gros inconvénient, c'est que…" },
+      { "de": "Meiner Meinung nach sollte man nicht mehr als … Stunden pro Woche arbeiten.", "fr": "À mon avis, on ne devrait pas travailler plus de… heures par semaine." },
+      { "de": "Vielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?", "fr": "Merci de votre attention ! Avez-vous des questions ?" }
+    ],
+    "model": "Ich möchte heute über das Thema „Jobben neben dem Studium“ sprechen. Zuerst erzähle ich von meiner eigenen Erfahrung, dann beschreibe ich die Situation in Frankreich. Danach spreche ich über Vor- und Nachteile, und am Ende sage ich meine Meinung.\nLetzten Sommer habe ich zwei Monate in einem Café gearbeitet. Während des Semesters arbeite ich jetzt jeden Samstag in einem Kleidungsgeschäft. So verdiene ich ungefähr 300 Euro im Monat.\nIn Frankreich arbeiten viele Studierende neben dem Studium, zum Beispiel in Restaurants, im Verkauf oder als Nachhilfelehrer. Für viele ist das nötig, weil die Mieten in den großen Städten sehr hoch sind.\nEinerseits hat ein Job viele Vorteile. Man verdient eigenes Geld und ist unabhängiger von den Eltern. Außerdem sammelt man Berufserfahrung, und das sieht im Lebenslauf gut aus. Andererseits ist es oft anstrengend. Wenn man zu viele Stunden arbeitet, hat man weniger Zeit zum Lernen, und die Noten werden schlechter.\nMeiner Meinung nach ist ein Job neben dem Studium eine gute Sache, aber man sollte nicht mehr als zehn bis fünfzehn Stunden pro Woche arbeiten. Am besten findet man einen Job, der etwas mit dem Studium zu tun hat, zum Beispiel eine Stelle als Werkstudentin in einer Firma.\nVielen Dank für Ihre Aufmerksamkeit! Haben Sie noch Fragen?",
+    "modelFr": "Je voudrais parler aujourd'hui du sujet « travailler à côté des études ». D'abord, je vais parler de ma propre expérience, puis je décrirai la situation en France. Ensuite, je parlerai des avantages et des inconvénients, et à la fin, je donnerai mon avis. L'été dernier, j'ai travaillé deux mois dans un café. Pendant le semestre, je travaille maintenant tous les samedis dans un magasin de vêtements. Je gagne ainsi environ 300 euros par mois. En France, beaucoup d'étudiants travaillent à côté de leurs études, par exemple dans des restaurants, dans la vente ou en donnant des cours particuliers. Pour beaucoup, c'est nécessaire, parce que les loyers sont très élevés dans les grandes villes. D'un côté, un job a beaucoup d'avantages. On gagne son propre argent et on est plus indépendant de ses parents. De plus, on acquiert de l'expérience professionnelle, et ça fait bien sur le CV. De l'autre, c'est souvent fatigant. Quand on travaille trop d'heures, on a moins de temps pour étudier, et les notes baissent. À mon avis, un job à côté des études est une bonne chose, mais on ne devrait pas travailler plus de dix à quinze heures par semaine. Le mieux, c'est de trouver un job qui a un rapport avec ses études, par exemple un poste d'étudiante salariée dans une entreprise. Merci de votre attention ! Avez-vous des questions ?",
+    "criteria": [
+      "J'ai annoncé le plan au début (Zuerst …, dann …, am Ende …)",
+      "J'ai raconté mon expérience au Perfekt (Letzten Sommer habe ich … gearbeitet)",
+      "J'ai décrit la situation dans mon pays avec au moins une raison (weil …)",
+      "J'ai donné au moins un avantage et un inconvénient (Einerseits … / Ein Nachteil ist, dass …)",
+      "J'ai utilisé verdienen (et non gewinnen) pour parler d'argent gagné en travaillant",
+      "J'ai donné mon avis clairement pour conclure"
+    ]
+  },
+  "createdAt": "2026-12-07"
+}

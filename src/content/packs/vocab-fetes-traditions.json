@@ -1,0 +1,65 @@
+{
+  "id": "vocab-fetes-traditions",
+  "section": "vocabulaire",
+  "title": "Fêtes et traditions en Allemagne",
+  "level": "A2",
+  "topic": "Fêtes et traditions",
+  "summary": "Du marché de Noël au carnaval : les mots pour parler des fêtes allemandes, des traditions et des vœux qu'on échange.",
+  "release": 11,
+  "createdAt": "2026-12-07",
+  "tags": ["Fêtes", "Culture", "Noël"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "En décembre, toute l'Allemagne vit au rythme de l'**Avent** (*der Advent*) : marchés de Noël, calendriers de l'Avent et vin chaud. Mais l'année est rythmée par bien d'autres fêtes. Voici les principales, avec ce qu'on y fait."
+    },
+    {
+      "type": "table",
+      "head": ["Fête", "Date", "Tradition"],
+      "rows": [
+        ["Karneval / Fasching", "février (ou début mars)", "costumes, défilés, surtout à Cologne, Mayence et Düsseldorf"],
+        ["Ostern", "mars ou avril", "œufs peints, les enfants cherchent les œufs du *Osterhase* (lapin de Pâques)"],
+        ["Tag der Deutschen Einheit", "3 octobre", "fête nationale (réunification de 1990)"],
+        ["Sankt Martin", "11 novembre", "les enfants défilent le soir avec des lanternes"],
+        ["Nikolaus", "6 décembre", "les enfants trouvent des friandises dans leurs bottes"],
+        ["Heiligabend", "24 décembre", "on ouvre les cadeaux le soir (*die Bescherung*)"],
+        ["Silvester", "31 décembre", "fête et feu d'artifice à minuit"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Frohe Weihnachten** und einen **guten Rutsch** ins neue Jahr!", "fr": "Joyeux Noël et bonne année !" },
+        { "de": "**Frohe Ostern!**", "fr": "Joyeuses Pâques !" },
+        { "de": "**Alles Gute** zum Geburtstag!", "fr": "Joyeux anniversaire !" },
+        { "de": "**Prost Neujahr!** / **Frohes neues Jahr!**", "fr": "Bonne année ! (à minuit / en janvier)" }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*Guten Rutsch!* (littéralement « bonne glissade ») se dit **avant** le 31 décembre, pour souhaiter un bon passage à la nouvelle année. Après minuit, on dit *Frohes neues Jahr!*. En Allemagne, le Père Noël s'appelle *der Weihnachtsmann*, et dans le sud, c'est souvent *das Christkind* qui apporte les cadeaux."
+    },
+    {
+      "type": "tip",
+      "text": "Les prépositions : *an* ou *zu Weihnachten / Ostern* (à Noël, à Pâques), *an Silvester*, *im Advent*, *am 24. Dezember*. *Weihnachten* et *Ostern* s'emploient généralement **sans article** : *Wo feierst du Weihnachten?*"
+    }
+  ],
+  "vocab": [
+    { "de": "Weihnachtsmarkt", "fr": "le marché de Noël", "article": "der", "plural": "Weihnachtsmärkte", "ex": { "de": "Am Samstag gehen wir auf den Weihnachtsmarkt.", "fr": "Samedi, nous allons au marché de Noël." } },
+    { "de": "Adventskalender", "fr": "le calendrier de l'Avent", "article": "der", "plural": "Adventskalender", "ex": { "de": "Jeden Morgen öffne ich ein Türchen an meinem Adventskalender.", "fr": "Chaque matin, j'ouvre une petite porte de mon calendrier de l'Avent." } },
+    { "de": "Glühwein", "fr": "le vin chaud", "article": "der", "plural": "Glühweine", "ex": { "de": "Nach dem Spaziergang trinken wir einen Glühwein.", "fr": "Après la promenade, nous buvons un vin chaud." } },
+    { "de": "Geschenk", "fr": "le cadeau", "article": "das", "plural": "Geschenke", "ex": { "de": "Ich habe noch kein Geschenk für meine Mutter.", "fr": "Je n'ai pas encore de cadeau pour ma mère." } },
+    { "de": "Tannenbaum", "fr": "le sapin (de Noël)", "article": "der", "plural": "Tannenbäume", "ex": { "de": "Wir schmücken den Tannenbaum erst am 24. Dezember.", "fr": "Nous ne décorons le sapin que le 24 décembre." } },
+    { "de": "Kerze", "fr": "la bougie", "article": "die", "plural": "Kerzen", "ex": { "de": "Am ersten Advent zünden wir die erste Kerze an.", "fr": "Le premier dimanche de l'Avent, nous allumons la première bougie." } },
+    { "de": "Heiligabend", "fr": "le réveillon de Noël, le 24 décembre", "article": "der", "plural": "-", "ex": { "de": "An Heiligabend isst meine Familie Kartoffelsalat mit Würstchen.", "fr": "Le soir du 24 décembre, ma famille mange de la salade de pommes de terre avec des saucisses." } },
+    { "de": "Feuerwerk", "fr": "le feu d'artifice", "article": "das", "plural": "Feuerwerke", "ex": { "de": "Um Mitternacht schauen wir uns das Feuerwerk an.", "fr": "À minuit, nous regardons le feu d'artifice." } },
+    { "de": "Osterei", "fr": "l'œuf de Pâques", "article": "das", "plural": "Ostereier", "ex": { "de": "Meine kleine Schwester hat im Garten ein Osterei gefunden.", "fr": "Ma petite sœur a trouvé un œuf de Pâques dans le jardin." } },
+    { "de": "Karneval", "fr": "le carnaval", "article": "der", "plural": "Karnevale", "ex": { "de": "In Köln feiert man im Februar Karneval.", "fr": "À Cologne, on fête le carnaval en février." } },
+    { "de": "Kostüm", "fr": "le costume, le déguisement", "article": "das", "plural": "Kostüme", "ex": { "de": "Für die Party brauche ich noch ein Kostüm.", "fr": "Pour la fête, j'ai encore besoin d'un déguisement." } },
+    { "de": "Feiertag", "fr": "le jour férié", "article": "der", "plural": "Feiertage", "ex": { "de": "Der 3. Oktober ist in Deutschland ein Feiertag.", "fr": "Le 3 octobre est un jour férié en Allemagne." } },
+    { "de": "Brauch", "fr": "la coutume, la tradition", "article": "der", "plural": "Bräuche", "ex": { "de": "Das Bemalen von Eiern ist ein alter Brauch zu Ostern.", "fr": "Peindre des œufs est une vieille coutume de Pâques." } },
+    { "de": "feiern", "fr": "fêter, faire la fête", "ex": { "de": "Wir feiern Weihnachten bei meinen Großeltern.", "fr": "Nous fêtons Noël chez mes grands-parents." } },
+    { "de": "schmücken", "fr": "décorer", "ex": { "de": "Am Wochenende schmücken wir die Wohnung.", "fr": "Ce week-end, nous décorons l'appartement." } },
+    { "de": "Frohe Weihnachten", "fr": "Joyeux Noël", "ex": { "de": "Frohe Weihnachten und einen guten Rutsch!", "fr": "Joyeux Noël et bonne année !" } }
+  ]
+}

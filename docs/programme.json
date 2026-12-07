@@ -15,13 +15,10 @@
       "gram-wortstellung",
       "gram-zu-infinitiv",
       "gram-praeteritum",
-      "gram-verbes-prepositions"
+      "gram-verbes-prepositions",
+      "gram-als-wenn-nachdem-bevor"
     ],
     "a_venir": [
-      {
-        "topic": "als, wenn, nachdem, bevor : les subordonnées de temps",
-        "level": "B1"
-      },
       {
         "topic": "Les connecteurs : deshalb, trotzdem, außerdem",
         "level": "B1"
@@ -67,13 +64,10 @@
       "verb-separables-sortir",
       "verb-cuisine",
       "verb-position-mouvement",
-      "verb-argent"
+      "verb-argent",
+      "verb-emotions"
     ],
     "a_venir": [
-      {
-        "topic": "Émotions : lachen, weinen, hoffen, sich ärgern, sich langweilen",
-        "level": "B1"
-      },
       {
         "topic": "Voyage : reisen, packen, buchen, übernachten, abfliegen",
         "level": "A2"
@@ -103,13 +97,10 @@
       "vocab-ville",
       "vocab-sentiments",
       "vocab-medias-numerique",
-      "vocab-argent-banque"
+      "vocab-argent-banque",
+      "vocab-fetes-traditions"
     ],
     "a_venir": [
-      {
-        "topic": "Fêtes et traditions en Allemagne",
-        "level": "A2"
-      },
       {
         "topic": "Marketing et commerce",
         "level": "B1"
@@ -145,13 +136,10 @@
       "lire-mail-seminaire",
       "lire-velo-ville",
       "lire-job-ete-hotel",
-      "lire-inscription-examens"
+      "lire-inscription-examens",
+      "lire-premier-appartement"
     ],
     "a_venir": [
-      {
-        "topic": "Forum : conseils pour un premier appartement",
-        "level": "B1"
-      },
       {
         "topic": "Article : faire ses courses sans emballage",
         "level": "B1"
@@ -171,13 +159,10 @@
       "ecouter-podcast-sommeil",
       "ecouter-message-vocal",
       "ecouter-objets-trouves",
-      "ecouter-ouvrir-compte"
+      "ecouter-ouvrir-compte",
+      "ecouter-erasmus-berlin"
     ],
     "a_venir": [
-      {
-        "topic": "Interview radio : une étudiante Erasmus à Berlin",
-        "level": "B1"
-      },
       {
         "topic": "Réunion d'équipe : se répartir les tâches d'un projet",
         "level": "B1"
@@ -196,13 +181,10 @@
       "ecrire-reponse-coloc",
       "ecrire-carte-postale",
       "ecrire-conseil-ami-allemagne",
-      "ecrire-mail-proprietaire"
+      "ecrire-mail-proprietaire",
+      "ecrire-forum-voitures-centre-ville"
     ],
     "a_venir": [
-      {
-        "topic": "Forum : faut-il interdire les voitures en centre-ville ?",
-        "level": "B1"
-      },
       {
         "topic": "Mail formel : candidature spontanée pour un stage",
         "level": "B1"
@@ -221,13 +203,10 @@
       "parler-sport-ecole",
       "parler-projets-apres-etudes",
       "parler-photo-marche",
-      "parler-cadeau-collegue"
+      "parler-cadeau-collegue",
+      "parler-travailler-pendant-etudes"
     ],
     "a_venir": [
-      {
-        "topic": "Présenter : travailler pendant ses études ?",
-        "level": "B1"
-      },
       {
         "topic": "Présenter : acheter en ligne ou en magasin ?",
         "level": "B1"

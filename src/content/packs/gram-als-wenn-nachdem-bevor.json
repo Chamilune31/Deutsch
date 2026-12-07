@@ -1,0 +1,198 @@
+{
+  "id": "gram-als-wenn-nachdem-bevor",
+  "section": "grammaire",
+  "title": "als, wenn, nachdem, bevor : les subordonnées de temps",
+  "level": "B1",
+  "topic": "Subordonnées de temps",
+  "summary": "Traduire « quand » sans se tromper (als, wenn ou wann ?), dire « avant de » et « après avoir » avec bevor et nachdem, et respecter la place du verbe et la concordance des temps.",
+  "release": 11,
+  "createdAt": "2026-12-07",
+  "tags": ["Subordonnées", "Place du verbe", "Passé", "Plusquamperfekt"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "*als, wenn, bevor, nachdem…* introduisent une **subordonnée** : le verbe conjugué va **à la fin**. Si la subordonnée est placée **en premier**, la principale commence directement par son **verbe** : on obtient la structure *…, **verbe** sujet…* (verbe, virgule, verbe)."
+    },
+    {
+      "type": "h",
+      "text": "« Quand » : als ou wenn ?"
+    },
+    {
+      "type": "table",
+      "head": ["", "Dans le passé", "Au présent / au futur"],
+      "rows": [
+        ["Une seule fois, une seule période", "**als**", "**wenn**"],
+        ["Plusieurs fois (« chaque fois que »)", "**wenn** (souvent *immer wenn*)", "**wenn**"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Als** ich zehn Jahre alt **war**, **sind** wir nach Lyon **gezogen**.", "fr": "Quand j'avais dix ans, nous avons déménagé à Lyon." },
+        { "de": "**Als** ich in Berlin **ankam**, **regnete** es.", "fr": "Quand je suis arrivée à Berlin, il pleuvait." },
+        { "de": "**Immer wenn** meine Oma uns **besuchte**, **backte** sie einen Kuchen.", "fr": "Chaque fois que ma grand-mère nous rendait visite, elle faisait un gâteau." },
+        { "de": "**Wenn** ich Zeit **habe**, **gehe** ich ins Kino.", "fr": "Quand j'ai le temps, je vais au cinéma." },
+        { "de": "**Wenn** ich nächstes Jahr in München **bin**, **besuche** ich dich.", "fr": "Quand je serai à Munich l'année prochaine, je te rendrai visite." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dans une subordonnée de temps, « quand » ne se traduit **jamais** par ~~wann~~. *wann* sert uniquement à **poser une question**, directe ou indirecte : ***Wann** kommt der Zug?* / *Weißt du, **wann** der Zug kommt?* Attention aussi : *wenn* veut également dire **« si »** (condition) : *Wenn es regnet, bleibe ich zu Hause.*"
+    },
+    {
+      "type": "h",
+      "text": "bevor (avant de / avant que) et nachdem (après avoir / après que)"
+    },
+    {
+      "type": "p",
+      "text": "Avec *bevor*, les temps sont les mêmes dans les deux propositions. Avec *nachdem*, l'action de la subordonnée a lieu **avant** celle de la principale : on la met donc **un temps plus loin dans le passé**."
+    },
+    {
+      "type": "table",
+      "head": ["Temps de la principale", "Temps après nachdem"],
+      "rows": [
+        ["Présent", "Perfekt : *nachdem ich gegessen **habe***"],
+        ["Präteritum ou Perfekt", "Plusquamperfekt : *nachdem ich gegessen **hatte***"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Bevor** ich zur Uni **gehe**, **trinke** ich einen Kaffee.", "fr": "Avant d'aller à la fac, je bois un café." },
+        { "de": "Ich lese die Aufgaben genau, **bevor** ich **anfange**.", "fr": "Je lis attentivement les consignes avant de commencer." },
+        { "de": "**Nachdem** ich **gegessen habe**, **mache** ich einen Spaziergang.", "fr": "Après avoir mangé, je fais une promenade." },
+        { "de": "**Nachdem** sie die Prüfung **bestanden hatte**, **fuhr** sie in den Urlaub.", "fr": "Après avoir réussi l'examen, elle est partie en vacances." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Piège pour francophones : « avant de + infinitif » et « après avoir + participe » ne se traduisent pas mot à mot. L'allemand utilise une **subordonnée complète, avec un sujet** : ~~bevor zu essen~~ → *bevor **ich esse*** ; ~~nach gegessen haben~~ → *nachdem **ich gegessen habe***. Plus court : une préposition + datif, *vor **dem** Essen*, *nach **dem** Essen*."
+    },
+    {
+      "type": "h",
+      "text": "Quatre autres conjonctions de temps"
+    },
+    {
+      "type": "table",
+      "head": ["Conjonction", "Sens", "Exemple"],
+      "rows": [
+        ["während", "pendant que", "**Während** ich koche, hört mein Mitbewohner Musik."],
+        ["seit / seitdem", "depuis que", "**Seit** ich in Köln wohne, fahre ich mehr Fahrrad."],
+        ["bis", "jusqu'à ce que", "Ich warte, **bis** du fertig bist."],
+        ["sobald", "dès que", "**Sobald** ich meine Noten habe, rufe ich dich an."]
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "___ ich klein war, wohnten wir in Marseille.",
+      "options": ["Als", "Wenn", "Wann"],
+      "answer": 0,
+      "why": "Une seule **période** dans le **passé** (l'enfance) → ***als***. *wenn* au passé = « chaque fois que » ; *wann* ne sert qu'aux questions."
+    },
+    {
+      "type": "mcq",
+      "q": "___ ich Stress habe, esse ich zu viel Schokolade.",
+      "options": ["Als", "Wann", "Wenn"],
+      "answer": 2,
+      "why": "Une habitude au **présent** → ***wenn***. *als* ne s'emploie qu'au passé, pour un événement unique."
+    },
+    {
+      "type": "gap",
+      "q": "Immer ___ wir Oma besuchten, gab es Apfelkuchen.",
+      "answers": ["wenn"],
+      "hint": "« chaque fois que », dans le passé",
+      "why": "Action **répétée** dans le passé → *(immer) **wenn***. *als* serait pour une seule visite."
+    },
+    {
+      "type": "mcq",
+      "q": "Weißt du, ___ das Seminar beginnt?",
+      "options": ["wann", "wenn", "als"],
+      "answer": 0,
+      "why": "C'est une **question indirecte** (*Weißt du…?*) → ***wann***. *wenn* et *als* ne posent jamais de question."
+    },
+    {
+      "type": "cloze",
+      "text": "Nachdem ich die E-Mail [geschrieben] [habe], schicke ich sie ab.",
+      "hint": "schreiben ; la principale est au présent",
+      "why": "Principale au **présent** → *nachdem* + **Perfekt** : *geschrieben habe*. Le verbe conjugué (*habe*) va tout à la fin de la subordonnée."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Bevor ich ins Bett gehe, lese ich ein bisschen.", "Ich lese ein bisschen, bevor ich ins Bett gehe."],
+      "why": "*bevor* envoie le verbe à la fin (*gehe*). Si la subordonnée commence la phrase, la principale commence par son verbe : *…, **lese** ich ein bisschen.*"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Quand je suis arrivée à Munich, il neigeait.",
+      "answers": ["Als ich in München ankam, schneite es.", "Als ich in München angekommen bin, hat es geschneit.", "Als ich in München ankam, hat es geschneit.", "Als ich nach München kam, schneite es.", "Es schneite, als ich in München ankam.", "Es hat geschneit, als ich in München angekommen bin."],
+      "why": "Un seul événement passé → ***als***. *ankommen* : en subordonnée, la particule se recolle (*ankam*) et le verbe va à la fin. Puis verbe-virgule-verbe : *…, **schneite** es.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Nachdem er gefrühstückt ___, ging er zur Arbeit.",
+      "options": ["hatte", "hat", "war"],
+      "answer": 0,
+      "why": "Principale au **Präteritum** (*ging*) → *nachdem* + **Plusquamperfekt**. *frühstücken* se conjugue avec *haben* → ***hatte** gefrühstückt*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "cloze",
+      "text": "[Als] ich gestern nach Hause kam, [war] meine Mitbewohnerin schon da.",
+      "hint": "« quand » + sein au Präteritum",
+      "why": "*gestern* : un seul moment passé → ***Als***. La subordonnée est en tête, donc la principale commence par le verbe : *…, **war** meine Mitbewohnerin schon da.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Ruf mich bitte an, ___ du in Hamburg angekommen bist.",
+      "options": ["als", "wenn", "wann"],
+      "answer": 1,
+      "why": "L'arrivée est dans le **futur** → ***wenn*** (même pour une seule fois). *als* est réservé au passé."
+    },
+    {
+      "type": "mcq",
+      "q": "Wasch dir die Hände, ___ du isst!",
+      "options": ["nachdem", "als", "bevor"],
+      "answer": 2,
+      "why": "On se lave les mains **avant** de manger → ***bevor***, verbe à la fin (*isst*)."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Avant de partir, je ferme toutes les fenêtres.",
+      "answers": ["Bevor ich gehe, mache ich alle Fenster zu.", "Bevor ich gehe, schließe ich alle Fenster.", "Bevor ich losgehe, mache ich alle Fenster zu.", "Bevor ich losgehe, schließe ich alle Fenster.", "Bevor ich weggehe, mache ich alle Fenster zu.", "Bevor ich weggehe, schließe ich alle Fenster.", "Ich mache alle Fenster zu, bevor ich gehe.", "Ich schließe alle Fenster, bevor ich gehe."],
+      "why": "« avant de + infinitif » → subordonnée complète avec sujet : *Bevor **ich** gehe*. Puis verbe-virgule-verbe : *…, **schließe** ich alle Fenster.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Nachdem wir den Film gesehen ___, sind wir noch in eine Bar gegangen.",
+      "options": ["haben", "hatten", "waren"],
+      "answer": 1,
+      "why": "Principale au **Perfekt** (*sind … gegangen*) → *nachdem* + **Plusquamperfekt** : *gesehen **hatten*** (*sehen* → *haben*)."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Als ich ein Kind war, wollte ich Ärztin werden.", "Ich wollte Ärztin werden, als ich ein Kind war."],
+      "why": "Une période passée → *als*, verbe à la fin (*war*). Subordonnée en tête → la principale commence par le verbe : *…, **wollte** ich Ärztin werden.*"
+    },
+    {
+      "type": "gap",
+      "q": "Ich warte hier, ___ du fertig bist.",
+      "answers": ["bis"],
+      "hint": "jusqu'à ce que",
+      "why": "« jusqu'à ce que » → ***bis***, suivi d'une subordonnée (verbe à la fin : *fertig bist*)."
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle phrase est correcte ?",
+      "options": ["Als ich Zeit habe, gehe ich schwimmen.", "Wenn ich Zeit habe, gehe ich schwimmen.", "Wenn ich Zeit habe, ich gehe schwimmen."],
+      "answer": 1,
+      "why": "Habitude au présent → *wenn* (pas *als*). Après la subordonnée, le **verbe** vient en premier : *…, **gehe** ich schwimmen* (et non ~~ich gehe~~)."
+    }
+  ]
+}

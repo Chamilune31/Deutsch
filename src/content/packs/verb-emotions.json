@@ -1,0 +1,170 @@
+{
+  "id": "verb-emotions",
+  "section": "verbes",
+  "title": "Émotions : lachen, weinen, hoffen, sich ärgern, sich langweilen, sich aufregen",
+  "level": "B1",
+  "topic": "Émotions",
+  "summary": "Six verbes pour dire ce qu'on ressent, avec leurs prépositions : über etwas lachen, auf etwas hoffen, sich über etwas ärgern / aufregen, et les pièges langweilig / sich langweilen, aufgeregt / sich aufregen.",
+  "release": 11,
+  "createdAt": "2026-12-07",
+  "tags": ["Verbes réfléchis", "Verbes à préposition", "Sentiments"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour parler de ses émotions, l'allemand utilise beaucoup de **verbes réfléchis** (*sich ärgern, sich langweilen, sich aufregen*) et de **verbes à préposition**. Les six verbes de ce pack sont **réguliers** et se conjuguent tous avec ***haben*** au Perfekt."
+    },
+    {
+      "type": "table",
+      "head": ["Construction", "Exemple", "Sens"],
+      "rows": [
+        ["über etwas / jemanden lachen", "Wir **lachen über** seine Witze.", "Nous rions de ses blagues."],
+        ["vor Freude weinen", "Sie **weint vor** Freude.", "Elle pleure de joie."],
+        ["auf etwas hoffen / hoffen, dass…", "Ich **hoffe auf** eine Antwort. – Ich **hoffe, dass** du kommst.", "J'espère une réponse. – J'espère que tu viens."],
+        ["sich über etwas ärgern", "Ich **ärgere mich über** den Stau.", "Je suis énervée à cause des bouchons."],
+        ["sich über etwas aufregen", "Er **regt sich über** alles **auf**.", "Il s'énerve pour tout."],
+        ["sich langweilen", "Im Unterricht **langweile** ich **mich**.", "En cours, je m'ennuie."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*sich ärgern* (être agacé, contrarié) et *sich aufregen* (s'énerver, s'emporter) sont presque synonymes ; *sich aufregen* est plus fort et plus visible. Sans *sich*, *ärgern* veut dire **embêter quelqu'un** : *Mein kleiner Bruder **ärgert mich** ständig.* Et l'impératif très courant : ***Reg dich nicht auf!*** (Ne t'énerve pas !)."
+    },
+    {
+      "type": "tip",
+      "text": "Ne confonds pas les adjectifs : *langweilig* = **ennuyeux** (*Der Film ist langweilig*) ; « je m'ennuie » = *ich langweile mich* ou ***Mir ist langweilig*** (datif !), jamais ~~Ich bin langweilig~~ (= je suis ennuyeuse). De même, *aufgeregt sein* = être **nerveux / excité** (*Vor der Prüfung bin ich aufgeregt*), alors que *sich aufregen* = s'énerver. Enfin, *lachen* = rire, *lächeln* = sourire."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "lachen",
+      "fr": "rire",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gelacht",
+      "praesens": ["lache", "lachst", "lacht", "lachen", "lacht", "lachen"],
+      "praeteritum": ["lachte", "lachtest", "lachte", "lachten", "lachtet", "lachten"],
+      "example": { "de": "Über diesen Witz lache ich jedes Mal.", "fr": "Je ris à chaque fois de cette blague." },
+      "note": "über etwas / jemanden (accusatif) lachen = rire de. Ne pas confondre avec lächeln (sourire).",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Bruder [lacht] immer über seine eigenen Witze.", "fr": "Mon frère rit toujours de ses propres blagues." },
+        { "t": "perfekt", "de": "Im Kino [haben] wir sehr viel [gelacht].", "fr": "Au cinéma, nous avons beaucoup ri." }
+      ]
+    },
+    {
+      "inf": "weinen",
+      "fr": "pleurer",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "geweint",
+      "praesens": ["weine", "weinst", "weint", "weinen", "weint", "weinen"],
+      "praeteritum": ["weinte", "weintest", "weinte", "weinten", "weintet", "weinten"],
+      "example": { "de": "Das Baby weint, weil es Hunger hat.", "fr": "Le bébé pleure parce qu'il a faim." },
+      "note": "vor Freude / vor Wut weinen = pleurer de joie / de rage (vor + datif, sans article).",
+      "ctx": [
+        { "t": "praeteritum", "de": "Am Ende des Films [weinte] meine Freundin.", "fr": "À la fin du film, mon amie pleurait." },
+        { "t": "perfekt", "de": "Bei der Hochzeit meiner Schwester [habe] ich vor Freude [geweint].", "fr": "Au mariage de ma sœur, j'ai pleuré de joie." }
+      ]
+    },
+    {
+      "inf": "hoffen",
+      "fr": "espérer",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gehofft",
+      "praesens": ["hoffe", "hoffst", "hofft", "hoffen", "hofft", "hoffen"],
+      "praeteritum": ["hoffte", "hofftest", "hoffte", "hofften", "hofftet", "hofften"],
+      "example": { "de": "Ich hoffe, dass du bald wieder gesund bist.", "fr": "J'espère que tu seras bientôt rétablie." },
+      "note": "auf etwas (accusatif) hoffen ; hoffen, dass… ; hoffentlich = j'espère que, pourvu que.",
+      "ctx": [
+        { "t": "praesens", "de": "Wir [hoffen] auf gutes Wetter am Wochenende.", "fr": "Nous espérons du beau temps ce week-end." },
+        { "t": "praeteritum", "de": "Ich [hoffte] lange auf eine Antwort von der Firma.", "fr": "J'ai longtemps espéré une réponse de l'entreprise." }
+      ]
+    },
+    {
+      "inf": "ärgern",
+      "fr": "s'énerver, être contrarié (sich ärgern)",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "geärgert",
+      "praesens": ["ärgere", "ärgerst", "ärgert", "ärgern", "ärgert", "ärgern"],
+      "praeteritum": ["ärgerte", "ärgertest", "ärgerte", "ärgerten", "ärgertet", "ärgerten"],
+      "example": { "de": "Ich ärgere mich über den Lärm der Nachbarn.", "fr": "Le bruit des voisins m'agace." },
+      "note": "sich über etwas (accusatif) ärgern. Sans sich : jemanden ärgern = embêter quelqu'un.",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Chef [ärgert] [sich] über jeden kleinen Fehler.", "fr": "Mon chef s'énerve à la moindre petite erreur." },
+        { "t": "perfekt", "de": "Gestern [habe] ich [mich] sehr über die Verspätung [geärgert].", "fr": "Hier, j'ai été très contrariée par le retard." }
+      ]
+    },
+    {
+      "inf": "langweilen",
+      "fr": "s'ennuyer (sich langweilen)",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "gelangweilt",
+      "praesens": ["langweile", "langweilst", "langweilt", "langweilen", "langweilt", "langweilen"],
+      "praeteritum": ["langweilte", "langweiltest", "langweilte", "langweilten", "langweiltet", "langweilten"],
+      "example": { "de": "Im Wartezimmer langweile ich mich immer.", "fr": "Dans la salle d'attente, je m'ennuie toujours." },
+      "note": "Synonyme courant : Mir ist langweilig. Attention : Ich bin langweilig = je suis ennuyeuse !",
+      "ctx": [
+        { "t": "praesens", "de": "Ohne Handy [langweilen] [sich] viele Jugendliche schnell.", "fr": "Sans téléphone, beaucoup de jeunes s'ennuient vite." },
+        { "t": "praeteritum", "de": "Auf der Party [langweilte] ich [mich], weil ich niemanden kannte.", "fr": "À la fête, je me suis ennuyée parce que je ne connaissais personne." }
+      ]
+    },
+    {
+      "inf": "aufregen",
+      "fr": "s'énerver, s'emporter (sich aufregen)",
+      "kinds": ["regulier", "separable", "reflechi"],
+      "sep": "auf",
+      "refl": true,
+      "aux": "haben",
+      "partizip": "aufgeregt",
+      "praesens": ["rege", "regst", "regt", "regen", "regt", "regen"],
+      "praeteritum": ["regte", "regtest", "regte", "regten", "regtet", "regten"],
+      "example": { "de": "Reg dich nicht auf, das ist nicht so schlimm!", "fr": "Ne t'énerve pas, ce n'est pas si grave !" },
+      "note": "sich über etwas (accusatif) aufregen. aufgeregt sein = être nerveux, excité (avant un examen, un rendez-vous).",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Vater [regt] [sich] jeden Morgen über den Verkehr [auf].", "fr": "Mon père s'énerve tous les matins à cause de la circulation." },
+        { "t": "perfekt", "de": "Warum [hast] du [dich] so [aufgeregt]?", "fr": "Pourquoi est-ce que tu t'es autant énervé ?" }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Ich ärgere mich ___ den Lärm auf der Straße.",
+      "options": ["über", "auf", "an"],
+      "answer": 0,
+      "why": "*sich ärgern **über*** + accusatif. *auf* va avec *hoffen* (*auf etwas hoffen*), pas avec *sich ärgern*."
+    },
+    {
+      "type": "mcq",
+      "q": "Heute ist nichts los. Mir ist ___.",
+      "options": ["langweilig", "gelangweilt", "aufgeregt"],
+      "answer": 0,
+      "why": "« Je m'ennuie » = ***Mir ist langweilig*** (datif *mir*) ou *Ich langweile mich*. *aufgeregt* = nerveux, excité."
+    },
+    {
+      "type": "gap",
+      "q": "Wir hoffen ___ besseres Wetter.",
+      "answers": ["auf"],
+      "hint": "espérer quelque chose",
+      "why": "*hoffen **auf*** + accusatif : *auf besseres Wetter*. En français, « espérer » est direct, en allemand il faut la préposition."
+    },
+    {
+      "type": "mcq",
+      "q": "Vor der Prüfung bin ich immer sehr ___.",
+      "options": ["langweilig", "aufgeregt", "geärgert"],
+      "answer": 1,
+      "why": "*aufgeregt sein* = être **nerveux** (ou excité). *Ich bin langweilig* voudrait dire « je suis ennuyeuse »."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Ne t'énerve pas !",
+      "answers": ["Reg dich nicht auf!", "Rege dich nicht auf!", "Ärgere dich nicht!", "Ärger dich nicht!"],
+      "why": "Impératif (*du*) d'un verbe réfléchi et séparable : ***Reg dich** nicht **auf**!* Le pronom *dich* suit le verbe, la particule *auf* va à la fin."
+    }
+  ]
+}

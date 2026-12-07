@@ -1,0 +1,159 @@
+{
+  "id": "lire-premier-appartement",
+  "section": "lecture",
+  "title": "Forum : conseils pour un premier appartement",
+  "level": "B1",
+  "topic": "Logement",
+  "release": 11,
+  "summary": "Lena cherche son premier appartement à Leipzig et demande conseil sur un forum : comprendre loyer chaud / froid, caution, état des lieux et démarches, et repérer qui dit quoi.",
+  "tags": ["Forum", "Logement", "Conseils"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans un fil de forum, chaque personne donne **un conseil différent**. À l'examen B1, on te demande souvent **qui** dit quoi, ou si une affirmation est **vraie ou fausse** d'après le texte. Lis d'abord la question de départ, puis repère pour chaque réponse **le conseil principal** (souvent à l'impératif : *Frag nach!*, *Mach Fotos!*, *Vergiss nicht…*)."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Kaltmiete", "le loyer hors charges"],
+        ["die Nebenkosten (pl.)", "les charges (chauffage, eau, ordures…)"],
+        ["die Warmmiete", "le loyer charges comprises"],
+        ["die Kaution", "la caution, le dépôt de garantie"],
+        ["der Einzug / der Auszug", "l'emménagement / le déménagement (départ)"],
+        ["das Übergabeprotokoll", "l'état des lieux"],
+        ["der Vermieter / die Vermieterin", "le / la propriétaire (bailleur)"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Frag** auf jeden Fall **nach**!", "fr": "Demande absolument !" },
+        { "de": "**Vergiss nicht**, dich beim Bürgeramt anzumelden.", "fr": "N'oublie pas de te déclarer à la mairie." },
+        { "de": "**Ich würde dir** eine Haftpflichtversicherung **empfehlen**.", "fr": "Je te recommanderais une assurance responsabilité civile." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dans une annonce allemande, vérifie toujours si le prix indiqué est la **Kaltmiete** ou la **Warmmiete** : la différence peut dépasser 100 euros par mois. L'électricité (*der Strom*) et Internet sont presque toujours **en plus**. Et la *Kaution* ne peut pas dépasser **trois mois de loyer hors charges**."
+    }
+  ],
+  "reading": {
+    "title": "Erste eigene Wohnung – worauf muss ich achten?",
+    "kind": "Forum",
+    "paragraphs": [
+      "**lena_2006** schreibt:\nHallo zusammen! Im Oktober fange ich mein Studium in Leipzig an und suche gerade meine erste eigene Wohnung. Bisher habe ich immer bei meinen Eltern gewohnt. Ich habe ein schönes Ein-Zimmer-Apartment für 420 Euro gefunden, aber ich weiß nicht, ob das die Warm- oder die Kaltmiete ist. Was muss ich vor dem Unterschreiben beachten? Danke für eure Tipps!",
+      "---",
+      "**Mo_Leipzig** antwortet:\nHi Lena, frag auf jeden Fall nach! Die Kaltmiete ist nur die Miete für die Wohnung. Dazu kommen die Nebenkosten, zum Beispiel für Heizung, Wasser und Müll. Erst dann hast du die Warmmiete. Strom und Internet bezahlst du meistens extra. Außerdem verlangen fast alle Vermieter eine Kaution. Sie darf höchstens drei Kaltmieten betragen, und du bekommst sie zurück, wenn du ausziehst.",
+      "---",
+      "**Sarah_K** antwortet:\nMein wichtigster Tipp: Mach beim Einzug Fotos von allen Schäden, auch von kleinen Kratzern im Boden. Trag sie zusammen mit dem Vermieter ins Übergabeprotokoll ein. Ich habe das bei meiner ersten Wohnung vergessen und musste beim Auszug 200 Euro für einen Fleck an der Wand bezahlen, der schon vorher da war.",
+      "---",
+      "**Tom1999** antwortet:\nUnd vergiss nicht: Du musst dich innerhalb von zwei Wochen nach dem Einzug beim Bürgeramt anmelden. Dafür brauchst du eine Bestätigung vom Vermieter. Ich würde dir auch eine Haftpflichtversicherung empfehlen. Sie kostet nicht viel und hilft, wenn du zum Beispiel aus Versehen einen Wasserschaden verursachst. Viel Erfolg bei der Suche!"
+    ],
+    "glossary": [
+      { "de": "achten auf + acc.", "fr": "faire attention à" },
+      { "de": "bisher", "fr": "jusqu'à présent" },
+      { "de": "beachten", "fr": "prendre en compte, respecter" },
+      { "de": "nachfragen", "fr": "se renseigner, demander des précisions" },
+      { "de": "der Müll", "fr": "les ordures" },
+      { "de": "verlangen", "fr": "exiger, demander" },
+      { "de": "betragen", "fr": "s'élever à" },
+      { "de": "der Schaden, Schäden", "fr": "le dégât, le dommage" },
+      { "de": "der Kratzer, -", "fr": "la rayure" },
+      { "de": "der Fleck, -en", "fr": "la tache" },
+      { "de": "die Bestätigung, -en", "fr": "l'attestation, la confirmation" },
+      { "de": "die Haftpflichtversicherung", "fr": "l'assurance responsabilité civile" },
+      { "de": "aus Versehen", "fr": "par inadvertance, sans faire exprès" },
+      { "de": "verursachen", "fr": "causer, provoquer" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum schreibt Lena im Forum?",
+      "options": ["Sie sucht eine Mitbewohnerin.", "Sie sucht ihre erste eigene Wohnung und möchte Tipps.", "Sie hat ein Problem mit ihrem Vermieter."],
+      "answer": 1,
+      "why": "*… suche gerade meine erste eigene Wohnung. … Was muss ich vor dem Unterschreiben beachten? Danke für eure Tipps!*"
+    },
+    {
+      "type": "mcq",
+      "q": "Lena hat schon einmal allein gewohnt.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Bisher habe ich **immer bei meinen Eltern** gewohnt.* C'est son premier logement à elle."
+    },
+    {
+      "type": "mcq",
+      "q": "Was ist die Warmmiete?",
+      "options": ["Die Kaltmiete plus Nebenkosten wie Heizung und Wasser", "Die Miete im Winter", "Die Miete mit Strom und Internet"],
+      "answer": 0,
+      "why": "*Dazu kommen die Nebenkosten, zum Beispiel für Heizung, Wasser und Müll. Erst dann hast du die Warmmiete.* Strom et Internet sont **en plus**."
+    },
+    {
+      "type": "gap",
+      "q": "Die Kaution darf höchstens drei ___ betragen.",
+      "answers": ["Kaltmieten"],
+      "hint": "le loyer hors charges, au pluriel",
+      "why": "*Sie darf höchstens drei **Kaltmieten** betragen.* *höchstens* = au maximum."
+    },
+    {
+      "type": "mcq",
+      "q": "Strom und Internet sind meistens in der Warmmiete enthalten.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Strom und Internet bezahlst du **meistens extra**.* Ils ne font donc pas partie de la *Warmmiete*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wann bekommt man die Kaution zurück?",
+      "options": ["Nach einem Jahr", "Wenn man auszieht", "Wenn man den Vertrag unterschreibt"],
+      "answer": 1,
+      "why": "*… und du bekommst sie zurück, **wenn du ausziehst**.* *ausziehen* = quitter un logement."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was ist Sarahs wichtigster Tipp?",
+      "options": ["Die Wand vor dem Auszug neu zu streichen", "Beim Einzug Fotos von allen Schäden zu machen", "Keine Kaution zu bezahlen"],
+      "answer": 1,
+      "why": "*Mein wichtigster Tipp: Mach beim Einzug Fotos von allen Schäden, auch von kleinen Kratzern im Boden.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Warum musste Sarah 200 Euro bezahlen?",
+      "options": ["Sie hatte die Wand beschädigt.", "Sie ist zu spät ausgezogen.", "Ein alter Fleck stand nicht im Übergabeprotokoll."],
+      "answer": 2,
+      "why": "Elle a payé *für einen Fleck an der Wand, **der schon vorher da war*** : elle avait oublié de le noter dans l'état des lieux."
+    },
+    {
+      "type": "gap",
+      "q": "Nach dem Einzug muss man sich innerhalb von zwei ___ beim Bürgeramt anmelden.",
+      "answers": ["Wochen"],
+      "hint": "un délai",
+      "why": "*Du musst dich innerhalb von zwei **Wochen** nach dem Einzug beim Bürgeramt anmelden.* *innerhalb von* + datif = dans un délai de."
+    },
+    {
+      "type": "mcq",
+      "q": "Für die Anmeldung beim Bürgeramt braucht man eine Bestätigung vom Vermieter.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Dafür brauchst du eine Bestätigung vom Vermieter.* *Dafür* reprend *die Anmeldung beim Bürgeramt*."
+    },
+    {
+      "type": "mcq",
+      "q": "Was sagt Tom über die Haftpflichtversicherung?",
+      "options": ["Sie ist sehr teuer.", "Sie ist günstig und hilft bei Schäden.", "Der Vermieter bezahlt sie."],
+      "answer": 1,
+      "why": "*Sie kostet nicht viel und hilft, wenn du zum Beispiel aus Versehen einen Wasserschaden verursachst.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Welche Person gibt einen Tipp zu den Kosten der Wohnung?",
+      "options": ["Mo_Leipzig", "Sarah_K", "Tom1999"],
+      "answer": 0,
+      "why": "Mo explique la *Kaltmiete*, les *Nebenkosten*, la *Warmmiete* et la *Kaution*. Sarah parle de l'état des lieux, Tom des démarches et de l'assurance."
+    }
+  ],
+  "createdAt": "2026-12-07"
+}
