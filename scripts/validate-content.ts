@@ -48,7 +48,9 @@ for (const l of lessons)
     }
   }
 const t = (k: string) => lessons.filter((l) => l.track === k).length;
-console.log(`Data & IA : ${lessons.length} leçons (data engineering ${t('de')}, IA ${t('ia')}), ${nSql} exercices SQL`);
+const nPy = lessons.reduce((n, l) => n + (l.python?.length ?? 0), 0);
+const nLab = lessons.reduce((n, l) => n + l.blocks.filter((b) => b.type === 'lab').length, 0);
+console.log(`Data & IA : ${lessons.length} leçons (data engineering ${t('de')}, IA ${t('ia')}), ${nSql} exercices SQL, ${nPy} exercices Python, ${nLab} laboratoires`);
 
 if (errs.length) {
   console.error(`\n❌ ${errs.length} erreur(s) :\n- ` + errs.join('\n- '));

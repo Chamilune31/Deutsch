@@ -88,6 +88,10 @@
       "text": "La plupart des classifieurs produisent un **score** (une probabilité estimée). On décide « positif » au-dessus d’un **seuil**, souvent 0,5 par défaut. Monter le seuil augmente la précision et baisse le rappel ; le baisser fait l’inverse. Le seuil est une **décision métier**, pas un détail technique."
     },
     {
+      "type": "lab",
+      "lab": "seuil"
+    },
+    {
       "type": "h",
       "text": "Courbes ROC et précision-rappel"
     },
@@ -216,6 +220,16 @@
       "setup": "CREATE TABLE predictions (id INTEGER PRIMARY KEY, reel INTEGER, predit INTEGER, score REAL);\nINSERT INTO predictions VALUES\n (1,1,1,0.95),(2,0,0,0.10),(3,1,0,0.40),(4,0,1,0.65),(5,1,1,0.80),(6,0,0,0.20),(7,0,0,0.05),\n (8,1,1,0.70),(9,0,1,0.55),(10,0,0,0.30),(11,1,0,0.45),(12,0,0,0.15),(13,1,1,0.90),(14,0,0,0.25),\n (15,0,0,0.35),(16,1,1,0.60);",
       "solution": "SELECT ROUND(1.0 * SUM(reel = 1 AND score >= 0.6) / SUM(score >= 0.6), 2), ROUND(1.0 * SUM(reel = 1 AND score >= 0.6) / SUM(reel = 1), 2) FROM predictions",
       "hint": "Remplace `predit = 1` par `score >= 0.6`. Compare au résultat précédent : que deviennent la précision et le rappel ?"
+    }
+  ],
+  "python": [
+    {
+      "id": "py-precision-rappel",
+      "prompt": "Écris `precision_rappel(reels, predits)` qui renvoie le couple **(précision, rappel)** à partir de deux listes de 0 et de 1. Si le modèle ne prédit aucun positif, la précision vaut 0.0 ; s’il n’y a aucun positif réel, le rappel vaut 0.0.",
+      "starter": "def precision_rappel(reels, predits):\n    \"\"\"reels et predits : listes de 0 et 1 de même longueur. Renvoie (precision, rappel).\"\"\"\n    vp = fp = fn = 0\n    # À toi\n    return 0.0, 0.0\n\n\nprint(precision_rappel([1, 0, 1, 1], [1, 1, 0, 1]))\n",
+      "solution": "def precision_rappel(reels, predits):\n    vp = fp = fn = 0\n    for r, p in zip(reels, predits):\n        if p == 1 and r == 1:\n            vp += 1\n        elif p == 1:\n            fp += 1\n        elif r == 1:\n            fn += 1\n    precision = vp / (vp + fp) if vp + fp else 0.0\n    rappel = vp / (vp + fn) if vp + fn else 0.0\n    return precision, rappel\n",
+      "tests": "assert precision_rappel([1, 0, 1, 1], [1, 1, 0, 1]) == (2 / 3, 2 / 3), \"2 vrais positifs, 1 faux positif, 1 faux négatif : on attend (2/3, 2/3).\"\nassert precision_rappel([1, 1, 0, 0], [1, 0, 0, 0]) == (1.0, 0.5), \"Un seul positif prédit, et il est juste : précision 1.0, rappel 0.5.\"\nassert precision_rappel([1, 0], [0, 0]) == (0.0, 0.0), \"Aucun positif prédit : précision 0.0, et le rappel est nul aussi.\"\n",
+      "hint": "Parcours `zip(reels, predits)` et compte vp, fp, fn. Attention à la division par zéro."
     }
   ]
 }

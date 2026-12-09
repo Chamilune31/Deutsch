@@ -53,6 +53,12 @@ Fusion sans perte : par bien, la version la plus récente gagne ; les suppressio
 - 2 parcours : Data Engineering (10 leçons) et IA (9 leçons) ; quiz de 5 à 6 questions (options mélangées à chaque tentative,
   réussite à 80 %) ; 13 exercices SQL exécutés dans le navigateur avec sql.js (SQLite en WebAssembly), comparaison des résultats
   sans tenir compte des noms de colonnes ni, sauf mention, de l'ordre des lignes.
+- Laboratoires interactifs (`labs.tsx`, identifiants dans `labIds.ts`) : stockage en colonnes, partitions Kafka, fenêtres et watermark,
+  seuil de décision, descente de gradient, température, BM25. Calculs réels sur de petits jeux de données d'exemple signalés comme tels.
+- Exercices Python (`python` dans une leçon) exécutés dans un worker avec Pyodide, copié depuis node_modules dans `public/pyodide`
+  au build (`scripts/copy-pyodide.mjs`, non versionné), chargé au premier usage (~12 Mo), arrêt après 6 s d'exécution.
+- Révision espacée des questions ratées (quiz et examens) : boîtes de Leitner à 1, 3, 7, 14, 30 jours. Examens de synthèse de
+  15 questions tirées au hasard par parcours. Glossaire : `src/content/glossaire-data-ia.json`.
 - Renouvellement : une leçon par parcours et par passage de la tâche planifiée, à partir de `docs/data-ia-programme.json` (voir `GENERATION.md`).
 
 ## À venir

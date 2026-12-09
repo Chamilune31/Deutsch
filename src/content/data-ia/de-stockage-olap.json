@@ -104,6 +104,10 @@
       "text": "Le problème des petits fichiers : des milliers de fichiers de quelques kilo-octets coûtent plus cher à lister et à ouvrir qu’à lire. Vise des fichiers de l’ordre de 100 Mo à 1 Go et compacte régulièrement."
     },
     {
+      "type": "lab",
+      "lab": "colonnes"
+    },
+    {
       "type": "key",
       "items": [
         "OLTP : beaucoup de petites lectures et écritures par clé. OLAP : de gros parcours sur peu de colonnes.",

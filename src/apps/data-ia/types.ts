@@ -26,7 +26,8 @@ export type Block =
   | { type: 'code'; lang: string; code: string; caption?: string }
   | { type: 'tip'; text: string }
   | { type: 'warn'; text: string }
-  | { type: 'key'; items: string[] };
+  | { type: 'key'; items: string[] }
+  | { type: 'lab'; lab: string; caption?: string };
 
 export interface Question {
   q: string;
@@ -41,6 +42,16 @@ export interface SqlExercise {
   setup: string; // CREATE TABLE + INSERT, recréé à chaque essai
   solution: string;
   ordered?: boolean; // l'ordre des lignes compte
+  hint?: string;
+}
+
+/** Exercice Python exécuté dans le navigateur (Pyodide). `tests` contient des assert avec un message en français. */
+export interface PyExercise {
+  id: string;
+  prompt: string;
+  starter: string;
+  solution: string;
+  tests: string;
   hint?: string;
 }
 
@@ -61,6 +72,7 @@ export interface Lesson {
   blocks: Block[];
   quiz: Question[];
   sql?: SqlExercise[];
+  python?: PyExercise[];
   updatedAt: string; // AAAA-MM-JJ
 }
 

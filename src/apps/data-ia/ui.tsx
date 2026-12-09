@@ -2,9 +2,12 @@ import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from '
 import type { SqlJsStatic } from 'sql.js';
 import wasmUrl from 'sql.js/dist/sql-wasm.wasm?url';
 import { Icon } from '../../components/Icons';
-import { recordQuiz, recordSql, useDataIa } from './progress';
+import { Lab } from './labs';
+import { qKey, recordAnswers, recordPy, recordQuiz, recordSql, useDataIa } from './progress';
+import { runPython } from './python';
+import type { PyResult } from './pyHarness';
 import { check, loadSql, runOn, tablesOf, type QueryResult } from './sql';
-import type { Block, Question, SqlExercise } from './types';
+import type { Block, PyExercise, Question, SqlExercise } from './types';
 
 /** Texte enrichi : **gras**, *italique*, `code`. */
 export function Inline({ text }: { text: string }) {
@@ -109,6 +112,8 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                 </ul>
               </aside>
             );
+          case 'lab':
+            return <Lab key={i} id={b.lab} />;
           default:
             return <Fragment key={i} />;
         }
@@ -126,39 +131,42 @@ function shuffle<T>(xs: T[]): T[] {
   return a;
 }
 
-/** Quiz : options mélangées à chaque tentative, correction et explication après validation. */
-export function Quiz({ lessonId, questions }: { lessonId: string; questions: Question[] }) {
+export interface QuizItem {
+  key: string; // « idLeçon#index »
+  q: Question;
+  source?: ReactNode; // lien vers la leçon d'origine (examens)
+}
+
+/** Liste de questions : options mélangées à chaque tentative, correction et explication après validation. */
+export function QuizCore({ items, title, badge, onSubmit, passLabel }: { items: QuizItem[]; title: string; badge?: ReactNode; onSubmit: (score: number) => void; passLabel: string }) {
   const [round, setRound] = useState(0);
-  const orders = useMemo(() => questions.map((q) => shuffle(q.options.map((_, i) => i))), [questions, round]);
-  const [picked, setPicked] = useState<(number | null)[]>(() => questions.map(() => null));
+  const orders = useMemo(() => items.map((it) => shuffle(it.q.options.map((_, i) => i))), [items, round]);
+  const [picked, setPicked] = useState<(number | null)[]>(() => items.map(() => null));
   const [done, setDone] = useState(false);
-  const best = useDataIa().lessons[lessonId];
-  const score = picked.filter((p, i) => p === questions[i].answer).length;
+  const score = picked.filter((p, i) => p === items[i].q.answer).length;
   const all = picked.every((p) => p !== null);
+  const passed = score / items.length >= 0.8;
 
   function submit() {
     setDone(true);
-    recordQuiz(lessonId, score, questions.length);
+    onSubmit(score);
+    recordAnswers(items.map((it, i) => ({ key: it.key, correct: picked[i] === it.q.answer })));
   }
   function retry() {
-    setPicked(questions.map(() => null));
+    setPicked(items.map(() => null));
     setDone(false);
     setRound((r) => r + 1);
   }
 
   return (
-    <section className="di-quiz" aria-labelledby={`quiz-${lessonId}`}>
+    <section className="di-quiz">
       <div className="p-card-head">
-        <h2 id={`quiz-${lessonId}`}>Quiz</h2>
-        {best?.quizBest != null && (
-          <span className="p-tag">
-            Meilleur score : {best.quizBest} / {best.quizTotal}
-          </span>
-        )}
+        <h2>{title}</h2>
+        {badge}
       </div>
       <ol className="di-questions">
-        {questions.map((q, qi) => (
-          <li key={qi} className="p-card flat">
+        {items.map(({ q, key, source }, qi) => (
+          <li key={key + round} className="p-card flat">
             <p className="di-q">
               <Inline text={q.q} />
             </p>
@@ -167,15 +175,7 @@ export function Quiz({ lessonId, questions }: { lessonId: string; questions: Que
                 const chosen = picked[qi] === oi;
                 const state = done ? (oi === q.answer ? 'ok' : chosen ? 'ko' : '') : chosen ? 'on' : '';
                 return (
-                  <button
-                    key={oi}
-                    type="button"
-                    role="radio"
-                    aria-checked={chosen}
-                    disabled={done}
-                    className={`di-option ${state}`}
-                    onClick={() => setPicked((p) => p.map((x, i) => (i === qi ? oi : x)))}
-                  >
+                  <button key={oi} type="button" role="radio" aria-checked={chosen} disabled={done} className={`di-option ${state}`} onClick={() => setPicked((p) => p.map((x, i) => (i === qi ? oi : x)))}>
                     <Inline text={q.options[oi]} />
                   </button>
                 );
@@ -185,6 +185,7 @@ export function Quiz({ lessonId, questions }: { lessonId: string; questions: Que
               <p className={`di-why ${picked[qi] === q.answer ? 'ok' : 'ko'}`}>
                 <strong>{picked[qi] === q.answer ? 'Juste. ' : 'Pas tout à fait. '}</strong>
                 <Inline text={q.why} />
+                {source && picked[qi] !== q.answer && <> {source}</>}
               </p>
             )}
           </li>
@@ -200,9 +201,9 @@ export function Quiz({ lessonId, questions }: { lessonId: string; questions: Que
           </>
         ) : (
           <>
-            <p className={`di-score ${score / questions.length >= 0.8 ? 'pos' : 'neg'}`}>
-              {score} / {questions.length}
-              {score / questions.length >= 0.8 ? ' : leçon réussie.' : ' : relis les passages concernés, puis réessaie.'}
+            <p className={`di-score ${passed ? 'pos' : 'neg'}`}>
+              {score} / {items.length}
+              {passed ? ` : ${passLabel}` : ' : les questions ratées reviendront dans ta révision.'}
             </p>
             <button type="button" className="p-btn ghost" onClick={retry}>
               Recommencer
@@ -211,6 +212,20 @@ export function Quiz({ lessonId, questions }: { lessonId: string; questions: Que
         )}
       </div>
     </section>
+  );
+}
+
+export function Quiz({ lessonId, questions }: { lessonId: string; questions: Question[] }) {
+  const best = useDataIa().lessons[lessonId];
+  const items = useMemo(() => questions.map((q, i) => ({ key: qKey(lessonId, i), q })), [lessonId, questions]);
+  return (
+    <QuizCore
+      items={items}
+      title="Quiz"
+      passLabel="leçon réussie."
+      badge={best?.quizBest != null ? <span className="p-tag">Meilleur score : {best.quizBest} / {best.quizTotal}</span> : undefined}
+      onSubmit={(score) => recordQuiz(lessonId, score, questions.length)}
+    />
   );
 }
 
@@ -367,6 +382,119 @@ export function SqlBox({ ex, n }: { ex: SqlExercise; n: number }) {
         </p>
       )}
       {state.res && <ResultTable r={state.res} />}
+      {showSol && (
+        <figure className="di-code">
+          <pre>
+            <code>{ex.solution}</code>
+          </pre>
+          <figcaption>Une solution possible parmi d’autres</figcaption>
+        </figure>
+      )}
+    </div>
+  );
+}
+
+/** Exercice Python : éditeur, exécution dans le navigateur (Pyodide), tests automatiques. */
+export function PyBox({ ex, n }: { ex: PyExercise; n: number }) {
+  const solved = !!useDataIa().py?.[ex.id];
+  const [code, setCode] = useState(ex.starter);
+  const [busy, setBusy] = useState<'' | 'run' | 'loading'>('');
+  const [res, setRes] = useState<(PyResult & { verify: boolean }) | null>(null);
+  const [showHint, setShowHint] = useState(false);
+  const [showSol, setShowSol] = useState(false);
+  const area = useRef<HTMLTextAreaElement>(null);
+
+  useEffect(() => {
+    if (area.current) {
+      area.current.style.height = 'auto';
+      area.current.style.height = `${Math.max(140, area.current.scrollHeight)}px`;
+    }
+  }, [code]);
+
+  async function go(verify: boolean) {
+    setBusy('run');
+    setRes(null);
+    const r = await runPython(code, ex.tests, verify, () => setBusy('loading'));
+    if (verify && r.status === 'ok') recordPy(ex.id);
+    setRes({ ...r, verify });
+    setBusy('');
+  }
+
+  return (
+    <div className="p-card flat di-sql">
+      <div className="p-card-head" style={{ marginBottom: '0.5rem' }}>
+        <h3>Exercice Python {n}</h3>
+        {solved ? <span className="p-tag ok">Réussi</span> : <span className="p-tag">À faire</span>}
+      </div>
+      <p>
+        <Inline text={ex.prompt} />
+      </p>
+      <label className="p-field">
+        <span>Ton code</span>
+        <textarea
+          ref={area}
+          className="di-editor"
+          spellCheck={false}
+          autoCapitalize="off"
+          autoCorrect="off"
+          value={code}
+          onChange={(e) => setCode(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === 'Tab') {
+              e.preventDefault();
+              const t = e.currentTarget;
+              const a = t.selectionStart;
+              setCode(code.slice(0, a) + '    ' + code.slice(t.selectionEnd));
+              requestAnimationFrame(() => t.setSelectionRange(a + 4, a + 4));
+            } else if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) {
+              e.preventDefault();
+              void go(true);
+            }
+          }}
+        />
+      </label>
+      <div className="p-row">
+        <button type="button" className="p-btn sm" disabled={!!busy} onClick={() => go(true)}>
+          Vérifier
+        </button>
+        <button type="button" className="p-btn ghost sm" disabled={!!busy} onClick={() => go(false)}>
+          Exécuter sans vérifier
+        </button>
+        {ex.hint && (
+          <button type="button" className="p-btn quiet sm" onClick={() => setShowHint((s) => !s)}>
+            Indice
+          </button>
+        )}
+        <button type="button" className="p-btn quiet sm" onClick={() => setShowSol((s) => !s)}>
+          {showSol ? 'Masquer la solution' : 'Voir une solution'}
+        </button>
+        <button type="button" className="p-btn quiet sm" onClick={() => { setCode(ex.starter); setRes(null); }}>
+          Réinitialiser
+        </button>
+      </div>
+      {busy === 'loading' && <p className="small muted">Premier lancement : chargement de Python dans ton navigateur (environ 12 Mo, une seule fois)…</p>}
+      {busy === 'run' && <p className="small muted">Exécution…</p>}
+      {showHint && ex.hint && (
+        <p className="small">
+          <strong>Indice : </strong>
+          <Inline text={ex.hint} />
+        </p>
+      )}
+      {res && res.status === 'ok' && <p className="di-why ok">{res.verify ? 'Bravo, tous les tests passent.' : 'Exécuté sans erreur.'}</p>}
+      {res && res.status === 'ko' && <p className="di-why ko">Test non validé : {res.msg}</p>}
+      {res && (res.status === 'error' || res.status === 'timeout') && (
+        <p className="di-why ko">
+          <code>{res.msg}</code>
+        </p>
+      )}
+      {res?.stdout && (
+        <figure className="di-code">
+          <pre>
+            <code>{res.stdout}</code>
+          </pre>
+          <figcaption>Sortie de print()</figcaption>
+        </figure>
+      )}
       {showSol && (
         <figure className="di-code">
           <pre>

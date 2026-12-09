@@ -63,6 +63,10 @@
       "text": "Conséquence : le **parallélisme maximal** d’un groupe est le nombre de partitions. Avec 6 partitions, un 7e consommateur reste inactif."
     },
     {
+      "type": "lab",
+      "lab": "kafka-partitions"
+    },
+    {
       "type": "h",
       "text": "Temps d’événement contre temps de traitement"
     },
@@ -106,6 +110,10 @@
     {
       "type": "p",
       "text": "Un **watermark** est l’estimation du système : « j’ai probablement reçu tous les événements antérieurs à 10 h 05 ». Quand le watermark dépasse la fin d’une fenêtre, on peut émettre son résultat. Les événements arrivés après sont **en retard** : on les ignore, ou on met à jour le résultat pendant un délai toléré (*allowed lateness*). C’est un compromis entre **exactitude** et **latence**."
+    },
+    {
+      "type": "lab",
+      "lab": "fenetres-watermark"
     },
     {
       "type": "h",
@@ -219,5 +227,15 @@
       "why": "Les doublons éventuels réécrivent la même ligne, sans effet supplémentaire."
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-09",
+  "python": [
+    {
+      "id": "py-fenetres",
+      "prompt": "Écris `compter_par_fenetre(temps, taille)` : `temps` est une liste de temps d’événement en minutes, `taille` la durée d’une fenêtre fixe. Renvoie un dictionnaire **début de fenêtre → nombre d’événements**. Une fenêtre commence à `(t // taille) * taille`.",
+      "starter": "def compter_par_fenetre(temps, taille):\n    \"\"\"Renvoie {début de fenêtre: nombre d'événements}.\"\"\"\n    resultat = {}\n    # À toi\n    return resultat\n\n\nprint(compter_par_fenetre([0.5, 3.2, 5.1, 9.9, 10.0], 5))\n",
+      "solution": "def compter_par_fenetre(temps, taille):\n    resultat = {}\n    for t in temps:\n        debut = (t // taille) * taille\n        resultat[debut] = resultat.get(debut, 0) + 1\n    return resultat\n",
+      "tests": "assert compter_par_fenetre([0.5, 3.2, 5.1, 9.9, 10.0], 5) == {0: 2, 5: 2, 10: 1}, \"10.0 appartient à la fenêtre qui commence à 10, pas à celle de 5.\"\nassert compter_par_fenetre([], 5) == {}, \"Aucun événement : dictionnaire vide.\"\nassert compter_par_fenetre([7, 1, 8], 5) == {0: 1, 5: 2}, \"L’ordre d’arrivée ne compte pas : seul le temps d’événement détermine la fenêtre.\"\n",
+      "hint": "`t // taille` donne le numéro de la fenêtre ; `resultat.get(debut, 0) + 1` incrémente le compteur."
+    }
+  ]
 }

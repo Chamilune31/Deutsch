@@ -109,6 +109,10 @@
       "text": "Un LLM génère du texte plausible, pas du texte vérifié. Les **hallucinations** (affirmations fausses mais convaincantes) viennent de là : c’est pourquoi on lui fournit des sources (RAG) et qu’on évalue ses réponses."
     },
     {
+      "type": "lab",
+      "lab": "temperature"
+    },
+    {
       "type": "key",
       "items": [
         "Texte → tokens → embeddings + position → blocs transformer → probabilités du token suivant.",
@@ -187,5 +191,23 @@
       "why": "Fenêtre de contexte, longueur de réponse et prix sont exprimés en tokens."
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-09",
+  "python": [
+    {
+      "id": "py-softmax",
+      "prompt": "Écris `softmax(logits, temperature=1.0)` qui renvoie les probabilités `exp(l / T) / somme`. Pour éviter les dépassements avec de grands logits, **soustrais le maximum** avant l’exponentielle (le résultat ne change pas).",
+      "starter": "import math\n\n\ndef softmax(logits, temperature=1.0):\n    \"\"\"Renvoie une liste de probabilités de même longueur que logits.\"\"\"\n    # À toi\n    return [1 / len(logits)] * len(logits)\n\n\nprint(softmax([3.2, 2.9, 2.1], 1.0))\n",
+      "solution": "import math\n\n\ndef softmax(logits, temperature=1.0):\n    z = [l / temperature for l in logits]\n    m = max(z)\n    e = [math.exp(v - m) for v in z]\n    s = sum(e)\n    return [v / s for v in e]\n",
+      "tests": "p = softmax([3.2, 2.9, 2.1])\nassert abs(sum(p) - 1) < 1e-9, \"Les probabilités doivent sommer à 1.\"\nassert p[0] > p[1] > p[2], \"Un logit plus grand doit donner une probabilité plus grande.\"\nassert softmax([1.0, 1.0]) == [0.5, 0.5], \"Deux logits égaux : 50 % chacun.\"\nassert softmax([3.2, 2.9, 2.1], 0.05)[0] > 0.99, \"À très basse température, le token le plus probable doit l’emporter presque sûrement.\"\nassert abs(softmax([1000, 1001])[1] - 0.7310585786) < 1e-6, \"Avec de grands logits, soustrais le maximum pour éviter un dépassement (OverflowError).\"\n",
+      "hint": "Divise par la température, soustrais `max(z)`, applique `math.exp`, puis divise par la somme."
+    },
+    {
+      "id": "py-bpe",
+      "prompt": "Le tokeniseur BPE fusionne à chaque étape la **paire de symboles voisins la plus fréquente**. Écris `paire_frequente(symboles)` (en cas d’égalité, la paire rencontrée en premier) et `fusionner(symboles, paire)` qui remplace chaque occurrence de la paire par un seul symbole.",
+      "starter": "def paire_frequente(symboles):\n    \"\"\"symboles : liste de chaînes. Renvoie le tuple (a, b) le plus fréquent parmi les voisins.\"\"\"\n    # À toi\n    return None\n\n\ndef fusionner(symboles, paire):\n    \"\"\"Remplace chaque paire voisine (a, b) par le symbole a + b.\"\"\"\n    # À toi\n    return symboles\n\n\ns = list(\"banane\")\np = paire_frequente(s)\nprint(p, fusionner(s, p) if p else s)\n",
+      "solution": "def paire_frequente(symboles):\n    comptes = {}\n    for a, b in zip(symboles, symboles[1:]):\n        comptes[(a, b)] = comptes.get((a, b), 0) + 1\n    if not comptes:\n        return None\n    return max(comptes, key=comptes.get)\n\n\ndef fusionner(symboles, paire):\n    out, i = [], 0\n    while i < len(symboles):\n        if i < len(symboles) - 1 and (symboles[i], symboles[i + 1]) == paire:\n            out.append(symboles[i] + symboles[i + 1])\n            i += 2\n        else:\n            out.append(symboles[i])\n            i += 1\n    return out\n",
+      "tests": "assert paire_frequente(list(\"banane\")) == (\"a\", \"n\"), \"Dans b-a-n-a-n-e, la paire (a, n) apparaît deux fois.\"\nassert fusionner(list(\"banane\"), (\"a\", \"n\")) == [\"b\", \"an\", \"an\", \"e\"], \"Chaque « a n » doit devenir le symbole « an ».\"\nassert paire_frequente([\"x\"]) is None, \"Un seul symbole : aucune paire, renvoie None.\"\nassert fusionner(list(\"aaa\"), (\"a\", \"a\")) == [\"aa\", \"a\"], \"Les fusions ne se chevauchent pas : « aaa » devient [« aa », « a »].\"\nassert paire_frequente(list(\"abcd\")) == (\"a\", \"b\"), \"Toutes les paires apparaissent une fois : la première rencontrée, (a, b), l’emporte.\"\n",
+      "hint": "`zip(symboles, symboles[1:])` donne les paires voisines. `max(comptes, key=comptes.get)` renvoie la première clé de compte maximal."
+    }
+  ]
 }

@@ -112,3 +112,87 @@
   .di-pager-next { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { .di-progress span { transition: none; } }
+
+/* Outils de l'accueil */
+.di-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; }
+.p .di-tool { text-decoration: none; display: flex; flex-direction: column; gap: 0.3rem; padding: 1rem; }
+.p a.di-tool:hover { border-color: var(--p-accent); }
+.p .di-tool.hot { border-color: var(--p-warn); background: var(--p-warn-soft); }
+.di-badge { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 99px; background: var(--p-ko); color: #fff; font-size: 0.72rem; font-weight: 800; display: inline-grid; place-items: center; }
+
+/* Révision */
+.di-review { display: flex; flex-direction: column; gap: 0.9rem; max-width: 760px; }
+
+/* Glossaire */
+.di-gloss h2 { font-size: 1.4rem; color: var(--p-accent); border-bottom: 1px solid var(--p-line); padding-bottom: 0.3rem; margin-bottom: 0.6rem; }
+.di-gloss dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem 1.4rem; }
+.di-gloss dt { font-weight: 750; }
+.di-gloss dd { margin: 0.15rem 0 0; font-size: 0.93rem; color: var(--p-ink-2); }
+
+/* Laboratoires */
+.p .di-lab {
+  border: 2px solid var(--p-accent); border-radius: 16px; padding: 1.1rem 1.15rem; display: flex; flex-direction: column; gap: 0.85rem;
+  background: var(--p-surface); margin: 0.4rem 0; font-size: 0.95rem; line-height: 1.5;
+}
+.di-lab header { display: flex; flex-direction: column; gap: 0.2rem; }
+.di-lab-tag { align-self: flex-start; font-size: 0.75rem; font-weight: 800; color: var(--p-on-accent); background: var(--p-accent); padding: 0.15rem 0.55rem; border-radius: 99px; }
+.di-lab h3 { font-size: 1.05rem; }
+.di-lab-note { font-size: 0.82rem; color: var(--p-ink-3); }
+.di-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.6rem 1.2rem; align-items: end; }
+.di-range { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.88rem; font-weight: 650; color: var(--p-ink-2); }
+.di-range b { color: var(--p-ink); font-variant-numeric: tabular-nums; }
+.di-range input { width: 100%; accent-color: var(--p-accent); height: 28px; }
+.di-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.di-chips button {
+  all: unset; cursor: pointer; padding: 0.3rem 0.65rem; border-radius: 99px; border: 1px solid var(--p-line); font-size: 0.84rem; font-weight: 600;
+  background: var(--p-surface); color: var(--p-ink-2);
+}
+.di-chips button.on { background: var(--p-accent); border-color: var(--p-accent); color: var(--p-on-accent); }
+.di-chips button:focus-visible { outline: 3px solid var(--p-accent-2); outline-offset: 2px; }
+.di-bars { display: flex; flex-direction: column; gap: 0.5rem; }
+.di-bar-row { display: grid; grid-template-columns: 5.5rem 1fr auto; gap: 0.6rem; align-items: center; }
+.di-bar { position: relative; height: 26px; background: var(--p-line-2); border-radius: 7px; overflow: hidden; }
+.di-bar i { position: absolute; inset: 0 auto 0 0; background: var(--p-accent); border-radius: 7px; transition: width 0.2s; opacity: 0.85; }
+.di-bar b { position: relative; z-index: 1; font-size: 0.82rem; padding-left: 0.5rem; line-height: 26px; font-variant-numeric: tabular-nums; mix-blend-mode: normal; }
+.di-stats { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.di-stat { background: var(--p-sunken); border-radius: 10px; padding: 0.5rem 0.75rem; display: flex; flex-direction: column; min-width: 110px; }
+.di-stat b { font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.di-stat span { font-size: 0.78rem; color: var(--p-ink-2); font-weight: 600; }
+.di-stat.ok b { color: var(--p-ok); }
+.di-stat.ko b { color: var(--p-ko); }
+.di-lanes { display: flex; flex-direction: column; gap: 0.35rem; }
+.di-lane { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem; align-items: center; background: var(--p-sunken); border-radius: 9px; padding: 0.35rem 0.5rem; }
+.di-lane-h { font-weight: 750; font-size: 0.9rem; }
+.di-lane-h small { font-weight: 600; color: var(--p-ink-3); }
+.di-lane-msgs { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.di-msg { color: #fff; font-size: 0.75rem; font-weight: 800; padding: 0.15rem 0.4rem; border-radius: 6px; font-variant-numeric: tabular-nums; }
+.di-lab svg text { font-family: var(--p-font); font-size: 11px; fill: var(--p-ink-3); }
+.di-lab svg .grid { stroke: var(--p-line); }
+.di-lab svg .curve { stroke: var(--p-ink-3); stroke-width: 2; }
+.di-lab svg .path { stroke: var(--p-accent); stroke-width: 1.6; stroke-dasharray: 4 3; }
+.di-lab svg .step { fill: var(--p-accent); }
+.di-lab svg .start { fill: var(--p-ko); }
+.di-lab svg .cur { fill: var(--p-accent); stroke: var(--p-surface); stroke-width: 2; }
+.di-timeline .dot { fill: var(--p-accent); }
+.di-timeline .link { stroke: var(--p-line); }
+.di-timeline .late { fill: var(--p-ko); stroke: var(--p-ko); }
+.di-timeline .lbl { font-weight: 700; }
+.di-lab-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; align-items: center; }
+.di-cm { display: grid; grid-template-columns: auto 1fr 1fr; gap: 4px; font-size: 0.88rem; }
+.di-cm span { padding: 0.55rem; border-radius: 8px; text-align: center; font-weight: 750; font-variant-numeric: tabular-nums; }
+.di-cm .h { background: none; color: var(--p-ink-2); font-weight: 650; font-size: 0.8rem; }
+.di-cm .ok { background: var(--p-ok-soft); color: var(--p-ok); }
+.di-cm .ko { background: var(--p-ko-soft); color: var(--p-ko); }
+.di-hits { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.di-hits li { background: var(--p-sunken); border-radius: 10px; padding: 0.55rem 0.75rem; }
+.di-hits li.rel { outline: 2px solid var(--p-ok); }
+.p .di-lab .di-table td, .p .di-lab .di-table th { min-width: 0; }
+
+@media (max-width: 900px) { .di-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .di-gloss dl { grid-template-columns: 1fr; }
+  .di-lab-grid { grid-template-columns: 1fr; }
+  .di-lane { grid-template-columns: 1fr; }
+  .p .di-lab { padding: 0.9rem; }
+}
+@media (prefers-reduced-motion: reduce) { .di-bar i { transition: none; } }

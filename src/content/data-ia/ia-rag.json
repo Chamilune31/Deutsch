@@ -85,6 +85,10 @@
       ]
     },
     {
+      "type": "lab",
+      "lab": "bm25"
+    },
+    {
       "type": "h",
       "text": "Évaluer séparément la recherche et la réponse"
     },
@@ -195,5 +199,23 @@
       "why": "Le contenu retrouvé doit être traité comme une donnée, pas comme une consigne."
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-09",
+  "python": [
+    {
+      "id": "py-cosinus",
+      "prompt": "Écris `cosinus(a, b)` qui renvoie la **similarité cosinus** de deux vecteurs : produit scalaire divisé par le produit des normes. Si l’un des vecteurs est nul, renvoie 0.0.",
+      "starter": "import math\n\n\ndef cosinus(a, b):\n    # À toi\n    return 0.0\n\n\nprint(cosinus([1, 2, 3], [2, 4, 6]))\n",
+      "solution": "import math\n\n\ndef cosinus(a, b):\n    produit = sum(x * y for x, y in zip(a, b))\n    na = math.sqrt(sum(x * x for x in a))\n    nb = math.sqrt(sum(y * y for y in b))\n    return produit / (na * nb) if na and nb else 0.0\n",
+      "tests": "assert abs(cosinus([1, 2, 3], [2, 4, 6]) - 1) < 1e-9, \"Deux vecteurs de même direction : similarité 1.\"\nassert abs(cosinus([1, 0], [0, 1])) < 1e-9, \"Deux vecteurs orthogonaux : similarité 0.\"\nassert abs(cosinus([1, 1], [-1, -1]) + 1) < 1e-9, \"Deux vecteurs opposés : similarité −1.\"\nassert cosinus([0, 0], [1, 2]) == 0.0, \"Un vecteur nul : renvoie 0.0 sans diviser par zéro.\"\n",
+      "hint": "Produit scalaire : `sum(x * y for x, y in zip(a, b))`. Norme : `math.sqrt(sum(x * x for x in a))`."
+    },
+    {
+      "id": "py-decoupage",
+      "prompt": "Écris `decouper(mots, taille, chevauchement)` qui découpe une liste de mots en morceaux de `taille` mots, chaque morceau reprenant les `chevauchement` derniers mots du précédent. Le dernier morceau peut être plus court ; on s’arrête dès que la fin est atteinte. Une liste vide donne `[]`.",
+      "starter": "def decouper(mots, taille, chevauchement):\n    morceaux = []\n    # À toi\n    return morceaux\n\n\nprint(decouper(\"le chat dort sur le canapé du salon\".split(), 3, 1))\n",
+      "solution": "def decouper(mots, taille, chevauchement):\n    morceaux = []\n    debut = 0\n    while debut < len(mots):\n        morceaux.append(mots[debut:debut + taille])\n        if debut + taille >= len(mots):\n            break\n        debut += taille - chevauchement\n    return morceaux\n",
+      "tests": "assert decouper(list(\"abcdefg\"), 3, 1) == [list(\"abc\"), list(\"cde\"), list(\"efg\")], \"Pas de 3 − 1 = 2 mots : abc, cde, efg.\"\nassert decouper(list(\"abcdefgh\"), 3, 1) == [list(\"abc\"), list(\"cde\"), list(\"efg\"), list(\"gh\")], \"Le dernier morceau peut être plus court : gh.\"\nassert decouper([], 3, 1) == [], \"Une liste vide donne une liste vide.\"\nassert decouper(list(\"abcd\"), 4, 2) == [list(\"abcd\")], \"Si tout tient dans un morceau, on s’arrête là.\"\n",
+      "hint": "Avance de `taille - chevauchement` à chaque tour, et arrête-toi quand `debut + taille >= len(mots)`."
+    }
+  ]
 }

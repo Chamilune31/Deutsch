@@ -202,5 +202,15 @@
       "solution": "WITH r AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY client_id ORDER BY maj_le DESC) AS rn FROM clients_bruts) SELECT client_id, email, pays, maj_le FROM r WHERE rn = 1",
       "hint": "Le motif de dédoublonnage : ROW_NUMBER() dans une CTE, puis WHERE rn = 1."
     }
+  ],
+  "python": [
+    {
+      "id": "py-dedoublonner",
+      "prompt": "Écris `dedoublonner(lignes)` : chaque ligne est un dictionnaire avec au moins `id` et `maj_le` (date au format AAAA-MM-JJ). Garde **la version la plus récente de chaque id** et renvoie la liste triée par id. La fonction doit être **idempotente** : l’appliquer deux fois donne le même résultat.",
+      "starter": "def dedoublonner(lignes):\n    \"\"\"Renvoie une ligne par id (la plus récente selon maj_le), triée par id.\"\"\"\n    # À toi\n    return lignes\n",
+      "solution": "def dedoublonner(lignes):\n    dernieres = {}\n    for ligne in lignes:\n        actuelle = dernieres.get(ligne[\"id\"])\n        if actuelle is None or ligne[\"maj_le\"] > actuelle[\"maj_le\"]:\n            dernieres[ligne[\"id\"]] = ligne\n    return [dernieres[i] for i in sorted(dernieres)]\n",
+      "tests": "brutes = [\n    {\"id\": 1, \"email\": \"a@ex.fr\", \"maj_le\": \"2026-12-01\"},\n    {\"id\": 2, \"email\": \"b@ex.lu\", \"maj_le\": \"2026-12-01\"},\n    {\"id\": 1, \"email\": \"a2@ex.fr\", \"maj_le\": \"2026-12-03\"},\n    {\"id\": 2, \"email\": \"b0@ex.lu\", \"maj_le\": \"2026-11-20\"},\n]\npropres = dedoublonner(brutes)\nassert [l[\"id\"] for l in propres] == [1, 2], \"Une seule ligne par id, triées par id.\"\nassert propres[0][\"email\"] == \"a2@ex.fr\", \"Pour l’id 1, c’est la version du 2026-12-03 qui doit rester.\"\nassert propres[1][\"email\"] == \"b@ex.lu\", \"Pour l’id 2, la version du 2026-12-01 est plus récente que celle du 2026-11-20.\"\nassert dedoublonner(propres) == propres, \"La fonction doit être idempotente : la relancer ne change rien.\"\n",
+      "hint": "Un dictionnaire `id → ligne la plus récente` ; les dates AAAA-MM-JJ se comparent comme du texte."
+    }
   ]
 }

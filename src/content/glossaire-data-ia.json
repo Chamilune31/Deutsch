@@ -1,0 +1,372 @@
+[
+ {
+  "terme": "ACID",
+  "def": "Garanties d’une transaction : atomicité (tout ou rien), cohérence, isolation entre transactions concurrentes, durabilité après validation.",
+  "lecon": "de-replication-partitionnement"
+ },
+ {
+  "terme": "Agent",
+  "def": "Système où un modèle planifie, appelle des outils, observe les résultats et recommence jusqu’à atteindre un objectif.",
+  "lecon": "ia-agents-mcp"
+ },
+ {
+  "terme": "Asymétrie des données",
+  "def": "Répartition inégale des lignes entre partitions, souvent due à une clé très fréquente : une tâche dure beaucoup plus longtemps que les autres.",
+  "lecon": "de-spark-batch",
+  "en": "skew"
+ },
+ {
+  "terme": "Attention",
+  "def": "Mécanisme qui permet à chaque token de pondérer l’information des autres tokens via des requêtes, clés et valeurs.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "AUC",
+  "def": "Aire sous la courbe ROC : 0,5 pour un modèle au hasard, 1 pour un modèle parfait.",
+  "lecon": "ia-evaluer-modele"
+ },
+ {
+  "terme": "Backfill",
+  "def": "Recalcul d’une période passée en relançant un pipeline pour chaque date ; simple si les tâches sont idempotentes.",
+  "lecon": "de-orchestration-qualite"
+ },
+ {
+  "terme": "Batch",
+  "def": "Traitement par lots d’un ensemble de données borné, à intervalles réguliers.",
+  "lecon": "de-cycle-de-vie"
+ },
+ {
+  "terme": "BM25",
+  "def": "Méthode classique de recherche par mots-clés qui pondère les termes communs selon leur fréquence et leur rareté.",
+  "lecon": "ia-rag"
+ },
+ {
+  "terme": "Capture des changements",
+  "def": "Lecture continue des modifications d’une base source (insertions, mises à jour, suppressions) pour les répliquer ailleurs.",
+  "lecon": "de-cycle-de-vie",
+  "en": "CDC"
+ },
+ {
+  "terme": "Clé de substitution",
+  "def": "Identifiant technique sans signification métier, utilisé dans les dimensions, notamment pour garder plusieurs versions d’une même entité.",
+  "lecon": "de-modelisation-dimensionnelle",
+  "en": "surrogate key"
+ },
+ {
+  "terme": "Compaction",
+  "def": "Regroupement de nombreux petits fichiers en fichiers plus gros pour accélérer les lectures.",
+  "lecon": "de-lakehouse"
+ },
+ {
+  "terme": "Compatibilité ascendante",
+  "def": "L’ancien code sait lire les données écrites par le nouveau code, en ignorant ce qu’il ne connaît pas.",
+  "lecon": "de-encodage-schemas",
+  "en": "forward compatibility"
+ },
+ {
+  "terme": "Compatibilité descendante",
+  "def": "Le nouveau code sait lire les données écrites par l’ancien code.",
+  "lecon": "de-encodage-schemas",
+  "en": "backward compatibility"
+ },
+ {
+  "terme": "Contrat de données",
+  "def": "Engagement d’une équipe productrice sur le schéma, le sens, la fraîcheur et la qualité des données qu’elle publie.",
+  "lecon": "de-encodage-schemas",
+  "en": "data contract"
+ },
+ {
+  "terme": "CTE",
+  "def": "Expression de table commune : sous-requête nommée avec WITH … AS, qui découpe une requête en étapes lisibles.",
+  "lecon": "de-sql-analytique"
+ },
+ {
+  "terme": "DAG",
+  "def": "Graphe orienté acyclique : les tâches d’un pipeline et leurs dépendances, sans cycle.",
+  "lecon": "de-orchestration-qualite"
+ },
+ {
+  "terme": "Dérive de concept",
+  "def": "Changement de la relation entre les entrées et la sortie : les mêmes profils ne se comportent plus pareil.",
+  "lecon": "ia-ml-production",
+  "en": "concept drift"
+ },
+ {
+  "terme": "Dimension",
+  "def": "Table descriptive d’un modèle en étoile (client, produit, date), qui donne le contexte des faits.",
+  "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Dropout",
+  "def": "Régularisation qui éteint au hasard des neurones pendant l’entraînement.",
+  "lecon": "ia-reseaux-neurones"
+ },
+ {
+  "terme": "Élagage de partitions",
+  "def": "Le moteur ne lit que les dossiers ou fichiers correspondant au filtre, par exemple une seule date.",
+  "lecon": "de-stockage-olap",
+  "en": "partition pruning"
+ },
+ {
+  "terme": "ELT",
+  "def": "Charger les données brutes dans l’entrepôt, puis les transformer sur place ; s’oppose à l’ETL, qui transforme avant de charger.",
+  "lecon": "de-cycle-de-vie"
+ },
+ {
+  "terme": "Embedding",
+  "def": "Vecteur de nombres qui représente un token ou un texte ; des sens proches donnent des vecteurs proches.",
+  "lecon": "ia-rag"
+ },
+ {
+  "terme": "Entropie croisée",
+  "def": "Fonction de perte des classifieurs : elle pénalise une faible probabilité attribuée à la bonne classe.",
+  "lecon": "ia-reseaux-neurones",
+  "en": "cross-entropy"
+ },
+ {
+  "terme": "Évaluation paresseuse",
+  "def": "Spark n’exécute rien tant qu’aucune action (écriture, comptage) ne le demande, ce qui lui permet d’optimiser tout le plan.",
+  "lecon": "de-spark-batch",
+  "en": "lazy evaluation"
+ },
+ {
+  "terme": "Fait",
+  "def": "Mesure numérique d’un processus métier (montant, quantité) stockée dans la table centrale d’un schéma en étoile.",
+  "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Feature store",
+  "def": "Système qui centralise la définition des features et les sert de façon cohérente à l’entraînement et en production.",
+  "lecon": "ia-ml-production"
+ },
+ {
+  "terme": "Fenêtre (streaming)",
+  "def": "Découpage d’un flux en intervalles de temps : fixes, glissants ou sessions.",
+  "lecon": "de-streaming-kafka",
+  "en": "window"
+ },
+ {
+  "terme": "Fenêtre de contexte",
+  "def": "Nombre maximal de tokens qu’un LLM peut prendre en compte à la fois.",
+  "lecon": "ia-transformers-llm",
+  "en": "context window"
+ },
+ {
+  "terme": "Few-shot",
+  "def": "Prompt qui contient quelques exemples de la tâche attendue.",
+  "lecon": "ia-rag"
+ },
+ {
+  "terme": "Fonction de fenêtre",
+  "def": "Fonction SQL (ROW_NUMBER, LAG, SUM OVER…) calculée sur un groupe de lignes sans les fusionner.",
+  "lecon": "de-sql-analytique",
+  "en": "window function"
+ },
+ {
+  "terme": "Fuite de données",
+  "def": "Information indisponible au moment de la prédiction qui se glisse dans l’entraînement et gonfle les résultats.",
+  "lecon": "ia-projet-bout-en-bout",
+  "en": "data leakage"
+ },
+ {
+  "terme": "Grain",
+  "def": "Ce que représente exactement une ligne d’une table de faits.",
+  "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Groupe de consommateurs",
+  "def": "Ensemble de consommateurs Kafka qui se partagent les partitions d’un topic, chacune lue par un seul membre.",
+  "lecon": "de-streaming-kafka",
+  "en": "consumer group"
+ },
+ {
+  "terme": "Hallucination",
+  "def": "Affirmation fausse mais plausible produite par un modèle de langage.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "IA juge",
+  "def": "Utilisation d’un modèle pour noter les réponses d’un autre ; utile mais sujet à des biais (position, longueur).",
+  "lecon": "ia-evaluation-genai",
+  "en": "AI as a judge"
+ },
+ {
+  "terme": "Idempotence",
+  "def": "Propriété d’une tâche dont la relance produit le même résultat qu’une exécution unique.",
+  "lecon": "de-orchestration-qualite"
+ },
+ {
+  "terme": "Injection de prompt",
+  "def": "Instructions malveillantes insérées dans un texte que le modèle lit, pour détourner son comportement.",
+  "lecon": "ia-rag",
+  "en": "prompt injection"
+ },
+ {
+  "terme": "Jointure par diffusion",
+  "def": "Jointure où la petite table est copiée sur chaque machine, ce qui évite de déplacer la grande.",
+  "lecon": "de-spark-batch",
+  "en": "broadcast join"
+ },
+ {
+  "terme": "Lakehouse",
+  "def": "Lac de fichiers ouverts (Parquet) doté d’une couche de métadonnées transactionnelle : Delta Lake, Iceberg ou Hudi.",
+  "lecon": "de-lakehouse"
+ },
+ {
+  "terme": "Lignage",
+  "def": "Traçabilité d’une donnée : ses sources et les transformations qu’elle a subies.",
+  "lecon": "de-cycle-de-vie",
+  "en": "lineage"
+ },
+ {
+  "terme": "LoRA",
+  "def": "Affinage économe : on gèle le modèle et on entraîne de petites matrices ajoutées.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "Masque causal",
+  "def": "Empêche un token de voir les tokens suivants pendant l’entraînement d’un modèle génératif.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "MCP",
+  "def": "Model Context Protocol : protocole ouvert qui relie les applications d’IA à des serveurs exposant outils, ressources et prompts.",
+  "lecon": "ia-agents-mcp"
+ },
+ {
+  "terme": "Médaillon",
+  "def": "Organisation d’un lakehouse en couches bronze (brut), argent (propre) et or (métier).",
+  "lecon": "de-lakehouse"
+ },
+ {
+  "terme": "Offset",
+  "def": "Position d’un message dans une partition Kafka ; le groupe de consommateurs mémorise le dernier offset traité.",
+  "lecon": "de-streaming-kafka"
+ },
+ {
+  "terme": "OLAP",
+  "def": "Traitement analytique : de grosses requêtes sur beaucoup de lignes et peu de colonnes.",
+  "lecon": "de-stockage-olap"
+ },
+ {
+  "terme": "OLTP",
+  "def": "Traitement transactionnel : de nombreuses petites lectures et écritures par clé.",
+  "lecon": "de-stockage-olap"
+ },
+ {
+  "terme": "Parquet",
+  "def": "Format de fichier ouvert, en colonnes, compressé et autodescriptif, standard de l’analytique.",
+  "lecon": "de-stockage-olap"
+ },
+ {
+  "terme": "Précision",
+  "def": "Part des prédictions positives qui sont justes : VP / (VP + FP).",
+  "lecon": "ia-evaluer-modele",
+  "en": "precision"
+ },
+ {
+  "terme": "RAG",
+  "def": "Génération augmentée par la recherche : retrouver des passages pertinents puis générer la réponse à partir d’eux.",
+  "lecon": "ia-rag"
+ },
+ {
+  "terme": "Rappel",
+  "def": "Part des cas réellement positifs retrouvés : VP / (VP + FN).",
+  "lecon": "ia-evaluer-modele",
+  "en": "recall"
+ },
+ {
+  "terme": "Registre de schémas",
+  "def": "Service qui stocke les schémas des messages et refuse les changements incompatibles.",
+  "lecon": "de-encodage-schemas",
+  "en": "schema registry"
+ },
+ {
+  "terme": "Réplication",
+  "def": "Copie des mêmes données sur plusieurs machines, pour la tolérance aux pannes et la répartition des lectures.",
+  "lecon": "de-replication-partitionnement"
+ },
+ {
+  "terme": "Retard de réplication",
+  "def": "Délai pendant lequel un suiveur n’a pas encore reçu les dernières écritures du leader.",
+  "lecon": "de-replication-partitionnement",
+  "en": "replication lag"
+ },
+ {
+  "terme": "Rétropropagation",
+  "def": "Calcul des gradients de la perte par dérivation en chaîne, de la sortie vers l’entrée du réseau.",
+  "lecon": "ia-reseaux-neurones",
+  "en": "backpropagation"
+ },
+ {
+  "terme": "SCD de type 2",
+  "def": "Dimension à évolution lente qui ajoute une ligne par version, avec dates de validité.",
+  "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Schéma en étoile",
+  "def": "Table de faits centrale reliée à des tables de dimensions.",
+  "lecon": "de-modelisation-dimensionnelle",
+  "en": "star schema"
+ },
+ {
+  "terme": "Sharding",
+  "def": "Partitionnement des données d’une base sur plusieurs machines, par plages ou par hachage.",
+  "lecon": "de-replication-partitionnement"
+ },
+ {
+  "terme": "Shuffle",
+  "def": "Redistribution des lignes entre machines selon une clé (groupBy, join) : l’étape la plus coûteuse de Spark.",
+  "lecon": "de-spark-batch"
+ },
+ {
+  "terme": "Sur-apprentissage",
+  "def": "Le modèle apprend le bruit des exemples par cœur et généralise mal à de nouvelles données.",
+  "lecon": "ia-panorama-ml",
+  "en": "overfitting"
+ },
+ {
+  "terme": "Taux d’apprentissage",
+  "def": "Taille des pas de la descente de gradient ; l’hyperparamètre le plus sensible.",
+  "lecon": "ia-reseaux-neurones",
+  "en": "learning rate"
+ },
+ {
+  "terme": "Température",
+  "def": "Paramètre de génération qui règle le hasard du choix du token suivant.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "Temps d’événement",
+  "def": "Moment où l’événement s’est réellement produit, par opposition au moment où le système le traite.",
+  "lecon": "de-streaming-kafka",
+  "en": "event time"
+ },
+ {
+  "terme": "Token",
+  "def": "Unité de texte manipulée par un LLM : mot, morceau de mot ou caractère.",
+  "lecon": "ia-transformers-llm"
+ },
+ {
+  "terme": "Training-serving skew",
+  "def": "Écart entre la façon dont les features sont calculées à l’entraînement et en production.",
+  "lecon": "ia-ml-production"
+ },
+ {
+  "terme": "Validation croisée",
+  "def": "Évaluation répétée sur k découpages des données d’entraînement, pour une estimation plus stable.",
+  "lecon": "ia-evaluer-modele",
+  "en": "cross-validation"
+ },
+ {
+  "terme": "Voyage dans le temps",
+  "def": "Lecture d’une table telle qu’elle était à une version ou une date passée.",
+  "lecon": "de-lakehouse",
+  "en": "time travel"
+ },
+ {
+  "terme": "Watermark",
+  "def": "Estimation qu’aucun événement antérieur à un instant ne devrait encore arriver ; déclenche l’émission des fenêtres.",
+  "lecon": "de-streaming-kafka"
+ }
+]

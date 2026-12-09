@@ -86,6 +86,10 @@
       ]
     },
     {
+      "type": "lab",
+      "lab": "gradient"
+    },
+    {
       "type": "h",
       "text": "Éviter le sur-apprentissage"
     },
@@ -201,5 +205,15 @@
       "why": "Une époque contient autant de mises à jour que de mini-lots."
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-09",
+  "python": [
+    {
+      "id": "py-descente",
+      "prompt": "Écris `descente(taux, w0, etapes)` : descente de gradient sur la perte f(w) = (w − 2)², dont la dérivée vaut 2(w − 2). Renvoie la **liste des valeurs de w**, de `w0` jusqu’à la dernière étape (donc `etapes + 1` valeurs). Essaie ensuite un taux de 0.1, de 1.0 et de 1.1 avec `print`.",
+      "starter": "def descente(taux, w0, etapes):\n    ws = [w0]\n    # À toi : à chaque étape, w ← w − taux × dérivée\n    return ws\n\n\nprint(descente(0.1, -1, 5))\n",
+      "solution": "def descente(taux, w0, etapes):\n    ws = [w0]\n    for _ in range(etapes):\n        w = ws[-1]\n        ws.append(w - taux * 2 * (w - 2))\n    return ws\n",
+      "tests": "assert len(descente(0.1, -1, 5)) == 6, \"Avec 5 étapes, la liste doit contenir 6 valeurs (w0 compris).\"\nassert descente(0.5, 10, 1) == [10, 2.0], \"Avec un taux de 0.5, un seul pas mène exactement au minimum w = 2.\"\nassert abs(descente(0.1, -1, 60)[-1] - 2) < 1e-3, \"Avec un taux de 0.1, w doit converger vers 2.\"\nassert abs(descente(1.1, 0, 30)[-1]) > 100, \"Avec un taux de 1.1, la descente doit diverger.\"\n",
+      "hint": "`w = ws[-1]` puis `ws.append(w - taux * 2 * (w - 2))`, dans une boucle `for _ in range(etapes)`."
+    }
+  ]
 }

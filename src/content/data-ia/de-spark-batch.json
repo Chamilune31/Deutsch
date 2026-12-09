@@ -153,5 +153,15 @@
       "why": "Le driver est une seule machine : il manquera de mémoire."
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-09",
+  "python": [
+    {
+      "id": "py-repartition",
+      "prompt": "Spark répartit les lignes entre partitions selon un hachage de la clé. Écris `repartir(cles, n)` qui renvoie la **liste du nombre de lignes par partition**, avec la partition `somme des codes des caractères de la clé % n` (utilise `ord`). Puis `asymetrie(comptes)` qui renvoie le rapport entre la plus grosse partition et la moyenne.",
+      "starter": "def repartir(cles, n):\n    \"\"\"cles : liste de chaînes. Renvoie une liste de n entiers : le nombre de clés par partition.\"\"\"\n    comptes = [0] * n\n    # À toi\n    return comptes\n\n\ndef asymetrie(comptes):\n    \"\"\"Plus grosse partition divisée par la taille moyenne (1.0 = parfaitement équilibré).\"\"\"\n    return 1.0\n\n\nprint(repartir([\"a\", \"b\", \"c\", \"d\"], 2))\n",
+      "solution": "def repartir(cles, n):\n    comptes = [0] * n\n    for cle in cles:\n        comptes[sum(ord(c) for c in cle) % n] += 1\n    return comptes\n\n\ndef asymetrie(comptes):\n    moyenne = sum(comptes) / len(comptes)\n    return max(comptes) / moyenne if moyenne else 1.0\n",
+      "tests": "assert repartir([\"a\", \"b\", \"c\", \"d\"], 2) == [2, 2], \"ord('a') = 97 : 'a' et 'c' vont en partition 1, 'b' et 'd' en partition 0, soit [2, 2].\"\nassert sum(repartir([\"client\" + str(i) for i in range(100)], 4)) == 100, \"Toutes les clés doivent être comptées une fois.\"\nassert asymetrie([25, 25, 25, 25]) == 1.0, \"Des partitions égales donnent une asymétrie de 1.0.\"\ncles = [\"gros_client\"] * 90 + [\"c\" + str(i) for i in range(10)]\nassert asymetrie(repartir(cles, 4)) > 3, \"90 lignes sur la même clé : une partition doit concentrer la charge (asymétrie > 3).\"\n",
+      "hint": "`sum(ord(c) for c in cle) % n` donne l’indice de la partition. Pour l’asymétrie : `max(comptes) / (sum(comptes) / len(comptes))`."
+    }
+  ]
 }

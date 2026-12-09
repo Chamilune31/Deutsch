@@ -1,4 +1,5 @@
 import { bookById } from './books';
+import { LABS } from './labIds';
 import type { Block, Lesson } from './types';
 
 /** Vérifie une leçon. Renvoie la liste des problèmes (vide = valide). Utilisé par les tests et par npm run validate. */
@@ -29,6 +30,10 @@ export function validateLesson(l: Lesson, file = l?.id ?? '?'): string[] {
   for (const [i, x] of (l.sql ?? []).entries()) {
     if (!x.id || !x.prompt || !x.setup || !x.solution) err(`exercice SQL ${i + 1} : champ manquant`);
   }
+  for (const [i, x] of (l.python ?? []).entries()) {
+    if (!x.id || !x.prompt || !x.starter || !x.solution || !x.tests) err(`exercice Python ${i + 1} : champ manquant`);
+    else if (!/assert/.test(x.tests)) err(`exercice Python ${i + 1} : les tests doivent contenir des assert`);
+  }
   return e;
 }
 
@@ -48,6 +53,8 @@ function validateBlock(b: Block): string[] {
       return b.rows.every((r) => Array.isArray(r) && r.length === b.head.length) ? [] : ['ligne de tableau de mauvaise longueur'];
     case 'code':
       return nonEmpty(b.code) && nonEmpty(b.lang) ? [] : ['code ou langage manquant'];
+    case 'lab':
+      return LABS[b.lab] ? [] : [`laboratoire inconnu « ${b.lab} »`];
     default:
       return [`type de bloc inconnu`];
   }
@@ -60,8 +67,8 @@ export function validateAllLessons(lessons: Lesson[]): string[] {
   for (const l of lessons) {
     if (ids.has(l.id)) e.push(`id de leçon en double : ${l.id}`);
     ids.add(l.id);
-    for (const x of l.sql ?? []) {
-      if (sqlIds.has(x.id)) e.push(`id d’exercice SQL en double : ${x.id}`);
+    for (const x of [...(l.sql ?? []), ...(l.python ?? [])]) {
+      if (sqlIds.has(x.id)) e.push(`id d’exercice en double : ${x.id}`);
       sqlIds.add(x.id);
     }
   }

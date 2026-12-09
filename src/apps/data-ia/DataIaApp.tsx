@@ -3,9 +3,10 @@ import { Link, NavLink, Route, Routes, useParams } from 'react-router-dom';
 import { Icon } from '../../components/Icons';
 import { BOOKS, bookById, READING_ORDER } from './books';
 import { LESSONS, lessonById, lessonsOf, sqlCount } from './content';
-import { markRead, statusOf, useDataIa, type DataIaState, type LessonStatus } from './progress';
+import { dueReviews, markRead, statusOf, useDataIa, type DataIaState, type LessonStatus } from './progress';
+import { EXAM_SIZE, ExamPage, GLOSSARY, GlossaryPage, ReviewPage } from './pages';
 import { LEVEL_LABEL, TRACKS, type Lesson, type TrackId } from './types';
-import { Blocks, Quiz, SqlBox } from './ui';
+import { Blocks, PyBox, Quiz, SqlBox } from './ui';
 import './data.css';
 
 const STATUS: Record<LessonStatus, { label: string; cls: string }> = {
@@ -29,6 +30,7 @@ export function trackStats(s: DataIaState, t: TrackId) {
 }
 
 function Nav() {
+  const due = dueReviews(useDataIa()).length;
   return (
     <nav className="p-tabs" aria-label="Data Engineering et IA">
       <NavLink to="/data-ia" end>
@@ -39,6 +41,13 @@ function Nav() {
       </NavLink>
       <NavLink to="/data-ia/parcours/ia">
         <Icon name="ia" size={17} /> IA
+      </NavLink>
+      <NavLink to="/data-ia/revision">
+        <Icon name="revision" size={17} /> Révision
+        {due > 0 && <span className="di-badge">{due}</span>}
+      </NavLink>
+      <NavLink to="/data-ia/glossaire">
+        <Icon name="vocabulaire" size={17} /> Glossaire
       </NavLink>
       <NavLink to="/data-ia/bibliotheque">
         <Icon name="book" size={17} /> Bibliothèque
@@ -66,7 +75,9 @@ function LessonRow({ l, s }: { l: Lesson; s: DataIaState }) {
           <span className="small muted">{l.summary}</span>
           <span className="di-meta">
             {LEVEL_LABEL[l.level]}, {l.minutes} min
-            {l.sql?.length ? `, ${l.sql.length} exercice${l.sql.length > 1 ? 's' : ''} SQL` : ''}
+            {l.sql?.length ? `, ${l.sql.length} SQL` : ''}
+            {l.python?.length ? `, ${l.python.length} Python` : ''}
+            {l.blocks.some((b) => b.type === 'lab') ? ', laboratoire' : ''}
           </span>
         </span>
         <span className={`p-tag ${st.cls}`}>{st.label}</span>
@@ -81,13 +92,17 @@ function Home() {
   const toReview = LESSONS.filter((l) => statusOf(s.lessons[l.id]) === 'a-revoir');
   const read = LESSONS.filter((l) => s.lessons[l.id]?.readAt).length;
   const solved = Object.keys(s.sql).length;
+  const pySolved = Object.keys(s.py ?? {}).length;
+  const pyTotal = LESSONS.reduce((n, l) => n + (l.python?.length ?? 0), 0);
+  const labCount = LESSONS.reduce((n, l) => n + l.blocks.filter((b) => b.type === 'lab').length, 0);
+  const due = dueReviews(s).length;
   return (
     <>
       <div className="p-stack">
         <h1>Data Engineering & Intelligence Artificielle</h1>
         <p className="muted di-lead">
-          Deux parcours écrits à partir des ouvrages de référence du domaine, de Kleppmann à Chip Huyen. Chaque leçon renvoie aux chapitres à lire, se
-          termine par un quiz, et certaines proposent des exercices SQL exécutés dans ton navigateur.
+          Deux parcours écrits à partir des ouvrages de référence du domaine, de Kleppmann à Chip Huyen. Chaque leçon renvoie aux chapitres à lire et
+          se termine par un quiz ; beaucoup contiennent des laboratoires interactifs et des exercices SQL ou Python exécutés dans ton navigateur.
         </p>
       </div>
       <Nav />
@@ -118,6 +133,37 @@ function Home() {
             {solved} / {sqlCount()}
           </span>
           <span className="l">exercices SQL réussis</span>
+        </div>
+        <div className="p-kpi">
+          <span className="v">
+            {pySolved} / {pyTotal}
+          </span>
+          <span className="l">exercices Python réussis</span>
+        </div>
+      </div>
+
+      <div className="di-tools">
+        <Link to="/data-ia/revision" className={`p-card di-tool ${due ? 'hot' : ''}`}>
+          <Icon name="revision" size={22} />
+          <strong>Révision</strong>
+          <span className="small muted">{due ? `${due} question${due > 1 ? 's' : ''} à revoir aujourd’hui` : 'Rien à revoir aujourd’hui'}</span>
+        </Link>
+        <Link to="/data-ia/examen/de" className="p-card di-tool">
+          <Icon name="check" size={22} />
+          <strong>Examens de synthèse</strong>
+          <span className="small muted">
+            {EXAM_SIZE} questions par parcours{s.exams?.de || s.exams?.ia ? `, meilleurs scores : ${s.exams?.de ? `${s.exams.de.best}/${s.exams.de.total}` : '—'} et ${s.exams?.ia ? `${s.exams.ia.best}/${s.exams.ia.total}` : '—'}` : ''}
+          </span>
+        </Link>
+        <Link to="/data-ia/glossaire" className="p-card di-tool">
+          <Icon name="vocabulaire" size={22} />
+          <strong>Glossaire</strong>
+          <span className="small muted">{GLOSSARY.length} termes français et anglais</span>
+        </Link>
+        <div className="p-card di-tool">
+          <Icon name="calc" size={22} />
+          <strong>{labCount} laboratoires</strong>
+          <span className="small muted">Des simulations à manipuler dans les leçons : Kafka, watermarks, seuil, gradient, BM25…</span>
         </div>
       </div>
 
@@ -174,6 +220,16 @@ function TrackPage() {
         <p className="small" style={{ marginTop: '0.5rem' }}>
           {st.done} leçon{st.done > 1 ? 's' : ''} réussie{st.done > 1 ? 's' : ''} sur {st.total}. Les leçons se suivent, mais tu peux les ouvrir dans l’ordre que tu veux.
         </p>
+        <div className="p-row" style={{ marginTop: '0.7rem' }}>
+          <Link to={`/data-ia/examen/${t}`} className="p-btn sm">
+            Passer l’examen de synthèse
+          </Link>
+          {s.exams?.[t] && (
+            <span className="small muted">
+              Meilleur score : {s.exams[t].best} / {s.exams[t].total}
+            </span>
+          )}
+        </div>
       </div>
       <ul className="di-list">
         {lessonsOf(t).map((l) => (
@@ -256,6 +312,18 @@ function LessonPage() {
           </p>
           {l.sql.map((x, n) => (
             <SqlBox key={x.id} ex={x} n={n + 1} />
+          ))}
+        </section>
+      )}
+
+      {l.python && l.python.length > 0 && (
+        <section className="p-stack" style={{ gap: '0.8rem' }}>
+          <h2>Exercices Python</h2>
+          <p className="small muted">
+            Python tourne dans ton navigateur (Pyodide), sans serveur. Le premier lancement télécharge environ 12 Mo. Tab insère quatre espaces ; Ctrl + Entrée vérifie.
+          </p>
+          {l.python.map((x, n) => (
+            <PyBox key={x.id} ex={x} n={n + 1} />
           ))}
         </section>
       )}
@@ -355,6 +423,9 @@ export function DataIaApp() {
       <Route path="parcours/:track" element={<TrackPage />} />
       <Route path="lecon/:id" element={<LessonPage />} />
       <Route path="bibliotheque" element={<Library />} />
+      <Route path="revision" element={<ReviewPage nav={<Nav />} />} />
+      <Route path="examen/:track" element={<ExamPage nav={<Nav />} />} />
+      <Route path="glossaire" element={<GlossaryPage nav={<Nav />} />} />
       <Route path="*" element={<Home />} />
     </Routes>
   );

@@ -90,6 +90,11 @@ Elle continue de produire uniquement le contenu d'allemand décrit ci-dessus.
    Leçon en français, rédigée avec tes propres mots (jamais de passages recopiés des livres ; citations de moins de 15 mots au maximum),
    au moins 4 blocs dont un bloc `key`, au moins 5 questions de quiz avec explication, `updatedAt` = date du jour.
    Exercices SQL facultatifs (SQLite) : chaque solution doit s'exécuter et renvoyer des lignes.
+   Exercices Python facultatifs (champ `python`, Python pur sans bibliothèque externe) : `starter` doit s'exécuter
+   sans erreur mais échouer aux tests, `solution` doit les réussir, `tests` = des `assert` avec un message en français.
+   `npm test` les exécute avec Pyodide. Un bloc `{"type": "lab", "lab": "<id>"}` peut réutiliser un laboratoire
+   existant (`src/apps/data-ia/labIds.ts`) ; ne pas en créer de nouveau (c'est du code).
+   Ajouter dans `src/content/glossaire-data-ia.json` les nouveaux termes importants de la leçon (terme, def, lecon, en).
 3. Références : uniquement des ouvrages de `src/apps/data-ia/books.ts`, ou une documentation officielle ajoutée à ce fichier
    (avec l'adresse de la page officielle et un ordre de lecture dans `READING_ORDER`). Pour un fait susceptible d'avoir changé
    (version d'un outil, fonctionnalité récente), vérifier sur la documentation officielle avant d'écrire.

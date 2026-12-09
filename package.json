@@ -6,15 +6,17 @@
   "scripts": {
     "dev": "vite",
     "validate": "tsx scripts/validate-content.ts",
-    "prebuild": "npm run validate",
+    "prebuild": "node scripts/copy-pyodide.mjs && npm run validate",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "predev": "node scripts/copy-pyodide.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.0",
     "@fontsource/barlow-condensed": "^5.3.0",
     "@fontsource/manrope": "^5.3.2",
+    "pyodide": "^314.0.8",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.5",

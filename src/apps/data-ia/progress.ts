@@ -10,15 +10,32 @@ export interface LessonProgress {
   attempts?: number;
 }
 
+/** Révision espacée d'une question ratée : boîte de Leitner et date de prochaine révision. */
+export interface ReviewItem {
+  box: number;
+  due: string; // AAAA-MM-JJ
+}
+
+export interface ExamResult {
+  best: number;
+  total: number;
+  last: number;
+  at: string;
+  attempts: number;
+}
+
 export interface DataIaState {
   version: 1;
   lessons: Record<string, LessonProgress>;
-  sql: Record<string, string>; // id d'exercice -> date de réussite
+  sql: Record<string, string>; // id d'exercice SQL -> date de réussite
+  py?: Record<string, string>; // id d'exercice Python -> date de réussite
+  review?: Record<string, ReviewItem>; // « idLeçon#indexQuestion »
+  exams?: Record<string, ExamResult>; // par parcours
   updatedAt: string;
 }
 
 const KEY = 'plateforme-data-ia-v1';
-const empty = (): DataIaState => ({ version: 1, lessons: {}, sql: {}, updatedAt: '1970-01-01T00:00:00.000Z' });
+const empty = (): DataIaState => ({ version: 1, lessons: {}, sql: {}, py: {}, review: {}, exams: {}, updatedAt: '1970-01-01T00:00:00.000Z' });
 
 function read(): DataIaState {
   try {
@@ -84,6 +101,67 @@ export function recordSql(exId: string) {
   commit({ ...state, updatedAt: now(), sql: { ...state.sql, [exId]: now() } });
 }
 
+export function recordPy(exId: string) {
+  if (state.py?.[exId]) return;
+  commit({ ...state, updatedAt: now(), py: { ...state.py, [exId]: now() } });
+}
+
+// ---------------------------------------------------------------- Révision espacée
+
+/** Intervalles en jours selon la boîte ; au-delà de la dernière boîte, la question est considérée comme acquise. */
+export const INTERVALS = [1, 3, 7, 14, 30];
+export const qKey = (lessonId: string, index: number) => `${lessonId}#${index}`;
+
+export function addDays(day: string, n: number): string {
+  const d = new Date(`${day}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+export const today = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
+
+/** Nouvel état de révision après une réponse. `null` = question acquise, retirée de la révision. */
+export function nextReview(cur: ReviewItem | undefined, correct: boolean, day = today()): ReviewItem | null {
+  if (!correct) return { box: 0, due: addDays(day, INTERVALS[0]) };
+  if (!cur) return null;
+  const box = cur.box + 1;
+  if (box >= INTERVALS.length) return null;
+  return { box, due: addDays(day, INTERVALS[box]) };
+}
+
+/** Enregistre des réponses (quiz, examen ou révision) dans la file de révision. */
+export function recordAnswers(answers: { key: string; correct: boolean }[]) {
+  const review = { ...state.review };
+  let changed = false;
+  for (const a of answers) {
+    const cur = review[a.key];
+    if (a.correct && !cur) continue;
+    const n = nextReview(cur, a.correct);
+    if (n) review[a.key] = n;
+    else delete review[a.key];
+    changed = true;
+  }
+  if (changed) commit({ ...state, updatedAt: now(), review });
+}
+
+export function dueReviews(s: DataIaState, day = today()): string[] {
+  return Object.entries(s.review ?? {})
+    .filter(([, r]) => r.due <= day)
+    .sort((a, b) => (a[1].due < b[1].due ? -1 : 1))
+    .map(([k]) => k);
+}
+
+export function recordExam(track: string, score: number, total: number) {
+  const cur = state.exams?.[track];
+  commit({
+    ...state,
+    updatedAt: now(),
+    exams: { ...state.exams, [track]: { best: Math.max(cur?.best ?? 0, score), total, last: score, at: now(), attempts: (cur?.attempts ?? 0) + 1 } },
+  });
+}
+
 /** Fusion sans perte entre appareils : on garde le meilleur de chaque côté. */
 export function mergeDataIa(a: DataIaState, b: DataIaState): DataIaState {
   const lessons: Record<string, LessonProgress> = { ...a.lessons };
@@ -102,7 +180,16 @@ export function mergeDataIa(a: DataIaState, b: DataIaState): DataIaState {
   }
   const sql = { ...b.sql, ...a.sql };
   for (const [k, v] of Object.entries(b.sql ?? {})) if (a.sql[k] && v < a.sql[k]) sql[k] = v;
-  return { version: 1, lessons, sql, updatedAt: a.updatedAt > b.updatedAt ? a.updatedAt : b.updatedAt };
+  const py = { ...(b.py ?? {}), ...(a.py ?? {}) };
+  const review: Record<string, ReviewItem> = { ...(b.review ?? {}) };
+  const newer = a.updatedAt >= b.updatedAt;
+  for (const [k, v] of Object.entries(a.review ?? {})) if (!review[k] || newer) review[k] = v;
+  const exams: Record<string, ExamResult> = { ...(b.exams ?? {}) };
+  for (const [k, v] of Object.entries(a.exams ?? {})) {
+    const o = exams[k];
+    exams[k] = !o ? v : { best: Math.max(o.best, v.best), total: v.total, last: v.at > o.at ? v.last : o.last, at: v.at > o.at ? v.at : o.at, attempts: Math.max(o.attempts, v.attempts) };
+  }
+  return { version: 1, lessons, sql, py, review, exams, updatedAt: a.updatedAt > b.updatedAt ? a.updatedAt : b.updatedAt };
 }
 
 export type LessonStatus = 'nouveau' | 'lu' | 'reussi' | 'a-revoir';
