@@ -1,0 +1,213 @@
+{
+  "id": "ia-agents-mcp",
+  "track": "ia",
+  "order": 8,
+  "title": "Agents, outils et Model Context Protocol",
+  "summary": "Ce qu’est un agent, comment un modèle appelle des outils, pourquoi les agents échouent, et comment MCP standardise l’accès aux outils et aux données.",
+  "level": "avance",
+  "minutes": 22,
+  "books": [
+    {
+      "book": "aie",
+      "where": "Le chapitre sur RAG et les agents (outils, planification, modes d’échec)"
+    },
+    {
+      "book": "mcp",
+      "where": "L’architecture (hôtes, clients, serveurs) et les primitives du protocole"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Qu’est-ce qu’un agent ?"
+    },
+    {
+      "type": "p",
+      "text": "Chip Huyen définit un agent comme un système qui **perçoit son environnement et agit sur lui**. Pour une application d’IA : un modèle, un ensemble d’**outils** (recherche, base de données, envoi d’e-mail, exécution de code) et une boucle où le modèle **planifie**, **appelle** un outil, **observe** le résultat, puis décide de la suite jusqu’à atteindre l’objectif."
+    },
+    {
+      "type": "h",
+      "text": "L’appel d’outils"
+    },
+    {
+      "type": "code",
+      "lang": "json",
+      "code": "{\n  \"name\": \"chercher_bien\",\n  \"description\": \"Cherche des biens immobiliers enregistrés par commune et prix maximum\",\n  \"input_schema\": {\n    \"type\": \"object\",\n    \"properties\": {\n      \"commune\": { \"type\": \"string\" },\n      \"prix_max\": { \"type\": \"number\" }\n    },\n    \"required\": [\"commune\"]\n  }\n}",
+      "caption": "Un outil est décrit par un nom, une description et un schéma d’entrée"
+    },
+    {
+      "type": "p",
+      "text": "Le modèle ne lance rien lui-même : il produit une **demande d’appel** structurée (nom de l’outil et arguments). L’application exécute l’outil et renvoie le résultat au modèle. La qualité des **descriptions** d’outils compte énormément : c’est tout ce que le modèle sait d’eux."
+    },
+    {
+      "type": "h",
+      "text": "Pourquoi les agents échouent"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mode d’échec",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Mauvais outil ou mauvais arguments",
+          "Appeler « supprimer » au lieu d’« archiver », inventer un paramètre"
+        ],
+        [
+          "Plan inadapté",
+          "Ne pas décomposer la tâche, tourner en boucle"
+        ],
+        [
+          "Erreurs qui s’accumulent",
+          "Avec 95 % de réussite par étape, une tâche de 10 étapes réussit environ 6 fois sur 10"
+        ],
+        [
+          "Actions irréversibles",
+          "Envoyer un e-mail, payer, effacer des données"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "D’où les bonnes pratiques : peu d’outils mais bien décrits, **confirmation humaine** avant toute action irréversible, **droits minimaux** pour chaque outil, limites d’étapes et de coût, journalisation de chaque appel pour pouvoir évaluer l’agent."
+    },
+    {
+      "type": "h",
+      "text": "Model Context Protocol (MCP)"
+    },
+    {
+      "type": "p",
+      "text": "Chaque application d’IA devait autrefois écrire sa propre intégration pour chaque outil. **MCP**, protocole ouvert présenté par Anthropic en novembre 2024, standardise cette connexion, à la manière d’une prise universelle."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Rôle",
+        "Description"
+      ],
+      "rows": [
+        [
+          "Hôte",
+          "L’application d’IA (assistant, éditeur de code) qui contient le modèle"
+        ],
+        [
+          "Client",
+          "Le composant de l’hôte qui maintient la connexion avec un serveur"
+        ],
+        [
+          "Serveur",
+          "Un programme qui expose des capacités : accès à un logiciel, une base, des fichiers"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Primitive exposée par un serveur",
+        "Rôle"
+      ],
+      "rows": [
+        [
+          "Outils (*tools*)",
+          "Des actions que le modèle peut demander d’exécuter"
+        ],
+        [
+          "Ressources (*resources*)",
+          "Des données que l’application peut fournir en contexte (fichiers, enregistrements)"
+        ],
+        [
+          "Prompts",
+          "Des modèles de consignes réutilisables proposés à l’utilisateur"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Les messages suivent le format **JSON-RPC 2.0** ; un serveur peut tourner en local (entrée et sortie standard) ou à distance (HTTP). Un même serveur MCP fonctionne avec toutes les applications compatibles."
+    },
+    {
+      "type": "warn",
+      "text": "Un serveur MCP donne au modèle un vrai pouvoir d’action. N’installe que des serveurs de confiance, donne-leur les droits minimaux, et garde la validation humaine pour les actions sensibles : un document lu par l’agent peut contenir une injection de prompt."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Agent = modèle + outils + boucle planifier, agir, observer.",
+        "Le modèle demande un appel d’outil ; l’application l’exécute.",
+        "Les erreurs s’accumulent avec le nombre d’étapes : peu d’outils, bien décrits, et confirmation avant l’irréversible.",
+        "MCP : hôtes, clients, serveurs ; primitives outils, ressources et prompts ; JSON-RPC 2.0.",
+        "Droits minimaux et méfiance envers l’injection de prompt."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qui exécute réellement un outil lors d’un appel d’outil ?",
+      "options": [
+        "L’application, à la demande structurée du modèle",
+        "Le modèle lui-même",
+        "L’utilisateur à la main",
+        "Le tokeniseur"
+      ],
+      "answer": 0,
+      "why": "Le modèle produit le nom de l’outil et les arguments ; l’application exécute et renvoie le résultat."
+    },
+    {
+      "q": "Une tâche de 10 étapes réussies chacune à 95 %. Probabilité de réussite totale, environ ?",
+      "options": [
+        "60 %",
+        "95 %",
+        "50 %",
+        "10 %"
+      ],
+      "answer": 0,
+      "why": "0,95 puissance 10 ≈ 0,60 : les erreurs se cumulent."
+    },
+    {
+      "q": "Avant qu’un agent envoie un virement, il faut…",
+      "options": [
+        "une confirmation humaine",
+        "augmenter la température",
+        "ajouter des outils",
+        "désactiver les journaux"
+      ],
+      "answer": 0,
+      "why": "Les actions irréversibles exigent une validation explicite."
+    },
+    {
+      "q": "Dans MCP, quel composant expose les outils et les ressources ?",
+      "options": [
+        "Le serveur",
+        "L’hôte",
+        "Le modèle",
+        "Le navigateur"
+      ],
+      "answer": 0,
+      "why": "L’hôte contient le client ; le serveur expose ses capacités."
+    },
+    {
+      "q": "Quelles sont les trois primitives qu’un serveur MCP peut exposer ?",
+      "options": [
+        "Outils, ressources, prompts",
+        "Tables, index, vues",
+        "Tokens, embeddings, poids",
+        "Fichiers, dossiers, disques"
+      ],
+      "answer": 0,
+      "why": "Outils pour agir, ressources pour fournir des données, prompts pour des consignes réutilisables."
+    },
+    {
+      "q": "Pourquoi les descriptions d’outils sont-elles si importantes ?",
+      "options": [
+        "C’est tout ce que le modèle sait pour choisir l’outil et ses arguments",
+        "Elles accélèrent le réseau",
+        "Elles réduisent le coût",
+        "Elles sont affichées à l’utilisateur"
+      ],
+      "answer": 0,
+      "why": "Une description floue mène au mauvais outil ou à des arguments inventés."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

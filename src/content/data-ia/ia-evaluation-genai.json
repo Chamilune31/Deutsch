@@ -1,0 +1,166 @@
+{
+  "id": "ia-evaluation-genai",
+  "track": "ia",
+  "order": 7,
+  "title": "Évaluer une application d’IA générative",
+  "summary": "Pourquoi évaluer un LLM est difficile, et comment s’y prendre : jeux d’évaluation, métriques exactes, IA juge et ses biais, comparaisons par paires.",
+  "level": "intermediaire",
+  "minutes": 22,
+  "books": [
+    {
+      "book": "aie",
+      "where": "Les chapitres sur la méthodologie d’évaluation et l’évaluation des systèmes d’IA"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pour Chip Huyen, l’évaluation est le principal obstacle à l’adoption de l’IA générative : quand les réponses sont ouvertes, il n’y a pas une seule bonne réponse à comparer. Sans évaluation, chaque changement de prompt ou de modèle est un pari."
+    },
+    {
+      "type": "h",
+      "text": "Partir des critères"
+    },
+    {
+      "type": "p",
+      "text": "On définit d’abord ce qu’est une bonne réponse **pour cette application** : exacte, fidèle aux sources, complète, concise, au bon format, sans contenu dangereux. Chaque critère reçoit une méthode de mesure."
+    },
+    {
+      "type": "h",
+      "text": "Les méthodes"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Méthode",
+        "Quand l’utiliser",
+        "Limite"
+      ],
+      "rows": [
+        [
+          "Évaluation exacte",
+          "Réponse vérifiable : classification, extraction, JSON valide, code qui passe des tests",
+          "Ne s’applique pas aux textes libres"
+        ],
+        [
+          "Similarité avec une référence",
+          "On dispose de réponses de référence",
+          "Une bonne réponse formulée autrement est pénalisée"
+        ],
+        [
+          "IA juge (*AI as a judge*)",
+          "Critères subjectifs : pertinence, ton, fidélité",
+          "Biais du juge, coût, résultats qui changent avec le modèle juge"
+        ],
+        [
+          "Comparaison par paires",
+          "Choisir entre deux versions",
+          "Dit laquelle est meilleure, pas si elle est assez bonne"
+        ],
+        [
+          "Évaluation humaine",
+          "Référence finale, cas sensibles",
+          "Lente et coûteuse"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les biais d’une IA juge"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Biais de position** : préférer la première (ou la seconde) réponse présentée. Parade : évaluer dans les deux ordres.",
+        "**Biais de longueur** : préférer les réponses plus longues, même moins justes.",
+        "**Auto-préférence** : un modèle tend à préférer les réponses produites par lui-même ou par sa famille.",
+        "**Instabilité** : changer le prompt du juge ou sa version change les notes. On fige donc le juge et on vérifie son accord avec des notes humaines sur un échantillon."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Construire un jeu d’évaluation"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Quelques dizaines à quelques centaines d’exemples **représentatifs des vrais usages**, y compris les cas difficiles et les erreurs déjà rencontrées.",
+        "Pour chaque exemple : l’entrée, et selon le cas une réponse de référence ou les critères attendus.",
+        "On le relance à **chaque** changement (prompt, modèle, paramètres de recherche) : c’est un test de non-régression.",
+        "On l’enrichit avec les échecs observés en production."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Commence petit : vingt questions réelles, notées à la main, valent mieux qu’un grand banc d’essai public sans rapport avec ton cas d’usage."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Pas d’évaluation, pas d’amélioration mesurable.",
+        "Définir les critères propres à l’application, puis une mesure par critère.",
+        "Évaluation exacte quand c’est possible ; IA juge pour le subjectif, en contrôlant ses biais.",
+        "Biais du juge : position, longueur, auto-préférence, instabilité.",
+        "Un jeu d’évaluation représentatif, relancé à chaque changement et enrichi par les échecs réels."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi évaluer un LLM est-il plus difficile qu’évaluer un classifieur ?",
+      "options": [
+        "Les réponses ouvertes n’ont pas une seule bonne réponse",
+        "Les LLM sont plus lents",
+        "Il n’existe aucune métrique",
+        "Les LLM ne font pas d’erreurs"
+      ],
+      "answer": 0,
+      "why": "Plusieurs formulations peuvent être justes ; une comparaison exacte ne suffit plus."
+    },
+    {
+      "q": "Pour une tâche qui doit produire un JSON conforme à un schéma, quelle évaluation choisir d’abord ?",
+      "options": [
+        "Une vérification exacte : le JSON est-il valide et conforme ?",
+        "Une IA juge",
+        "Un sondage",
+        "Aucune"
+      ],
+      "answer": 0,
+      "why": "Quand la sortie est vérifiable automatiquement, c’est la méthode la plus fiable et la moins chère."
+    },
+    {
+      "q": "Comment limiter le biais de position d’une IA juge ?",
+      "options": [
+        "Évaluer chaque paire dans les deux ordres",
+        "Mettre toujours la meilleure réponse en premier",
+        "Utiliser des réponses plus longues",
+        "Changer de juge à chaque fois"
+      ],
+      "answer": 0,
+      "why": "Si le verdict change avec l’ordre, il n’est pas fiable."
+    },
+    {
+      "q": "Un juge préfère systématiquement les réponses les plus longues. C’est…",
+      "options": [
+        "un biais de longueur",
+        "un biais de position",
+        "une fuite de données",
+        "un sur-apprentissage"
+      ],
+      "answer": 0,
+      "why": "La longueur n’est pas un gage de qualité ; il faut le contrôler."
+    },
+    {
+      "q": "Que faire d’un échec observé en production ?",
+      "options": [
+        "L’ajouter au jeu d’évaluation",
+        "L’ignorer",
+        "Changer de modèle immédiatement",
+        "Supprimer la fonctionnalité"
+      ],
+      "answer": 0,
+      "why": "Le jeu d’évaluation s’enrichit des cas réels et empêche la régression."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

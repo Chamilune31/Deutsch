@@ -1,0 +1,206 @@
+{
+  "id": "de-orchestration-qualite",
+  "track": "de",
+  "order": 9,
+  "title": "Orchestration, idempotence et qualité des données",
+  "summary": "Rendre un pipeline fiable : DAG, tâches idempotentes, reprises d’historique (backfill) et tests de qualité. Avec des requêtes de contrôle à écrire.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "fode",
+      "where": "Les passages sur l’orchestration et le DataOps (courants sous-jacents) et le chapitre sur l’ingestion"
+    },
+    {
+      "book": "dmls",
+      "where": "Le chapitre sur les données d’entraînement : la qualité vue côté ML"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Le DAG"
+    },
+    {
+      "type": "p",
+      "text": "Un orchestrateur (Apache Airflow, Dagster, Prefect, ou les pipelines intégrés aux plateformes cloud) exécute des tâches selon un **graphe orienté acyclique** (DAG) : chaque tâche démarre quand ses dépendances ont réussi. Il gère la planification, les relances, les alertes et l’historique des exécutions."
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "# Airflow (simplifié) : un DAG quotidien en trois étapes\nwith DAG(\"ventes_quotidiennes\", schedule=\"@daily\", start_date=datetime(2026, 1, 1), catchup=False):\n    extraire = PythonOperator(task_id=\"extraire\", python_callable=extraire_api)\n    charger  = PythonOperator(task_id=\"charger\",  python_callable=charger_brut)\n    modeler  = BashOperator(task_id=\"modeler\",  bash_command=\"dbt build --select ventes\")\n    extraire >> charger >> modeler"
+    },
+    {
+      "type": "h",
+      "text": "L’idempotence, propriété numéro un"
+    },
+    {
+      "type": "p",
+      "text": "Une tâche est **idempotente** si l’exécuter deux fois donne le même résultat qu’une seule fois. C’est indispensable : les tâches échouent, sont relancées, et l’historique doit pouvoir être recalculé."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Non idempotent",
+        "Idempotent"
+      ],
+      "rows": [
+        [
+          "`INSERT INTO ventes SELECT … FROM jour_courant`",
+          "Supprimer puis réécrire la partition du jour traité (ou `INSERT OVERWRITE`)"
+        ],
+        [
+          "Traiter « les données depuis la dernière exécution » selon l’horloge",
+          "Traiter un intervalle explicite, passé en paramètre (le jour logique)"
+        ],
+        [
+          "Ajouter des lignes à chaque relance",
+          "`MERGE` / upsert sur une clé unique"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Avec des tâches idempotentes paramétrées par date, une **reprise d’historique** (*backfill*) devient simple : on relance le DAG pour chaque jour passé."
+    },
+    {
+      "type": "h",
+      "text": "Tester la qualité des données"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Test",
+        "Vérifie que…"
+      ],
+      "rows": [
+        [
+          "Unicité",
+          "La clé primaire n’a pas de doublon"
+        ],
+        [
+          "Non-nullité",
+          "Les colonnes obligatoires sont remplies"
+        ],
+        [
+          "Valeurs acceptées",
+          "Un statut fait partie d’une liste connue"
+        ],
+        [
+          "Intégrité référentielle",
+          "Chaque clé étrangère existe dans sa dimension"
+        ],
+        [
+          "Fraîcheur",
+          "Les données les plus récentes datent de moins de N heures"
+        ],
+        [
+          "Volume",
+          "Le nombre de lignes du jour est dans la fourchette habituelle"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Des outils comme les tests de dbt ou Great Expectations automatisent ces contrôles. Un test qui échoue doit **bloquer** la publication des tables en aval plutôt que diffuser des chiffres faux."
+    },
+    {
+      "type": "h",
+      "text": "À toi : contrôle une table brute"
+    },
+    {
+      "type": "p",
+      "text": "La table `clients_bruts` contient des versions successives de clients, avec des défauts. Écris les requêtes de contrôle."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Un orchestrateur exécute un DAG : dépendances, planification, relances, alertes.",
+        "Idempotence : relancer une tâche ne change pas le résultat. Écraser une partition, MERGE sur clé unique.",
+        "Paramétrer par date logique rend les backfills simples.",
+        "Tests minimum : unicité, non-nullité, intégrité référentielle, fraîcheur, volume."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Une tâche est idempotente si…",
+      "options": [
+        "l’exécuter deux fois donne le même résultat qu’une fois",
+        "elle ne s’exécute qu’une fois",
+        "elle est très rapide",
+        "elle n’a pas de dépendances"
+      ],
+      "answer": 0,
+      "why": "C’est ce qui permet de relancer sans crainte après un échec."
+    },
+    {
+      "q": "Laquelle de ces écritures est idempotente ?",
+      "options": [
+        "Réécrire entièrement la partition du jour traité",
+        "Ajouter les lignes du jour à chaque exécution",
+        "Incrémenter un compteur",
+        "Traiter « depuis la dernière exécution » selon l’horloge"
+      ],
+      "answer": 0,
+      "why": "Écraser la partition produit le même état quel que soit le nombre d’exécutions."
+    },
+    {
+      "q": "Que signifie DAG ?",
+      "options": [
+        "Graphe orienté acyclique",
+        "Données agrégées globales",
+        "Dépôt automatique de gestion",
+        "Délai avant génération"
+      ],
+      "answer": 0,
+      "why": "Les tâches sont des nœuds, les dépendances des flèches, et il n’y a pas de cycle."
+    },
+    {
+      "q": "Quel test détecte qu’une source n’a rien envoyé depuis deux jours ?",
+      "options": [
+        "Un test de fraîcheur",
+        "Un test d’unicité",
+        "Un test de valeurs acceptées",
+        "Un test de non-nullité"
+      ],
+      "answer": 0,
+      "why": "La fraîcheur vérifie l’âge des données les plus récentes."
+    },
+    {
+      "q": "Que doit-il se passer quand un test de qualité critique échoue ?",
+      "options": [
+        "Bloquer la publication des tables en aval et alerter",
+        "Publier quand même",
+        "Supprimer la source",
+        "Désactiver le test"
+      ],
+      "answer": 0,
+      "why": "Mieux vaut des chiffres en retard que des chiffres faux."
+    }
+  ],
+  "updatedAt": "2026-12-09",
+  "sql": [
+    {
+      "id": "dq-doublons",
+      "prompt": "Trouve les `client_id` qui apparaissent **plus d’une fois**, avec leur nombre d’occurrences. Deux colonnes.",
+      "setup": "CREATE TABLE clients_bruts (client_id INTEGER, email TEXT, pays TEXT, maj_le TEXT);\nINSERT INTO clients_bruts VALUES\n (1,'alice@ex.fr','FR','2026-12-01'),(2,'bruno@ex.lu','LU','2026-12-01'),(1,'alice@ex.fr','FR','2026-12-03'),\n (3,NULL,'FR','2026-12-02'),(4,'david@ex.be','BE','2026-12-02'),(2,'bruno@ex.lu','LU','2026-12-04'),\n (5,'emma@ex.fr',NULL,'2026-12-05'),(6,'farid@ex.fr','FR','2026-12-05');",
+      "solution": "SELECT client_id, COUNT(*) FROM clients_bruts GROUP BY client_id HAVING COUNT(*) > 1",
+      "hint": "GROUP BY client_id, puis HAVING COUNT(*) > 1."
+    },
+    {
+      "id": "dq-nulls",
+      "prompt": "Compte les lignes où `email` est vide (NULL) et celles où `pays` est vide. Une ligne, deux colonnes.",
+      "setup": "CREATE TABLE clients_bruts (client_id INTEGER, email TEXT, pays TEXT, maj_le TEXT);\nINSERT INTO clients_bruts VALUES\n (1,'alice@ex.fr','FR','2026-12-01'),(2,'bruno@ex.lu','LU','2026-12-01'),(1,'alice@ex.fr','FR','2026-12-03'),\n (3,NULL,'FR','2026-12-02'),(4,'david@ex.be','BE','2026-12-02'),(2,'bruno@ex.lu','LU','2026-12-04'),\n (5,'emma@ex.fr',NULL,'2026-12-05'),(6,'farid@ex.fr','FR','2026-12-05');",
+      "solution": "SELECT SUM(email IS NULL), SUM(pays IS NULL) FROM clients_bruts",
+      "hint": "En SQLite, `email IS NULL` vaut 1 ou 0 : on peut en faire la somme. `COUNT(*) - COUNT(email)` marche aussi."
+    },
+    {
+      "id": "dq-derniere-version",
+      "prompt": "Produis la table propre : **une ligne par client**, la version la plus récente (`maj_le`). Colonnes : client_id, email, pays, maj_le.",
+      "setup": "CREATE TABLE clients_bruts (client_id INTEGER, email TEXT, pays TEXT, maj_le TEXT);\nINSERT INTO clients_bruts VALUES\n (1,'alice@ex.fr','FR','2026-12-01'),(2,'bruno@ex.lu','LU','2026-12-01'),(1,'alice@ex.fr','FR','2026-12-03'),\n (3,NULL,'FR','2026-12-02'),(4,'david@ex.be','BE','2026-12-02'),(2,'bruno@ex.lu','LU','2026-12-04'),\n (5,'emma@ex.fr',NULL,'2026-12-05'),(6,'farid@ex.fr','FR','2026-12-05');",
+      "solution": "WITH r AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY client_id ORDER BY maj_le DESC) AS rn FROM clients_bruts) SELECT client_id, email, pays, maj_le FROM r WHERE rn = 1",
+      "hint": "Le motif de dédoublonnage : ROW_NUMBER() dans une CTE, puis WHERE rn = 1."
+    }
+  ]
+}

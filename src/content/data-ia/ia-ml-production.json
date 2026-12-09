@@ -1,0 +1,182 @@
+{
+  "id": "ia-ml-production",
+  "track": "ia",
+  "order": 9,
+  "title": "Le machine learning en production",
+  "summary": "Ce qui arrive après le déploiement : prédiction par lots ou en ligne, écart entre entraînement et production, dérives des données, surveillance et réentraînement.",
+  "level": "avance",
+  "minutes": 22,
+  "books": [
+    {
+      "book": "dmls",
+      "where": "Les chapitres sur le déploiement, les dérives de distribution et la surveillance, et l’apprentissage continu"
+    },
+    {
+      "book": "fode",
+      "where": "Le chapitre sur la mise à disposition des données pour le ML"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Chip Huyen rappelle qu’un modèle en production est un **système** : des données qui arrivent, des features à calculer, un service qui répond, et un monde qui change. Un modèle excellent le jour du déploiement se dégrade souvent en silence."
+    },
+    {
+      "type": "h",
+      "text": "Prédire par lots ou en ligne"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mode",
+        "Principe",
+        "Exemple",
+        "Compromis"
+      ],
+      "rows": [
+        [
+          "Par lots",
+          "Calculer les prédictions à l’avance, périodiquement",
+          "Recommandations recalculées chaque nuit",
+          "Simple et peu coûteux, mais pas à jour"
+        ],
+        [
+          "En ligne",
+          "Calculer à la demande, au moment de la requête",
+          "Détection de fraude au paiement",
+          "Réactif, mais exigeant en latence et en features fraîches"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "L’écart entre entraînement et production"
+    },
+    {
+      "type": "p",
+      "text": "Le *training-serving skew* apparaît quand les features ne sont pas calculées de la même façon à l’entraînement (souvent en SQL sur l’historique) et en production (souvent dans le code de l’application). Un **feature store** centralise la définition des features et les sert de manière cohérente aux deux, en évitant aussi les fuites temporelles (*point-in-time correctness*)."
+    },
+    {
+      "type": "h",
+      "text": "Les dérives"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Dérive",
+        "Ce qui change",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Covariables (*covariate shift*)",
+          "La distribution des entrées P(X)",
+          "Une campagne attire des clients plus jeunes qu’à l’entraînement"
+        ],
+        [
+          "Étiquettes (*label shift*)",
+          "La distribution des sorties P(Y)",
+          "La part de fraudes double pendant les fêtes"
+        ],
+        [
+          "Concept (*concept drift*)",
+          "La relation entre entrées et sortie P(Y | X)",
+          "Après une crise, les mêmes profils ne remboursent plus de la même façon"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Surveiller"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Le service** : latence, taux d’erreur, disponibilité, coût.",
+        "**Les entrées** : valeurs manquantes, distributions des features comparées à l’entraînement.",
+        "**Les prédictions** : distribution des scores, part de chaque classe.",
+        "**La performance réelle** dès que les vraies réponses arrivent (parfois des semaines plus tard, comme pour un défaut de paiement)."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Réentraîner"
+    },
+    {
+      "type": "p",
+      "text": "On réentraîne selon un calendrier (chaque semaine) ou sur alerte de dérive. Avant de remplacer le modèle en service, on compare le nouveau à l’ancien sur les mêmes données récentes, puis on le déploie progressivement : **mode fantôme** (il prédit sans être utilisé), **déploiement canari** (une petite part du trafic) ou **test A/B**."
+    },
+    {
+      "type": "tip",
+      "text": "Garde toujours la possibilité de revenir au modèle précédent en un clic. Un modèle se versionne comme du code, avec ses données d’entraînement et ses métriques."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Un modèle en production est un système qui se dégrade si on ne le surveille pas.",
+        "Par lots = simple et périodique ; en ligne = réactif mais exigeant.",
+        "Calculer les features de la même façon à l’entraînement et en production (feature store).",
+        "Dérives : des entrées, des étiquettes, du concept.",
+        "Surveiller service, entrées, prédictions et performance ; déployer progressivement et pouvoir revenir en arrière."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qu’est-ce que le training-serving skew ?",
+      "options": [
+        "Des features calculées différemment à l’entraînement et en production",
+        "Un modèle trop lent",
+        "Un jeu de test trop petit",
+        "Une erreur de tokenisation"
+      ],
+      "answer": 0,
+      "why": "Le modèle reçoit en production des valeurs qui ne ressemblent pas à celles qu’il a apprises."
+    },
+    {
+      "q": "Après une crise économique, des profils identiques ne remboursent plus de la même façon. C’est…",
+      "options": [
+        "une dérive de concept",
+        "une dérive des covariables",
+        "une dérive des étiquettes",
+        "une fuite de données"
+      ],
+      "answer": 0,
+      "why": "La relation entre les entrées et la sortie a changé."
+    },
+    {
+      "q": "Pour détecter une fraude au moment du paiement, quel mode de prédiction ?",
+      "options": [
+        "En ligne",
+        "Par lots chaque nuit",
+        "Une fois par mois",
+        "Aucun"
+      ],
+      "answer": 0,
+      "why": "La décision doit être prise pendant la transaction."
+    },
+    {
+      "q": "Qu’est-ce qu’un déploiement en mode fantôme ?",
+      "options": [
+        "Le nouveau modèle prédit en parallèle sans que ses prédictions soient utilisées",
+        "Un modèle caché aux utilisateurs pour toujours",
+        "Un modèle sans données",
+        "Un retour à l’ancien modèle"
+      ],
+      "answer": 0,
+      "why": "On compare ses prédictions à celles du modèle en service sans risque."
+    },
+    {
+      "q": "Pourquoi surveiller les distributions des entrées, et pas seulement la performance ?",
+      "options": [
+        "Les vraies réponses arrivent souvent tard ; la dérive des entrées est un signal précoce",
+        "C’est plus joli",
+        "La performance ne se mesure jamais",
+        "Pour réduire le coût"
+      ],
+      "answer": 0,
+      "why": "Pour un défaut de paiement, la vérité n’est connue qu’après des mois."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

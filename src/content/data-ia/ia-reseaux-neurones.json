@@ -1,0 +1,205 @@
+{
+  "id": "ia-reseaux-neurones",
+  "track": "ia",
+  "order": 4,
+  "title": "Réseaux de neurones et descente de gradient",
+  "summary": "Ce qu’est un réseau de neurones, comment il apprend (perte, gradient, rétropropagation) et comment éviter qu’il apprenne par cœur.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "udl",
+      "where": "Les chapitres sur les réseaux peu profonds et profonds, les fonctions de perte, l’entraînement et la régularisation"
+    },
+    {
+      "book": "geron",
+      "where": "Les chapitres d’introduction aux réseaux de neurones avec PyTorch"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Un neurone, une couche, un réseau"
+    },
+    {
+      "type": "p",
+      "text": "Un **neurone artificiel** calcule une somme pondérée de ses entrées, ajoute un biais, puis applique une **fonction d’activation** non linéaire. La plus utilisée est **ReLU** : `max(0, x)`. Une **couche** applique plusieurs neurones aux mêmes entrées ; un réseau **profond** empile les couches. Les poids et biais sont les **paramètres** que l’entraînement ajuste."
+    },
+    {
+      "type": "p",
+      "text": "Sans activation non linéaire, empiler des couches ne servirait à rien : une suite de transformations linéaires reste linéaire. C’est la non-linéarité qui permet au réseau d’approcher des fonctions complexes."
+    },
+    {
+      "type": "h",
+      "text": "Apprendre = minimiser une perte"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Tâche",
+        "Sortie",
+        "Fonction de perte habituelle"
+      ],
+      "rows": [
+        [
+          "Régression",
+          "Un nombre",
+          "Erreur quadratique moyenne"
+        ],
+        [
+          "Classification binaire",
+          "Une probabilité (sigmoïde)",
+          "Entropie croisée binaire"
+        ],
+        [
+          "Classification multiclasse",
+          "Une distribution (softmax)",
+          "Entropie croisée"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prince montre que ces pertes découlent d’un même principe : maximiser la vraisemblance des bonnes réponses sous le modèle."
+    },
+    {
+      "type": "h",
+      "text": "La descente de gradient"
+    },
+    {
+      "type": "p",
+      "text": "Le **gradient** indique dans quelle direction chaque paramètre doit bouger pour faire **augmenter** la perte. On fait donc un petit pas dans la direction opposée, de taille fixée par le **taux d’apprentissage**, et on recommence."
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "for x, y in chargeur:          # mini-lots de données\n    perte = loss_fn(modele(x), y)\n    optimiseur.zero_grad()\n    perte.backward()           # rétropropagation : calcule tous les gradients\n    optimiseur.step()          # met à jour les paramètres",
+      "caption": "La boucle d’entraînement PyTorch"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mini-lots** : on calcule le gradient sur quelques dizaines ou centaines d’exemples à la fois (descente de gradient stochastique). C’est plus rapide et le bruit aide à sortir de mauvaises zones.",
+        "**Rétropropagation** : la règle de dérivation en chaîne, appliquée de la sortie vers l’entrée, calcule efficacement le gradient de millions de paramètres.",
+        "**Taux d’apprentissage** : trop grand, la perte diverge ; trop petit, l’entraînement n’avance pas. Les optimiseurs comme **Adam** l’adaptent par paramètre.",
+        "**Époque** : un passage complet sur les données d’entraînement."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Éviter le sur-apprentissage"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Technique",
+        "Idée"
+      ],
+      "rows": [
+        [
+          "Arrêt précoce",
+          "Arrêter quand la perte de validation remonte"
+        ],
+        [
+          "Pénalité sur les poids (*weight decay*)",
+          "Préférer des poids petits, donc une fonction plus lisse"
+        ],
+        [
+          "Dropout",
+          "Éteindre au hasard des neurones pendant l’entraînement"
+        ],
+        [
+          "Augmentation de données",
+          "Créer des variantes des exemples (images retournées, recadrées)"
+        ],
+        [
+          "Plus de données",
+          "Souvent le remède le plus efficace"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Trace toujours la perte d’entraînement et la perte de validation sur le même graphique. Si elles s’écartent, le modèle commence à apprendre par cœur."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Neurone = somme pondérée + biais + activation non linéaire (ReLU).",
+        "Apprendre = minimiser une perte adaptée à la tâche.",
+        "Descente de gradient par mini-lots ; la rétropropagation calcule les gradients.",
+        "Le taux d’apprentissage est l’hyperparamètre le plus sensible.",
+        "Contre le sur-apprentissage : arrêt précoce, weight decay, dropout, augmentation, plus de données."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi faut-il une activation non linéaire ?",
+      "options": [
+        "Sans elle, empiler des couches reste une transformation linéaire",
+        "Pour accélérer le calcul",
+        "Pour réduire la mémoire",
+        "Pour normaliser les données"
+      ],
+      "answer": 0,
+      "why": "La composition de fonctions linéaires est linéaire : la profondeur ne servirait à rien."
+    },
+    {
+      "q": "Que calcule la rétropropagation ?",
+      "options": [
+        "Le gradient de la perte par rapport à tous les paramètres",
+        "La prédiction",
+        "Le taux d’apprentissage",
+        "La taille du réseau"
+      ],
+      "answer": 0,
+      "why": "Elle applique la dérivation en chaîne de la sortie vers l’entrée."
+    },
+    {
+      "q": "La perte d’entraînement explose dès les premières itérations. Cause probable ?",
+      "options": [
+        "Un taux d’apprentissage trop grand",
+        "Trop de données",
+        "Un dropout trop faible",
+        "Un jeu de test trop petit"
+      ],
+      "answer": 0,
+      "why": "Des pas trop grands font sauter par-dessus le minimum et diverger."
+    },
+    {
+      "q": "Quelle perte pour une classification en 10 classes ?",
+      "options": [
+        "L’entropie croisée avec softmax",
+        "L’erreur quadratique moyenne",
+        "La MAE",
+        "Aucune"
+      ],
+      "answer": 0,
+      "why": "Softmax produit une distribution sur les classes ; l’entropie croisée mesure l’écart avec la bonne classe."
+    },
+    {
+      "q": "La perte de validation remonte alors que celle d’entraînement continue de baisser. Que faire ?",
+      "options": [
+        "Arrêter l’entraînement ou régulariser",
+        "Augmenter le taux d’apprentissage",
+        "Entraîner plus longtemps",
+        "Supprimer le jeu de validation"
+      ],
+      "answer": 0,
+      "why": "C’est le signe du sur-apprentissage : arrêt précoce, dropout, weight decay ou plus de données."
+    },
+    {
+      "q": "Qu’est-ce qu’une époque ?",
+      "options": [
+        "Un passage complet sur les données d’entraînement",
+        "Une mise à jour des poids",
+        "Une couche du réseau",
+        "Un mini-lot"
+      ],
+      "answer": 0,
+      "why": "Une époque contient autant de mises à jour que de mini-lots."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

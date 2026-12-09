@@ -1,0 +1,221 @@
+{
+  "id": "ia-evaluer-modele",
+  "track": "ia",
+  "order": 3,
+  "title": "Évaluer un modèle de classification",
+  "summary": "Matrice de confusion, précision, rappel, F1, seuil de décision et courbes ROC et précision-rappel. Avec le calcul des métriques en SQL.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "geron",
+      "where": "Le chapitre sur la classification (mesures de performance)"
+    },
+    {
+      "book": "dmls",
+      "where": "Le chapitre sur l’évaluation des modèles"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "La matrice de confusion"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Prédit positif",
+        "Prédit négatif"
+      ],
+      "rows": [
+        [
+          "Réellement positif",
+          "Vrai positif (VP)",
+          "Faux négatif (FN)"
+        ],
+        [
+          "Réellement négatif",
+          "Faux positif (FP)",
+          "Vrai négatif (VN)"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les métriques"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Métrique",
+        "Formule",
+        "Question à laquelle elle répond"
+      ],
+      "rows": [
+        [
+          "Exactitude (*accuracy*)",
+          "(VP + VN) / total",
+          "Quelle part des prédictions est juste ? Trompeuse si les classes sont déséquilibrées"
+        ],
+        [
+          "Précision",
+          "VP / (VP + FP)",
+          "Quand le modèle dit « positif », a-t-il raison ?"
+        ],
+        [
+          "Rappel",
+          "VP / (VP + FN)",
+          "Parmi les vrais positifs, combien le modèle en trouve-t-il ?"
+        ],
+        [
+          "F1",
+          "2 × précision × rappel / (précision + rappel)",
+          "Un compromis entre les deux (moyenne harmonique)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Le choix dépend du **coût des erreurs**. Pour un dépistage médical, un faux négatif est grave : on privilégie le **rappel**. Pour un filtre anti-spam, mettre un vrai e-mail en spam est gênant : on privilégie la **précision**."
+    },
+    {
+      "type": "h",
+      "text": "Le seuil de décision"
+    },
+    {
+      "type": "p",
+      "text": "La plupart des classifieurs produisent un **score** (une probabilité estimée). On décide « positif » au-dessus d’un **seuil**, souvent 0,5 par défaut. Monter le seuil augmente la précision et baisse le rappel ; le baisser fait l’inverse. Le seuil est une **décision métier**, pas un détail technique."
+    },
+    {
+      "type": "h",
+      "text": "Courbes ROC et précision-rappel"
+    },
+    {
+      "type": "list",
+      "items": [
+        "La **courbe ROC** trace le taux de vrais positifs (rappel) en fonction du taux de faux positifs, pour tous les seuils. L’**AUC** (aire sous la courbe) vaut 0,5 pour un modèle au hasard et 1 pour un modèle parfait.",
+        "Quand les positifs sont **rares** (fraude, maladie rare), Géron recommande la **courbe précision-rappel** : la courbe ROC peut paraître excellente alors que la précision est mauvaise."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Validation croisée et régression"
+    },
+    {
+      "type": "p",
+      "text": "La **validation croisée à k plis** découpe l’entraînement en k parts, entraîne k fois en gardant une part pour l’évaluation, et donne une moyenne et un écart. Pour la régression, on utilise l’**erreur absolue moyenne** (MAE, en unités de la cible) ou la **racine de l’erreur quadratique moyenne** (RMSE, qui pénalise davantage les grosses erreurs)."
+    },
+    {
+      "type": "h",
+      "text": "À toi : calcule les métriques en SQL"
+    },
+    {
+      "type": "p",
+      "text": "La table `predictions` contient, pour 16 cas, la classe réelle, la classe prédite au seuil de 0,5 et le score du modèle."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Matrice de confusion : VP, FP, FN, VN.",
+        "Précision = fiabilité des alertes ; rappel = part des positifs retrouvés.",
+        "L’exactitude trompe quand les classes sont déséquilibrées.",
+        "Le seuil arbitre entre précision et rappel selon le coût des erreurs.",
+        "Classes rares : préférer la courbe précision-rappel à la courbe ROC."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Un modèle signale 50 fraudes, dont 40 réelles, sur 80 fraudes existantes. Sa précision ?",
+      "options": [
+        "80 %",
+        "50 %",
+        "40 %",
+        "62,5 %"
+      ],
+      "answer": 0,
+      "why": "Précision = 40 / 50 = 0,8. Le rappel vaut 40 / 80 = 50 %."
+    },
+    {
+      "q": "Même cas : quel est le rappel ?",
+      "options": [
+        "50 %",
+        "80 %",
+        "40 %",
+        "100 %"
+      ],
+      "answer": 0,
+      "why": "Rappel = vrais positifs / tous les positifs réels = 40 / 80."
+    },
+    {
+      "q": "Pour un dépistage de cancer, quelle métrique privilégier ?",
+      "options": [
+        "Le rappel",
+        "La précision",
+        "L’exactitude",
+        "Le temps de calcul"
+      ],
+      "answer": 0,
+      "why": "Un cas manqué (faux négatif) est bien plus grave qu’un examen complémentaire inutile."
+    },
+    {
+      "q": "Que se passe-t-il en général si l’on monte le seuil de 0,5 à 0,8 ?",
+      "options": [
+        "La précision monte, le rappel baisse",
+        "Le rappel monte, la précision baisse",
+        "Les deux montent",
+        "Rien ne change"
+      ],
+      "answer": 0,
+      "why": "Le modèle ne signale plus que les cas les plus sûrs : moins de fausses alertes, mais plus de cas manqués."
+    },
+    {
+      "q": "Pourquoi l’exactitude est-elle trompeuse avec 1 % de positifs ?",
+      "options": [
+        "Prédire toujours « négatif » donne déjà 99 %",
+        "Elle ne se calcule pas",
+        "Elle dépasse 100 %",
+        "Elle ignore les vrais négatifs"
+      ],
+      "answer": 0,
+      "why": "Un modèle inutile obtient un score très élevé."
+    },
+    {
+      "q": "Une AUC de 0,5 signifie…",
+      "options": [
+        "un modèle pas meilleur que le hasard",
+        "un modèle parfait",
+        "50 % de précision",
+        "un seuil de 0,5"
+      ],
+      "answer": 0,
+      "why": "La courbe ROC d’un tirage au sort est la diagonale, d’aire 0,5."
+    }
+  ],
+  "updatedAt": "2026-12-09",
+  "sql": [
+    {
+      "id": "eval-confusion",
+      "prompt": "Calcule la matrice de confusion : une ligne par combinaison (`reel`, `predit`) avec le nombre de cas. Trois colonnes, triées par reel puis predit.",
+      "setup": "CREATE TABLE predictions (id INTEGER PRIMARY KEY, reel INTEGER, predit INTEGER, score REAL);\nINSERT INTO predictions VALUES\n (1,1,1,0.95),(2,0,0,0.10),(3,1,0,0.40),(4,0,1,0.65),(5,1,1,0.80),(6,0,0,0.20),(7,0,0,0.05),\n (8,1,1,0.70),(9,0,1,0.55),(10,0,0,0.30),(11,1,0,0.45),(12,0,0,0.15),(13,1,1,0.90),(14,0,0,0.25),\n (15,0,0,0.35),(16,1,1,0.60);",
+      "solution": "SELECT reel, predit, COUNT(*) FROM predictions GROUP BY reel, predit ORDER BY reel, predit",
+      "ordered": true,
+      "hint": "GROUP BY reel, predit."
+    },
+    {
+      "id": "eval-precision-rappel",
+      "prompt": "Calcule la **précision** et le **rappel** du modèle, arrondis à 2 décimales. Une ligne, deux colonnes.",
+      "setup": "CREATE TABLE predictions (id INTEGER PRIMARY KEY, reel INTEGER, predit INTEGER, score REAL);\nINSERT INTO predictions VALUES\n (1,1,1,0.95),(2,0,0,0.10),(3,1,0,0.40),(4,0,1,0.65),(5,1,1,0.80),(6,0,0,0.20),(7,0,0,0.05),\n (8,1,1,0.70),(9,0,1,0.55),(10,0,0,0.30),(11,1,0,0.45),(12,0,0,0.15),(13,1,1,0.90),(14,0,0,0.25),\n (15,0,0,0.35),(16,1,1,0.60);",
+      "solution": "SELECT ROUND(1.0 * SUM(reel = 1 AND predit = 1) / SUM(predit = 1), 2), ROUND(1.0 * SUM(reel = 1 AND predit = 1) / SUM(reel = 1), 2) FROM predictions",
+      "hint": "Précision = VP / prédits positifs ; rappel = VP / réels positifs. Multiplie par 1.0 pour éviter la division entière."
+    },
+    {
+      "id": "eval-seuil",
+      "prompt": "Avec un **seuil de 0,6** sur `score` (positif si score ≥ 0,6), calcule la précision et le rappel, arrondis à 2 décimales.",
+      "setup": "CREATE TABLE predictions (id INTEGER PRIMARY KEY, reel INTEGER, predit INTEGER, score REAL);\nINSERT INTO predictions VALUES\n (1,1,1,0.95),(2,0,0,0.10),(3,1,0,0.40),(4,0,1,0.65),(5,1,1,0.80),(6,0,0,0.20),(7,0,0,0.05),\n (8,1,1,0.70),(9,0,1,0.55),(10,0,0,0.30),(11,1,0,0.45),(12,0,0,0.15),(13,1,1,0.90),(14,0,0,0.25),\n (15,0,0,0.35),(16,1,1,0.60);",
+      "solution": "SELECT ROUND(1.0 * SUM(reel = 1 AND score >= 0.6) / SUM(score >= 0.6), 2), ROUND(1.0 * SUM(reel = 1 AND score >= 0.6) / SUM(reel = 1), 2) FROM predictions",
+      "hint": "Remplace `predit = 1` par `score >= 0.6`. Compare au résultat précédent : que deviennent la précision et le rappel ?"
+    }
+  ]
+}

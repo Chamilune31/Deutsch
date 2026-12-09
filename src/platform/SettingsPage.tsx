@@ -81,7 +81,7 @@ function GithubCard() {
             <Icon name={sync.state === 'ok' ? 'check' : 'alert'} />
             <div className="p-stack" style={{ gap: '0.4rem' }}>
               <p>
-                {sync.state === 'ok' && `Biens immobiliers sauvegardés dans le dépôt privé (${sync.at?.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}).`}
+                {sync.state === 'ok' && `Biens immobiliers et progression Data & IA sauvegardés dans le dépôt privé (${sync.at?.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}).`}
                 {sync.state === 'syncing' && 'Sauvegarde en cours…'}
                 {sync.state === 'public' && sync.msg}
                 {sync.state === 'error' && `Sauvegarde impossible : ${sync.msg}`}

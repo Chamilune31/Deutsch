@@ -5,6 +5,9 @@ import { nextUnlock } from '../lib/packs';
 import { useImmo, visible } from '../apps/immobilier/store';
 import { compareDurations, fmtEur } from '../apps/immobilier/calc';
 import { APPS, type AppDef } from './apps';
+import { useDataIa } from '../apps/data-ia/progress';
+import { nextLesson, trackStats } from '../apps/data-ia/DataIaApp';
+import { sqlCount } from '../apps/data-ia/content';
 
 function hello() {
   const h = new Date().getHours();
@@ -59,6 +62,38 @@ function ImmoStats() {
   );
 }
 
+function DataStats() {
+  const s = useDataIa();
+  const de = trackStats(s, 'de');
+  const ia = trackStats(s, 'ia');
+  const next = nextLesson(s);
+  return (
+    <>
+      <div className="p-app-stats">
+        <div>
+          <b>
+            {de.done}/{de.total}
+          </b>
+          <span>Data Engineering</span>
+        </div>
+        <div>
+          <b>
+            {ia.done}/{ia.total}
+          </b>
+          <span>IA</span>
+        </div>
+        <div>
+          <b>
+            {Object.keys(s.sql).length}/{sqlCount()}
+          </b>
+          <span>exercices SQL</span>
+        </div>
+      </div>
+      {next && <p className="small muted">Prochaine leçon : {next.title}</p>}
+    </>
+  );
+}
+
 function AppCard({ app }: { app: AppDef }) {
   return (
     <Link to={app.path} className={`p-app a-${app.key} ${app.ready ? '' : 'soon'}`}>
@@ -73,6 +108,7 @@ function AppCard({ app }: { app: AppDef }) {
         <p className="muted">{app.description}</p>
         {app.key === 'de' && <GermanStats />}
         {app.key === 'immo' && <ImmoStats />}
+        {app.key === 'data' && <DataStats />}
         {!app.ready && (
           <ul className="p-planned">
             {app.planned!.slice(0, 3).map((x) => (

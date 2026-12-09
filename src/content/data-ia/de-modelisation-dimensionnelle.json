@@ -1,0 +1,228 @@
+{
+  "id": "de-modelisation-dimensionnelle",
+  "track": "de",
+  "order": 3,
+  "title": "La modélisation dimensionnelle (Kimball)",
+  "summary": "Faits, dimensions, grain et schéma en étoile : la méthode de Kimball pour des tables analytiques simples à interroger. Avec des requêtes à écrire.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "kimball",
+      "where": "L’introduction à la modélisation dimensionnelle et l’étude de cas de la vente au détail"
+    },
+    {
+      "book": "fode",
+      "where": "Le chapitre sur les requêtes, la modélisation et la transformation"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ralph Kimball a formalisé dans les années 1990 une manière de modéliser les données analytiques qui reste la plus répandue. L’idée : séparer **ce qu’on mesure** (les faits) de **ce qui décrit le contexte** (les dimensions)."
+    },
+    {
+      "type": "h",
+      "text": "Les quatre décisions de Kimball"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Choisir le processus métier** : la vente en caisse, l’inscription, le paiement.",
+        "**Déclarer le grain** : que représente exactement une ligne de la table de faits ? Par exemple « une ligne par article sur un ticket de caisse ».",
+        "**Identifier les dimensions** : qui, quoi, où, quand (client, produit, magasin, date).",
+        "**Identifier les faits** : les mesures numériques au grain choisi (quantité, montant)."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "tip",
+      "text": "Le grain se déclare **avant** de choisir les colonnes. Un grain flou (« des ventes ») mène à des doubles comptages. Kimball recommande le grain le plus fin disponible : on peut toujours agréger, jamais désagréger."
+    },
+    {
+      "type": "h",
+      "text": "Le schéma en étoile"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "             dim_date\n                 |\ndim_produit — fait_ventes — dim_magasin\n                 |\n             dim_client"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Table de faits",
+        "Table de dimension"
+      ],
+      "rows": [
+        [
+          "Contenu",
+          "Clés étrangères + mesures numériques",
+          "Attributs descriptifs (texte)"
+        ],
+        [
+          "Taille",
+          "Très longue (des millions de lignes)",
+          "Courte et large"
+        ],
+        [
+          "Exemple",
+          "date_id, produit_id, magasin_id, quantite, montant",
+          "produit_id, nom, categorie, marque"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Les mesures sont **additives** (le montant s’additionne sur toutes les dimensions), **semi-additives** (un solde de compte s’additionne entre comptes, mais pas dans le temps) ou **non additives** (un prix unitaire ou un ratio : on recalcule à partir des sommes)."
+    },
+    {
+      "type": "h",
+      "text": "Les dimensions à évolution lente (SCD)"
+    },
+    {
+      "type": "p",
+      "text": "Un client déménage de Metz à Luxembourg. Faut-il réécrire l’historique ?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type",
+        "Principe",
+        "Conséquence"
+      ],
+      "rows": [
+        [
+          "Type 1",
+          "On écrase l’ancienne valeur",
+          "Les anciennes ventes apparaissent à Luxembourg"
+        ],
+        [
+          "Type 2",
+          "On ajoute une nouvelle ligne avec dates de validité et une clé de substitution",
+          "Les ventes passées restent à Metz, les nouvelles à Luxembourg"
+        ],
+        [
+          "Type 3",
+          "On garde l’ancienne valeur dans une colonne dédiée",
+          "Une seule valeur précédente conservée"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Le type 2 utilise une **clé de substitution** (un entier sans signification métier) plutôt que l’identifiant du système source : un même client a plusieurs lignes dans la dimension, une par version."
+    },
+    {
+      "type": "h",
+      "text": "À toi : interroge le schéma en étoile"
+    },
+    {
+      "type": "p",
+      "text": "Les tables ci-dessous forment une petite étoile de ventes (deux magasins en Moselle, un au Luxembourg). Écris les requêtes demandées ; elles s’exécutent dans ton navigateur."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Faits = mesures ; dimensions = contexte descriptif.",
+        "Déclarer le grain avant tout, au niveau le plus fin possible.",
+        "Mesures additives, semi-additives ou non additives : ne jamais additionner un ratio.",
+        "SCD type 2 : une ligne par version, avec clé de substitution et dates de validité."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qu’est-ce que le grain d’une table de faits ?",
+      "options": [
+        "Ce que représente exactement une ligne",
+        "Le nombre de colonnes",
+        "La fréquence de chargement",
+        "Le niveau de compression"
+      ],
+      "answer": 0,
+      "why": "Déclarer le grain, c’est dire précisément à quel événement correspond une ligne."
+    },
+    {
+      "q": "Lequel est un fait ?",
+      "options": [
+        "Le montant de la vente",
+        "La catégorie du produit",
+        "La ville du magasin",
+        "Le nom du client"
+      ],
+      "answer": 0,
+      "why": "Un fait est une mesure numérique ; les autres sont des attributs de dimensions."
+    },
+    {
+      "q": "Un solde bancaire de fin de mois est une mesure…",
+      "options": [
+        "semi-additive",
+        "additive",
+        "non additive",
+        "dimensionnelle"
+      ],
+      "answer": 0,
+      "why": "On peut additionner les soldes de plusieurs comptes, mais additionner les soldes de janvier et février n’a pas de sens."
+    },
+    {
+      "q": "Avec une SCD de type 2, quand un client déménage…",
+      "options": [
+        "on ajoute une nouvelle ligne et l’historique reste attaché à l’ancienne adresse",
+        "on écrase l’adresse",
+        "on supprime le client",
+        "on crée une nouvelle table"
+      ],
+      "answer": 0,
+      "why": "Le type 2 conserve chaque version avec ses dates de validité."
+    },
+    {
+      "q": "Pourquoi Kimball recommande-t-il le grain le plus fin ?",
+      "options": [
+        "On peut toujours agréger, jamais désagréger",
+        "Les tables sont plus petites",
+        "Les jointures disparaissent",
+        "C’est obligatoire en SQL"
+      ],
+      "answer": 0,
+      "why": "Un grain fin répond aux questions imprévues ; un grain agrégé les bloque."
+    },
+    {
+      "q": "Comment calculer correctement un prix moyen par catégorie ?",
+      "options": [
+        "SUM(montant) / SUM(quantite)",
+        "AVG du prix unitaire de chaque ligne sans pondération",
+        "SUM des prix unitaires",
+        "MAX(montant)"
+      ],
+      "answer": 0,
+      "why": "Un ratio est non additif : on le recalcule à partir des sommes de ses composantes."
+    }
+  ],
+  "updatedAt": "2026-12-09",
+  "sql": [
+    {
+      "id": "kimball-ca-pays",
+      "prompt": "Calcule le chiffre d’affaires (somme de `montant`) **par pays** du magasin. Deux colonnes : le pays et le total.",
+      "setup": "CREATE TABLE dim_date (date_id INTEGER PRIMARY KEY, jour TEXT, mois TEXT, annee INTEGER);\nCREATE TABLE dim_produit (produit_id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT);\nCREATE TABLE dim_magasin (magasin_id INTEGER PRIMARY KEY, ville TEXT, pays TEXT);\nCREATE TABLE fait_ventes (date_id INTEGER, produit_id INTEGER, magasin_id INTEGER, quantite INTEGER, montant REAL);\nINSERT INTO dim_date VALUES (1,'2026-11-28','2026-11',2026),(2,'2026-11-29','2026-11',2026),(3,'2026-12-01','2026-12',2026),(4,'2026-12-02','2026-12',2026);\nINSERT INTO dim_produit VALUES (10,'Café moulu','Épicerie'),(11,'Thé vert','Épicerie'),(12,'Mug','Maison'),(13,'Bouilloire','Maison');\nINSERT INTO dim_magasin VALUES (100,'Metz','France'),(101,'Thionville','France'),(102,'Luxembourg','Luxembourg');\nINSERT INTO fait_ventes VALUES\n (1,10,100,3,23.7),(1,12,100,1,9.0),(2,11,101,2,11.0),(2,13,102,1,39.0),\n (3,10,102,5,39.5),(3,12,101,2,18.0),(4,11,100,4,22.0),(4,13,100,1,39.0),(4,10,101,2,15.8);",
+      "solution": "SELECT m.pays, SUM(f.montant) FROM fait_ventes f JOIN dim_magasin m ON m.magasin_id = f.magasin_id GROUP BY m.pays",
+      "hint": "Joins fait_ventes à dim_magasin sur magasin_id, puis GROUP BY pays."
+    },
+    {
+      "id": "kimball-categorie-mois",
+      "prompt": "Calcule la **quantité vendue par catégorie et par mois**, triée par mois puis par catégorie. Trois colonnes : mois, catégorie, quantité.",
+      "setup": "CREATE TABLE dim_date (date_id INTEGER PRIMARY KEY, jour TEXT, mois TEXT, annee INTEGER);\nCREATE TABLE dim_produit (produit_id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT);\nCREATE TABLE dim_magasin (magasin_id INTEGER PRIMARY KEY, ville TEXT, pays TEXT);\nCREATE TABLE fait_ventes (date_id INTEGER, produit_id INTEGER, magasin_id INTEGER, quantite INTEGER, montant REAL);\nINSERT INTO dim_date VALUES (1,'2026-11-28','2026-11',2026),(2,'2026-11-29','2026-11',2026),(3,'2026-12-01','2026-12',2026),(4,'2026-12-02','2026-12',2026);\nINSERT INTO dim_produit VALUES (10,'Café moulu','Épicerie'),(11,'Thé vert','Épicerie'),(12,'Mug','Maison'),(13,'Bouilloire','Maison');\nINSERT INTO dim_magasin VALUES (100,'Metz','France'),(101,'Thionville','France'),(102,'Luxembourg','Luxembourg');\nINSERT INTO fait_ventes VALUES\n (1,10,100,3,23.7),(1,12,100,1,9.0),(2,11,101,2,11.0),(2,13,102,1,39.0),\n (3,10,102,5,39.5),(3,12,101,2,18.0),(4,11,100,4,22.0),(4,13,100,1,39.0),(4,10,101,2,15.8);",
+      "solution": "SELECT d.mois, p.categorie, SUM(f.quantite) FROM fait_ventes f JOIN dim_date d ON d.date_id = f.date_id JOIN dim_produit p ON p.produit_id = f.produit_id GROUP BY d.mois, p.categorie ORDER BY d.mois, p.categorie",
+      "ordered": true,
+      "hint": "Deux jointures (dim_date, dim_produit), un GROUP BY sur deux colonnes, puis ORDER BY."
+    },
+    {
+      "id": "kimball-prix-moyen",
+      "prompt": "Calcule le **prix moyen pondéré** par catégorie : total des montants divisé par total des quantités, arrondi à 2 décimales. Deux colonnes.",
+      "setup": "CREATE TABLE dim_date (date_id INTEGER PRIMARY KEY, jour TEXT, mois TEXT, annee INTEGER);\nCREATE TABLE dim_produit (produit_id INTEGER PRIMARY KEY, nom TEXT, categorie TEXT);\nCREATE TABLE dim_magasin (magasin_id INTEGER PRIMARY KEY, ville TEXT, pays TEXT);\nCREATE TABLE fait_ventes (date_id INTEGER, produit_id INTEGER, magasin_id INTEGER, quantite INTEGER, montant REAL);\nINSERT INTO dim_date VALUES (1,'2026-11-28','2026-11',2026),(2,'2026-11-29','2026-11',2026),(3,'2026-12-01','2026-12',2026),(4,'2026-12-02','2026-12',2026);\nINSERT INTO dim_produit VALUES (10,'Café moulu','Épicerie'),(11,'Thé vert','Épicerie'),(12,'Mug','Maison'),(13,'Bouilloire','Maison');\nINSERT INTO dim_magasin VALUES (100,'Metz','France'),(101,'Thionville','France'),(102,'Luxembourg','Luxembourg');\nINSERT INTO fait_ventes VALUES\n (1,10,100,3,23.7),(1,12,100,1,9.0),(2,11,101,2,11.0),(2,13,102,1,39.0),\n (3,10,102,5,39.5),(3,12,101,2,18.0),(4,11,100,4,22.0),(4,13,100,1,39.0),(4,10,101,2,15.8);",
+      "solution": "SELECT p.categorie, ROUND(SUM(f.montant) / SUM(f.quantite), 2) FROM fait_ventes f JOIN dim_produit p ON p.produit_id = f.produit_id GROUP BY p.categorie",
+      "hint": "Un ratio se recalcule à partir des sommes : SUM(montant) / SUM(quantite)."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "de-stockage-olap",
+  "track": "de",
+  "order": 2,
+  "title": "OLTP, OLAP et stockage en colonnes",
+  "summary": "Pourquoi une base transactionnelle et un entrepôt analytique stockent les données différemment, et ce que cela change : Parquet, compression, partitionnement.",
+  "level": "debutant",
+  "minutes": 18,
+  "books": [
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur le stockage et la récupération (index, stockage orienté colonnes)"
+    },
+    {
+      "book": "fode",
+      "where": "Le chapitre sur le stockage"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Deux usages très différents"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "OLTP (transactionnel)",
+        "OLAP (analytique)"
+      ],
+      "rows": [
+        [
+          "Exemple",
+          "Enregistrer une commande sur un site",
+          "Chiffre d’affaires par mois et par pays"
+        ],
+        [
+          "Requêtes",
+          "Lire ou modifier quelques lignes par clé",
+          "Parcourir des millions de lignes, peu de colonnes"
+        ],
+        [
+          "Écritures",
+          "Nombreuses, petites, en continu",
+          "Chargements par lots ou flux"
+        ],
+        [
+          "Utilisateurs",
+          "L’application",
+          "Analystes, tableaux de bord, data scientists"
+        ],
+        [
+          "Systèmes",
+          "PostgreSQL, MySQL, SQL Server",
+          "Snowflake, BigQuery, Redshift, Databricks SQL, ClickHouse, DuckDB"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Kleppmann montre que ces deux usages appellent des structures de stockage différentes. Une base OLTP s’appuie sur des **index** (B-arbres ou arbres LSM) pour retrouver vite une ligne. Un moteur OLAP a surtout besoin de **lire vite peu de colonnes sur beaucoup de lignes**."
+    },
+    {
+      "type": "h",
+      "text": "Stockage en lignes ou en colonnes"
+    },
+    {
+      "type": "p",
+      "text": "En stockage **par lignes**, toutes les valeurs d’une ligne sont côte à côte sur le disque. En stockage **par colonnes**, toutes les valeurs d’une colonne sont côte à côte. Pour `SELECT pays, SUM(montant) FROM ventes GROUP BY pays`, un moteur en colonnes ne lit que deux colonnes sur peut-être cinquante."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Moins d’octets lus** : seules les colonnes utiles sont lues.",
+        "**Meilleure compression** : une colonne contient des valeurs du même type, souvent répétées (pays, statut). Le codage par dictionnaire ou par plages (*run-length*) réduit fortement la taille.",
+        "**Calcul vectorisé** : le processeur traite des blocs de valeurs d’un même type d’un coup.",
+        "**En contrepartie** : écrire ou modifier une seule ligne est coûteux. On écrit donc par gros lots."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Parquet, le format de fichier de référence"
+    },
+    {
+      "type": "p",
+      "text": "**Apache Parquet** est un format de fichier en colonnes, ouvert et autodescriptif (le schéma est dans le fichier). Un fichier est découpé en **groupes de lignes**, chacun contenant un bloc par colonne, avec des **statistiques** (minimum, maximum, nombre de valeurs nulles). Un moteur peut ainsi **sauter** les blocs qui ne contiennent pas les valeurs filtrées."
+    },
+    {
+      "type": "h",
+      "text": "Partitionner les fichiers"
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "ventes/\n  date=2026-12-07/part-000.parquet\n  date=2026-12-08/part-000.parquet\n  date=2026-12-09/part-000.parquet",
+      "caption": "Partitionnement par date dans un lac de données"
+    },
+    {
+      "type": "p",
+      "text": "Avec un filtre `WHERE date = '2026-12-09'`, le moteur ne lit qu’un dossier : c’est l’**élagage de partitions**. On partitionne sur une colonne souvent filtrée et de **cardinalité modérée** (date, pays). Partitionner par identifiant client créerait des millions de minuscules fichiers, ce qui ralentit tout."
+    },
+    {
+      "type": "warn",
+      "text": "Le problème des petits fichiers : des milliers de fichiers de quelques kilo-octets coûtent plus cher à lister et à ouvrir qu’à lire. Vise des fichiers de l’ordre de 100 Mo à 1 Go et compacte régulièrement."
+    },
+    {
+      "type": "key",
+      "items": [
+        "OLTP : beaucoup de petites lectures et écritures par clé. OLAP : de gros parcours sur peu de colonnes.",
+        "Le stockage en colonnes lit moins, compresse mieux et calcule plus vite, mais écrit mal ligne à ligne.",
+        "Parquet stocke les colonnes par groupes de lignes, avec des statistiques qui permettent de sauter des blocs.",
+        "Partitionner sur une colonne filtrée et de cardinalité modérée ; éviter les petits fichiers."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi un moteur en colonnes est-il rapide pour `SUM(montant) GROUP BY pays` ?",
+      "options": [
+        "Il ne lit que les colonnes montant et pays",
+        "Il garde toute la table en mémoire",
+        "Il utilise un index par client",
+        "Il trie la table à chaque requête"
+      ],
+      "answer": 0,
+      "why": "Seules les colonnes utiles sont lues, ce qui réduit énormément les entrées-sorties."
+    },
+    {
+      "q": "Pourquoi les colonnes se compressent-elles bien ?",
+      "options": [
+        "Elles contiennent des valeurs du même type, souvent répétées",
+        "Parquet supprime les doublons",
+        "Les nombres sont convertis en texte",
+        "Le disque compresse tout automatiquement"
+      ],
+      "answer": 0,
+      "why": "Des valeurs homogènes et répétitives se prêtent au codage par dictionnaire ou par plages."
+    },
+    {
+      "q": "Quelle colonne est la meilleure clé de partitionnement pour une table d’événements interrogée par jour ?",
+      "options": [
+        "La date de l’événement",
+        "L’identifiant unique de l’événement",
+        "Le texte libre du message",
+        "Le montant"
+      ],
+      "answer": 0,
+      "why": "La date est souvent filtrée et a une cardinalité modérée ; un identifiant unique créerait une partition par ligne."
+    },
+    {
+      "q": "À quoi servent les statistiques minimum/maximum stockées dans Parquet ?",
+      "options": [
+        "À sauter les blocs qui ne peuvent pas contenir les valeurs filtrées",
+        "À chiffrer le fichier",
+        "À vérifier l’orthographe",
+        "À trier les colonnes"
+      ],
+      "answer": 0,
+      "why": "Si le maximum d’un bloc est inférieur à la valeur recherchée, le moteur ne le lit pas."
+    },
+    {
+      "q": "Quelle charge correspond à de l’OLTP ?",
+      "options": [
+        "Mettre à jour le stock d’un article après un achat",
+        "Calculer la marge par région sur trois ans",
+        "Entraîner un modèle sur tout l’historique",
+        "Produire le rapport mensuel des ventes"
+      ],
+      "answer": 0,
+      "why": "Une petite écriture ciblée par clé, en continu : c’est typiquement transactionnel."
+    },
+    {
+      "q": "Quel est le principal défaut du stockage en colonnes ?",
+      "options": [
+        "Modifier ou insérer une seule ligne coûte cher",
+        "Il ne supporte pas les nombres",
+        "Il interdit le SQL",
+        "Il prend plus de place que le stockage en lignes"
+      ],
+      "answer": 0,
+      "why": "Une ligne est répartie sur autant de blocs que de colonnes : on écrit donc par gros lots."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

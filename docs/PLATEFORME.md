@@ -11,7 +11,7 @@ Choix confirmés par l'utilisatrice le 09/12/2026 : rester 100 % statique, prix 
 | `#/german/…` | Allemand (inchangé ; anciennes adresses `#/pack/…`, `#/grammaire`… redirigées) | prêt |
 | `#/immobilier/…` | Investissement immobilier | prêt (sans l'Académie) |
 | `#/bourse` | Bourse & Trading | page « en préparation », aucune fonction simulée |
-| `#/data-ia` | Data Engineering & IA | page « en préparation », aucune fonction simulée |
+| `#/data-ia/…` | Data Engineering & IA : parcours, leçons, quiz, exercices SQL, bibliothèque | prêt |
 | `#/parametres` | Mot de passe, GitHub, thème, sauvegarde | prêt |
 
 ## Connexion (`src/platform/auth.ts`)
@@ -28,6 +28,7 @@ Choix confirmés par l'utilisatrice le 09/12/2026 : rester 100 % statique, prix 
 |---|---|---|
 | Progression en allemand | `localStorage` `deutsch-progress-v1` | `progres/progression.json` (existant) |
 | Biens et scénarios immobiliers | `localStorage` `plateforme-immobilier-v1` | `donnees/immobilier.json`, **uniquement si le dépôt est privé** (vérifié via l'API) |
+| Progression Data & IA | `localStorage` `plateforme-data-ia-v1` | `donnees/data-ia.json`, **uniquement si le dépôt est privé** |
 | Thème, session, empreinte locale | `localStorage` `plateforme-*` | non |
 
 Fusion sans perte : par bien, la version la plus récente gagne ; les suppressions sont conservées (`deleted: true`).
@@ -44,10 +45,19 @@ Fusion sans perte : par bien, la version la plus récente gagne ; les suppressio
 - Nombres de chambres toujours présentés comme hypothétiques, avec la liste des vérifications (urbanisme, surfaces, décence, incendie,
   permis, sanitaires, DPE, baux).
 
+## Data Engineering & IA (`src/apps/data-ia/`)
+
+- Contenu : `src/content/data-ia/*.json` (une leçon par fichier), validé par `validate.ts` et `npm run validate`.
+- Bibliothèque : `books.ts` (ouvrages de référence, éditions vérifiées le 09/12/2026, ordre de lecture par parcours).
+  Les leçons sont des textes originaux qui renvoient aux passages des livres, sans les reproduire.
+- 2 parcours : Data Engineering (10 leçons) et IA (9 leçons) ; quiz de 5 à 6 questions (options mélangées à chaque tentative,
+  réussite à 80 %) ; 13 exercices SQL exécutés dans le navigateur avec sql.js (SQLite en WebAssembly), comparaison des résultats
+  sans tenir compte des noms de colonnes ni, sauf mention, de l'ordre des lignes.
+- Renouvellement : une leçon par parcours et par passage de la tâche planifiée, à partir de `docs/data-ia-programme.json` (voir `GENERATION.md`).
+
 ## À venir
 
-1. Moteur d'apprentissage commun (parcours, modules, leçons, quiz, sources, dates), catalogue séparé par application.
+1. Réutiliser le moteur Data & IA (leçons, quiz, sources, dates) pour les académies Immobilier et Bourse.
 2. Académie de l'investissement immobilier (France, Luxembourg, Belgique), changements juridiques en brouillon à valider.
 3. Bourse & Trading : portefeuille avec prix saisis, EUR/USD, liste de suivi, Académie.
-4. Data Engineering & IA : parcours, exercices exécutés dans le navigateur, quiz.
-5. Tâches planifiées Claude (tous les 3 jours) pour les trois académies, page d'administration.
+4. Page d’administration du contenu des académies.

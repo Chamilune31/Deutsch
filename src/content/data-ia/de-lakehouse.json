@@ -1,0 +1,203 @@
+{
+  "id": "de-lakehouse",
+  "track": "de",
+  "order": 10,
+  "title": "Le lakehouse et les formats de table ouverts",
+  "summary": "Comment Delta Lake, Apache Iceberg et Apache Hudi apportent des transactions à un lac de fichiers Parquet, et l’architecture en médaillon.",
+  "level": "intermediaire",
+  "minutes": 20,
+  "books": [
+    {
+      "book": "iceberg",
+      "where": "La partie sur l’architecture d’une table Iceberg"
+    },
+    {
+      "book": "fode",
+      "where": "Le chapitre sur le stockage (lacs, entrepôts et lakehouses)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Du lac de données au lakehouse"
+    },
+    {
+      "type": "p",
+      "text": "Un **lac de données** stocke des fichiers (souvent Parquet) sur du stockage objet bon marché. Mais un dossier de fichiers n’est pas une table : pas de transactions, pas de suppression fiable d’une ligne, des lecteurs qui voient des fichiers à moitié écrits. Un **lakehouse** ajoute une **couche de métadonnées** au-dessus des fichiers pour obtenir les garanties d’un entrepôt, tout en gardant des fichiers ouverts."
+    },
+    {
+      "type": "h",
+      "text": "Ce qu’apporte un format de table"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Fonction",
+        "Ce que cela permet"
+      ],
+      "rows": [
+        [
+          "Transactions ACID",
+          "Un lecteur voit l’état avant ou après une écriture, jamais entre les deux"
+        ],
+        [
+          "Suppressions et mises à jour",
+          "`DELETE`, `UPDATE`, `MERGE` : par exemple effacer un client au titre du RGPD"
+        ],
+        [
+          "Évolution de schéma",
+          "Ajouter ou renommer une colonne sans réécrire les données"
+        ],
+        [
+          "Voyage dans le temps",
+          "Lire la table telle qu’elle était à une version ou une date passée"
+        ],
+        [
+          "Statistiques par fichier",
+          "Sauter les fichiers inutiles sans lister tout le stockage"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Le principe commun : chaque écriture produit de nouveaux fichiers puis **valide atomiquement** un nouvel état des métadonnées (un journal de transactions pour Delta Lake, un arbre de métadonnées et de *snapshots* pour Iceberg). Les anciens fichiers restent jusqu’à leur nettoyage, ce qui rend possible le voyage dans le temps."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Format",
+        "Origine",
+        "Remarque"
+      ],
+      "rows": [
+        [
+          "Delta Lake",
+          "Databricks, projet Linux Foundation",
+          "Très intégré à Spark et Databricks"
+        ],
+        [
+          "Apache Iceberg",
+          "Netflix, fondation Apache",
+          "Pensé pour être lu par de nombreux moteurs (Spark, Trino, Flink, Snowflake…)"
+        ],
+        [
+          "Apache Hudi",
+          "Uber, fondation Apache",
+          "Fort sur les mises à jour fréquentes et l’ingestion incrémentale"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "L’architecture en médaillon"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Couche",
+        "Contenu",
+        "Règle"
+      ],
+      "rows": [
+        [
+          "Bronze",
+          "Données brutes, telles que reçues",
+          "On ajoute, on ne modifie pas : on peut tout recalculer"
+        ],
+        [
+          "Argent (*silver*)",
+          "Données nettoyées, typées, dédoublonnées",
+          "Une ligne = une entité ou un événement fiable"
+        ],
+        [
+          "Or (*gold*)",
+          "Tables métier : modèles dimensionnels, agrégats, features",
+          "Prêtes pour les tableaux de bord et le ML"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "L’entretien"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Compaction** : regrouper les petits fichiers produits par les écritures fréquentes.",
+        "**Nettoyage des anciennes versions** (`VACUUM`, expiration des snapshots) : libérer de la place, au prix de la fin du voyage dans le temps au-delà de la rétention.",
+        "**Organisation des données** (tri, *Z-order*, *clustering*) : rapprocher les valeurs souvent filtrées pour mieux sauter les fichiers."
+      ]
+    },
+    {
+      "type": "warn",
+      "text": "Supprimer une ligne pour le RGPD ne suffit pas : tant que les anciennes versions ne sont pas nettoyées, la donnée reste lisible par voyage dans le temps."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Lakehouse = fichiers ouverts (Parquet) + couche de métadonnées transactionnelle.",
+        "Delta Lake, Iceberg et Hudi apportent ACID, MERGE, évolution de schéma et voyage dans le temps.",
+        "Médaillon : bronze (brut), argent (propre), or (métier).",
+        "Entretien : compaction, nettoyage des versions, organisation des données."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Qu’ajoute un format de table comme Iceberg à un dossier de fichiers Parquet ?",
+      "options": [
+        "Une couche de métadonnées transactionnelle",
+        "Un nouveau format de fichier en lignes",
+        "Un serveur de base de données obligatoire",
+        "La compression"
+      ],
+      "answer": 0,
+      "why": "Les fichiers restent en Parquet ; les métadonnées apportent transactions et versions."
+    },
+    {
+      "q": "Comment le voyage dans le temps est-il possible ?",
+      "options": [
+        "Les anciens fichiers et métadonnées sont conservés jusqu’au nettoyage",
+        "Les données sont copiées chaque nuit",
+        "Grâce à la compression",
+        "Il faut une sauvegarde externe"
+      ],
+      "answer": 0,
+      "why": "Chaque version pointe vers un ensemble de fichiers ; tant qu’ils existent, on peut relire l’ancienne version."
+    },
+    {
+      "q": "Dans l’architecture en médaillon, où se trouvent les données brutes ?",
+      "options": [
+        "Bronze",
+        "Argent",
+        "Or",
+        "Platine"
+      ],
+      "answer": 0,
+      "why": "Bronze conserve les données telles que reçues, pour pouvoir tout recalculer."
+    },
+    {
+      "q": "Pourquoi compacter une table ?",
+      "options": [
+        "Regrouper de nombreux petits fichiers en fichiers plus gros",
+        "Chiffrer les données",
+        "Supprimer l’historique métier",
+        "Changer de format"
+      ],
+      "answer": 0,
+      "why": "Les petits fichiers ralentissent les lectures ; la compaction les fusionne."
+    },
+    {
+      "q": "Après un DELETE RGPD dans une table Delta ou Iceberg, que faut-il encore faire ?",
+      "options": [
+        "Nettoyer les anciennes versions qui contiennent la donnée",
+        "Rien",
+        "Recréer la table",
+        "Désactiver le voyage dans le temps pour toujours"
+      ],
+      "answer": 0,
+      "why": "Les anciennes versions restent lisibles tant qu’elles n’ont pas été supprimées."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

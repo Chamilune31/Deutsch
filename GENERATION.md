@@ -80,3 +80,19 @@ Terminer par un court résumé en français : rédactions corrigées, cours tran
 Depuis le 09/12/2026, le site est une plateforme à quatre applications (voir `docs/PLATEFORME.md`).
 La tâche planifiée ne modifie **jamais** : `src/platform/`, `src/apps/`, `src/content/auth.json`, `donnees/`.
 Elle continue de produire uniquement le contenu d'allemand décrit ci-dessus.
+
+## Data & IA (depuis le 09/12/2026)
+
+À chaque passage, après le contenu d'allemand :
+
+1. Lire `docs/data-ia-programme.json`. Rédiger **au plus une** nouvelle leçon par parcours (`de`, `ia`), la première de `a_venir`.
+2. Format : `src/content/data-ia/<id>.json`, voir les types dans `src/apps/data-ia/types.ts` et les leçons existantes.
+   Leçon en français, rédigée avec tes propres mots (jamais de passages recopiés des livres ; citations de moins de 15 mots au maximum),
+   au moins 4 blocs dont un bloc `key`, au moins 5 questions de quiz avec explication, `updatedAt` = date du jour.
+   Exercices SQL facultatifs (SQLite) : chaque solution doit s'exécuter et renvoyer des lignes.
+3. Références : uniquement des ouvrages de `src/apps/data-ia/books.ts`, ou une documentation officielle ajoutée à ce fichier
+   (avec l'adresse de la page officielle et un ordre de lecture dans `READING_ORDER`). Pour un fait susceptible d'avoir changé
+   (version d'un outil, fonctionnalité récente), vérifier sur la documentation officielle avant d'écrire.
+4. Déplacer l'id de `a_venir` vers `faits`. Si `a_venir` est vide, ne rien ajouter et le signaler dans le résumé.
+5. Ne jamais modifier `donnees/` (progression personnelle) ni le code de `src/apps/` et `src/platform/`.
+   `npm run validate` vérifie les leçons et exécute les solutions SQL.

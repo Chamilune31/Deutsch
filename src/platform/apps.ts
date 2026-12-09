@@ -41,14 +41,8 @@ export const APPS: AppDef[] = [
     name: 'Data Engineering & Intelligence Artificielle',
     short: 'Data & IA',
     icon: 'ia',
-    description: 'Développer mes compétences en Data Engineering et Intelligence Artificielle.',
-    ready: false,
-    planned: [
-      'Parcours Data Engineering : fondamentaux, Spark, Airflow, Kafka, lakehouse, Azure',
-      'Parcours IA : machine learning, LLM, RAG, agents, MCP, LLMOps',
-      'Exercices de code exécutés dans ton navigateur, quiz et mini-projets',
-      'Nouvelles leçons tous les 3 jours, sources officielles et dates',
-    ],
+    description: 'Développer mes compétences en Data Engineering et Intelligence Artificielle, à partir des ouvrages de référence.',
+    ready: true,
   },
   {
     key: 'immo',

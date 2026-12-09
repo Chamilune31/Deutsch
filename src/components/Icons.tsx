@@ -1,6 +1,20 @@
 import type { ReactNode } from 'react';
 
 const PATHS: Record<string, ReactNode> = {
+  book: (
+    <>
+      <path d="M5 4.5h5.5A2.5 2.5 0 0 1 13 7v12.5a2 2 0 0 0-2-2H5z" />
+      <path d="M19 4.5h-3.5A2.5 2.5 0 0 0 13 7v12.5a2 2 0 0 1 2-2h4z" />
+    </>
+  ),
+  pipeline: (
+    <>
+      <rect x="3.5" y="9" width="5" height="6" rx="1.2" />
+      <rect x="15.5" y="4" width="5" height="6" rx="1.2" />
+      <rect x="15.5" y="14" width="5" height="6" rx="1.2" />
+      <path d="M8.5 12h3.5M12 12V7h3.5M12 12v5h3.5" />
+    </>
+  ),
   apps: (
     <>
       <rect x="4.5" y="4.5" width="6" height="6" rx="1.5" />

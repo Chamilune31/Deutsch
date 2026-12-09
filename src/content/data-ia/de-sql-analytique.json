@@ -1,0 +1,204 @@
+{
+  "id": "de-sql-analytique",
+  "track": "de",
+  "order": 4,
+  "title": "SQL analytique : CTE et fonctions de fenêtre",
+  "summary": "Les outils SQL du data engineer au quotidien : expressions de table communes, ROW_NUMBER, RANK, LAG et cumuls. Avec quatre exercices.",
+  "level": "intermediaire",
+  "minutes": 30,
+  "books": [
+    {
+      "book": "fode",
+      "where": "Le chapitre sur les requêtes, la modélisation et la transformation"
+    },
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur les modèles de données et les langages de requête"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Le SQL est le langage commun des entrepôts, des lakehouses et des outils de transformation comme dbt. Deux constructions font la différence entre un SQL débutant et un SQL de data engineer : les **CTE** et les **fonctions de fenêtre**."
+    },
+    {
+      "type": "h",
+      "text": "Les CTE : nommer les étapes"
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "code": "WITH ventes_mois AS (\n  SELECT client, substr(jour, 1, 7) AS mois, SUM(montant) AS total\n  FROM commandes\n  GROUP BY client, mois\n)\nSELECT mois, AVG(total) AS panier_moyen_client\nFROM ventes_mois\nGROUP BY mois;"
+    },
+    {
+      "type": "p",
+      "text": "Une CTE (`WITH … AS`) donne un nom à une sous-requête. La requête se lit de haut en bas, comme une suite d’étapes, et chaque étape se teste séparément."
+    },
+    {
+      "type": "h",
+      "text": "Les fonctions de fenêtre : calculer sans regrouper"
+    },
+    {
+      "type": "p",
+      "text": "`GROUP BY` réduit les lignes : une ligne par groupe. Une **fonction de fenêtre** (`… OVER (…)`) calcule une valeur sur un ensemble de lignes **tout en gardant chaque ligne**."
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "code": "SELECT client, jour, montant,\n       SUM(montant)  OVER (PARTITION BY client ORDER BY jour) AS cumul_client,\n       ROW_NUMBER()  OVER (PARTITION BY client ORDER BY jour) AS rang_commande,\n       LAG(montant)  OVER (PARTITION BY client ORDER BY jour) AS commande_precedente\nFROM commandes;"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Fonction",
+        "Ce qu’elle renvoie",
+        "Usage typique"
+      ],
+      "rows": [
+        [
+          "`ROW_NUMBER()`",
+          "1, 2, 3… sans ex æquo",
+          "Garder la dernière version d’une ligne (dédoublonnage)"
+        ],
+        [
+          "`RANK()`",
+          "1, 2, 2, 4… avec trous après un ex æquo",
+          "Classements"
+        ],
+        [
+          "`DENSE_RANK()`",
+          "1, 2, 2, 3… sans trou",
+          "Classements sans trous"
+        ],
+        [
+          "`LAG()` / `LEAD()`",
+          "La valeur de la ligne précédente / suivante",
+          "Évolution d’un mois sur l’autre"
+        ],
+        [
+          "`SUM() OVER (ORDER BY …)`",
+          "Un cumul",
+          "Chiffre d’affaires cumulé"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "`PARTITION BY` découpe en groupes indépendants (ici, un par client) ; `ORDER BY` dans la fenêtre fixe l’ordre de calcul."
+    },
+    {
+      "type": "h",
+      "text": "Le motif le plus utile : dédoublonner"
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "code": "WITH classees AS (\n  SELECT *, ROW_NUMBER() OVER (PARTITION BY client_id ORDER BY maj_le DESC) AS rn\n  FROM clients_bruts\n)\nSELECT * FROM classees WHERE rn = 1;",
+      "caption": "Garder la version la plus récente de chaque client"
+    },
+    {
+      "type": "warn",
+      "text": "On ne peut pas filtrer directement sur une fonction de fenêtre dans `WHERE` (elle est calculée après). On passe par une CTE, comme ci-dessus."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Les CTE découpent une requête en étapes nommées et testables.",
+        "Une fonction de fenêtre calcule sur un groupe de lignes sans les fusionner.",
+        "PARTITION BY = groupes indépendants ; ORDER BY = ordre de calcul.",
+        "ROW_NUMBER + filtre rn = 1 dans une CTE : le motif standard de dédoublonnage."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quelle est la différence entre `GROUP BY` et une fonction de fenêtre ?",
+      "options": [
+        "La fenêtre garde chaque ligne, GROUP BY renvoie une ligne par groupe",
+        "Aucune",
+        "La fenêtre ne fonctionne que sur les dates",
+        "GROUP BY est plus récent"
+      ],
+      "answer": 0,
+      "why": "Une fonction de fenêtre ajoute une colonne calculée sans réduire le nombre de lignes."
+    },
+    {
+      "q": "Scores 90, 80, 80, 70 : que renvoie `RANK()` par ordre décroissant ?",
+      "options": [
+        "1, 2, 2, 4",
+        "1, 2, 2, 3",
+        "1, 2, 3, 4",
+        "1, 1, 2, 3"
+      ],
+      "answer": 0,
+      "why": "RANK laisse un trou après un ex æquo ; DENSE_RANK donnerait 1, 2, 2, 3."
+    },
+    {
+      "q": "Quelle fonction donne le montant de la commande précédente d’un même client ?",
+      "options": [
+        "LAG(montant) OVER (PARTITION BY client ORDER BY jour)",
+        "LEAD(montant) OVER (ORDER BY client)",
+        "MAX(montant)",
+        "ROW_NUMBER()"
+      ],
+      "answer": 0,
+      "why": "LAG regarde la ligne précédente dans la fenêtre, ici par client et par date."
+    },
+    {
+      "q": "Pourquoi ne peut-on pas écrire `WHERE ROW_NUMBER() OVER (…) = 1` ?",
+      "options": [
+        "Les fonctions de fenêtre sont calculées après le WHERE",
+        "ROW_NUMBER n’existe pas en SQL standard",
+        "WHERE n’accepte pas les nombres",
+        "C’est autorisé partout"
+      ],
+      "answer": 0,
+      "why": "L’ordre d’évaluation place WHERE avant les fenêtres : il faut filtrer dans une requête englobante."
+    },
+    {
+      "q": "À quoi sert principalement une CTE ?",
+      "options": [
+        "Nommer des étapes intermédiaires pour rendre la requête lisible",
+        "Créer un index",
+        "Accélérer toujours la requête",
+        "Stocker des données de façon permanente"
+      ],
+      "answer": 0,
+      "why": "Une CTE est une sous-requête nommée ; elle n’est pas stockée et n’accélère pas forcément."
+    }
+  ],
+  "updatedAt": "2026-12-09",
+  "sql": [
+    {
+      "id": "sql-total-client",
+      "prompt": "Total dépensé **par client**, trié du plus grand au plus petit. Deux colonnes : client et total.",
+      "setup": "CREATE TABLE commandes (id INTEGER PRIMARY KEY, client TEXT, jour TEXT, montant REAL);\nINSERT INTO commandes VALUES\n (1,'Alice','2026-11-02',120),(2,'Bruno','2026-11-03',80),(3,'Alice','2026-11-10',60),\n (4,'Chloé','2026-11-12',200),(5,'Bruno','2026-11-20',40),(6,'Alice','2026-12-01',90),\n (7,'Chloé','2026-12-03',50),(8,'David','2026-12-04',300),(9,'Bruno','2026-12-05',110),\n (10,'Chloé','2026-12-07',75);",
+      "solution": "SELECT client, SUM(montant) AS total FROM commandes GROUP BY client ORDER BY total DESC",
+      "ordered": true,
+      "hint": "GROUP BY client, puis ORDER BY sur la somme, en DESC."
+    },
+    {
+      "id": "sql-cumul",
+      "prompt": "Pour chaque commande, affiche `client`, `jour`, `montant` et le **cumul** des montants de ce client jusqu’à cette date. Trie par client puis par jour.",
+      "setup": "CREATE TABLE commandes (id INTEGER PRIMARY KEY, client TEXT, jour TEXT, montant REAL);\nINSERT INTO commandes VALUES\n (1,'Alice','2026-11-02',120),(2,'Bruno','2026-11-03',80),(3,'Alice','2026-11-10',60),\n (4,'Chloé','2026-11-12',200),(5,'Bruno','2026-11-20',40),(6,'Alice','2026-12-01',90),\n (7,'Chloé','2026-12-03',50),(8,'David','2026-12-04',300),(9,'Bruno','2026-12-05',110),\n (10,'Chloé','2026-12-07',75);",
+      "solution": "SELECT client, jour, montant, SUM(montant) OVER (PARTITION BY client ORDER BY jour) FROM commandes ORDER BY client, jour",
+      "ordered": true,
+      "hint": "SUM(montant) OVER (PARTITION BY client ORDER BY jour)."
+    },
+    {
+      "id": "sql-derniere",
+      "prompt": "Affiche la **dernière commande** de chaque client : `client`, `jour`, `montant`.",
+      "setup": "CREATE TABLE commandes (id INTEGER PRIMARY KEY, client TEXT, jour TEXT, montant REAL);\nINSERT INTO commandes VALUES\n (1,'Alice','2026-11-02',120),(2,'Bruno','2026-11-03',80),(3,'Alice','2026-11-10',60),\n (4,'Chloé','2026-11-12',200),(5,'Bruno','2026-11-20',40),(6,'Alice','2026-12-01',90),\n (7,'Chloé','2026-12-03',50),(8,'David','2026-12-04',300),(9,'Bruno','2026-12-05',110),\n (10,'Chloé','2026-12-07',75);",
+      "solution": "WITH r AS (SELECT client, jour, montant, ROW_NUMBER() OVER (PARTITION BY client ORDER BY jour DESC) AS rn FROM commandes) SELECT client, jour, montant FROM r WHERE rn = 1",
+      "hint": "ROW_NUMBER() par client trié par jour décroissant dans une CTE, puis WHERE rn = 1."
+    },
+    {
+      "id": "sql-ecart",
+      "prompt": "Pour chaque commande, affiche `client`, `jour`, `montant` et l’**écart** avec la commande précédente du même client (vide pour la première). Trie par client puis jour.",
+      "setup": "CREATE TABLE commandes (id INTEGER PRIMARY KEY, client TEXT, jour TEXT, montant REAL);\nINSERT INTO commandes VALUES\n (1,'Alice','2026-11-02',120),(2,'Bruno','2026-11-03',80),(3,'Alice','2026-11-10',60),\n (4,'Chloé','2026-11-12',200),(5,'Bruno','2026-11-20',40),(6,'Alice','2026-12-01',90),\n (7,'Chloé','2026-12-03',50),(8,'David','2026-12-04',300),(9,'Bruno','2026-12-05',110),\n (10,'Chloé','2026-12-07',75);",
+      "solution": "SELECT client, jour, montant, montant - LAG(montant) OVER (PARTITION BY client ORDER BY jour) FROM commandes ORDER BY client, jour",
+      "ordered": true,
+      "hint": "montant - LAG(montant) OVER (…) ; la première commande donne NULL."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "de-streaming-kafka",
+  "track": "de",
+  "order": 8,
+  "title": "Streaming : Kafka, temps d’événement et fenêtres",
+  "summary": "Les bases du traitement de flux : journal Kafka, partitions et groupes de consommateurs, temps d’événement, fenêtres, watermarks et garanties de livraison.",
+  "level": "avance",
+  "minutes": 28,
+  "books": [
+    {
+      "book": "kafka",
+      "where": "Les chapitres sur les producteurs, les consommateurs et la fiabilité"
+    },
+    {
+      "book": "streaming",
+      "where": "Les deux premiers chapitres : temps d’événement, fenêtres et watermarks"
+    },
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur le traitement de flux"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Kafka : un journal partitionné"
+    },
+    {
+      "type": "p",
+      "text": "Apache Kafka stocke des **événements** dans des **topics**. Un topic est découpé en **partitions** ; chaque partition est un **journal** où les messages sont ajoutés à la fin et repérés par leur **offset** (position). Les messages ne sont pas supprimés quand on les lit : ils restent pendant la durée de rétention, et plusieurs applications peuvent les relire."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Notion",
+        "En une phrase"
+      ],
+      "rows": [
+        [
+          "Clé du message",
+          "Les messages de même clé vont dans la même partition, donc restent dans l’ordre"
+        ],
+        [
+          "Ordre",
+          "Garanti **dans** une partition, pas entre partitions"
+        ],
+        [
+          "Groupe de consommateurs",
+          "Les partitions sont réparties entre les membres : chacune est lue par un seul membre du groupe"
+        ],
+        [
+          "Offset validé",
+          "La position enregistrée par le groupe ; après un redémarrage, la lecture reprend là"
+        ],
+        [
+          "Réplication",
+          "Chaque partition est copiée sur plusieurs brokers (souvent 3)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Conséquence : le **parallélisme maximal** d’un groupe est le nombre de partitions. Avec 6 partitions, un 7e consommateur reste inactif."
+    },
+    {
+      "type": "h",
+      "text": "Temps d’événement contre temps de traitement"
+    },
+    {
+      "type": "p",
+      "text": "Akidau insiste sur une distinction fondamentale. Le **temps d’événement** est le moment où la chose s’est produite (le clic sur le téléphone). Le **temps de traitement** est le moment où le système le voit. Un téléphone hors ligne peut envoyer ses événements avec des heures de retard : agréger par temps de traitement donnerait des chiffres faux."
+    },
+    {
+      "type": "h",
+      "text": "Les fenêtres"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Fenêtre",
+        "Principe",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Fixe (*tumbling*)",
+          "Des intervalles qui se suivent sans se chevaucher",
+          "Commandes par tranche de 5 minutes"
+        ],
+        [
+          "Glissante (*sliding/hopping*)",
+          "Des intervalles qui se chevauchent",
+          "Moyenne sur 10 min, recalculée chaque minute"
+        ],
+        [
+          "Session",
+          "Se ferme après une période d’inactivité",
+          "Activité d’un utilisateur jusqu’à 30 min sans clic"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Watermarks : quand considérer une fenêtre complète ?"
+    },
+    {
+      "type": "p",
+      "text": "Un **watermark** est l’estimation du système : « j’ai probablement reçu tous les événements antérieurs à 10 h 05 ». Quand le watermark dépasse la fin d’une fenêtre, on peut émettre son résultat. Les événements arrivés après sont **en retard** : on les ignore, ou on met à jour le résultat pendant un délai toléré (*allowed lateness*). C’est un compromis entre **exactitude** et **latence**."
+    },
+    {
+      "type": "h",
+      "text": "Garanties de livraison"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Garantie",
+        "Risque",
+        "Comment"
+      ],
+      "rows": [
+        [
+          "Au plus une fois",
+          "Perte de messages",
+          "Valider l’offset avant de traiter"
+        ],
+        [
+          "Au moins une fois",
+          "Doublons",
+          "Traiter puis valider l’offset ; c’est le cas le plus courant"
+        ],
+        [
+          "Exactement une fois (effet)",
+          "Plus complexe",
+          "Transactions Kafka ou écritures **idempotentes** côté destination"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "En pratique, vise « au moins une fois » + une destination idempotente (écriture par clé unique, `MERGE`/upsert). Un doublon réécrit alors la même ligne au lieu d’en créer une deuxième."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Topic → partitions → offsets ; l’ordre n’est garanti que dans une partition.",
+        "Parallélisme d’un groupe de consommateurs = nombre de partitions.",
+        "Agréger par temps d’événement, pas par temps de traitement.",
+        "Fenêtres fixes, glissantes, sessions ; le watermark arbitre entre exactitude et latence.",
+        "Au moins une fois + écritures idempotentes = effet exactement une fois."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Où l’ordre des messages est-il garanti dans Kafka ?",
+      "options": [
+        "Dans une même partition",
+        "Dans tout le topic",
+        "Entre tous les topics",
+        "Nulle part"
+      ],
+      "answer": 0,
+      "why": "Chaque partition est un journal ordonné ; entre partitions, aucun ordre global."
+    },
+    {
+      "q": "Un topic a 4 partitions et un groupe compte 6 consommateurs. Combien travaillent ?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "1"
+      ],
+      "answer": 0,
+      "why": "Une partition n’est lue que par un membre du groupe : 2 consommateurs restent inactifs."
+    },
+    {
+      "q": "Pourquoi agréger par temps d’événement ?",
+      "options": [
+        "Les événements peuvent arriver en retard ou dans le désordre",
+        "C’est plus rapide",
+        "Kafka l’impose",
+        "Le temps de traitement n’existe pas"
+      ],
+      "answer": 0,
+      "why": "Le temps de traitement dépend du réseau et des pannes ; le temps d’événement reflète la réalité."
+    },
+    {
+      "q": "Quelle fenêtre pour mesurer la durée des visites d’un utilisateur ?",
+      "options": [
+        "Une fenêtre de session",
+        "Une fenêtre fixe d’une heure",
+        "Une fenêtre glissante d’une minute",
+        "Aucune fenêtre"
+      ],
+      "answer": 0,
+      "why": "La session se ferme après une période d’inactivité, comme une visite."
+    },
+    {
+      "q": "Que représente un watermark ?",
+      "options": [
+        "L’estimation que les événements antérieurs à un instant sont arrivés",
+        "Un filigrane sur les données",
+        "Le nombre de partitions",
+        "La durée de rétention"
+      ],
+      "answer": 0,
+      "why": "Il permet de décider quand émettre le résultat d’une fenêtre."
+    },
+    {
+      "q": "Comment obtenir un effet « exactement une fois » simplement ?",
+      "options": [
+        "Livraison au moins une fois + écriture idempotente en destination",
+        "Ne jamais redémarrer",
+        "Valider l’offset avant de traiter",
+        "Utiliser un seul consommateur"
+      ],
+      "answer": 0,
+      "why": "Les doublons éventuels réécrivent la même ligne, sans effet supplémentaire."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

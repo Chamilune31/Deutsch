@@ -1,0 +1,203 @@
+{
+  "id": "de-encodage-schemas",
+  "track": "de",
+  "order": 5,
+  "title": "Encodage des données et évolution des schémas",
+  "summary": "JSON, Avro, Protobuf, Parquet : comment les données voyagent entre systèmes, et comment changer un schéma sans tout casser.",
+  "level": "intermediaire",
+  "minutes": 18,
+  "books": [
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur l’encodage et l’évolution"
+    },
+    {
+      "book": "kafka",
+      "where": "Les passages sur la sérialisation et le registre de schémas"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dès que des données quittent la mémoire d’un programme (fichier, réseau, file de messages), il faut les **encoder** en octets. Le choix du format décide de la taille, de la vitesse, et surtout de la capacité à **faire évoluer le schéma** sans casser les autres équipes."
+    },
+    {
+      "type": "h",
+      "text": "Les familles de formats"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Format",
+        "Type",
+        "Points forts",
+        "Limites"
+      ],
+      "rows": [
+        [
+          "CSV",
+          "Texte",
+          "Universel, lisible",
+          "Pas de types, ambiguïtés (séparateurs, guillemets, dates)"
+        ],
+        [
+          "JSON",
+          "Texte",
+          "Lisible, souple, partout sur le web",
+          "Verbeux, nombres ambigus, pas de schéma imposé"
+        ],
+        [
+          "Avro",
+          "Binaire, par lignes",
+          "Compact, schéma explicite, très bonne évolution",
+          "Illisible sans le schéma"
+        ],
+        [
+          "Protocol Buffers",
+          "Binaire, par lignes",
+          "Compact, rapide, champs numérotés",
+          "Illisible sans le schéma"
+        ],
+        [
+          "Parquet",
+          "Binaire, en colonnes",
+          "Idéal pour l’analytique, compression",
+          "Mauvais pour écrire ligne à ligne"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Règle pratique : **Avro ou Protobuf** pour les messages (Kafka, API entre services), **Parquet** pour le stockage analytique, **JSON** pour les échanges web et les configurations."
+    },
+    {
+      "type": "h",
+      "text": "Compatibilité ascendante et descendante"
+    },
+    {
+      "type": "p",
+      "text": "Producteurs et consommateurs ne sont jamais mis à jour en même temps. Kleppmann distingue :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Compatibilité descendante** (*backward*) : le **nouveau** code sait lire les données écrites par l’**ancien** code.",
+        "**Compatibilité ascendante** (*forward*) : l’**ancien** code sait lire les données écrites par le **nouveau** code (il ignore ce qu’il ne connaît pas)."
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Changement",
+        "Sans risque ?",
+        "Pourquoi"
+      ],
+      "rows": [
+        [
+          "Ajouter un champ facultatif avec valeur par défaut",
+          "Oui",
+          "Les anciens lecteurs l’ignorent, les nouveaux utilisent la valeur par défaut"
+        ],
+        [
+          "Supprimer un champ facultatif",
+          "Oui, en général",
+          "À condition qu’aucun lecteur n’en dépende encore"
+        ],
+        [
+          "Ajouter un champ obligatoire",
+          "Non",
+          "Les anciennes données ne l’ont pas"
+        ],
+        [
+          "Renommer un champ",
+          "Non (sauf alias)",
+          "Pour les lecteurs, c’est une suppression plus un ajout"
+        ],
+        [
+          "Changer le type (texte → entier)",
+          "Non",
+          "Les anciennes valeurs ne se convertissent pas toujours"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Registre de schémas et contrats de données"
+    },
+    {
+      "type": "p",
+      "text": "Avec Kafka, on utilise souvent un **registre de schémas** : chaque message porte l’identifiant de son schéma, et le registre **refuse** un nouveau schéma incompatible avec la règle choisie. Plus largement, un **contrat de données** formalise ce qu’une équipe productrice garantit (schéma, sens des champs, fraîcheur, qualité) à ses consommateurs."
+    },
+    {
+      "type": "warn",
+      "text": "Le danger le plus courant n’est pas technique : c’est une équipe applicative qui renomme une colonne en base sans prévenir, et casse tous les pipelines en aval. Les contrats de données et les tests de schéma servent à détecter cela avant la production."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Encoder = transformer des données en octets pour les stocker ou les transmettre.",
+        "Avro/Protobuf pour les messages, Parquet pour l’analytique, JSON pour le web.",
+        "Backward : le nouveau code lit l’ancien. Forward : l’ancien code lit le nouveau.",
+        "Ajouter un champ facultatif avec défaut est sûr ; renommer ou changer de type ne l’est pas."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "La compatibilité descendante (backward) signifie que…",
+      "options": [
+        "le nouveau code lit les données écrites par l’ancien",
+        "l’ancien code lit les données du nouveau",
+        "les données sont compressées",
+        "le schéma ne change jamais"
+      ],
+      "answer": 0,
+      "why": "Backward : on peut déployer de nouveaux lecteurs sans casser la lecture de l’historique."
+    },
+    {
+      "q": "Quel changement de schéma est sans risque ?",
+      "options": [
+        "Ajouter un champ facultatif avec valeur par défaut",
+        "Renommer un champ",
+        "Rendre un champ obligatoire",
+        "Changer un texte en entier"
+      ],
+      "answer": 0,
+      "why": "Les anciens lecteurs ignorent le champ ; les nouveaux utilisent la valeur par défaut pour les anciennes données."
+    },
+    {
+      "q": "Quel format choisir pour des messages Kafka entre services ?",
+      "options": [
+        "Avro ou Protobuf avec un registre de schémas",
+        "CSV",
+        "Parquet",
+        "Des fichiers Excel"
+      ],
+      "answer": 0,
+      "why": "Un format binaire compact avec schéma explicite et contrôle de compatibilité."
+    },
+    {
+      "q": "Pourquoi renommer un champ est-il risqué ?",
+      "options": [
+        "Pour les lecteurs, c’est une suppression suivie d’un ajout",
+        "Les noms sont limités à 8 caractères",
+        "Le format devient du texte",
+        "Les données sont effacées"
+      ],
+      "answer": 0,
+      "why": "Un lecteur qui attend l’ancien nom ne le trouve plus."
+    },
+    {
+      "q": "Qu’est-ce qu’un contrat de données ?",
+      "options": [
+        "Un engagement du producteur sur le schéma, le sens et la qualité des données",
+        "Un contrat de travail",
+        "Une licence logicielle",
+        "Un format de fichier"
+      ],
+      "answer": 0,
+      "why": "Il formalise ce que les consommateurs peuvent attendre et rend les changements négociés."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

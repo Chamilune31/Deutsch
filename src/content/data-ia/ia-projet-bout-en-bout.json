@@ -1,0 +1,166 @@
+{
+  "id": "ia-projet-bout-en-bout",
+  "track": "ia",
+  "order": 2,
+  "title": "Un projet de machine learning de bout en bout",
+  "summary": "Les étapes d’un vrai projet, du cadrage à la surveillance, avec les erreurs qui coûtent le plus cher : fuite de données et absence de référence simple.",
+  "level": "debutant",
+  "minutes": 18,
+  "books": [
+    {
+      "book": "geron",
+      "where": "Le chapitre sur le projet de bout en bout"
+    },
+    {
+      "book": "dmls",
+      "where": "Les chapitres d’introduction et sur les données d’entraînement"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Le deuxième chapitre de Géron déroule un projet complet de prédiction de prix immobiliers. Son plan vaut pour presque tous les projets :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Cadrer** : quel problème métier, comment le modèle sera utilisé, quelle mesure de succès.",
+        "**Obtenir les données** et créer **tout de suite** un jeu de test mis de côté.",
+        "**Explorer** : distributions, corrélations, valeurs aberrantes.",
+        "**Préparer** : valeurs manquantes, variables catégorielles, mise à l’échelle, nouvelles variables.",
+        "**Choisir et entraîner** des modèles, en partant d’un modèle simple.",
+        "**Affiner** : hyperparamètres, validation croisée.",
+        "**Présenter** la solution et ses limites.",
+        "**Déployer, surveiller et maintenir.**"
+      ],
+      "ordered": true
+    },
+    {
+      "type": "h",
+      "text": "Commencer par une référence simple"
+    },
+    {
+      "type": "p",
+      "text": "Avant tout modèle sophistiqué, on mesure une **référence** (*baseline*) : prédire la moyenne, la classe la plus fréquente, ou une règle métier simple. Si le modèle complexe ne bat pas nettement cette référence, il ne vaut pas sa complexité. Chip Huyen rappelle que beaucoup de problèmes se résolvent d’abord avec des heuristiques."
+    },
+    {
+      "type": "h",
+      "text": "La fuite de données"
+    },
+    {
+      "type": "p",
+      "text": "Une **fuite** (*data leakage*) se produit quand une information indisponible au moment de la prédiction se glisse dans l’entraînement. Le modèle paraît excellent en test, puis s’effondre en production."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Fuite",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Variable du futur",
+          "Prédire une résiliation avec la colonne « date de clôture du compte »"
+        ],
+        [
+          "Prétraitement sur tout le jeu",
+          "Calculer la moyenne de mise à l’échelle sur entraînement + test"
+        ],
+        [
+          "Découpage aléatoire de données temporelles",
+          "Entraîner sur des jours postérieurs à ceux du test"
+        ],
+        [
+          "Doublons",
+          "Le même client présent à la fois dans l’entraînement et le test"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les pipelines"
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "from sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.model_selection import cross_val_score\n\nmodele = make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000))\nscores = cross_val_score(modele, X_train, y_train, cv=5, scoring=\"f1\")",
+      "caption": "Le prétraitement est réappris dans chaque pli : pas de fuite"
+    },
+    {
+      "type": "p",
+      "text": "Mettre le prétraitement **dans** un pipeline garantit qu’il est appris uniquement sur les données d’entraînement de chaque pli de validation croisée, puis appliqué tel quel aux nouvelles données."
+    },
+    {
+      "type": "tip",
+      "text": "Pour des données datées (ventes, fraude, résiliation), découpe **dans le temps** : entraînement sur le passé, test sur la période suivante. C’est la seule simulation honnête de la production."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Cadrer d’abord : usage du modèle et mesure de succès.",
+        "Mettre le jeu de test de côté dès le début.",
+        "Toujours comparer à une référence simple.",
+        "Fuite de données = information du futur ou du test dans l’entraînement.",
+        "Pipelines + découpage temporel pour des évaluations honnêtes."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi créer le jeu de test dès le début ?",
+      "options": [
+        "Pour que l’exploration ne biaise pas les choix",
+        "Parce que c’est plus rapide",
+        "Pour économiser de la mémoire",
+        "Parce que scikit-learn l’exige"
+      ],
+      "answer": 0,
+      "why": "Explorer les données de test influencerait inconsciemment le modèle (biais de « data snooping »)."
+    },
+    {
+      "q": "Un modèle de détection de fraude obtient 99,9 % de précision globale, mais 0,1 % des transactions sont frauduleuses. Que comparer d’abord ?",
+      "options": [
+        "Une référence qui prédit toujours « pas de fraude »",
+        "Un réseau de neurones plus gros",
+        "Le temps d’entraînement",
+        "Rien, c’est excellent"
+      ],
+      "answer": 0,
+      "why": "Prédire toujours « normal » donne déjà 99,9 % : le chiffre ne prouve rien."
+    },
+    {
+      "q": "Lequel est une fuite de données ?",
+      "options": [
+        "Utiliser la date de clôture du compte pour prédire la résiliation",
+        "Normaliser dans un pipeline",
+        "Découper dans le temps",
+        "Supprimer les doublons avant le découpage"
+      ],
+      "answer": 0,
+      "why": "Cette information n’existe qu’après l’événement à prédire."
+    },
+    {
+      "q": "Pourquoi mettre la mise à l’échelle dans un pipeline ?",
+      "options": [
+        "Pour qu’elle soit apprise seulement sur les données d’entraînement de chaque pli",
+        "Pour accélérer le calcul",
+        "Pour éviter les nombres négatifs",
+        "Ce n’est pas utile"
+      ],
+      "answer": 0,
+      "why": "Sinon, les statistiques du jeu de validation s’infiltrent dans l’entraînement."
+    },
+    {
+      "q": "Pour prédire les ventes du mois prochain, comment découper les données ?",
+      "options": [
+        "Entraîner sur le passé, tester sur la période suivante",
+        "Au hasard",
+        "Par ordre alphabétique des produits",
+        "Tester sur le passé, entraîner sur le futur"
+      ],
+      "answer": 0,
+      "why": "Le découpage temporel reproduit la situation réelle de prédiction."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "de-cycle-de-vie",
+  "track": "de",
+  "order": 1,
+  "title": "Le cycle de vie du data engineering",
+  "summary": "Les cinq étapes que traversent les données, de leur source jusqu’à leurs utilisateurs, et les sujets transverses qui les accompagnent.",
+  "level": "debutant",
+  "minutes": 15,
+  "books": [
+    {
+      "book": "fode",
+      "where": "Le chapitre sur le cycle de vie du data engineering et ses « courants sous-jacents »"
+    },
+    {
+      "book": "ddia",
+      "where": "Le premier chapitre, sur les compromis d’architecture des systèmes de données"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Le data engineer conçoit et exploite les systèmes qui prennent des données brutes et les rendent **utilisables, fiables et à jour** pour l’analyse, les tableaux de bord et le machine learning. Le livre de Reis et Housley propose un cadre simple : plutôt que de partir des outils, on part du **cycle de vie** des données."
+    },
+    {
+      "type": "h",
+      "text": "Les cinq étapes"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Étape",
+        "Question à se poser",
+        "Exemples"
+      ],
+      "rows": [
+        [
+          "Génération",
+          "D’où viennent les données ?",
+          "Base d’une application (PostgreSQL), API d’un logiciel SaaS, capteurs, journaux d’événements"
+        ],
+        [
+          "Stockage",
+          "Où et sous quelle forme les conserver ?",
+          "Stockage objet (S3, ADLS), entrepôt (Snowflake, BigQuery), base transactionnelle"
+        ],
+        [
+          "Ingestion",
+          "Comment les faire entrer, et à quel rythme ?",
+          "Export quotidien, capture des changements (CDC), flux Kafka"
+        ],
+        [
+          "Transformation",
+          "Comment les nettoyer, les joindre et les modéliser ?",
+          "SQL et dbt, Spark, agrégats, dédoublonnage"
+        ],
+        [
+          "Mise à disposition",
+          "Qui les consomme, et comment ?",
+          "Tableaux de bord, features pour le ML, export vers un CRM (*reverse ETL*)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Le **stockage** n’est pas une étape isolée : il intervient à chaque étape (zone brute, zone nettoyée, tables finales). Le data engineer ne contrôle généralement pas la génération : il doit **comprendre** les systèmes sources (leur schéma, leur fréquence de mise à jour, leurs pannes) sans pouvoir les changer."
+    },
+    {
+      "type": "h",
+      "text": "Les sujets transverses"
+    },
+    {
+      "type": "p",
+      "text": "Le livre appelle *undercurrents* ce qui traverse toutes les étapes :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Sécurité** : principe du moindre privilège, chiffrement, gestion des secrets.",
+        "**Gestion des données** : gouvernance, qualité, catalogue, lignage (savoir d’où vient chaque colonne), conformité au RGPD.",
+        "**DataOps** : automatisation, tests, observabilité, gestion des incidents, comme le DevOps pour le logiciel.",
+        "**Architecture** : choisir des briques réversibles et adaptées au besoin réel.",
+        "**Orchestration** : enchaîner les tâches dans le bon ordre, relancer en cas d’échec.",
+        "**Ingénierie logicielle** : code versionné, revues, tests, infrastructure décrite en code."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "ETL ou ELT ?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Approche",
+        "Principe",
+        "Quand ?"
+      ],
+      "rows": [
+        [
+          "ETL",
+          "On transforme **avant** de charger dans l’entrepôt",
+          "Entrepôts coûteux ou rigides, données sensibles à filtrer avant stockage"
+        ],
+        [
+          "ELT",
+          "On charge les données brutes, puis on transforme **dans** l’entrepôt",
+          "Entrepôts cloud élastiques : on garde l’historique brut et on peut tout recalculer"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Batch ou flux ?"
+    },
+    {
+      "type": "p",
+      "text": "Le traitement par lots (*batch*) traite un ensemble de données borné à intervalles réguliers. Le traitement de flux (*streaming*) traite les événements au fil de l’eau. Le streaming apporte de la fraîcheur, mais il est plus complexe à opérer et à tester. La bonne question n’est pas « temps réel ou pas ? », mais **« quelle fraîcheur est réellement utile, et combien coûte-t-elle ? »**."
+    },
+    {
+      "type": "tip",
+      "text": "Avant de choisir un outil, écris en une phrase le besoin de l’utilisateur final : quelles données, avec quelle fraîcheur, quelle qualité et quel coût acceptable. C’est ce que Reis et Housley appellent partir de la valeur pour l’entreprise."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Cinq étapes : génération, stockage, ingestion, transformation, mise à disposition.",
+        "Six sujets transverses : sécurité, gestion des données, DataOps, architecture, orchestration, ingénierie logicielle.",
+        "ELT est devenu la norme avec les entrepôts cloud ; ETL reste utile pour filtrer avant de stocker.",
+        "Choisir le batch ou le flux selon la fraîcheur réellement nécessaire."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dans le cycle de vie, quelle étape le data engineer contrôle-t-il le moins ?",
+      "options": [
+        "La génération des données",
+        "La transformation",
+        "La mise à disposition",
+        "L’ingestion"
+      ],
+      "answer": 0,
+      "why": "Les systèmes sources appartiennent en général à d’autres équipes : il faut les comprendre sans pouvoir les modifier."
+    },
+    {
+      "q": "Qu’est-ce qui distingue l’ELT de l’ETL ?",
+      "options": [
+        "Les données brutes sont chargées puis transformées dans l’entrepôt",
+        "Il n’y a pas de transformation",
+        "Il ne fonctionne qu’en streaming",
+        "Il interdit le SQL"
+      ],
+      "answer": 0,
+      "why": "En ELT, on charge d’abord, puis on transforme avec la puissance de calcul de l’entrepôt."
+    },
+    {
+      "q": "Le lignage des données, c’est…",
+      "options": [
+        "savoir d’où vient une donnée et quelles transformations elle a subies",
+        "la durée de conservation des données",
+        "le chiffrement des colonnes",
+        "l’ordre d’exécution des tâches"
+      ],
+      "answer": 0,
+      "why": "Le lignage relie chaque table ou colonne à ses sources et aux traitements intermédiaires."
+    },
+    {
+      "q": "Une équipe demande des chiffres de ventes « en temps réel » pour un rapport consulté chaque lundi. Que faire d’abord ?",
+      "options": [
+        "Vérifier la fraîcheur réellement utile avant de choisir le streaming",
+        "Installer Kafka",
+        "Passer en ETL",
+        "Copier la base de production chaque minute"
+      ],
+      "answer": 0,
+      "why": "Un rapport hebdomadaire n’a pas besoin de streaming : un batch quotidien suffit et coûte bien moins cher."
+    },
+    {
+      "q": "Lequel n’est PAS un sujet transverse (undercurrent) du cycle de vie ?",
+      "options": [
+        "La génération",
+        "La sécurité",
+        "L’orchestration",
+        "Le DataOps"
+      ],
+      "answer": 0,
+      "why": "La génération est une étape du cycle ; sécurité, orchestration et DataOps traversent toutes les étapes."
+    },
+    {
+      "q": "Le *reverse ETL* consiste à…",
+      "options": [
+        "renvoyer des données de l’entrepôt vers des outils métier (CRM, marketing)",
+        "supprimer des données",
+        "annuler une transformation",
+        "charger des fichiers dans l’ordre inverse"
+      ],
+      "answer": 0,
+      "why": "C’est une forme de mise à disposition : les données modélisées repartent vers les outils opérationnels."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

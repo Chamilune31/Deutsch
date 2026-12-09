@@ -1,0 +1,199 @@
+{
+  "id": "ia-rag",
+  "track": "ia",
+  "order": 6,
+  "title": "Prompts, embeddings et RAG",
+  "summary": "Bien formuler une demande, puis donner au modèle les bonnes sources : découpage, embeddings, recherche vectorielle et hybride, reclassement et évaluation de la recherche.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "aie",
+      "where": "Les chapitres sur l’ingénierie des prompts et sur RAG et les agents"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "h",
+      "text": "Un bon prompt"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Le rôle et la tâche**, clairement : ce qu’on attend et pour qui.",
+        "**Le contexte** nécessaire : le modèle ne connaît ni ton entreprise ni tes documents.",
+        "**Des exemples** (*few-shot*) quand le format ou le ton comptent.",
+        "**Le format de sortie** attendu (liste, JSON avec tel schéma).",
+        "**Les cas limites** : que faire si l’information manque (« dis que tu ne sais pas »)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Chip Huyen traite le prompt comme du code : on le **versionne**, on le **teste** sur un jeu d’exemples, et on mesure l’effet de chaque modification."
+    },
+    {
+      "type": "h",
+      "text": "Pourquoi RAG ?"
+    },
+    {
+      "type": "p",
+      "text": "Un LLM ne connaît pas tes documents internes ni les faits postérieurs à son entraînement. La **génération augmentée par la recherche** (*Retrieval-Augmented Generation*, RAG) consiste à **retrouver** les passages pertinents, puis à les **insérer dans le prompt** pour que le modèle réponde à partir d’eux, et cite ses sources."
+    },
+    {
+      "type": "h",
+      "text": "Le pipeline RAG"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Découper** les documents en morceaux (*chunks*) de quelques centaines de tokens, avec un léger chevauchement, en respectant si possible la structure (titres, paragraphes).",
+        "**Encoder** chaque morceau en **embedding** : un vecteur tel que des textes de sens proche ont des vecteurs proches.",
+        "**Indexer** les vecteurs dans une base vectorielle ou un index de recherche.",
+        "À chaque question : encoder la question, **retrouver** les k morceaux les plus proches (similarité cosinus).",
+        "**Reclasser** (*rerank*) les candidats avec un modèle plus précis, et garder les meilleurs.",
+        "**Générer** la réponse avec ces passages dans le prompt."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "h",
+      "text": "Recherche par mots-clés, sémantique ou hybride"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Recherche",
+        "Principe",
+        "Forte pour"
+      ],
+      "rows": [
+        [
+          "Par mots-clés (BM25)",
+          "Compte les termes communs, pondérés par leur rareté",
+          "Noms propres, codes, références exactes"
+        ],
+        [
+          "Sémantique (embeddings)",
+          "Compare le sens",
+          "Reformulations, synonymes"
+        ],
+        [
+          "Hybride",
+          "Combine les deux classements",
+          "Le meilleur des deux ; c’est souvent le choix par défaut"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Évaluer séparément la recherche et la réponse"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Partie",
+        "Questions",
+        "Mesures"
+      ],
+      "rows": [
+        [
+          "Recherche",
+          "Les bons passages sont-ils retrouvés ?",
+          "Rappel@k (part des passages utiles dans les k premiers), précision@k"
+        ],
+        [
+          "Génération",
+          "La réponse s’appuie-t-elle sur les passages ? Répond-elle à la question ?",
+          "Fidélité aux sources, pertinence, exactitude"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Quand une réponse RAG est fausse, regarde d’abord les passages retrouvés. La plupart des échecs viennent de la recherche (mauvais découpage, mauvais passages), pas du modèle."
+    },
+    {
+      "type": "warn",
+      "text": "Les documents insérés dans le prompt peuvent contenir des instructions malveillantes (*injection de prompt indirecte*). Le système doit traiter ces textes comme des données, jamais comme des ordres."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Prompt = tâche + contexte + exemples + format + cas limites ; on le versionne et on le teste.",
+        "RAG = retrouver des passages pertinents, puis générer à partir d’eux.",
+        "Découper, encoder, indexer, retrouver, reclasser, générer.",
+        "La recherche hybride (BM25 + embeddings) est un bon choix par défaut.",
+        "Évaluer la recherche (rappel@k) séparément de la génération (fidélité)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi utiliser RAG plutôt que compter sur les connaissances du modèle ?",
+      "options": [
+        "Le modèle ne connaît pas tes documents ni les faits récents",
+        "RAG rend le modèle plus petit",
+        "RAG supprime le besoin de prompt",
+        "RAG est obligatoire avec les LLM"
+      ],
+      "answer": 0,
+      "why": "On apporte au moment de la question les sources que le modèle n’a pas apprises."
+    },
+    {
+      "q": "Qu’est-ce qu’un embedding ?",
+      "options": [
+        "Un vecteur qui représente le sens d’un texte",
+        "Un résumé en une phrase",
+        "Un mot-clé",
+        "Une base de données SQL"
+      ],
+      "answer": 0,
+      "why": "Des textes de sens proche ont des vecteurs proches, ce qui permet la recherche sémantique."
+    },
+    {
+      "q": "Une question porte sur la référence produit « XR-2047 ». Quelle recherche la retrouve le mieux ?",
+      "options": [
+        "La recherche par mots-clés (BM25)",
+        "La recherche sémantique seule",
+        "Aucune",
+        "Un tirage au hasard"
+      ],
+      "answer": 0,
+      "why": "Les codes exacts sont mal représentés par les embeddings ; la correspondance lexicale est plus sûre."
+    },
+    {
+      "q": "Que mesure le rappel@5 de la recherche ?",
+      "options": [
+        "La part des passages utiles présents dans les 5 premiers résultats",
+        "La longueur de la réponse",
+        "Le temps de réponse",
+        "Le nombre de tokens"
+      ],
+      "answer": 0,
+      "why": "Si le bon passage n’est pas dans les 5 premiers, le modèle ne pourra pas s’en servir."
+    },
+    {
+      "q": "Une réponse RAG est fausse. Que vérifier en premier ?",
+      "options": [
+        "Les passages retrouvés",
+        "La température",
+        "La taille du modèle",
+        "La couleur de l’interface"
+      ],
+      "answer": 0,
+      "why": "La plupart des erreurs viennent de passages manquants ou non pertinents."
+    },
+    {
+      "q": "Qu’est-ce qu’une injection de prompt indirecte ?",
+      "options": [
+        "Des instructions malveillantes cachées dans un document inséré dans le prompt",
+        "Une faute de frappe dans le prompt",
+        "Un prompt trop long",
+        "Un bug du tokeniseur"
+      ],
+      "answer": 0,
+      "why": "Le contenu retrouvé doit être traité comme une donnée, pas comme une consigne."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

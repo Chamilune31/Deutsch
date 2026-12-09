@@ -1,0 +1,174 @@
+{
+  "id": "ia-panorama-ml",
+  "track": "ia",
+  "order": 1,
+  "title": "Panorama du machine learning",
+  "summary": "Ce qu’apprendre veut dire pour une machine, les grandes familles d’apprentissage et les pièges principaux : sur-apprentissage, données insuffisantes ou biaisées.",
+  "level": "debutant",
+  "minutes": 15,
+  "books": [
+    {
+      "book": "geron",
+      "where": "Le premier chapitre, panorama du machine learning"
+    },
+    {
+      "book": "udl",
+      "where": "Le chapitre d’introduction"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un programme classique applique des règles écrites par un humain. Un système de **machine learning** apprend ces règles à partir d’**exemples**. Le filtre anti-spam en est l’exemple historique : plutôt que de lister tous les mots suspects, on lui montre des milliers d’e-mails marqués « spam » ou « normal »."
+    },
+    {
+      "type": "h",
+      "text": "Les familles d’apprentissage"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Famille",
+        "Données",
+        "Exemples"
+      ],
+      "rows": [
+        [
+          "Supervisé",
+          "Exemples avec la bonne réponse (étiquette)",
+          "Classification (spam ou non), régression (prix d’un appartement)"
+        ],
+        [
+          "Non supervisé",
+          "Exemples sans étiquette",
+          "Regroupement de clients (clustering), détection d’anomalies, réduction de dimension"
+        ],
+        [
+          "Auto-supervisé",
+          "L’étiquette est tirée des données elles-mêmes",
+          "Prédire le mot suivant d’un texte : c’est ainsi que sont pré-entraînés les LLM"
+        ],
+        [
+          "Par renforcement",
+          "Un agent agit et reçoit des récompenses",
+          "Jeux, robotique, ajustement des LLM par préférences"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Géron distingue aussi l’apprentissage **par lots** (on entraîne sur tout le jeu, puis on déploie) de l’apprentissage **en ligne** (le modèle apprend en continu), et l’apprentissage **à base d’exemples** (comparer aux cas connus, comme les plus proches voisins) de l’apprentissage **à base de modèle** (ajuster des paramètres)."
+    },
+    {
+      "type": "h",
+      "text": "Les pièges principaux"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Pas assez de données**, ou des données **non représentatives** : un modèle entraîné sur les clients de Paris se trompera à Luxembourg.",
+        "**Données de mauvaise qualité** : erreurs, valeurs manquantes, étiquettes fausses.",
+        "**Variables non pertinentes** : le travail de choix et de construction des variables (*feature engineering*) compte autant que l’algorithme.",
+        "**Sur-apprentissage** : le modèle apprend le bruit des exemples par cœur et généralise mal.",
+        "**Sous-apprentissage** : le modèle est trop simple pour capter la structure des données."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Entraînement, validation, test"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Jeu",
+        "Rôle"
+      ],
+      "rows": [
+        [
+          "Entraînement",
+          "Ajuster les paramètres du modèle"
+        ],
+        [
+          "Validation",
+          "Comparer des modèles et régler les hyperparamètres"
+        ],
+        [
+          "Test",
+          "Estimer une seule fois, à la fin, la performance sur des données jamais vues"
+        ]
+      ]
+    },
+    {
+      "type": "warn",
+      "text": "Si l’on regarde le jeu de test pour faire des choix, il devient un jeu de validation : la performance annoncée sera trop optimiste."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Machine learning = apprendre des règles à partir d’exemples.",
+        "Supervisé, non supervisé, auto-supervisé (base des LLM), par renforcement.",
+        "Les données comptent autant que l’algorithme : quantité, représentativité, qualité.",
+        "Sur-apprentissage = par cœur ; sous-apprentissage = trop simple.",
+        "Le jeu de test ne sert qu’une fois, à la fin."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Prédire le prix d’un appartement à partir de sa surface est un problème de…",
+      "options": [
+        "régression supervisée",
+        "classification non supervisée",
+        "clustering",
+        "renforcement"
+      ],
+      "answer": 0,
+      "why": "On prédit une valeur numérique à partir d’exemples dont on connaît le prix."
+    },
+    {
+      "q": "Comment les LLM sont-ils principalement pré-entraînés ?",
+      "options": [
+        "En prédisant le mot suivant, un apprentissage auto-supervisé",
+        "Avec des étiquettes écrites à la main pour chaque phrase",
+        "Par clustering",
+        "Sans données"
+      ],
+      "answer": 0,
+      "why": "L’étiquette (le mot suivant) est tirée du texte lui-même."
+    },
+    {
+      "q": "Un modèle a 99 % de réussite à l’entraînement et 70 % sur de nouvelles données. Que se passe-t-il ?",
+      "options": [
+        "Sur-apprentissage",
+        "Sous-apprentissage",
+        "Le modèle est parfait",
+        "Le jeu de test est trop grand"
+      ],
+      "answer": 0,
+      "why": "Il a appris les exemples par cœur et généralise mal."
+    },
+    {
+      "q": "À quoi sert le jeu de validation ?",
+      "options": [
+        "Comparer les modèles et régler les hyperparamètres",
+        "Entraîner les paramètres",
+        "Annoncer la performance finale",
+        "Stocker les données brutes"
+      ],
+      "answer": 0,
+      "why": "Le jeu de test, lui, est réservé à l’estimation finale."
+    },
+    {
+      "q": "Regrouper des clients selon leurs habitudes d’achat, sans catégories prédéfinies, c’est…",
+      "options": [
+        "du clustering (non supervisé)",
+        "de la régression",
+        "de la classification supervisée",
+        "du renforcement"
+      ],
+      "answer": 0,
+      "why": "Il n’y a pas d’étiquette : on cherche des groupes dans les données."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

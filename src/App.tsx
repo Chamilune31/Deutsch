@@ -9,6 +9,7 @@ import { Dashboard, PlannedApp } from './platform/Dashboard';
 import { SettingsPage } from './platform/SettingsPage';
 import { appByKey } from './platform/apps';
 import { ImmoApp } from './apps/immobilier/ImmoApp';
+import { DataIaApp } from './apps/data-ia/DataIaApp';
 
 /** Anciennes adresses de l'allemand (#/pack/…, #/grammaire…) : redirigées vers #/german/…, rien n'est perdu. */
 function OldGermanPath() {
@@ -37,7 +38,7 @@ function Gate() {
       <Route path="/" element={<Platform><Dashboard /></Platform>} />
       <Route path="/immobilier/*" element={<Platform><ImmoApp /></Platform>} />
       <Route path="/bourse" element={<Platform><PlannedApp app={appByKey('bourse')} /></Platform>} />
-      <Route path="/data-ia" element={<Platform><PlannedApp app={appByKey('data')} /></Platform>} />
+      <Route path="/data-ia/*" element={<Platform><DataIaApp /></Platform>} />
       <Route path="/parametres" element={<Platform><SettingsPage /></Platform>} />
       <Route path="/pack/:id" element={<OldPack />} />
       {OLD_GERMAN_PATHS.map((p) => (

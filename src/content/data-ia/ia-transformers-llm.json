@@ -1,0 +1,191 @@
+{
+  "id": "ia-transformers-llm",
+  "track": "ia",
+  "order": 5,
+  "title": "Transformers et grands modèles de langage",
+  "summary": "Ce qu’il y a dans un LLM : tokens, embeddings, attention, pré-entraînement sur le mot suivant, affinage et génération.",
+  "level": "intermediaire",
+  "minutes": 28,
+  "books": [
+    {
+      "book": "raschka",
+      "where": "Les chapitres sur la tokenisation et les embeddings, puis sur les mécanismes d’attention"
+    },
+    {
+      "book": "udl",
+      "where": "Le chapitre sur les transformers"
+    },
+    {
+      "book": "aie",
+      "where": "Le chapitre sur le développement des modèles de fondation"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un **grand modèle de langage** (LLM) est un réseau de neurones de type **transformer**, architecture publiée en 2017 dans l’article *Attention Is All You Need*. Les modèles de type GPT n’utilisent que la partie **décodeur** : ils prédisent le **token suivant** à partir des précédents. Raschka construit un tel modèle pas à pas ; voici les pièces."
+    },
+    {
+      "type": "h",
+      "text": "1. Des tokens"
+    },
+    {
+      "type": "p",
+      "text": "Le texte est découpé en **tokens** : des mots, des morceaux de mots ou des caractères, selon un vocabulaire appris (souvent par *Byte Pair Encoding*, BPE). « Désinstallation » peut devenir trois tokens. Chaque token reçoit un numéro. Les limites et la facturation des LLM se comptent en tokens, pas en mots."
+    },
+    {
+      "type": "h",
+      "text": "2. Des embeddings"
+    },
+    {
+      "type": "p",
+      "text": "Chaque numéro de token est transformé en un **vecteur** de plusieurs centaines ou milliers de nombres (un *embedding*), appris pendant l’entraînement. On y ajoute une information de **position**, car l’attention seule ne sait pas dans quel ordre sont les mots."
+    },
+    {
+      "type": "h",
+      "text": "3. L’attention"
+    },
+    {
+      "type": "p",
+      "text": "Pour chaque token, le mécanisme d’**auto-attention** calcule une **requête** (Q), une **clé** (K) et une **valeur** (V). Le token compare sa requête aux clés de tous les tokens précédents ; les scores, normalisés par softmax, servent à faire une moyenne pondérée des valeurs. Ainsi, dans « Le chat qui dormait sur le canapé **était** gris », la représentation de « était » peut aller chercher l’information de « chat »."
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "code": "Attention(Q, K, V) = softmax( Q · Kᵀ / √d ) · V",
+      "caption": "La formule de l’attention (d = dimension des clés)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Masque causal** : un token ne peut regarder que les tokens précédents, jamais les suivants, puisqu’il doit les prédire.",
+        "**Têtes multiples** : plusieurs attentions en parallèle, chacune pouvant capter un type de relation.",
+        "Un **bloc transformer** = attention + petit réseau de neurones + connexions résiduelles + normalisation. Un LLM empile des dizaines de blocs."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "4. Pré-entraînement, puis affinage"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Étape",
+        "Données",
+        "Résultat"
+      ],
+      "rows": [
+        [
+          "Pré-entraînement",
+          "D’immenses volumes de texte ; objectif : prédire le token suivant",
+          "Un modèle de base qui complète du texte"
+        ],
+        [
+          "Affinage par instructions (*SFT*)",
+          "Des paires instruction / bonne réponse",
+          "Un modèle qui suit des consignes"
+        ],
+        [
+          "Alignement sur les préférences",
+          "Des comparaisons de réponses (RLHF, DPO…)",
+          "Un assistant plus utile et plus sûr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pour adapter un modèle à un usage précis sans tout réentraîner, on utilise souvent l’**affinage économe en paramètres** (PEFT), dont **LoRA** : on gèle le modèle et on entraîne de petites matrices ajoutées."
+    },
+    {
+      "type": "h",
+      "text": "5. La génération"
+    },
+    {
+      "type": "p",
+      "text": "Le modèle produit une probabilité pour chaque token du vocabulaire ; on en **tire** un, on l’ajoute au texte, et on recommence. La **température** règle le hasard : proche de 0, on prend presque toujours le token le plus probable ; plus haute, les réponses sont plus variées. La **fenêtre de contexte** est le nombre maximal de tokens que le modèle peut prendre en compte d’un coup."
+    },
+    {
+      "type": "warn",
+      "text": "Un LLM génère du texte plausible, pas du texte vérifié. Les **hallucinations** (affirmations fausses mais convaincantes) viennent de là : c’est pourquoi on lui fournit des sources (RAG) et qu’on évalue ses réponses."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Texte → tokens → embeddings + position → blocs transformer → probabilités du token suivant.",
+        "L’attention permet à chaque token de pondérer l’information des tokens précédents.",
+        "Pré-entraînement (mot suivant), puis affinage par instructions et alignement sur les préférences.",
+        "LoRA adapte un modèle en n’entraînant que de petites matrices.",
+        "Température = degré de hasard ; fenêtre de contexte = mémoire de travail en tokens."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sur quelle tâche un modèle de type GPT est-il pré-entraîné ?",
+      "options": [
+        "Prédire le token suivant",
+        "Traduire des phrases",
+        "Classer des images",
+        "Répondre à des QCM"
+      ],
+      "answer": 0,
+      "why": "C’est un apprentissage auto-supervisé sur de très grands corpus de texte."
+    },
+    {
+      "q": "À quoi sert le masque causal ?",
+      "options": [
+        "Empêcher un token de regarder les tokens suivants",
+        "Cacher les données personnelles",
+        "Réduire la taille du modèle",
+        "Accélérer la tokenisation"
+      ],
+      "answer": 0,
+      "why": "Le modèle doit prédire la suite : il ne peut pas la voir pendant l’entraînement."
+    },
+    {
+      "q": "Pourquoi ajoute-t-on une information de position aux embeddings ?",
+      "options": [
+        "L’attention seule ignore l’ordre des tokens",
+        "Pour compresser le texte",
+        "Pour compter les mots",
+        "Pour la facturation"
+      ],
+      "answer": 0,
+      "why": "Sans position, « le chien mord l’homme » et « l’homme mord le chien » seraient indiscernables."
+    },
+    {
+      "q": "Que produit une température proche de 0 ?",
+      "options": [
+        "Des réponses quasi déterministes, avec les tokens les plus probables",
+        "Des réponses très créatives",
+        "Des réponses plus longues",
+        "Une erreur"
+      ],
+      "answer": 0,
+      "why": "La distribution se concentre sur le token le plus probable."
+    },
+    {
+      "q": "Qu’est-ce que LoRA ?",
+      "options": [
+        "Une méthode d’affinage qui entraîne de petites matrices ajoutées à un modèle gelé",
+        "Un nouveau tokeniseur",
+        "Un format de fichier",
+        "Une base vectorielle"
+      ],
+      "answer": 0,
+      "why": "C’est une technique d’affinage économe en paramètres (PEFT)."
+    },
+    {
+      "q": "Les limites de taille d’un LLM se comptent en…",
+      "options": [
+        "tokens",
+        "phrases",
+        "pages",
+        "octets de mémoire vive"
+      ],
+      "answer": 0,
+      "why": "Fenêtre de contexte, longueur de réponse et prix sont exprimés en tokens."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

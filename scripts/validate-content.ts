@@ -2,6 +2,10 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { validateAll } from '../src/lib/validate';
 import type { Pack } from '../src/lib/types';
+import { validateAllLessons } from '../src/apps/data-ia/validate';
+import type { Lesson } from '../src/apps/data-ia/types';
+import initSqlJs from 'sql.js';
+import { runOn } from '../src/apps/data-ia/sql';
 
 const dir = join(import.meta.dirname, '..', 'src', 'content', 'packs');
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
@@ -19,6 +23,33 @@ for (const f of files) {
 errs.push(...validateAll(packs));
 const by = (s: string) => packs.filter((p) => p.section === s).length;
 console.log(`${packs.length} packs — grammaire ${by('grammaire')}, verbes ${by('verbes')}, vocabulaire ${by('vocabulaire')}, lire ${by('lecture')}, écouter ${by('ecoute')}, écrire ${by('ecriture')}, parler ${by('oral')}, cours ${by('cours')}`);
+// ---- Data & IA : leçons et exercices SQL (chaque solution doit s'exécuter et renvoyer au moins une ligne)
+const diDir = join(import.meta.dirname, '..', 'src', 'content', 'data-ia');
+const lessons: Lesson[] = [];
+for (const f of readdirSync(diDir).filter((x) => x.endsWith('.json'))) {
+  try {
+    const l = JSON.parse(readFileSync(join(diDir, f), 'utf8')) as Lesson;
+    if (`${l.id}.json` !== f) errs.push(`data-ia/${f} : le nom du fichier doit être « ${l.id}.json »`);
+    lessons.push(l);
+  } catch (e) {
+    errs.push(`data-ia/${f} : JSON invalide — ${(e as Error).message}`);
+  }
+}
+errs.push(...validateAllLessons(lessons));
+const SQL = await initSqlJs();
+let nSql = 0;
+for (const l of lessons)
+  for (const x of l.sql ?? []) {
+    nSql++;
+    try {
+      if (runOn(SQL, x.setup, x.solution).rows.length === 0) errs.push(`${l.id} / ${x.id} : la solution ne renvoie aucune ligne`);
+    } catch (e) {
+      errs.push(`${l.id} / ${x.id} : la solution échoue — ${(e as Error).message}`);
+    }
+  }
+const t = (k: string) => lessons.filter((l) => l.track === k).length;
+console.log(`Data & IA : ${lessons.length} leçons (data engineering ${t('de')}, IA ${t('ia')}), ${nSql} exercices SQL`);
+
 if (errs.length) {
   console.error(`\n❌ ${errs.length} erreur(s) :\n- ` + errs.join('\n- '));
   process.exit(1);

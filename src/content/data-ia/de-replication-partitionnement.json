@@ -1,0 +1,207 @@
+{
+  "id": "de-replication-partitionnement",
+  "track": "de",
+  "order": 6,
+  "title": "Réplication, partitionnement et transactions",
+  "summary": "Ce qui se passe quand les données sont réparties sur plusieurs machines : copies, retard de réplication, découpage des données et garanties transactionnelles.",
+  "level": "avance",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "ddia",
+      "where": "Les chapitres sur la réplication, le partitionnement (sharding) et les transactions"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dès qu’une base ne tient plus sur une machine, ou qu’on ne veut pas tout perdre si la machine tombe, on répartit les données. Deux mécanismes, souvent combinés : la **réplication** (la même donnée sur plusieurs machines) et le **partitionnement** (des données différentes sur des machines différentes)."
+    },
+    {
+      "type": "h",
+      "text": "Réplication avec leader"
+    },
+    {
+      "type": "p",
+      "text": "Le schéma le plus courant : un **leader** reçoit toutes les écritures et les transmet à des **suiveurs**, qui servent les lectures."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mode",
+        "Principe",
+        "Compromis"
+      ],
+      "rows": [
+        [
+          "Synchrone",
+          "Le leader attend la confirmation du suiveur",
+          "Pas de perte, mais une panne du suiveur bloque les écritures"
+        ],
+        [
+          "Asynchrone",
+          "Le leader n’attend pas",
+          "Rapide, mais les dernières écritures peuvent être perdues si le leader tombe"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Avec la réplication asynchrone apparaît le **retard de réplication** : un suiveur peut renvoyer une donnée périmée. Kleppmann décrit les garanties qu’on peut ajouter :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Lire ses propres écritures** : après avoir modifié son profil, l’utilisatrice voit sa modification (on lit ce qu’elle vient d’écrire depuis le leader).",
+        "**Lectures monotones** : on ne voit jamais les données « revenir en arrière » d’une requête à l’autre.",
+        "**Préfixe cohérent** : on voit les écritures dans un ordre qui respecte la causalité (la réponse jamais avant la question)."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Partitionnement (sharding)"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Méthode",
+        "Principe",
+        "Point fort",
+        "Risque"
+      ],
+      "rows": [
+        [
+          "Par plage de clés",
+          "A–F sur la machine 1, G–M sur la 2…",
+          "Requêtes par intervalle efficaces",
+          "Points chauds (toutes les écritures du jour sur la même partition si la clé est une date)"
+        ],
+        [
+          "Par hachage",
+          "partition = hash(clé) modulo N",
+          "Charge bien répartie",
+          "Requêtes par intervalle coûteuses"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Une **clé chaude** (une célébrité, un client énorme) concentre la charge sur une partition, même avec le hachage. On parle aussi d’**asymétrie** (*skew*) : le même problème revient dans Spark et Kafka."
+    },
+    {
+      "type": "h",
+      "text": "Transactions et isolation"
+    },
+    {
+      "type": "p",
+      "text": "Une transaction regroupe plusieurs opérations en une unité **ACID** : atomicité (tout ou rien), cohérence (règles métier respectées), isolation (les transactions concurrentes ne se gênent pas), durabilité (une fois validée, la donnée survit à une panne)."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Niveau d’isolation",
+        "Évite",
+        "N’évite pas"
+      ],
+      "rows": [
+        [
+          "Read committed",
+          "Les lectures de données non validées",
+          "Une donnée qui change entre deux lectures"
+        ],
+        [
+          "Snapshot isolation",
+          "Les lectures incohérentes (on lit une photo stable)",
+          "Certaines anomalies d’écriture (*write skew*)"
+        ],
+        [
+          "Serializable",
+          "Toutes les anomalies : comme si les transactions s’exécutaient une par une",
+          "Coût en performances"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Dans beaucoup de bases, le niveau par défaut n’est pas « serializable ». Pour une règle comme « au moins un médecin de garde », vérifie le niveau d’isolation ou verrouille explicitement les lignes concernées."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Réplication = mêmes données sur plusieurs machines ; partitionnement = données différentes sur des machines différentes.",
+        "La réplication asynchrone crée un retard : prévoir « lire ses propres écritures » là où c’est visible.",
+        "Hachage = charge répartie ; plages = requêtes par intervalle. Attention aux clés chaudes.",
+        "ACID et niveaux d’isolation : le niveau par défaut n’empêche pas toutes les anomalies."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quel est le principal risque de la réplication asynchrone ?",
+      "options": [
+        "Perdre les dernières écritures si le leader tombe",
+        "Bloquer toutes les écritures",
+        "Doubler la taille des données",
+        "Interdire les lectures"
+      ],
+      "answer": 0,
+      "why": "Les écritures confirmées mais pas encore transmises aux suiveurs peuvent être perdues."
+    },
+    {
+      "q": "Une utilisatrice modifie son nom puis recharge la page et voit l’ancien nom. Quelle garantie manque ?",
+      "options": [
+        "Lire ses propres écritures",
+        "Durabilité",
+        "Partitionnement par hachage",
+        "Atomicité"
+      ],
+      "answer": 0,
+      "why": "Sa lecture est partie vers un suiveur en retard ; il faut lire depuis le leader après une écriture."
+    },
+    {
+      "q": "Pourquoi partitionner par date de l’événement crée-t-il un point chaud ?",
+      "options": [
+        "Toutes les écritures du jour tombent sur la même partition",
+        "Les dates ne se hachent pas",
+        "Les partitions sont trop petites",
+        "Les lectures deviennent impossibles"
+      ],
+      "answer": 0,
+      "why": "Avec un partitionnement par plage, les nouvelles données se concentrent sur la plage la plus récente."
+    },
+    {
+      "q": "Le partitionnement par hachage rend coûteuses…",
+      "options": [
+        "les requêtes par intervalle de clés",
+        "les lectures par clé exacte",
+        "les écritures",
+        "les sauvegardes"
+      ],
+      "answer": 0,
+      "why": "Des clés voisines sont dispersées sur toutes les partitions : il faut les interroger toutes."
+    },
+    {
+      "q": "Que garantit l’atomicité ?",
+      "options": [
+        "Toutes les opérations de la transaction réussissent, ou aucune",
+        "Les données sont chiffrées",
+        "Les transactions sont rapides",
+        "Les lectures sont toujours à jour"
+      ],
+      "answer": 0,
+      "why": "En cas d’erreur au milieu, tout est annulé : pas d’état à moitié écrit."
+    },
+    {
+      "q": "Quel niveau d’isolation évite toutes les anomalies de concurrence ?",
+      "options": [
+        "Serializable",
+        "Read committed",
+        "Snapshot isolation",
+        "Read uncommitted"
+      ],
+      "answer": 0,
+      "why": "Serializable garantit un résultat équivalent à une exécution une par une."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}

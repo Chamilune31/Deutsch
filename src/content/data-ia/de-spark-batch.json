@@ -1,0 +1,157 @@
+{
+  "id": "de-spark-batch",
+  "track": "de",
+  "order": 7,
+  "title": "Traitement par lots avec Spark",
+  "summary": "Comment Spark distribue un calcul : évaluation paresseuse, transformations étroites et larges, shuffle, partitions et asymétrie des données.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "spark",
+      "where": "Les chapitres sur l’API structurée et sur l’optimisation des applications"
+    },
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur le traitement par lots"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Apache Spark exécute un calcul sur un **cluster** : un programme pilote (*driver*) découpe le travail en **tâches** envoyées à des **exécuteurs**. Chaque tâche traite une **partition** des données. On écrit en DataFrames (Python, Scala, SQL) et Spark planifie l’exécution."
+    },
+    {
+      "type": "h",
+      "text": "L’évaluation paresseuse"
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "df = spark.read.parquet(\"s3://lac/ventes/\")            # rien n'est lu\nventes_fr = df.filter(df.pays == \"France\")              # rien n'est calculé\npar_jour = ventes_fr.groupBy(\"jour\").sum(\"montant\")     # toujours rien\npar_jour.write.parquet(\"s3://lac/agregats/ventes_fr/\")  # action : tout s'exécute"
+    },
+    {
+      "type": "p",
+      "text": "Les **transformations** (`filter`, `select`, `join`, `groupBy`) construisent un plan ; seules les **actions** (`write`, `count`, `collect`) le déclenchent. Cela permet à l’optimiseur (Catalyst) de réorganiser le plan : appliquer les filtres au plus tôt, ne lire que les colonnes utiles dans Parquet."
+    },
+    {
+      "type": "h",
+      "text": "Transformations étroites et larges"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Type",
+        "Exemples",
+        "Échange réseau ?"
+      ],
+      "rows": [
+        [
+          "Étroite",
+          "`filter`, `select`, `withColumn`",
+          "Non : chaque partition est traitée seule"
+        ],
+        [
+          "Large",
+          "`groupBy`, `join`, `distinct`, `orderBy`",
+          "Oui : un **shuffle** redistribue les lignes par clé entre les machines"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Le **shuffle** écrit des données sur disque et les envoie sur le réseau : c’est presque toujours l’étape la plus coûteuse. Spark découpe le travail en **étapes** (*stages*) séparées par les shuffles."
+    },
+    {
+      "type": "h",
+      "text": "Les leviers d’optimisation"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Filtrer et sélectionner tôt** : moins de données à déplacer.",
+        "**Jointure par diffusion** (*broadcast join*) : si une table est petite (une dimension), Spark l’envoie à chaque exécuteur et évite de déplacer la grosse table.",
+        "**Taille des partitions** : trop peu de partitions sous-utilise le cluster, trop de petites partitions crée un surcoût par tâche.",
+        "**Asymétrie** (*skew*) : si une clé concentre beaucoup de lignes, une tâche dure bien plus longtemps que les autres. Spark 3 sait découper automatiquement les partitions trop grosses lors d’une jointure (exécution adaptative, AQE).",
+        "**Éviter `collect()`** sur de gros volumes : il rapatrie tout sur le driver."
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "from pyspark.sql.functions import broadcast\nventes.join(broadcast(dim_magasin), \"magasin_id\")",
+      "caption": "Forcer une jointure par diffusion avec une petite dimension"
+    },
+    {
+      "type": "tip",
+      "text": "Dans l’interface web de Spark, une étape dont une tâche dure dix fois plus que la médiane signale presque toujours une clé asymétrique."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Driver, exécuteurs, tâches : une tâche par partition.",
+        "Évaluation paresseuse : rien ne s’exécute avant une action, ce qui permet l’optimisation.",
+        "Les transformations larges provoquent un shuffle, l’étape la plus coûteuse.",
+        "Leviers : filtrer tôt, broadcast des petites tables, bonne taille de partitions, traiter l’asymétrie."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quand Spark lit-il réellement les données ?",
+      "options": [
+        "Lors d’une action comme write ou count",
+        "Dès spark.read",
+        "Lors du filter",
+        "Au démarrage du cluster"
+      ],
+      "answer": 0,
+      "why": "Les transformations sont paresseuses ; seule une action déclenche l’exécution du plan."
+    },
+    {
+      "q": "Quelle opération provoque un shuffle ?",
+      "options": [
+        "groupBy",
+        "filter",
+        "select",
+        "withColumn"
+      ],
+      "answer": 0,
+      "why": "Regrouper par clé impose de rassembler sur une même machine toutes les lignes d’une clé."
+    },
+    {
+      "q": "Quand utiliser une jointure par diffusion (broadcast) ?",
+      "options": [
+        "Quand l’une des deux tables est petite",
+        "Quand les deux tables sont énormes",
+        "Pour trier",
+        "Pour écrire en Parquet"
+      ],
+      "answer": 0,
+      "why": "La petite table est copiée sur chaque exécuteur : la grosse table ne bouge pas."
+    },
+    {
+      "q": "Une étape a 199 tâches de 30 s et une de 20 min. Cause probable ?",
+      "options": [
+        "Une clé asymétrique concentre beaucoup de lignes",
+        "Trop de mémoire",
+        "Le format Parquet",
+        "Un filtre trop tôt"
+      ],
+      "answer": 0,
+      "why": "L’asymétrie des données fait qu’une partition est beaucoup plus grosse que les autres."
+    },
+    {
+      "q": "Pourquoi `collect()` sur une table de 500 Go est-il une mauvaise idée ?",
+      "options": [
+        "Il rapatrie toutes les données sur le driver",
+        "Il supprime la table",
+        "Il est interdit en Python",
+        "Il ne renvoie rien"
+      ],
+      "answer": 0,
+      "why": "Le driver est une seule machine : il manquera de mémoire."
+    }
+  ],
+  "updatedAt": "2026-12-09"
+}
