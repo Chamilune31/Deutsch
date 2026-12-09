@@ -166,3 +166,13 @@ export function nextRun(now = new Date()): Date {
 export function fmtRun(d: Date): string {
   return d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) + ' soir';
 }
+
+/** Vrai si le dépôt est privé (lecture avec le jeton). Les données personnelles ne sont jamais envoyées dans un dépôt public. */
+export async function repoIsPrivate(): Promise<boolean> {
+  const r = repo();
+  if (!r) return false;
+  const res = await fetch(`${API}/repos/${r.owner}/${r.name}`, { headers: headers(), cache: 'no-store' });
+  if (!res.ok) throw await explain(res);
+  const data = await res.json();
+  return data.private === true;
+}

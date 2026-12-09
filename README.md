@@ -1,3 +1,6 @@
+> **Plateforme à quatre applications** (allemand, bourse, data & IA, immobilier) derrière un mot de passe : voir `docs/PLATEFORME.md`.
+> Au premier lancement sur un appareil, le site demande de créer le mot de passe ; ensuite, Paramètres › « Utiliser ce mot de passe partout ».
+
 # Deutsch B1 — ma plateforme d'allemand
 
 Site gratuit pour passer de A2 à B1 :

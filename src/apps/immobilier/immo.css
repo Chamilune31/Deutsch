@@ -1,0 +1,45 @@
+/* Application Investissement immobilier : compléments à platform.css */
+.p { --c20: #0b7a57; --c25: #2f6fe4; --cx: #12263f; }
+:root[data-theme='dark'] .p { --c20: #34c995; --c25: #6aa4ff; --cx: #c9d5e8; }
+
+.immo-row { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 1.1rem; }
+.immo-row-main { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+.immo-row-side { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; gap: 0.6rem; flex-shrink: 0; }
+.immo-title { font-weight: 750; font-size: 1.04rem; text-decoration: none; }
+.immo-title:hover { text-decoration: underline; }
+.immo-facts { display: flex; gap: 1.1rem; flex-wrap: wrap; font-size: 0.86rem; color: var(--p-ink-2); margin-top: 0.2rem; }
+.immo-facts b { color: var(--p-ink); font-weight: 750; margin-right: 0.15rem; }
+.immo-cf { display: flex; flex-direction: column; align-items: flex-end; }
+.immo-cf .num { font-size: 1.35rem; font-weight: 800; }
+.immo-cf small { font-size: 0.76rem; color: var(--p-ink-3); font-weight: 600; }
+.immo-star.on { color: #d79a00; border-color: #f1d27a; background: #fff8e1; }
+.immo-star.on .icon { fill: currentColor; }
+:root[data-theme='dark'] .immo-star.on { background: #3a3214; border-color: #6b5718; color: #f7c600; }
+
+.immo-filters { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.p .immo-filters input[type='text'] { max-width: 240px; }
+.p .immo-filters select { width: auto; min-width: 170px; }
+
+.immo-top { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+.immo-facts-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.7rem 1rem; margin: 0; }
+.immo-facts-list div { display: flex; flex-direction: column; gap: 0.1rem; }
+.immo-facts-list dt { font-size: 0.78rem; font-weight: 650; color: var(--p-ink-3); }
+.immo-facts-list dd { margin: 0; font-weight: 700; }
+.immo-risks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.92rem; }
+.immo-risks li { display: flex; gap: 0.5rem; align-items: flex-start; }
+.immo-risks li .icon { flex-shrink: 0; margin-top: 3px; }
+.immo-risks li.ko .icon { color: var(--p-ko); }
+.immo-risks li.warn .icon { color: var(--p-warn); }
+
+@media (max-width: 760px) {
+  .immo-row { flex-direction: column; }
+  .immo-row-side { flex-direction: row; align-items: center; width: 100%; }
+  .immo-cf { align-items: flex-start; }
+  .immo-top { grid-template-columns: 1fr; }
+  .p .immo-filters input[type='text'], .p .immo-filters select { max-width: none; flex: 1 1 100%; }
+}
+
+.immo-charts { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); margin-top: 1.2rem; }
+.immo-breakdown table td { padding: 0.45rem 0.2rem; }
+.immo-breakdown table td:first-child { white-space: normal; }
+.p-chart text { font-size: 12px; }

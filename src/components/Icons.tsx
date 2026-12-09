@@ -1,6 +1,79 @@
 import type { ReactNode } from 'react';
 
 const PATHS: Record<string, ReactNode> = {
+  apps: (
+    <>
+      <rect x="4.5" y="4.5" width="6" height="6" rx="1.5" />
+      <rect x="13.5" y="4.5" width="6" height="6" rx="1.5" />
+      <rect x="4.5" y="13.5" width="6" height="6" rx="1.5" />
+      <rect x="13.5" y="13.5" width="6" height="6" rx="1.5" />
+    </>
+  ),
+  bourse: <path d="M4 18.5h16M5 15l4.5-4.5 3.5 3L19.5 7M15.5 7h4v4" />,
+  ia: (
+    <>
+      <rect x="6.5" y="6.5" width="11" height="11" rx="2" />
+      <path d="M10 10h4v4h-4zM9.5 3.5v3M14.5 3.5v3M9.5 17.5v3M14.5 17.5v3M3.5 9.5h3M3.5 14.5h3M17.5 9.5h3M17.5 14.5h3" />
+    </>
+  ),
+  immeuble: (
+    <>
+      <path d="M5 20V5.5A1.5 1.5 0 0 1 6.5 4h7A1.5 1.5 0 0 1 15 5.5V20M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5V20M3.5 20h17" />
+      <path d="M8.5 8h3M8.5 11.5h3M8.5 15h3" />
+    </>
+  ),
+  drapeau: (
+    <>
+      <path d="M5 21V4" />
+      <path d="M5 4.5h12.5l-2.5 4 2.5 4H5" />
+    </>
+  ),
+  logout: <path d="M14 5H6.5A1.5 1.5 0 0 0 5 6.5v11A1.5 1.5 0 0 0 6.5 19H14M10.5 12H20M16.5 8.5 20 12l-3.5 3.5" />,
+  sun: (
+    <>
+      <circle cx="12" cy="12" r="3.5" />
+      <path d="M12 3.5v2M12 18.5v2M3.5 12h2M18.5 12h2M6 6l1.4 1.4M16.6 16.6 18 18M6 18l1.4-1.4M16.6 7.4 18 6" />
+    </>
+  ),
+  moon: <path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z" />,
+  search: (
+    <>
+      <circle cx="11" cy="11" r="6" />
+      <path d="m15.5 15.5 4 4" />
+    </>
+  ),
+  settings: (
+    <>
+      <path d="M4 7h9M17 7h3M4 17h3M11 17h9" />
+      <circle cx="15" cy="7" r="2" />
+      <circle cx="9" cy="17" r="2" />
+    </>
+  ),
+  star: <path d="m12 4.5 2.3 4.7 5.2.7-3.8 3.6.9 5.1L12 16.2l-4.6 2.4.9-5.1-3.8-3.6 5.2-.7z" />,
+  plus: <path d="M12 5v14M5 12h14" />,
+  trash: <path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12M10.5 10.5v5M13.5 10.5v5" />,
+  copy: (
+    <>
+      <rect x="8.5" y="8.5" width="11" height="11" rx="1.5" />
+      <path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5" />
+    </>
+  ),
+  lock: (
+    <>
+      <rect x="5" y="10.5" width="14" height="9.5" rx="2" />
+      <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" />
+    </>
+  ),
+  alert: <path d="M12 4.5 20.5 19h-17zM12 10v4.5M12 17v.01" />,
+  back: <path d="M14.5 6 8.5 12l6 6" />,
+  link: <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" />,
+  compare: <path d="M8 4v16M16 4v16M4 8h8M12 16h8" />,
+  calc: (
+    <>
+      <rect x="5.5" y="3.5" width="13" height="17" rx="2" />
+      <path d="M8.5 7.5h7M8.5 12h1M12 12h1M15 12h.5M8.5 15.5h1M12 15.5h1M15 15.5h.5" />
+    </>
+  ),
   home: <path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z" />,
   cours: (
     <>

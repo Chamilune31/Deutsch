@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { g } from '../germanPath';
 import type { Pack } from '../lib/types';
 import { useProgress } from '../lib/storage';
 import { packStatus } from '../lib/recommend';
@@ -21,7 +22,7 @@ export function PackCard({ pack, locked, isNew }: { pack: Pack; locked?: boolean
     );
   const done = st.examTaken && st.bestExam >= 0.7;
   return (
-    <Link to={`/pack/${pack.id}`} className={`pack-card s-${pack.section} ${done ? 'is-done' : ''}`}>
+    <Link to={g(`/pack/${pack.id}`)} className={`pack-card s-${pack.section} ${done ? 'is-done' : ''}`}>
       <div className="pack-top">
         <span className="level">{pack.level}</span>
         {pack.teacher && <span className="tag">{pack.teacher === 'logan' ? 'Logan' : 'Brayan'}</span>}

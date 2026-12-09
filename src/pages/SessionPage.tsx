@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { g } from '../germanPath';
 import { Link } from 'react-router-dom';
 import { getProgress, recordResults } from '../lib/storage';
 import { usePacks } from '../lib/packs';
@@ -17,7 +18,7 @@ export function SessionPage() {
 
   return (
     <div className="page">
-      <Link to="/" className="back">
+      <Link to={g('/')} className="back">
         Accueil
       </Link>
       <header className="page-head">

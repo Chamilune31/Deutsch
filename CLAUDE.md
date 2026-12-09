@@ -1,4 +1,10 @@
-# Plateforme d'allemand (A2 → B1)
+# Plateforme personnelle (allemand, bourse, data & IA, immobilier)
+
+Depuis le 09/12/2026 : quatre applications derrière une connexion, voir `docs/PLATEFORME.md`.
+L'allemand est servi sous `#/german` et reste fonctionnellement inchangé. Les nouvelles applications sont **entièrement en français**.
+Code : `src/platform/` (coque, connexion, accueil, paramètres), `src/apps/immobilier/`. Données personnelles : `donnees/` (dépôt privé uniquement).
+
+## Application d'allemand (A2 → B1)
 
 Site statique (Vite + React + TypeScript) pour une seule utilisatrice francophone. Aucune IA à l'exécution :
 le contenu est écrit par Claude dans `src/content/packs/*.json`, validé au build, puis déployé.

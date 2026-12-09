@@ -1,0 +1,53 @@
+# Plateforme personnelle : quatre applications, un seul site
+
+Site statique (Vite + React + TypeScript) déployé sur Vercel. **Pas de serveur, pas de base de données, pas d'IA à l'exécution.**
+Choix confirmés par l'utilisatrice le 09/12/2026 : rester 100 % statique, prix de bourse saisis à la main, dépôt GitHub privé.
+
+## Adresses
+
+| Adresse | Application | État |
+|---|---|---|
+| `#/` | Accueil : 4 cartes avec l'état réel de chaque application | prêt |
+| `#/german/…` | Allemand (inchangé ; anciennes adresses `#/pack/…`, `#/grammaire`… redirigées) | prêt |
+| `#/immobilier/…` | Investissement immobilier | prêt (sans l'Académie) |
+| `#/bourse` | Bourse & Trading | page « en préparation », aucune fonction simulée |
+| `#/data-ia` | Data Engineering & IA | page « en préparation », aucune fonction simulée |
+| `#/parametres` | Mot de passe, GitHub, thème, sauvegarde | prêt |
+
+## Connexion (`src/platform/auth.ts`)
+
+- Empreinte PBKDF2-SHA256 (310 000 itérations, sel aléatoire), jamais le mot de passe.
+- Référence : `src/content/auth.json` (tous les appareils, écrit depuis Paramètres avec le jeton GitHub), sinon l'empreinte locale.
+- Session de 12 h, ou 30 jours avec « Rester connectée » ; vérification chaque minute ; déconnexion.
+- **Limite d'un site statique** : le verrou protège l'interface et les données personnelles (qui ne sont jamais dans les fichiers du site) ;
+  les leçons font partie du code du site et restent techniquement lisibles par qui obtient l'adresse.
+
+## Données personnelles
+
+| Donnée | Où | Synchronisation |
+|---|---|---|
+| Progression en allemand | `localStorage` `deutsch-progress-v1` | `progres/progression.json` (existant) |
+| Biens et scénarios immobiliers | `localStorage` `plateforme-immobilier-v1` | `donnees/immobilier.json`, **uniquement si le dépôt est privé** (vérifié via l'API) |
+| Thème, session, empreinte locale | `localStorage` `plateforme-*` | non |
+
+Fusion sans perte : par bien, la version la plus récente gagne ; les suppressions sont conservées (`deleted: true`).
+
+## Immobilier (`src/apps/immobilier/`)
+
+- `calc.ts` : crédit amortissable (mensualité, capital/intérêts/assurance séparés, capital restant dû, taux zéro), coût total du projet,
+  colocation (loyers potentiels et encaissés, vacance, gestion en % des loyers encaissés, charges), cash-flow **avant impôt**, rendements brut
+  (sur coût total et sur prix) et net, cash-on-cash, rendement de l'apport, occupation et loyer d'équilibre, projection indexée,
+  comparaison 20 / 25 ans (+ durée personnalisée), scénarios 10 / 15 / 20 / 25 chambres. Tests : `calc.test.ts`.
+- Aucun calcul après impôt (pas de modèle fiscal fiable).
+- Annonces : saisie manuelle depuis l'adresse de l'annonce (pas de collecte automatique : aucune source gratuite autorisée).
+  Valeurs absentes = `null`, affichées « inconnu ». Doublons : même adresse normalisée, ou même commune avec prix et surface à 2 % près.
+- Nombres de chambres toujours présentés comme hypothétiques, avec la liste des vérifications (urbanisme, surfaces, décence, incendie,
+  permis, sanitaires, DPE, baux).
+
+## À venir
+
+1. Moteur d'apprentissage commun (parcours, modules, leçons, quiz, sources, dates), catalogue séparé par application.
+2. Académie de l'investissement immobilier (France, Luxembourg, Belgique), changements juridiques en brouillon à valider.
+3. Bourse & Trading : portefeuille avec prix saisis, EUR/USD, liste de suivi, Académie.
+4. Data Engineering & IA : parcours, exercices exécutés dans le navigateur, quiz.
+5. Tâches planifiées Claude (tous les 3 jours) pour les trois académies, page d'administration.

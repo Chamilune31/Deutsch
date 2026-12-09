@@ -74,3 +74,9 @@ Le site se redéploie automatiquement après le push.
 
 ## 6. Résumé
 Terminer par un court résumé en français : rédactions corrigées, cours transformés, nouveaux packs (titre + date de sortie), problèmes éventuels.
+
+## Plateforme (ne pas toucher pendant la génération)
+
+Depuis le 09/12/2026, le site est une plateforme à quatre applications (voir `docs/PLATEFORME.md`).
+La tâche planifiée ne modifie **jamais** : `src/platform/`, `src/apps/`, `src/content/auth.json`, `donnees/`.
+Elle continue de produire uniquement le contenu d'allemand décrit ci-dessus.

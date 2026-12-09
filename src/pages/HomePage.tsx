@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { g } from '../germanPath';
 import { dueItems, streak, today, useProgress } from '../lib/storage';
 import { currentSlot, LEARN, nextUnlock, SKILLS, SECTION_LABEL, usePacks } from '../lib/packs';
 import { nextRun } from '../lib/github';
@@ -24,7 +25,7 @@ export function SectionTiles({ sections }: { sections: Section[] }) {
         const done = open.filter((p) => packStatus(progress, p.id).practiced).length;
         const fresh = open.length - done;
         return (
-          <Link key={s} to={`/${s}`} className={`tile s-${s}`}>
+          <Link key={s} to={g(`/${s}`)} className={`tile s-${s}`}>
             <span className="section-icon">
               <Icon name={s} size={22} />
             </span>
@@ -136,21 +137,21 @@ export function HomePage() {
             ))}
           </ul>
         </div>
-        <Link to="/seance" className="today-cta">
+        <Link to={g('/seance')} className="today-cta">
           Commencer la séance
         </Link>
       </section>
 
       <div className="kpis">
-        <Link to="/revision" className="kpi">
+        <Link to={g('/revision')} className="kpi">
           <b>{due}</b>
           <span>à réviser</span>
         </Link>
-        <Link to="/progres" className="kpi">
+        <Link to={g('/progres')} className="kpi">
           <b>{all.filter((p) => packStatus(progress, p.id).practiced).length}</b>
           <span>leçons travaillées</span>
         </Link>
-        <Link to="/progres" className="kpi">
+        <Link to={g('/progres')} className="kpi">
           <b>{passed}</b>
           <span>examens réussis</span>
         </Link>
@@ -181,7 +182,7 @@ export function HomePage() {
               </li>
             ))}
           </ul>
-          <Link to="/revision" className="btn">
+          <Link to={g('/revision')} className="btn">
             Retravailler mes erreurs
           </Link>
         </section>
@@ -203,7 +204,7 @@ export function HubPage({ kind }: { kind: 'apprendre' | 'pratiquer' }) {
       </header>
       <SectionTiles sections={kind === 'apprendre' ? LEARN : SKILLS} />
       {kind === 'apprendre' && (
-        <Link to="/progres" className="btn ghost">
+        <Link to={g('/progres')} className="btn ghost">
           Voir mes progrès
         </Link>
       )}

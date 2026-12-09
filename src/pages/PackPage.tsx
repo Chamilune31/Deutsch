@@ -1,4 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
+import { g } from '../germanPath';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { releaseDate, SECTION_LABEL, usePacks } from '../lib/packs';
 import { examSet, practiceSet, rngFrom, wordLabel } from '../lib/generate';
@@ -139,7 +140,7 @@ export function PackPage() {
     return (
       <div className="page">
         <p>Leçon introuvable.</p>
-        <Link to="/">Retour à l’accueil</Link>
+        <Link to={g('/')}>Retour à l’accueil</Link>
       </div>
     );
 

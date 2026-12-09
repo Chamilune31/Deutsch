@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { g } from '../germanPath';
 import { Link } from 'react-router-dom';
 import type { Pack, Teacher } from '../lib/types';
 import { CONFIG, usePacks } from '../lib/packs';
@@ -204,7 +205,7 @@ export function CoursPage() {
                         <span className="tag ko">Illisible : {pr.error}</span>
                       ) : pr ? (
                         pack ? (
-                          <Link to={`/pack/${pack.id}`} className="tag ok">
+                          <Link to={g(`/pack/${pack.id}`)} className="tag ok">
                             Leçon prête
                           </Link>
                         ) : (
