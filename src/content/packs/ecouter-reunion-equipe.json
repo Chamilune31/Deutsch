@@ -1,0 +1,151 @@
+{
+  "id": "ecouter-reunion-equipe",
+  "section": "ecoute",
+  "title": "Réunion d'équipe : se répartir les tâches",
+  "level": "B1",
+  "topic": "Travail",
+  "release": 12,
+  "summary": "Sandra, responsable marketing, prépare un salon professionnel avec Jonas, son stagiaire : qui fait quoi, et pour quand ? Repérer les tâches, les personnes et les délais.",
+  "tags": ["Réunion", "Stage", "Organisation"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans une réunion, l'examen B1 pose presque toujours deux types de questions : **qui** s'occupe de quoi, et **pour quand**. Pendant l'écoute, note pour chaque tâche un nom et une date (*heute, bis Freitag, nächsten Dienstag*). Attention aux tâches **refusées** ou **confiées à quelqu'un d'autre** : *Nein, darum kümmert sich…*"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Aufgaben verteilen", "répartir les tâches"],
+        ["Was ist am dringendsten?", "Qu'est-ce qui est le plus urgent ?"],
+        ["sich um etwas (acc.) kümmern", "s'occuper de quelque chose"],
+        ["Das übernehme ich. / Das mache ich.", "Je m'en charge."],
+        ["bis Freitag", "d'ici vendredi, pour vendredi"],
+        ["die Besprechung, -en", "la réunion"],
+        ["die Messe, -n", "le salon professionnel, la foire"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Könntest du** heute noch zwei Zimmer **buchen**?", "fr": "Tu pourrais réserver deux chambres encore aujourd'hui ?" },
+        { "de": "Nein, **darum kümmert sich** Frau Weber.", "fr": "Non, c'est Madame Weber qui s'en occupe." },
+        { "de": "**Schreib** die Texte **bis Freitag**.", "fr": "Écris les textes pour vendredi." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Faux ami : ***die Messe*** est un **salon professionnel** (*die Buchmesse* = le salon du livre) ; au sens religieux, c'est aussi la messe, mais dans un contexte de travail, pense « salon ». Et ***bis*** + jour s'emploie sans article : *bis Montag, bis nächste Woche*."
+    }
+  ],
+  "listening": {
+    "title": "Vorbereitung auf die Messe",
+    "situation": "Dans une entreprise de Hambourg, Sandra, responsable marketing, fait le point avec Jonas, son stagiaire. Dans trois semaines, l'équipe aura un stand dans un salon professionnel.",
+    "lines": [
+      { "who": "Sandra", "de": "Hallo Jonas, schön, dass du Zeit hast. Du weißt ja, in drei Wochen sind wir mit unserem Stand auf der Messe in Köln. Heute möchte ich mit dir die Aufgaben verteilen." },
+      { "who": "Jonas", "de": "Klar. Was ist denn am dringendsten?" },
+      { "who": "Sandra", "de": "Die Hotelzimmer. Während der Messe sind die Hotels in Köln schnell voll. Könntest du heute noch zwei Zimmer für drei Nächte buchen?" },
+      { "who": "Jonas", "de": "Kein Problem, das mache ich gleich nach der Besprechung. Soll ich auch die Zugtickets kaufen?" },
+      { "who": "Sandra", "de": "Nein, darum kümmert sich Frau Weber aus der Buchhaltung. Aber wir brauchen neue Flyer. Die alten sind vom letzten Jahr, und die Preise stimmen nicht mehr." },
+      { "who": "Jonas", "de": "Ich kann die Texte schreiben. Aber Design ist leider nicht meine Stärke." },
+      { "who": "Sandra", "de": "Das ist okay. Schreib die Texte bis Freitag, dann schicke ich sie an unsere Grafikerin. Sie braucht ungefähr eine Woche." },
+      { "who": "Jonas", "de": "Und wer bereitet die Präsentation für den Stand vor?" },
+      { "who": "Sandra", "de": "Die mache ich selbst. Aber du könntest mir helfen, die Zahlen vom letzten Jahr zu sammeln. Außerdem müssen wir unsere wichtigsten Kunden einladen." },
+      { "who": "Jonas", "de": "Soll ich eine E-Mail an alle schreiben?" },
+      { "who": "Sandra", "de": "Ja, aber bitte persönlich, nicht als Newsletter. Die Liste mit den Adressen schicke ich dir heute Nachmittag. Die Einladungen sollten bis nächsten Dienstag rausgehen." },
+      { "who": "Jonas", "de": "Alles klar. Also: das Hotel heute, die Texte bis Freitag und die Einladungen bis Dienstag." }
+    ],
+    "glossary": [
+      { "de": "der Stand, Stände", "fr": "le stand" },
+      { "de": "die Buchhaltung", "fr": "la comptabilité" },
+      { "de": "die Grafikerin", "fr": "la graphiste" },
+      { "de": "rausgehen (umgangssprachlich)", "fr": "partir, être envoyé" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wohin fährt das Team in drei Wochen?",
+      "options": ["Zu einem Kunden nach Hamburg", "Auf eine Messe in Köln", "Auf eine Konferenz in Berlin"],
+      "answer": 1,
+      "why": "*In drei Wochen sind wir mit unserem Stand **auf der Messe in Köln**.* Hambourg, c'est la ville de l'entreprise."
+    },
+    {
+      "type": "mcq",
+      "q": "Was soll Jonas heute noch machen?",
+      "options": ["Zwei Hotelzimmer buchen", "Die Zugtickets kaufen", "Die Flyer drucken"],
+      "answer": 0,
+      "why": "*Könntest du heute noch **zwei Zimmer für drei Nächte buchen**?* — *Das mache ich gleich nach der Besprechung.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wer kauft die Zugtickets?",
+      "options": ["Jonas", "Sandra", "Frau Weber aus der Buchhaltung"],
+      "answer": 2,
+      "why": "*Nein, darum kümmert sich **Frau Weber aus der Buchhaltung**.* Jonas le propose, mais Sandra refuse."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum braucht das Team neue Flyer?",
+      "options": ["Die alten Flyer sind alle weg.", "Die Preise auf den alten Flyern stimmen nicht mehr.", "Der Chef mag das alte Design nicht."],
+      "answer": 1,
+      "why": "*Die alten sind vom letzten Jahr, und **die Preise stimmen nicht mehr**.*"
+    },
+    {
+      "type": "dictation",
+      "text": "Heute möchte ich mit dir die Aufgaben verteilen.",
+      "fr": "Aujourd'hui, je voudrais répartir les tâches avec toi.",
+      "why": "*Heute* en tête → verbe en 2ᵉ position (*möchte*), puis le sujet ; l'infinitif *verteilen* va à la fin."
+    },
+    {
+      "type": "dictation",
+      "text": "Das mache ich gleich nach der Besprechung.",
+      "fr": "Je fais ça juste après la réunion.",
+      "why": "*Das* (complément) en tête → inversion *mache ich*. *nach* + datif : *nach **der** Besprechung*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Bis wann soll Jonas die Texte für die Flyer schreiben?",
+      "options": ["Bis Dienstag", "Bis heute Abend", "Bis Freitag"],
+      "answer": 2,
+      "why": "*Schreib die Texte **bis Freitag**, dann schicke ich sie an unsere Grafikerin.* Mardi, c'est pour les invitations."
+    },
+    {
+      "type": "mcq",
+      "q": "Wer macht das Design der Flyer?",
+      "options": ["Eine Grafikerin", "Jonas", "Sandra"],
+      "answer": 0,
+      "why": "Jonas écrit seulement les textes ; Sandra les envoie *an unsere **Grafikerin***, qui a besoin d'environ une semaine."
+    },
+    {
+      "type": "mcq",
+      "q": "Sandra bereitet die Präsentation für den Stand selbst vor.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Die mache ich **selbst**.* Jonas l'aide seulement à rassembler les chiffres de l'année dernière."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie soll Jonas die Kunden einladen?",
+      "options": ["Mit einem Newsletter", "Mit einer persönlichen E-Mail", "Am Telefon"],
+      "answer": 1,
+      "why": "*Ja, aber bitte **persönlich**, nicht als Newsletter.*"
+    },
+    {
+      "type": "gap",
+      "q": "Die Liste mit den Adressen schicke ich dir heute ___.",
+      "answers": ["Nachmittag"],
+      "hint": "cet après-midi",
+      "why": "*heute Nachmittag* = cet après-midi (*heute Morgen, heute Abend* fonctionnent de la même façon)."
+    },
+    {
+      "type": "dictation",
+      "text": "Während der Messe sind die Hotels in Köln schnell voll.",
+      "fr": "Pendant le salon, les hôtels de Cologne sont vite complets.",
+      "why": "*während* + génitif : *während **der** Messe*. Après ce complément en tête, le verbe *sind* vient en 2ᵉ position."
+    }
+  ],
+  "createdAt": "2026-12-10"
+}

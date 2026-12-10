@@ -1,0 +1,187 @@
+{
+  "id": "gram-connecteurs",
+  "section": "grammaire",
+  "title": "Les connecteurs : deshalb, trotzdem, außerdem",
+  "level": "B1",
+  "topic": "Connecteurs",
+  "summary": "Relier deux phrases avec deshalb (c'est pourquoi), trotzdem (quand même), außerdem (en plus) et sonst (sinon) : l'inversion du verbe, et la différence avec weil, denn, obwohl et aber.",
+  "release": 12,
+  "createdAt": "2026-12-10",
+  "tags": ["Place du verbe", "Inversion", "Argumenter"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "*deshalb, trotzdem, außerdem, sonst…* sont des **adverbes** : ils relient deux idées, mais ils comptent comme un **élément de la phrase**. Placés en tête, ils occupent la **position 1** : le **verbe** conjugué vient juste après, puis le **sujet** (inversion)."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich bin krank, **deshalb bleibe ich** heute zu Hause.", "fr": "Je suis malade, c'est pourquoi je reste à la maison aujourd'hui." },
+        { "de": "Es regnet, **trotzdem gehen wir** spazieren.", "fr": "Il pleut, nous allons quand même nous promener." },
+        { "de": "Die Wohnung ist hell. **Außerdem liegt sie** sehr zentral.", "fr": "L'appartement est lumineux. En plus, il est très central." },
+        { "de": "Beeil dich, **sonst verpasst du** den Bus!", "fr": "Dépêche-toi, sinon tu vas rater le bus !" }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les connecteurs à connaître"
+    },
+    {
+      "type": "table",
+      "head": ["Connecteur", "Sens", "Exemple"],
+      "rows": [
+        ["deshalb / deswegen / daher", "c'est pourquoi, donc (conséquence)", "Ich habe kein Auto, **deshalb fahre** ich mit dem Rad."],
+        ["trotzdem", "quand même, malgré cela", "Das Essen war teuer, **trotzdem waren** wir zufrieden."],
+        ["außerdem", "en plus, de plus", "Der Job ist interessant. **Außerdem verdient** man gut."],
+        ["sonst", "sinon", "Nimm eine Jacke mit, **sonst frierst** du."],
+        ["also", "donc (conclusion)", "Der Zug fällt aus, **also nehmen** wir den Bus."],
+        ["dann / danach", "ensuite, après", "Zuerst lerne ich, **danach treffe** ich Freunde."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Faux ami : *also* veut dire **« donc »**, jamais « aussi ». « Aussi » se dit ***auch*** : *Ich komme **auch**.* (Je viens aussi.)"
+    },
+    {
+      "type": "h",
+      "text": "Trois façons de dire la même chose"
+    },
+    {
+      "type": "p",
+      "text": "Pour la **cause** et la **concession**, l'allemand a trois types de mots, et chacun a sa propre place du verbe. Les **conjonctions de coordination** (*denn, aber, und*) sont en **position 0** : elles ne changent rien à l'ordre. Les **subordonnants** (*weil, obwohl*) envoient le verbe **à la fin**. Les **adverbes** (*deshalb, trotzdem*) provoquent l'**inversion**."
+    },
+    {
+      "type": "table",
+      "head": ["Type", "Cause / conséquence", "Concession"],
+      "rows": [
+        ["Subordonnant (verbe à la fin)", "Ich lerne viel, **weil** ich die Prüfung bestehen **will**.", "**Obwohl** ich müde **bin**, gehe ich zur Party."],
+        ["Coordination (position 0)", "Ich lerne viel, **denn** ich **will** die Prüfung bestehen.", "Ich bin müde, **aber** ich **gehe** zur Party."],
+        ["Adverbe (inversion)", "Ich will die Prüfung bestehen, **deshalb lerne** ich viel.", "Ich bin müde, **trotzdem gehe** ich zur Party."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Attention au **sens** : *weil* et *denn* introduisent la **cause**, *deshalb* introduit la **conséquence**. Les deux idées changent donc de place : *Ich lerne viel, **weil** ich die Prüfung bestehen will* = *Ich will die Prüfung bestehen, **deshalb** lerne ich viel.*"
+    },
+    {
+      "type": "tip",
+      "text": "L'erreur classique des francophones : garder l'ordre « sujet + verbe » après le connecteur. On écrit *deshalb **bleibe ich*** et non ~~deshalb ich bleibe~~, *trotzdem **gehen wir*** et non ~~trotzdem wir gehen~~."
+    },
+    {
+      "type": "tip",
+      "text": "Ces adverbes peuvent aussi se placer **après le verbe**, au milieu de la phrase : *Ich bin **deshalb** zu Hause geblieben.* / *Wir gehen **trotzdem** spazieren.* Ne confonds pas *trotzdem* (adverbe) et la préposition ***trotz*** (malgré) : *trotz **des** Regens*."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Ich habe morgen eine Prüfung, ___ lerne ich heute Abend.",
+      "options": ["deshalb", "trotzdem", "obwohl"],
+      "answer": 0,
+      "why": "L'examen est la cause, réviser est la **conséquence** → ***deshalb*** (c'est pourquoi). *obwohl* enverrait le verbe à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Das Wetter ist schlecht. ___ machen wir einen Ausflug.",
+      "options": ["Deshalb", "Außerdem", "Trotzdem"],
+      "answer": 2,
+      "why": "Mauvais temps, mais on part **quand même** en excursion : c'est une concession → ***Trotzdem***."
+    },
+    {
+      "type": "mcq",
+      "q": "Die Wohnung ist hell. Außerdem …",
+      "options": ["ist sie sehr günstig.", "sie ist sehr günstig.", "sie sehr günstig ist."],
+      "answer": 0,
+      "why": "*Außerdem* occupe la position 1 : le verbe suit immédiatement (*ist*), puis le sujet (*sie*)."
+    },
+    {
+      "type": "gap",
+      "q": "Ich muss mich beeilen, ___ verpasse ich den Zug.",
+      "answers": ["sonst"],
+      "hint": "sinon",
+      "why": "***sonst*** = sinon. Comme *deshalb*, il provoque l'inversion : *sonst **verpasse ich***."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Ich war krank, deshalb bin ich nicht gekommen.", "Ich war krank, ich bin deshalb nicht gekommen."],
+      "why": "Après *deshalb* en tête : verbe conjugué (*bin*) + sujet (*ich*), et le participe *gekommen* à la fin. *deshalb* peut aussi se placer après le verbe."
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe heute keine Zeit, deshalb [kann] ich nicht ins Kino [kommen].",
+      "hint": "können + kommen",
+      "why": "Inversion après *deshalb* : le modal *kann* vient juste après, avant le sujet ; l'infinitif *kommen* va à la fin."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Il est fatigué, c'est pourquoi il reste à la maison.",
+      "answers": ["Er ist müde, deshalb bleibt er zu Hause.", "Er ist müde, deswegen bleibt er zu Hause.", "Er ist müde, daher bleibt er zu Hause.", "Er ist müde und bleibt deshalb zu Hause.", "Er ist müde, er bleibt deshalb zu Hause.", "Er ist müde, deshalb bleibt er daheim."],
+      "why": "« C'est pourquoi » = *deshalb / deswegen / daher*, suivi du verbe puis du sujet : *deshalb **bleibt er***."
+    },
+    {
+      "type": "mcq",
+      "q": "Der Zug fällt aus. Also nehmen wir den Bus. — Que signifie « also » ici ?",
+      "options": ["donc", "aussi", "sinon"],
+      "answer": 0,
+      "why": "*also* = **donc** (on tire une conclusion). Faux ami : « aussi » se dit *auch*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Ich gehe ins Bett, ___ ich bin müde.",
+      "options": ["deshalb", "denn", "weil"],
+      "answer": 1,
+      "why": "Après le trou, l'ordre est normal (*ich bin*) : il faut une conjonction en position 0 qui donne la cause → ***denn***. *weil* exigerait *weil ich müde bin*."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich bin müde, ___ gehe ich ins Bett.",
+      "options": ["obwohl", "denn", "deshalb"],
+      "answer": 2,
+      "why": "Inversion (*gehe ich*) et sens de conséquence → ***deshalb***."
+    },
+    {
+      "type": "gap",
+      "q": "Sie hat wenig Geld. ___ fährt sie jedes Jahr in den Urlaub.",
+      "answers": ["Trotzdem"],
+      "hint": "malgré cela",
+      "why": "Peu d'argent, mais elle part **quand même** en vacances → ***Trotzdem***, suivi du verbe (*fährt*)."
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe den Bus verpasst, [deshalb|deswegen|daher] bin ich zu spät gekommen.",
+      "hint": "c'est pourquoi",
+      "why": "Conséquence + inversion (*bin ich*) → *deshalb*, *deswegen* ou *daher*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Es ist kalt, trotzdem gehen wir schwimmen.", "Es ist kalt, wir gehen trotzdem schwimmen."],
+      "why": "*trotzdem* en tête → verbe (*gehen*) + sujet (*wir*). On peut aussi le placer après le verbe : *wir gehen trotzdem schwimmen*."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "L'appartement est petit. En plus, il est cher.",
+      "answers": ["Die Wohnung ist klein. Außerdem ist sie teuer.", "Die Wohnung ist klein, außerdem ist sie teuer.", "Die Wohnung ist klein. Sie ist außerdem teuer.", "Die Wohnung ist klein. Außerdem ist sie auch teuer."],
+      "why": "« En plus » = *außerdem*, suivi du verbe (*ist*) puis du sujet. *die Wohnung* est féminin → ***sie***."
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle phrase est correcte ?",
+      "options": ["Ich habe keinen Hunger, trotzdem ich esse ein Stück Kuchen.", "Ich habe keinen Hunger, trotzdem esse ich ein Stück Kuchen.", "Ich habe keinen Hunger, trotzdem ich ein Stück Kuchen esse."],
+      "answer": 1,
+      "why": "*trotzdem* est un adverbe en position 1 : verbe juste après (*esse*), puis le sujet. Le verbe à la fin, c'est pour *obwohl*."
+    },
+    {
+      "type": "mcq",
+      "q": "« Ich spare Geld, weil ich nach Japan reisen will. » Quelle phrase avec deshalb a le même sens ?",
+      "options": ["Ich spare Geld, deshalb will ich nach Japan reisen.", "Ich will nach Japan reisen, deshalb ich spare Geld.", "Ich will nach Japan reisen, deshalb spare ich Geld."],
+      "answer": 2,
+      "why": "*weil* introduit la cause (le voyage) ; *deshalb* introduit la conséquence (économiser). Les idées changent de place, et on garde l'inversion : *deshalb **spare ich***."
+    }
+  ]
+}

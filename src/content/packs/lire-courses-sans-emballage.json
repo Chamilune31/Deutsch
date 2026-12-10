@@ -1,0 +1,148 @@
+{
+  "id": "lire-courses-sans-emballage",
+  "section": "lecture",
+  "title": "Article : faire ses courses sans emballage",
+  "level": "B1",
+  "topic": "Courses",
+  "release": 12,
+  "summary": "Un article sur les épiceries « Unverpackt » : comprendre le principe, les avantages et les difficultés de ces magasins, et distinguer les faits des opinions.",
+  "tags": ["Article", "Environnement", "Commerce"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans un article de journal, chaque paragraphe a **une idée principale**. Avant de répondre aux questions, résume chaque paragraphe en trois mots (*le problème*, *le principe*, *les avantages*…). Repère aussi les **citations** entre guillemets : elles donnent l'**opinion** d'une personne, pas forcément un fait."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Verpackung, -en", "l'emballage"],
+        ["der Müll", "les déchets, les ordures"],
+        ["das Gefäß, -e", "le récipient"],
+        ["wiegen (wog, gewogen)", "peser"],
+        ["einfüllen", "remplir, verser dans"],
+        ["wegwerfen (wirft weg)", "jeter"],
+        ["aus der Region", "local, de la région"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Man kauft nur die Menge, **die** man wirklich **braucht**.", "fr": "On n'achète que la quantité dont on a vraiment besoin." },
+        { "de": "**Wer** kein Gefäß **dabeihat**, kann im Laden Gläser kaufen.", "fr": "Celui qui n'a pas de récipient sur lui peut acheter des bocaux au magasin." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Piège classique des questions Richtig / Falsch : les petits mots qui nuancent. *alle* (tous) ≠ *viele* (beaucoup) ≠ *manche / einige* (certains). Si le texte dit *Manche Lebensmittel sind teurer* et la question *Alle Produkte sind teurer*, la réponse est **Falsch**."
+    }
+  ],
+  "reading": {
+    "title": "Einkaufen ohne Verpackung – ein Trend mit Zukunft?",
+    "kind": "Article de journal",
+    "paragraphs": [
+      "In Deutschland produziert jeder Mensch pro Jahr mehr als 200 Kilogramm Verpackungsmüll. Das ist deutlich mehr als im europäischen Durchschnitt. Immer mehr Menschen wollen das ändern, zum Beispiel in sogenannten Unverpackt-Läden. Dort gibt es Nudeln, Reis, Müsli, Nüsse und sogar Shampoo ohne Plastik.",
+      "Lisa Brandt, 34, hat vor vier Jahren in Freiburg ihren eigenen Laden eröffnet. „Das Prinzip ist ganz einfach“, erklärt sie. „Die Kundinnen und Kunden bringen ihre eigenen Gläser, Dosen oder Stoffbeutel mit. Zuerst wiegen sie das leere Gefäß, dann füllen sie so viel ein, wie sie brauchen.“ Wer kein Gefäß dabeihat, kann im Laden Gläser kaufen oder ausleihen.",
+      "Ein großer Vorteil: Man kauft nur die Menge, die man wirklich braucht. Deshalb wirft man auch weniger Lebensmittel weg. Viele Produkte kommen außerdem aus der Region und sind bio. Das hat aber seinen Preis: Manche Lebensmittel sind teurer als im Supermarkt.",
+      "Nicht alle Läden haben überlebt. Wegen der Corona-Zeit und der hohen Preise mussten in den letzten Jahren viele Geschäfte schließen. „Viele Leute finden das Konzept gut, aber sie haben wenig Zeit“, sagt Lisa Brandt. „Den großen Einkauf machen sie trotzdem im Supermarkt.“",
+      "Inzwischen reagieren auch die großen Supermarktketten: In einigen Filialen kann man Obst, Gemüse oder Nüsse schon ohne Plastik kaufen. Lisa Brandt sieht das positiv: „Jeder kleine Schritt hilft. Man muss nicht perfekt sein, um etwas für die Umwelt zu tun.“"
+    ],
+    "glossary": [
+      { "de": "der Durchschnitt", "fr": "la moyenne" },
+      { "de": "sogenannt", "fr": "ce qu'on appelle, dit" },
+      { "de": "der Stoffbeutel", "fr": "le sac en tissu" },
+      { "de": "ausleihen", "fr": "emprunter" },
+      { "de": "überleben", "fr": "survivre" },
+      { "de": "die Supermarktkette", "fr": "la chaîne de supermarchés" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Worum geht es in dem Artikel?",
+      "options": ["Um ein neues Recycling-System in Freiburg", "Um Geschäfte, in denen man Lebensmittel ohne Verpackung kaufen kann", "Um die Preise in deutschen Supermärkten"],
+      "answer": 1,
+      "why": "Le titre et le premier paragraphe présentent les *Unverpackt-Läden* : on y achète *Nudeln, Reis, Müsli … ohne Plastik*."
+    },
+    {
+      "type": "mcq",
+      "q": "In Deutschland produziert jede Person weniger Verpackungsmüll als der europäische Durchschnitt.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Das ist **deutlich mehr** als im europäischen Durchschnitt.* L'Allemagne produit plus de déchets d'emballage que la moyenne."
+    },
+    {
+      "type": "mcq",
+      "q": "Was machen die Kunden zuerst im Laden von Lisa Brandt?",
+      "options": ["Sie bezahlen an der Kasse.", "Sie leihen eine Plastiktüte aus.", "Sie wiegen ihr leeres Gefäß."],
+      "answer": 2,
+      "why": "*Zuerst wiegen sie das leere Gefäß, dann füllen sie so viel ein, wie sie brauchen.*"
+    },
+    {
+      "type": "gap",
+      "q": "Wer kein Gefäß dabeihat, kann im Laden Gläser kaufen oder ___.",
+      "answers": ["ausleihen"],
+      "hint": "emprunter",
+      "why": "Dernière phrase du 2ᵉ paragraphe : *… kann im Laden Gläser kaufen oder **ausleihen***."
+    },
+    {
+      "type": "mcq",
+      "q": "Im Unverpackt-Laden sind alle Produkte billiger als im Supermarkt.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "C'est l'inverse : *Das hat aber seinen Preis: **Manche** Lebensmittel sind **teurer** als im Supermarkt.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Warum wirft man weniger Lebensmittel weg?",
+      "options": ["Weil man nur die Menge kauft, die man braucht.", "Weil die Produkte aus der Region kommen.", "Weil die Lebensmittel länger frisch bleiben."],
+      "answer": 0,
+      "why": "*Man kauft nur die Menge, die man wirklich braucht. **Deshalb** wirft man auch weniger Lebensmittel weg.* — *deshalb* annonce la conséquence."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Lisa Brandt hat ihren Laden vor vier Jahren eröffnet.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Lisa Brandt, 34, hat **vor vier Jahren** in Freiburg ihren eigenen Laden eröffnet.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Warum mussten viele Unverpackt-Läden schließen?",
+      "options": ["Weil die Produkte schlecht waren", "Wegen der Corona-Zeit und der hohen Preise", "Weil die Städte es verboten haben"],
+      "answer": 1,
+      "why": "*Wegen der Corona-Zeit und der hohen Preise mussten in den letzten Jahren viele Geschäfte schließen.*"
+    },
+    {
+      "type": "gap",
+      "q": "Viele Leute finden das Konzept gut, aber den großen Einkauf machen sie ___ im Supermarkt.",
+      "answers": ["trotzdem"],
+      "hint": "quand même",
+      "why": "Citation de Lisa Brandt : *Den großen Einkauf machen sie **trotzdem** im Supermarkt.* Ils aiment l'idée, mais vont **quand même** au supermarché."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie findet Lisa Brandt, dass auch Supermärkte Produkte ohne Plastik anbieten?",
+      "options": ["Sie hat Angst vor der Konkurrenz.", "Sie glaubt, dass das nichts ändert.", "Sie findet das positiv."],
+      "answer": 2,
+      "why": "*Lisa Brandt sieht das **positiv**: „Jeder kleine Schritt hilft.“*"
+    },
+    {
+      "type": "mcq",
+      "q": "In einigen Supermärkten kann man schon Obst ohne Plastik kaufen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*In **einigen** Filialen kann man Obst, Gemüse oder Nüsse schon ohne Plastik kaufen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz passt zu Lisa Brandts Meinung?",
+      "options": ["Man muss nicht perfekt sein, um der Umwelt zu helfen.", "Nur wer ganz ohne Plastik lebt, hilft der Umwelt.", "Unverpackt-Läden sind nur etwas für reiche Leute."],
+      "answer": 0,
+      "why": "Sa dernière phrase : *Man muss nicht perfekt sein, um etwas für die Umwelt zu tun.*"
+    }
+  ],
+  "createdAt": "2026-12-10"
+}

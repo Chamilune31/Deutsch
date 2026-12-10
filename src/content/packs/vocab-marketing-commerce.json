@@ -1,0 +1,55 @@
+{
+  "id": "vocab-marketing-commerce",
+  "section": "vocabulaire",
+  "title": "Marketing et commerce",
+  "level": "B1",
+  "topic": "Marketing",
+  "summary": "Les mots d'une étudiante en école de commerce : marché, marque, cible, campagne, chiffre d'affaires et bénéfice, concurrence et sondage.",
+  "release": 12,
+  "createdAt": "2026-12-10",
+  "tags": ["Travail", "Entreprise", "École de commerce"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "En cours de marketing ou en stage dans une entreprise allemande, ces mots reviennent sans cesse. Apprends-les avec leur **verbe habituel** : en allemand, on ne « fait » pas tout avec *machen*."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["ein Produkt auf den Markt bringen", "lancer un produit sur le marché"],
+        ["einen neuen Markt erobern", "conquérir un nouveau marché"],
+        ["den Umsatz steigern", "augmenter le chiffre d'affaires"],
+        ["(einen) Gewinn machen", "faire des bénéfices"],
+        ["eine Umfrage durchführen / machen", "réaliser un sondage"],
+        ["für ein Produkt werben", "faire de la publicité pour un produit"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Ne confonds pas ***der Umsatz*** (le chiffre d'affaires, tout l'argent des ventes) et ***der Gewinn*** (le bénéfice, ce qui reste après les coûts). *Gewinn* vient de *gewinnen* (gagner au jeu) : une entreprise *macht Gewinn*, mais une salariée *verdient Geld*."
+    },
+    {
+      "type": "tip",
+      "text": "*die Marke* = la marque, mais aussi le timbre dans *die Brief**marke***. *werben* est un verbe **fort** : *er **wirbt**, er **warb**, er hat **geworben*** ; il se construit avec ***für*** + accusatif. Le nom, c'est *die Werbung* (la publicité)."
+    }
+  ],
+  "vocab": [
+    { "de": "Markt", "fr": "le marché", "article": "der", "plural": "Märkte", "ex": { "de": "Das Unternehmen will einen neuen Markt erobern.", "fr": "L'entreprise veut conquérir un nouveau marché." } },
+    { "de": "Produkt", "fr": "le produit", "article": "das", "plural": "Produkte", "ex": { "de": "Unser neues Produkt kommt im März auf den Markt.", "fr": "Notre nouveau produit sort sur le marché en mars." } },
+    { "de": "Marke", "fr": "la marque", "article": "die", "plural": "Marken", "ex": { "de": "Welche Marke trägst du am liebsten?", "fr": "Quelle marque préfères-tu porter ?" } },
+    { "de": "Zielgruppe", "fr": "le public cible", "article": "die", "plural": "Zielgruppen", "ex": { "de": "Wir müssen unsere Zielgruppe besser kennenlernen.", "fr": "Nous devons mieux connaître notre public cible." } },
+    { "de": "Werbekampagne", "fr": "la campagne publicitaire", "article": "die", "plural": "Werbekampagnen", "ex": { "de": "Die neue Werbekampagne läuft im Fernsehen und auf Instagram.", "fr": "La nouvelle campagne publicitaire passe à la télévision et sur Instagram." } },
+    { "de": "Umsatz", "fr": "le chiffre d'affaires", "article": "der", "plural": "Umsätze", "ex": { "de": "Der Umsatz ist im letzten Jahr um zehn Prozent gestiegen.", "fr": "Le chiffre d'affaires a augmenté de dix pour cent l'année dernière." } },
+    { "de": "Gewinn", "fr": "le bénéfice", "article": "der", "plural": "Gewinne", "ex": { "de": "Die Firma hat dieses Jahr einen Gewinn von zwei Millionen Euro gemacht.", "fr": "L'entreprise a fait un bénéfice de deux millions d'euros cette année." } },
+    { "de": "Konkurrenz", "fr": "la concurrence", "article": "die", "plural": "-", "ex": { "de": "In diesem Bereich ist die Konkurrenz sehr groß.", "fr": "Dans ce secteur, la concurrence est très forte." } },
+    { "de": "Angebot", "fr": "l'offre, la promotion", "article": "das", "plural": "Angebote", "ex": { "de": "Diese Woche gibt es ein besonderes Angebot: zwei Pizzas zum Preis von einer.", "fr": "Cette semaine, il y a une offre spéciale : deux pizzas pour le prix d'une." } },
+    { "de": "Umfrage", "fr": "le sondage, l'enquête", "article": "die", "plural": "Umfragen", "ex": { "de": "Wir haben eine Umfrage unter 500 Kunden gemacht.", "fr": "Nous avons réalisé un sondage auprès de 500 clients." } },
+    { "de": "Verbraucher", "fr": "le consommateur", "article": "der", "plural": "Verbraucher", "ex": { "de": "Viele Verbraucher kaufen heute lieber online.", "fr": "Aujourd'hui, beaucoup de consommateurs préfèrent acheter en ligne." } },
+    { "de": "Handel", "fr": "le commerce", "article": "der", "plural": "-", "ex": { "de": "Der Handel mit China ist für Deutschland sehr wichtig.", "fr": "Le commerce avec la Chine est très important pour l'Allemagne." } },
+    { "de": "Filiale", "fr": "la succursale, l'agence", "article": "die", "plural": "Filialen", "ex": { "de": "Die Bank hat eine Filiale direkt am Bahnhof.", "fr": "La banque a une agence juste à côté de la gare." } },
+    { "de": "verkaufen", "fr": "vendre", "ex": { "de": "Wir verkaufen unsere Produkte vor allem im Internet.", "fr": "Nous vendons nos produits surtout sur Internet." } },
+    { "de": "werben", "fr": "faire de la publicité", "ex": { "de": "Viele Firmen werben in sozialen Netzwerken für ihre Produkte.", "fr": "Beaucoup d'entreprises font de la publicité pour leurs produits sur les réseaux sociaux." } },
+    { "de": "erfolgreich", "fr": "qui a du succès, réussi", "ex": { "de": "Die Kampagne war sehr erfolgreich.", "fr": "La campagne a eu beaucoup de succès." } }
+  ]
+}

@@ -10,6 +10,30 @@
   "lecon": "ia-agents-mcp"
  },
  {
+  "terme": "Amplification d’écriture",
+  "def": "Rapport entre les octets réellement écrits sur disque et ceux écrits par l’application (journal, réécriture de pages, compaction).",
+  "lecon": "de-index-btree-lsm",
+  "en": "write amplification"
+ },
+ {
+  "terme": "Arbre de décision",
+  "def": "Modèle qui prédit en posant une suite de questions binaires sur les features ; chaque feuille donne une classe ou une valeur.",
+  "lecon": "ia-arbres-ensembles",
+  "en": "decision tree"
+ },
+ {
+  "terme": "Arbre LSM",
+  "def": "Moteur de stockage qui écrit d’abord en mémoire, vide ensuite des fichiers triés et immuables (SSTables) sur disque et les fusionne par compaction.",
+  "lecon": "de-index-btree-lsm",
+  "en": "LSM-tree"
+ },
+ {
+  "terme": "Arrêt anticipé",
+  "def": "Arrêter l’entraînement quand le score sur le jeu de validation ne s’améliore plus, pour éviter le sur-apprentissage.",
+  "lecon": "ia-arbres-ensembles",
+  "en": "early stopping"
+ },
+ {
   "terme": "Asymétrie des données",
   "def": "Répartition inégale des lignes entre partitions, souvent due à une clé très fréquente : une tâche dure beaucoup plus longtemps que les autres.",
   "lecon": "de-spark-batch",
@@ -26,9 +50,21 @@
   "lecon": "ia-evaluer-modele"
  },
  {
+  "terme": "B-arbre",
+  "def": "Index formé de pages de taille fixe organisées en arbre peu profond, modifiées sur place ; structure standard des bases relationnelles.",
+  "lecon": "de-index-btree-lsm",
+  "en": "B-tree"
+ },
+ {
   "terme": "Backfill",
   "def": "Recalcul d’une période passée en relançant un pipeline pour chaque date ; simple si les tâches sont idempotentes.",
   "lecon": "de-orchestration-qualite"
+ },
+ {
+  "terme": "Bagging",
+  "def": "Méthode d’ensemble qui entraîne chaque modèle sur un échantillon tiré avec remise, puis moyenne ou fait voter leurs prédictions.",
+  "lecon": "ia-arbres-ensembles",
+  "en": "bootstrap aggregating"
  },
  {
   "terme": "Batch",
@@ -157,16 +193,33 @@
   "lecon": "ia-rag"
  },
  {
+  "terme": "Filtre de Bloom",
+  "def": "Petite structure probabiliste qui indique si une clé est certainement absente d’un ensemble ou peut-être présente ; évite des lectures inutiles.",
+  "lecon": "de-index-btree-lsm",
+  "en": "Bloom filter"
+ },
+ {
   "terme": "Fonction de fenêtre",
   "def": "Fonction SQL (ROW_NUMBER, LAG, SUM OVER…) calculée sur un groupe de lignes sans les fusionner.",
   "lecon": "de-sql-analytique",
   "en": "window function"
  },
  {
+  "terme": "Forêt aléatoire",
+  "def": "Ensemble d’arbres entraînés par bagging, chacun ne considérant qu’un sous-ensemble aléatoire de features à chaque nœud.",
+  "lecon": "ia-arbres-ensembles",
+  "en": "random forest"
+ },
+ {
   "terme": "Fuite de données",
   "def": "Information indisponible au moment de la prédiction qui se glisse dans l’entraînement et gonfle les résultats.",
   "lecon": "ia-projet-bout-en-bout",
   "en": "data leakage"
+ },
+ {
+  "terme": "Gradient boosting",
+  "def": "Ensemble de petits arbres construits l’un après l’autre, chacun entraîné à corriger les erreurs des précédents.",
+  "lecon": "ia-arbres-ensembles"
  },
  {
   "terme": "Grain",
@@ -194,6 +247,17 @@
   "terme": "Idempotence",
   "def": "Propriété d’une tâche dont la relance produit le même résultat qu’une exécution unique.",
   "lecon": "de-orchestration-qualite"
+ },
+ {
+  "terme": "Impureté de Gini",
+  "def": "Mesure du mélange des classes dans un nœud : 1 moins la somme des carrés des proportions ; 0 pour un nœud pur.",
+  "lecon": "ia-arbres-ensembles",
+  "en": "Gini impurity"
+ },
+ {
+  "terme": "Index",
+  "def": "Structure annexe qui permet de retrouver des lignes sans parcourir toute la table ; elle accélère les lectures mais ralentit les écritures.",
+  "lecon": "de-index-btree-lsm"
  },
  {
   "terme": "Injection de prompt",
@@ -318,6 +382,12 @@
   "terme": "Shuffle",
   "def": "Redistribution des lignes entre machines selon une clé (groupBy, join) : l’étape la plus coûteuse de Spark.",
   "lecon": "de-spark-batch"
+ },
+ {
+  "terme": "SSTable",
+  "def": "Fichier immuable de couples clé-valeur triés par clé, produit par un arbre LSM quand la structure en mémoire est pleine.",
+  "lecon": "de-index-btree-lsm",
+  "en": "Sorted String Table"
  },
  {
   "terme": "Sur-apprentissage",

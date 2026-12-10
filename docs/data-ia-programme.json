@@ -1,9 +1,8 @@
 {
   "_note": "Leçons à venir de l'application Data & IA. La tâche planifiée en rédige au plus une par parcours et par passage, dans l'ordre, puis déplace l'entrée dans « faits ».",
   "de": {
-    "faits": ["de-cycle-de-vie", "de-stockage-olap", "de-modelisation-dimensionnelle", "de-sql-analytique", "de-encodage-schemas", "de-replication-partitionnement", "de-spark-batch", "de-streaming-kafka", "de-orchestration-qualite", "de-lakehouse"],
+    "faits": ["de-cycle-de-vie", "de-stockage-olap", "de-modelisation-dimensionnelle", "de-sql-analytique", "de-encodage-schemas", "de-replication-partitionnement", "de-spark-batch", "de-streaming-kafka", "de-orchestration-qualite", "de-lakehouse", "de-index-btree-lsm"],
     "a_venir": [
-      { "id": "de-index-btree-lsm", "titre": "Index : B-arbres et arbres LSM", "livres": ["ddia"] },
       { "id": "de-cdc-ingestion", "titre": "Ingestion et capture des changements (CDC)", "livres": ["fode", "ddia"] },
       { "id": "de-dbt-transformation", "titre": "Transformer avec dbt : modèles, tests, documentation", "livres": ["fode"], "sql": true },
       { "id": "de-scd-type2-sql", "titre": "Construire une dimension SCD de type 2 en SQL", "livres": ["kimball"], "sql": true },
@@ -13,9 +12,8 @@
     ]
   },
   "ia": {
-    "faits": ["ia-panorama-ml", "ia-projet-bout-en-bout", "ia-evaluer-modele", "ia-reseaux-neurones", "ia-transformers-llm", "ia-rag", "ia-evaluation-genai", "ia-agents-mcp", "ia-ml-production"],
+    "faits": ["ia-panorama-ml", "ia-projet-bout-en-bout", "ia-evaluer-modele", "ia-reseaux-neurones", "ia-transformers-llm", "ia-rag", "ia-evaluation-genai", "ia-agents-mcp", "ia-ml-production", "ia-arbres-ensembles"],
     "a_venir": [
-      { "id": "ia-arbres-ensembles", "titre": "Arbres de décision, forêts aléatoires et gradient boosting", "livres": ["geron"] },
       { "id": "ia-features-donnees", "titre": "Préparer les données et construire des features", "livres": ["geron", "dmls"], "sql": true },
       { "id": "ia-embeddings-recherche", "titre": "Embeddings et recherche vectorielle en détail", "livres": ["aie", "raschka"] },
       { "id": "ia-affinage-lora", "titre": "Affiner un LLM : SFT, LoRA, préférences", "livres": ["raschka", "aie"] },

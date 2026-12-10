@@ -16,13 +16,10 @@
       "gram-zu-infinitiv",
       "gram-praeteritum",
       "gram-verbes-prepositions",
-      "gram-als-wenn-nachdem-bevor"
+      "gram-als-wenn-nachdem-bevor",
+      "gram-connecteurs"
     ],
     "a_venir": [
-      {
-        "topic": "Les connecteurs : deshalb, trotzdem, außerdem",
-        "level": "B1"
-      },
       {
         "topic": "Le passif au présent et au Präteritum",
         "level": "B1"
@@ -65,13 +62,10 @@
       "verb-cuisine",
       "verb-position-mouvement",
       "verb-argent",
-      "verb-emotions"
+      "verb-emotions",
+      "verb-voyage"
     ],
     "a_venir": [
-      {
-        "topic": "Voyage : reisen, packen, buchen, übernachten, abfliegen",
-        "level": "A2"
-      },
       {
         "topic": "Verbes à préposition : warten auf, denken an, sprechen über, sich kümmern um",
         "level": "B1"
@@ -98,13 +92,10 @@
       "vocab-sentiments",
       "vocab-medias-numerique",
       "vocab-argent-banque",
-      "vocab-fetes-traditions"
+      "vocab-fetes-traditions",
+      "vocab-marketing-commerce"
     ],
     "a_venir": [
-      {
-        "topic": "Marketing et commerce",
-        "level": "B1"
-      },
       {
         "topic": "Chercher un appartement : les annonces",
         "level": "B1"
@@ -137,11 +128,28 @@
       "lire-velo-ville",
       "lire-job-ete-hotel",
       "lire-inscription-examens",
-      "lire-premier-appartement"
+      "lire-premier-appartement",
+      "lire-courses-sans-emballage"
     ],
     "a_venir": [
       {
-        "topic": "Article : faire ses courses sans emballage",
+        "topic": "Mail : une amie raconte son stage à Vienne",
+        "level": "B1"
+      },
+      {
+        "topic": "Règlement : la bibliothèque universitaire",
+        "level": "A2"
+      },
+      {
+        "topic": "Article : les jeunes et le permis de conduire",
+        "level": "B1"
+      },
+      {
+        "topic": "Annonces : cours de langue et activités du semestre",
+        "level": "A2"
+      },
+      {
+        "topic": "Article : la pause déjeuner au bureau en Allemagne",
         "level": "B1"
       }
     ]
@@ -160,11 +168,28 @@
       "ecouter-message-vocal",
       "ecouter-objets-trouves",
       "ecouter-ouvrir-compte",
-      "ecouter-erasmus-berlin"
+      "ecouter-erasmus-berlin",
+      "ecouter-reunion-equipe"
     ],
     "a_venir": [
       {
-        "topic": "Réunion d'équipe : se répartir les tâches d'un projet",
+        "topic": "Annonces à l'aéroport : retard et changement de porte",
+        "level": "B1"
+      },
+      {
+        "topic": "Au téléphone : réserver une table pour un anniversaire",
+        "level": "A2"
+      },
+      {
+        "topic": "Podcast : conseils pour gérer son budget étudiant",
+        "level": "B1"
+      },
+      {
+        "topic": "À la pharmacie : décrire ses symptômes",
+        "level": "A2"
+      },
+      {
+        "topic": "Visite guidée : une journée à Hambourg",
         "level": "B1"
       }
     ]
@@ -182,11 +207,28 @@
       "ecrire-carte-postale",
       "ecrire-conseil-ami-allemagne",
       "ecrire-mail-proprietaire",
-      "ecrire-forum-voitures-centre-ville"
+      "ecrire-forum-voitures-centre-ville",
+      "ecrire-candidature-stage"
     ],
     "a_venir": [
       {
-        "topic": "Mail formel : candidature spontanée pour un stage",
+        "topic": "Mail personnel : raconter son premier jour de stage",
+        "level": "B1"
+      },
+      {
+        "topic": "Forum : faut-il interdire le portable en cours ?",
+        "level": "B1"
+      },
+      {
+        "topic": "Mail formel : demander le report d'un examen",
+        "level": "B1"
+      },
+      {
+        "topic": "Mail personnel : annuler un rendez-vous et proposer une autre date",
+        "level": "A2"
+      },
+      {
+        "topic": "Mail formel : réclamation après une commande en ligne",
         "level": "B1"
       }
     ]
@@ -204,11 +246,28 @@
       "parler-projets-apres-etudes",
       "parler-photo-marche",
       "parler-cadeau-collegue",
-      "parler-travailler-pendant-etudes"
+      "parler-travailler-pendant-etudes",
+      "parler-achats-en-ligne"
     ],
     "a_venir": [
       {
-        "topic": "Présenter : acheter en ligne ou en magasin ?",
+        "topic": "Planifier ensemble : un pique-nique de fin de semestre",
+        "level": "B1"
+      },
+      {
+        "topic": "Présenter : partir en vacances en famille ou entre amis ?",
+        "level": "B1"
+      },
+      {
+        "topic": "Décrire une photo : au bureau",
+        "level": "A2"
+      },
+      {
+        "topic": "Présenter : apprendre une langue avec une application ?",
+        "level": "B1"
+      },
+      {
+        "topic": "Planifier ensemble : accueillir une étudiante étrangère",
         "level": "B1"
       }
     ]

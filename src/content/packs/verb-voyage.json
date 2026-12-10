@@ -1,0 +1,138 @@
+{
+  "id": "verb-voyage",
+  "section": "verbes",
+  "title": "Voyage : reisen, packen, buchen, übernachten, abfliegen, landen",
+  "level": "A2",
+  "topic": "Voyage",
+  "summary": "Six verbes pour organiser un voyage et le raconter : réserver, faire sa valise, dormir à l'hôtel, décoller et atterrir, avec le bon auxiliaire au Perfekt.",
+  "release": 12,
+  "createdAt": "2026-12-10",
+  "tags": ["Voyage", "Perfekt", "haben ou sein"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour raconter un voyage, on utilise surtout le **Perfekt**. Le piège, c'est l'auxiliaire : les verbes de **déplacement** (*reisen, abfliegen, landen*) prennent ***sein***, les autres (*packen, buchen, übernachten*) prennent ***haben***."
+    },
+    {
+      "type": "table",
+      "head": ["Verbe", "Perfekt", "Nom de la même famille"],
+      "rows": [
+        ["reisen", "ich **bin** gereist", "die Reise (le voyage)"],
+        ["packen", "ich **habe** gepackt", "das Gepäck (les bagages)"],
+        ["buchen", "ich **habe** gebucht", "die Buchung (la réservation)"],
+        ["übernachten", "ich **habe** übernachtet", "die Übernachtung (la nuitée)"],
+        ["abfliegen", "ich **bin** abgeflogen", "der Abflug (le départ, le décollage)"],
+        ["landen", "ich **bin** gelandet", "die Landung (l'atterrissage)"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Im Mai **sind** wir nach Portugal **gereist**.", "fr": "En mai, nous sommes partis au Portugal." },
+        { "de": "Ich **habe** das Hotel online **gebucht**.", "fr": "J'ai réservé l'hôtel en ligne." },
+        { "de": "Wir **haben** in einer Jugendherberge **übernachtet**.", "fr": "Nous avons dormi dans une auberge de jeunesse." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*übernachten* commence par **über-** inséparable : pas de *ge-* au participe (*über**nachtet***, et non ~~geübernachtet~~), et l'accent tombe sur *-nach-*. Le lieu se met au **datif** : *in **einem** Hotel, bei **Freunden***."
+    },
+    {
+      "type": "tip",
+      "text": "*buchen* = réserver un voyage, un vol, une chambre (souvent payé à l'avance) ; pour une table au restaurant, on dit plutôt *reservieren*. Et « faire sa valise » se dit *den Koffer **packen*** (jamais ~~machen~~)."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "reisen",
+      "fr": "voyager",
+      "kinds": ["regulier"],
+      "aux": "sein",
+      "partizip": "gereist",
+      "praesens": ["reise", "reist", "reist", "reisen", "reist", "reisen"],
+      "praeteritum": ["reiste", "reistest", "reiste", "reisten", "reistet", "reisten"],
+      "example": { "de": "Ich reise gern allein.", "fr": "J'aime voyager seule." },
+      "note": "Déplacement → sein. Au présent, du reist (un seul s). verreisen = partir en voyage : Wir verreisen über Weihnachten.",
+      "ctx": [
+        { "t": "praesens", "de": "Im Sommer [reise] ich mit zwei Freundinnen durch Italien.", "fr": "Cet été, je voyage à travers l'Italie avec deux amies." },
+        { "t": "perfekt", "de": "Letztes Jahr [sind] wir mit dem Zug nach Wien [gereist].", "fr": "L'année dernière, nous sommes allés à Vienne en train." }
+      ]
+    },
+    {
+      "inf": "packen",
+      "fr": "faire (sa valise), emballer",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gepackt",
+      "praesens": ["packe", "packst", "packt", "packen", "packt", "packen"],
+      "praeteritum": ["packte", "packtest", "packte", "packten", "packtet", "packten"],
+      "example": { "de": "Ich packe heute Abend meinen Rucksack.", "fr": "Je fais mon sac à dos ce soir." },
+      "note": "den Koffer packen = faire sa valise ; einpacken = mettre dans son sac ; auspacken = défaire, déballer.",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [packe] meinen Koffer immer erst am letzten Abend.", "fr": "Je ne fais toujours ma valise que la veille au soir." },
+        { "t": "perfekt", "de": "[Hast] du schon deine Sachen [gepackt]?", "fr": "Tu as déjà préparé tes affaires ?" }
+      ]
+    },
+    {
+      "inf": "buchen",
+      "fr": "réserver",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gebucht",
+      "praesens": ["buche", "buchst", "bucht", "buchen", "bucht", "buchen"],
+      "praeteritum": ["buchte", "buchtest", "buchte", "buchten", "buchtet", "buchten"],
+      "example": { "de": "Ich möchte ein Doppelzimmer für zwei Nächte buchen.", "fr": "Je voudrais réserver une chambre double pour deux nuits." },
+      "note": "eine Reise / einen Flug / ein Zimmer buchen. Pour une table au restaurant : reservieren.",
+      "ctx": [
+        { "t": "perfekt", "de": "Wir [haben] die Flüge schon im Januar [gebucht].", "fr": "Nous avons déjà réservé les vols en janvier." },
+        { "t": "praesens", "de": "Meine Schwester [bucht] ihre Hotels immer online.", "fr": "Ma sœur réserve toujours ses hôtels en ligne." }
+      ]
+    },
+    {
+      "inf": "übernachten",
+      "fr": "passer la nuit, dormir (quelque part)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "übernachtet",
+      "praesens": ["übernachte", "übernachtest", "übernachtet", "übernachten", "übernachtet", "übernachten"],
+      "praeteritum": ["übernachtete", "übernachtetest", "übernachtete", "übernachteten", "übernachtetet", "übernachteten"],
+      "example": { "de": "Wir übernachten in einem kleinen Hotel am See.", "fr": "Nous dormons dans un petit hôtel au bord du lac." },
+      "note": "über- inséparable : pas de ge- au participe. Lieu au datif : in einem Hotel, bei Freunden.",
+      "ctx": [
+        { "t": "praeteritum", "de": "In Berlin [übernachteten] wir in einer Jugendherberge.", "fr": "À Berlin, nous avons dormi dans une auberge de jeunesse." },
+        { "t": "perfekt", "de": "Ich [habe] bei einer Freundin in München [übernachtet].", "fr": "J'ai dormi chez une amie à Munich." }
+      ]
+    },
+    {
+      "inf": "abfliegen",
+      "fr": "décoller, partir (en avion)",
+      "kinds": ["fort", "separable"],
+      "aux": "sein",
+      "partizip": "abgeflogen",
+      "sep": "ab",
+      "praesens": ["fliege", "fliegst", "fliegt", "fliegen", "fliegt", "fliegen"],
+      "praeteritum": ["flog", "flogst", "flog", "flogen", "flogt", "flogen"],
+      "example": { "de": "Wann fliegt ihr morgen ab?", "fr": "À quelle heure partez-vous demain (en avion) ?" },
+      "note": "Séparable, fort (flog, abgeflogen), avec sein. Le nom : der Abflug. Le contraire : landen.",
+      "ctx": [
+        { "t": "praesens", "de": "Unser Flugzeug [fliegt] um halb sieben in Frankfurt [ab].", "fr": "Notre avion décolle de Francfort à six heures et demie." },
+        { "t": "perfekt", "de": "Die Maschine [ist] mit einer Stunde Verspätung [abgeflogen].", "fr": "L'avion a décollé avec une heure de retard." }
+      ]
+    },
+    {
+      "inf": "landen",
+      "fr": "atterrir",
+      "kinds": ["regulier"],
+      "aux": "sein",
+      "partizip": "gelandet",
+      "praesens": ["lande", "landest", "landet", "landen", "landet", "landen"],
+      "praeteritum": ["landete", "landetest", "landete", "landeten", "landetet", "landeten"],
+      "example": { "de": "Der Flug aus Paris ist gerade gelandet.", "fr": "Le vol en provenance de Paris vient d'atterrir." },
+      "note": "Radical en -d : du landest, er landet, er landete (e intercalé). Avec sein. Pour une personne ou un train, on dit plutôt ankommen.",
+      "ctx": [
+        { "t": "perfekt", "de": "Wir [sind] pünktlich in Lissabon [gelandet].", "fr": "Nous avons atterri à l'heure à Lisbonne." },
+        { "t": "futur", "de": "Das Flugzeug [wird] in zwanzig Minuten [landen].", "fr": "L'avion va atterrir dans vingt minutes." }
+      ]
+    }
+  ]
+}

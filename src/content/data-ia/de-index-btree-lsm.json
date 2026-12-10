@@ -1,0 +1,190 @@
+{
+  "id": "de-index-btree-lsm",
+  "track": "de",
+  "order": 11,
+  "title": "Index : B-arbres et arbres LSM",
+  "summary": "Comment une base retrouve une ligne sans tout lire : journal en ajout seul, arbres LSM et SSTables, B-arbres, et les règles pratiques des index en SQL.",
+  "level": "intermediaire",
+  "minutes": 22,
+  "books": [
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur le stockage et la récupération des données (index, SSTables, arbres LSM, B-arbres)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un **index** est une structure annexe qui permet de retrouver une ligne sans parcourir toute la table. Il a un prix : à chaque écriture, la base doit aussi mettre l’index à jour. Un index **accélère les lectures et ralentit les écritures** ; c’est pourquoi on n’indexe pas toutes les colonnes, mais celles qu’on filtre ou qu’on joint souvent."
+    },
+    {
+      "type": "h",
+      "text": "Le point de départ : un journal en ajout seul"
+    },
+    {
+      "type": "p",
+      "text": "Le moteur le plus simple ajoute chaque écriture **à la fin d’un fichier**. Écrire est très rapide (accès séquentiel), mais lire une clé oblige à relire tout le fichier. Première amélioration : garder **en mémoire une table de hachage** qui associe chaque clé à sa position dans le fichier. Les lectures deviennent immédiates, mais toutes les clés doivent tenir en mémoire, et les requêtes par intervalle (« toutes les clés entre A et C ») restent impossibles."
+    },
+    {
+      "type": "h",
+      "text": "Arbres LSM : écrire vite, trier plus tard"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Une écriture est ajoutée à un **journal** sur disque (pour survivre à une panne) et insérée dans une structure **triée en mémoire**, la *memtable*.",
+        "Quand la memtable dépasse quelques mégaoctets, elle est écrite d’un bloc sur disque en un fichier **trié et immuable** : une **SSTable** (*Sorted String Table*).",
+        "Pour lire une clé, on regarde la memtable, puis les SSTables **de la plus récente à la plus ancienne**.",
+        "En arrière-plan, la **compaction** fusionne les SSTables comme un tri fusion : elle garde la valeur la plus récente de chaque clé et élimine les clés supprimées (marquées par une **pierre tombale**, *tombstone*)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Chercher une clé **absente** obligerait à ouvrir toutes les SSTables. Les moteurs LSM associent donc à chaque fichier un **filtre de Bloom** : une petite structure en mémoire qui répond soit « la clé n’est certainement pas ici », soit « elle est peut-être ici ». La plupart des fichiers inutiles sont ainsi évités."
+    },
+    {
+      "type": "h",
+      "text": "B-arbres : la structure de référence"
+    },
+    {
+      "type": "p",
+      "text": "Le **B-arbre** découpe les données en **pages** de taille fixe (quelques Ko : 8 Ko dans PostgreSQL, 16 Ko dans InnoDB). Chaque page contient des clés et des références vers des pages enfants, chacune couvrant une plage de clés ; on descend de la racine jusqu’à une **feuille**. Avec plusieurs centaines de références par page (le **facteur de branchement**), trois ou quatre niveaux suffisent pour des tables énormes. Une modification **réécrit la page sur place** ; une page pleine est coupée en deux. Pour ne rien corrompre en cas de panne, chaque modification est d’abord notée dans un **journal d’écriture anticipée** (*write-ahead log*, WAL)."
+    },
+    {
+      "type": "table",
+      "head": ["Critère", "Arbre LSM", "B-arbre"],
+      "rows": [
+        ["Écritures", "Très rapides : séquentielles et regroupées", "Plus coûteuses : pages entières réécrites à des endroits dispersés"],
+        ["Lectures", "Peuvent consulter plusieurs fichiers", "Prévisibles : une descente de 3 ou 4 niveaux"],
+        ["Amplification d’écriture", "La compaction réécrit plusieurs fois la même donnée", "Journal + réécriture d’une page complète pour une petite modification"],
+        ["Espace disque", "Fichiers compacts et bien compressés, mais doublons en attente de compaction", "Pages partiellement vides (fragmentation)"],
+        ["Point de vigilance", "Sous forte charge, la compaction peut prendre du retard", "Contention sur les pages très sollicitées"],
+        ["Exemples", "RocksDB, LevelDB, Cassandra, HBase", "PostgreSQL, MySQL (InnoDB), SQLite, SQL Server"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les index en pratique dans une base relationnelle"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Index secondaire** : ses clés ne sont pas uniques ; il pointe vers les lignes (ou vers leur clé primaire) qui ont cette valeur.",
+        "**Index cluster** : les lignes elles-mêmes sont rangées dans l’ordre de l’index (InnoDB stocke la table dans le B-arbre de la clé primaire). **Index couvrant** : il contient toutes les colonnes dont la requête a besoin, la table n’est même pas lue.",
+        "**Index composite** sur `(a, b)` : utile pour filtrer sur `a`, ou sur `a` et `b`, mais pas sur `b` seul (règle du **préfixe gauche**). L’ordre des colonnes compte.",
+        "Un index devient inutilisable si l’on applique une **fonction** à la colonne (`WHERE lower(email) = …`), sauf index sur expression ; et la base l’ignore si le filtre garde une grande partie de la table, car tout lire coûte alors moins cher."
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "code": "CREATE INDEX idx_commandes_client_date\n  ON commandes (client_id, date_commande);\n\n-- Profite de l’index : la première colonne est filtrée\nSELECT * FROM commandes\nWHERE client_id = 42 AND date_commande >= '2026-01-01';\n\n-- Ne peut pas l’utiliser efficacement : client_id manque\nSELECT * FROM commandes\nWHERE date_commande >= '2026-01-01';\n\n-- Vérifier le plan d’exécution\nEXPLAIN QUERY PLAN            -- SQLite (EXPLAIN dans PostgreSQL)\nSELECT * FROM commandes WHERE client_id = 42;",
+      "caption": "Un index composite et la règle du préfixe gauche"
+    },
+    {
+      "type": "tip",
+      "text": "On retrouve les mêmes idées dans l’analytique : les formats de table du lakehouse écrivent des **fichiers immuables**, les **compactent** en arrière-plan et gardent des statistiques **min / max** par fichier pour sauter ceux qui ne contiennent pas les valeurs cherchées. Comprendre les arbres LSM aide à comprendre Delta Lake ou Iceberg."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Un index accélère les lectures et ralentit les écritures : n’indexer que ce qu’on filtre ou joint souvent.",
+        "Arbre LSM = memtable en mémoire + SSTables triées et immuables + compaction ; idéal pour un fort débit d’écriture.",
+        "B-arbre = pages de taille fixe modifiées sur place + journal (WAL) ; lectures prévisibles, standard des bases relationnelles.",
+        "Filtre de Bloom : éviter d’ouvrir les fichiers qui ne contiennent certainement pas la clé.",
+        "Index composite : l’ordre des colonnes compte (préfixe gauche) ; vérifier avec EXPLAIN."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Pourquoi ne crée-t-on pas un index sur chaque colonne ?",
+      "options": [
+        "Chaque index ralentit les écritures et occupe de la place",
+        "Une table ne peut avoir qu’un seul index",
+        "Les index ralentissent les lectures",
+        "Les index ne fonctionnent que sur les clés primaires"
+      ],
+      "answer": 0,
+      "why": "Chaque insertion ou modification doit aussi mettre à jour tous les index de la table."
+    },
+    {
+      "q": "Dans un arbre LSM, où va d’abord une nouvelle écriture ?",
+      "options": [
+        "Dans une structure triée en mémoire (memtable), et dans un journal sur disque",
+        "Directement dans la SSTable la plus ancienne",
+        "Dans une page du B-arbre, réécrite sur place",
+        "Dans le filtre de Bloom"
+      ],
+      "answer": 0,
+      "why": "La memtable est écrite plus tard sur disque sous forme de SSTable ; le journal permet de la reconstruire après une panne."
+    },
+    {
+      "q": "À quoi sert la compaction ?",
+      "options": [
+        "Fusionner les SSTables en gardant la dernière valeur de chaque clé et en éliminant les clés supprimées",
+        "Compresser la memtable en mémoire",
+        "Découper une page de B-arbre trop pleine",
+        "Chiffrer les fichiers sur disque"
+      ],
+      "answer": 0,
+      "why": "Sans compaction, les fichiers s’accumulent, les doublons occupent de la place et les lectures ralentissent."
+    },
+    {
+      "q": "Un filtre de Bloom répond « peut-être ». Que peut-on en conclure ?",
+      "options": [
+        "Il faut lire le fichier pour savoir si la clé y est vraiment",
+        "La clé est certainement dans le fichier",
+        "La clé est certainement absente",
+        "Le fichier est corrompu"
+      ],
+      "answer": 0,
+      "why": "Un filtre de Bloom peut donner de faux positifs, jamais de faux négatifs : seul « non » est une certitude."
+    },
+    {
+      "q": "Avec un index composite sur (client_id, date_commande), quelle requête en profite le mieux ?",
+      "options": [
+        "WHERE client_id = 42 AND date_commande >= '2026-01-01'",
+        "WHERE date_commande >= '2026-01-01'",
+        "WHERE montant > 100",
+        "WHERE lower(statut) = 'payee'"
+      ],
+      "answer": 0,
+      "why": "L’index est trié d’abord par client_id : il faut filtrer sur cette première colonne (préfixe gauche)."
+    },
+    {
+      "q": "Pourquoi un B-arbre reste-t-il peu profond, même pour une très grande table ?",
+      "options": [
+        "Chaque page référence des centaines de pages enfants, donc chaque niveau multiplie la capacité",
+        "Il ne stocke que les clés primaires",
+        "Il supprime les anciennes lignes automatiquement",
+        "Il garde toutes les pages en mémoire"
+      ],
+      "answer": 0,
+      "why": "Avec un facteur de branchement de 500, quatre niveaux adressent déjà des dizaines de milliards de pages."
+    },
+    {
+      "q": "Quelle famille de moteurs privilégie un débit d’écriture très élevé ?",
+      "options": [
+        "Les moteurs à arbres LSM (RocksDB, Cassandra)",
+        "Les moteurs à B-arbres (PostgreSQL, SQLite)",
+        "Les tables de hachage en mémoire sans journal",
+        "Les index couvrants"
+      ],
+      "answer": 0,
+      "why": "Les écritures LSM sont séquentielles et regroupées ; le prix à payer est la compaction en arrière-plan."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-compaction-sstables",
+      "prompt": "Écris `compacter(ancienne, recente)` qui fusionne deux SSTables. Chaque table est une liste de couples `(cle, valeur)` **triée par clé**, sans doublon. Quand une clé est dans les deux, la valeur de `recente` l’emporte. Une valeur `None` est une **pierre tombale** (clé supprimée) : la clé ne doit pas apparaître dans le résultat. Le résultat reste trié par clé.",
+      "starter": "def compacter(ancienne, recente):\n    \"\"\"ancienne, recente : listes de (cle, valeur) triées par clé. Renvoie la table fusionnée.\"\"\"\n    resultat = []\n    # À toi : parcours les deux listes en parallèle, comme un tri fusion\n    return resultat\n\n\nprint(compacter([(\"a\", 1), (\"c\", 3)], [(\"b\", 2), (\"c\", 30)]))\n",
+      "solution": "def compacter(ancienne, recente):\n    resultat = []\n    i = j = 0\n    while i < len(ancienne) or j < len(recente):\n        if j == len(recente) or (i < len(ancienne) and ancienne[i][0] < recente[j][0]):\n            cle, valeur = ancienne[i]\n            i += 1\n        elif i == len(ancienne) or recente[j][0] < ancienne[i][0]:\n            cle, valeur = recente[j]\n            j += 1\n        else:  # même clé : la valeur récente gagne\n            cle, valeur = recente[j]\n            i += 1\n            j += 1\n        if valeur is not None:\n            resultat.append((cle, valeur))\n    return resultat\n",
+      "tests": "assert compacter([(\"a\", 1), (\"c\", 3)], [(\"b\", 2), (\"c\", 30)]) == [(\"a\", 1), (\"b\", 2), (\"c\", 30)], \"La valeur récente de « c » (30) doit remplacer l’ancienne, et le résultat rester trié.\"\nassert compacter([(\"a\", 1), (\"b\", 2)], [(\"b\", None)]) == [(\"a\", 1)], \"« b » a une pierre tombale (None) dans la table récente : la clé doit disparaître.\"\nassert compacter([], [(\"x\", 9), (\"y\", None)]) == [(\"x\", 9)], \"Une pierre tombale ne doit jamais apparaître dans le résultat.\"\nassert compacter([(\"m\", 5)], []) == [(\"m\", 5)], \"Si la table récente est vide, on garde l’ancienne telle quelle.\"\n",
+      "hint": "Deux indices i et j : à chaque tour, prends la plus petite clé ; si les clés sont égales, garde la valeur de `recente` et avance les deux indices."
+    }
+  ],
+  "updatedAt": "2026-12-10"
+}

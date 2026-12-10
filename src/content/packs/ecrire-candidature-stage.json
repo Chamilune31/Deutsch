@@ -1,0 +1,83 @@
+{
+  "id": "ecrire-candidature-stage",
+  "section": "ecriture",
+  "title": "Mail formel : candidature spontanée pour un stage",
+  "level": "B1",
+  "topic": "Mail formel",
+  "release": 12,
+  "summary": "Écrire une candidature spontanée pour un stage en marketing : se présenter, expliquer pourquoi cette entreprise, mettre en avant son expérience et demander un entretien, avec les formules de politesse allemandes.",
+  "tags": ["Mail formel", "Stage", "Candidature", "Konjunktiv II"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formule d'appel** : *Sehr geehrte Frau Hoffmann,* si tu connais le nom (c'est mieux), sinon *Sehr geehrte Damen und Herren,* — puis **minuscule** à la ligne suivante",
+        "**Qui tu es et ce que tu veux** : études, année, école ; *Hiermit bewerbe ich mich initiativ um ein Praktikum …*",
+        "**Pourquoi cette entreprise** : *Ihr Unternehmen interessiert mich besonders, weil …*",
+        "**Ce que tu sais faire** : expériences au Perfekt, langues, compétences",
+        "**Période et pièces jointes** : *Das Praktikum könnte ich von … bis … machen. Meinen Lebenslauf finden Sie im Anhang.*",
+        "**Conclusion** : *Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.* puis *Mit freundlichen Grüßen* (sans virgule) et ton nom"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Le vocabulaire de la candidature"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Initiativbewerbung, -en", "la candidature spontanée"],
+        ["sich bei einer Firma um ein Praktikum bewerben", "postuler à un stage dans une entreprise"],
+        ["der Praktikumsplatz, -plätze", "la place de stage"],
+        ["die Marketingabteilung, -en", "le service marketing"],
+        ["der Lebenslauf, -läufe", "le CV"],
+        ["im Anhang", "en pièce jointe"],
+        ["das Vorstellungsgespräch, -e", "l'entretien d'embauche"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **bewerbe mich bei** Ihrer Firma **um** ein Praktikum.", "fr": "Je postule à un stage dans votre entreprise." },
+        { "de": "Letzten Sommer **habe** ich in einer Agentur **gearbeitet**.", "fr": "L'été dernier, j'ai travaillé dans une agence." },
+        { "de": "Über eine Antwort **würde** ich **mich** sehr **freuen**.", "fr": "Je serais très heureuse de recevoir une réponse." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*sich bewerben* a deux prépositions : ***bei*** + datif pour l'**entreprise** (*bei Ihrer Firma*) et ***um*** + accusatif pour le **poste** (*um ein Praktikum, um eine Stelle*). Ne dis pas ~~für ein Praktikum~~."
+    },
+    {
+      "type": "tip",
+      "text": "Le Konjunktiv II rend la lettre polie et modeste : *ich **könnte*** (je pourrais), *ich **würde** mich freuen* (je serais heureuse). En revanche, évite le français « Je me permets de… » traduit mot à mot : en allemand, on va droit au but avec *Hiermit bewerbe ich mich…*"
+    }
+  ],
+  "task": {
+    "prompt": "Tu cherches un stage de six mois en marketing en Allemagne. Tu as vu sur Internet l'entreprise **GrünWerk GmbH** à Hambourg, qui vend des produits écologiques, mais elle ne publie aucune offre. Écris une candidature spontanée à Madame Hoffmann, responsable des ressources humaines (environ **100 mots**).",
+    "points": [
+      "Présente-toi (âge, études, école) et dis pourquoi tu écris",
+      "Explique pourquoi cette entreprise t'intéresse",
+      "Décris une expérience et tes compétences (langues, logiciels…)",
+      "Indique la période du stage et demande un entretien"
+    ],
+    "minWords": 100,
+    "phrases": [
+      { "de": "Sehr geehrte Frau Hoffmann,", "fr": "Madame, (Chère Madame Hoffmann,)" },
+      { "de": "hiermit bewerbe ich mich initiativ um einen Praktikumsplatz im Bereich Marketing.", "fr": "je vous adresse ma candidature spontanée pour un stage dans le domaine du marketing." },
+      { "de": "Zurzeit studiere ich im dritten Jahr an einer Business School in …", "fr": "Je suis actuellement en troisième année dans une école de commerce à…" },
+      { "de": "Ihr Unternehmen interessiert mich besonders, weil …", "fr": "Votre entreprise m'intéresse particulièrement parce que…" },
+      { "de": "Ich habe bereits Erfahrung im Bereich … gesammelt.", "fr": "J'ai déjà acquis de l'expérience dans le domaine de…" },
+      { "de": "Das Praktikum könnte ich von … bis … machen.", "fr": "Je pourrais effectuer le stage de… à…" },
+      { "de": "Meinen Lebenslauf finden Sie im Anhang.", "fr": "Vous trouverez mon CV en pièce jointe." },
+      { "de": "Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.", "fr": "Je serais ravie d'être invitée à un entretien." }
+    ],
+    "model": "Sehr geehrte Frau Hoffmann,\nich heiße Chloé Martin, bin 21 Jahre alt und studiere im dritten Jahr an einer Business School in Toulouse. Hiermit bewerbe ich mich initiativ um ein sechsmonatiges Praktikum in Ihrer Marketingabteilung.\nIhr Unternehmen interessiert mich besonders, weil Sie nachhaltige Produkte verkaufen und in ganz Europa erfolgreich sind. Letzten Sommer habe ich zwei Monate in einer Kommunikationsagentur gearbeitet. Dort habe ich Beiträge für soziale Netzwerke geschrieben und eine Umfrage organisiert. Außerdem spreche ich Französisch, Englisch und Deutsch.\nDas Praktikum könnte ich von März bis August 2027 machen. Meinen Lebenslauf finden Sie im Anhang.\nÜber eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.\nMit freundlichen Grüßen\nChloé Martin",
+    "modelFr": "Madame Hoffmann, je m'appelle Chloé Martin, j'ai 21 ans et je suis en troisième année dans une école de commerce à Toulouse. Je vous adresse ma candidature spontanée pour un stage de six mois dans votre service marketing. Votre entreprise m'intéresse particulièrement parce que vous vendez des produits durables et que vous avez du succès dans toute l'Europe. L'été dernier, j'ai travaillé deux mois dans une agence de communication. J'y ai rédigé des publications pour les réseaux sociaux et organisé un sondage. De plus, je parle français, anglais et allemand. Je pourrais effectuer le stage de mars à août 2027. Vous trouverez mon CV en pièce jointe. Je serais ravie d'être invitée à un entretien. Cordialement, Chloé Martin"
+  },
+  "createdAt": "2026-12-10"
+}
