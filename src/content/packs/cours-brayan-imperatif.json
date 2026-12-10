@@ -1,0 +1,1076 @@
+{
+  "id": "cours-brayan-imperatif",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "L'impératif : Geh ! Geht ! Gehen Sie !",
+  "topic": "Impératif",
+  "tags": [
+    "Impératif",
+    "Impératif des verbes séparables",
+    "Impératif irrégulier"
+  ],
+  "summary": "Donner un ordre ou un conseil : les trois formes (du, ihr, Sie), les pièges e → i et -e obligatoire, sein, les verbes séparables et bitte, mal, doch, lieber.",
+  "source": "Notes et support Brayan (Grammatik A1, 6.3 Imperativ), reçus le 10/12/2026",
+  "createdAt": "2026-12-10",
+  "lesson": [
+    {
+      "type": "p",
+      "text": "L'**impératif** sert à donner un ordre, un conseil ou une instruction : *Komm !* (viens !), *Trink lieber Wasser !* (bois plutôt de l'eau !). En allemand, il a **trois formes**, selon la personne à qui l'on parle. On ajoute souvent *bitte* pour être poli : *Komm bitte !*"
+    },
+    {
+      "type": "h",
+      "text": "Les trois formes"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**du** (une personne que l'on tutoie) : la forme *du* du présent, sans *du* et sans **-st** : *du gehst* → **Geh !**",
+        "**ihr** (plusieurs personnes que l'on tutoie) : la forme *ihr* du présent, sans *ihr* : *ihr geht* → **Geht !**",
+        "**Sie** (une ou plusieurs personnes que l'on vouvoie) : l'infinitif suivi de *Sie* : **Gehen Sie !**"
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "gehen",
+        "warten",
+        "lesen"
+      ],
+      "rows": [
+        [
+          "du",
+          "Geh !",
+          "Warte !",
+          "Lies !"
+        ],
+        [
+          "ihr",
+          "Geht !",
+          "Wartet !",
+          "Lest !"
+        ],
+        [
+          "Sie",
+          "Gehen Sie !",
+          "Warten Sie !",
+          "Lesen Sie !"
+        ]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Bitte, **komm** her !",
+          "fr": "Viens ici, s'il te plaît !"
+        },
+        {
+          "de": "Kinder, **wartet** auf mich !",
+          "fr": "Les enfants, attendez-moi !"
+        },
+        {
+          "de": "**Lesen Sie** bitte den Text !",
+          "fr": "Lisez le texte, s'il vous plaît !"
+        },
+        {
+          "de": "**Hab** keine Angst !",
+          "fr": "N'aie pas peur !"
+        }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour *du* et *ihr*, **pas de pronom** : on dit *Geh !*, jamais ~~Du geh !~~. Pour *Sie*, le pronom est **obligatoire** et vient juste après le verbe : *Gehen **Sie** !*"
+    },
+    {
+      "type": "h",
+      "text": "La forme du : quatre règles"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Cas",
+        "Règle",
+        "Exemples"
+      ],
+      "rows": [
+        [
+          "Verbes réguliers",
+          "radical seul ; un **-e** final est possible à l'écrit soutenu",
+          "fragen → Frag(e) ! ; kaufen → Kauf(e) !"
+        ],
+        [
+          "Radical en **-t**, **-d** (et quelques autres)",
+          "le **-e** est **obligatoire**, pour pouvoir prononcer",
+          "arbeiten → **Arbeite** ! ; antworten → **Antworte** ! ; reden → **Rede** !"
+        ],
+        [
+          "Changement **e → i / ie** au présent",
+          "on **garde** le *i* / *ie*, et **jamais de -e**",
+          "geben → **Gib** ! ; sprechen → **Sprich** ! ; essen → **Iss** ! ; nehmen → **Nimm** ! ; lesen → **Lies** !"
+        ],
+        [
+          "Changement **a → ä**, **au → äu** au présent",
+          "on **perd** l'inflexion : on repart de l'infinitif",
+          "fahren (du fährst) → **Fahr** ! ; schlafen → **Schlaf** ! ; laufen (du läufst) → **Lauf** !"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Astuce : pars de la forme *du* du présent. *du gibst* → on enlève *du* et *-st* → **Gib !** Seule exception à cette méthode : les verbes en **ä / äu**, qui retrouvent leur voyelle d'origine (*du fährst* → **Fahr !**)."
+    },
+    {
+      "type": "h",
+      "text": "Les verbes irréguliers à connaître"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Infinitif",
+        "du",
+        "ihr",
+        "Sie"
+      ],
+      "rows": [
+        [
+          "sein",
+          "**Sei** ruhig !",
+          "**Seid** ruhig !",
+          "**Seien Sie** ruhig !"
+        ],
+        [
+          "haben",
+          "**Hab(e)** Geduld !",
+          "**Habt** Geduld !",
+          "**Haben Sie** Geduld !"
+        ],
+        [
+          "werden",
+          "**Werd(e)** nicht nervös !",
+          "**Werdet** nicht nervös !",
+          "**Werden Sie** nicht nervös !"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*sein* est le seul vraiment irrégulier : attention au **-en** de *Seien Sie* (pas ~~Sind Sie~~, qui est une question : « Êtes-vous… ? »)."
+    },
+    {
+      "type": "h",
+      "text": "Verbes séparables : le préfixe part à la fin"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Infinitif",
+        "du",
+        "ihr",
+        "Sie"
+      ],
+      "rows": [
+        [
+          "herkommen",
+          "Komm **her** !",
+          "Kommt **her** !",
+          "Kommen Sie **her** !"
+        ],
+        [
+          "anrufen",
+          "Ruf mich **an** !",
+          "Ruft mich **an** !",
+          "Rufen Sie mich **an** !"
+        ],
+        [
+          "vorlesen",
+          "Lies **vor** !",
+          "Lest **vor** !",
+          "Lesen Sie **vor** !"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Adoucir ou renforcer l'ordre"
+    },
+    {
+      "type": "list",
+      "items": [
+        "***bitte*** : la politesse de base, au début, après le verbe ou à la fin : *Bitte komm ! / Komm bitte !*",
+        "***mal*** (à l'oral) : rend la demande plus légère, comme « donc » ou « un peu » : *Komm **mal** her !* (viens donc ici)",
+        "***doch*** : insiste ou encourage : *Komm **doch** mit !* (allez, viens avec nous !)",
+        "***lieber*** (plutôt, de préférence) : pour un conseil : *Trink **lieber** Wasser !* (bois plutôt de l'eau), *Geh **lieber** zum Arzt !* (tu ferais mieux d'aller chez le médecin)",
+        "***nicht*** pour interdire : *Lauf **nicht** so schnell !* (ne cours pas si vite)"
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "À l'impératif, le **verbe est en première position** : *Nimm eine Tablette !* L'exercice 3 de ta fiche utilise *Dann* devant : *Dann **trink** ein Bier !* Le verbe passe alors juste après *Dann*, et il n'y a toujours pas de sujet."
+    },
+    {
+      "type": "h",
+      "text": "À corriger et à compléter dans tes notes"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**haben : « habe – habt – haben Sie »** est juste. À l'oral, on dit surtout ***Hab*** (*Hab keine Angst !*) ; *Habe* est plus écrit.",
+        "**« lieber / liebe »** : ta note s'arrête là. S'il s'agit de ***lieber*** (plutôt), c'est le mot du conseil vu plus haut : *Iss lieber Obst !* S'il s'agit de l'impératif de ***lieben*** (aimer) : *Lieb(e) …! / Liebt …! / Lieben Sie …!*, rare en pratique. Dis-moi ce que Brayan voulait dire et je compléterai.",
+        "**Il manque *sein***, l'impératif le plus utilisé et le plus irrégulier : ***Sei ! Seid ! Seien Sie !***",
+        "Pour ***du***, ne mets jamais le pronom : ~~du geh !~~ → **Geh !**"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Corrigé des exercices du support"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Infinitif",
+        "du",
+        "ihr",
+        "Sie"
+      ],
+      "rows": [
+        [
+          "a) fragen",
+          "Frag !",
+          "Fragt !",
+          "Fragen Sie !"
+        ],
+        [
+          "b) kaufen",
+          "Kauf !",
+          "Kauft !",
+          "Kaufen Sie !"
+        ],
+        [
+          "c) arbeiten",
+          "**Arbeite** !",
+          "Arbeitet !",
+          "Arbeiten Sie !"
+        ],
+        [
+          "d) antworten",
+          "**Antworte** !",
+          "Antwortet !",
+          "Antworten Sie !"
+        ],
+        [
+          "e) reden",
+          "**Rede** !",
+          "Redet !",
+          "Reden Sie !"
+        ],
+        [
+          "f) laufen",
+          "Lauf !",
+          "Lauft !",
+          "Laufen Sie !"
+        ],
+        [
+          "g) fahren",
+          "Fahr !",
+          "Fahrt !",
+          "Fahren Sie !"
+        ],
+        [
+          "h) schlafen",
+          "Schlaf !",
+          "Schlaft !",
+          "Schlafen Sie !"
+        ],
+        [
+          "i) geben",
+          "**Gib** !",
+          "Gebt !",
+          "Geben Sie !"
+        ],
+        [
+          "j) sprechen",
+          "**Sprich** !",
+          "Sprecht !",
+          "Sprechen Sie !"
+        ],
+        [
+          "k) essen",
+          "**Iss** !",
+          "Esst !",
+          "Essen Sie !"
+        ],
+        [
+          "l) nehmen",
+          "**Nimm** !",
+          "Nehmt !",
+          "Nehmen Sie !"
+        ],
+        [
+          "m) sein",
+          "**Sei** !",
+          "**Seid** !",
+          "**Seien Sie** !"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Les « ! » de ta fiche signalent justement les pièges : **-e** obligatoire (c, d, e), **e → i** (i à l), et **sein** (m). Pour f, g et h, pas d'inflexion à l'impératif : *Lauf, Fahr, Schlaf*."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Übung 3",
+        "Réponse"
+      ],
+      "rows": [
+        [
+          "a) Ich bin müde. (zu Bett – gehen)",
+          "Dann **geh** zu Bett !"
+        ],
+        [
+          "b) Ich habe Kopfschmerzen. (eine Tablette – nehmen)",
+          "Dann **nimm** eine Tablette !"
+        ],
+        [
+          "c) Ich arbeite zu viel. (Urlaub – machen)",
+          "Dann **mach** Urlaub !"
+        ],
+        [
+          "d) Ich habe Hunger. (ein Käsebrot – essen)",
+          "Dann **iss** ein Käsebrot !"
+        ],
+        [
+          "e) Ich habe Zahnschmerzen. (zum Zahnarzt – gehen)",
+          "Dann **geh** zum Zahnarzt !"
+        ]
+      ]
+    },
+    {
+      "type": "table",
+      "head": [
+        "Übung 4",
+        "du",
+        "ihr",
+        "Sie"
+      ],
+      "rows": [
+        [
+          "a) anrufen",
+          "Ruf an !",
+          "Ruft an !",
+          "Rufen Sie an !"
+        ],
+        [
+          "b) einsteigen",
+          "Steig ein !",
+          "Steigt ein !",
+          "Steigen Sie ein !"
+        ],
+        [
+          "c) zuhören",
+          "Hör zu !",
+          "Hört zu !",
+          "Hören Sie zu !"
+        ],
+        [
+          "d) ankreuzen",
+          "Kreuz an !",
+          "Kreuzt an !",
+          "Kreuzen Sie an !"
+        ],
+        [
+          "e) vorlesen",
+          "**Lies** vor !",
+          "Lest vor !",
+          "Lesen Sie vor !"
+        ]
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "geben",
+      "fr": "donner",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "haben",
+      "partizip": "gegeben",
+      "praesens": [
+        "gebe",
+        "gibst",
+        "gibt",
+        "geben",
+        "gebt",
+        "geben"
+      ],
+      "praeteritum": [
+        "gab",
+        "gabst",
+        "gab",
+        "gaben",
+        "gabt",
+        "gaben"
+      ],
+      "example": {
+        "de": "Gib mir bitte das Salz!",
+        "fr": "Passe-moi le sel, s'il te plaît !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "[Gibst] du mir bitte das Salz?",
+          "fr": "Tu me passes le sel, s'il te plaît ?"
+        },
+        {
+          "t": "perfekt",
+          "de": "Er [hat] mir sein Buch [gegeben].",
+          "fr": "Il m'a donné son livre."
+        }
+      ],
+      "note": "Impératif : *Gib ! Gebt ! Geben Sie !*"
+    },
+    {
+      "inf": "nehmen",
+      "fr": "prendre",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "haben",
+      "partizip": "genommen",
+      "praesens": [
+        "nehme",
+        "nimmst",
+        "nimmt",
+        "nehmen",
+        "nehmt",
+        "nehmen"
+      ],
+      "praeteritum": [
+        "nahm",
+        "nahmst",
+        "nahm",
+        "nahmen",
+        "nahmt",
+        "nahmen"
+      ],
+      "example": {
+        "de": "Nimm eine Tablette!",
+        "fr": "Prends un comprimé !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "[Nimmst] du den Bus oder das Fahrrad?",
+          "fr": "Tu prends le bus ou le vélo ?"
+        },
+        {
+          "t": "perfekt",
+          "de": "Ich [habe] eine Tablette [genommen].",
+          "fr": "J'ai pris un comprimé."
+        }
+      ],
+      "note": "Impératif : *Nimm ! Nehmt ! Nehmen Sie !*"
+    },
+    {
+      "inf": "einsteigen",
+      "fr": "monter (dans un véhicule)",
+      "kinds": [
+        "fort",
+        "separable"
+      ],
+      "aux": "sein",
+      "partizip": "eingestiegen",
+      "praesens": [
+        "steige",
+        "steigst",
+        "steigt",
+        "steigen",
+        "steigt",
+        "steigen"
+      ],
+      "praeteritum": [
+        "stieg",
+        "stiegst",
+        "stieg",
+        "stiegen",
+        "stiegt",
+        "stiegen"
+      ],
+      "example": {
+        "de": "Steig schnell ein, der Zug fährt gleich!",
+        "fr": "Monte vite, le train part tout de suite !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Wir [steigen] am Hauptbahnhof [ein].",
+          "fr": "Nous montons à la gare centrale."
+        },
+        {
+          "t": "perfekt",
+          "de": "Sie [ist] in den falschen Bus [eingestiegen].",
+          "fr": "Elle est montée dans le mauvais bus."
+        }
+      ],
+      "sep": "ein",
+      "note": "Impératif : *Steig ein ! Steigt ein ! Steigen Sie ein !*"
+    },
+    {
+      "inf": "zuhören",
+      "fr": "écouter (quelqu'un)",
+      "kinds": [
+        "regulier",
+        "separable"
+      ],
+      "aux": "haben",
+      "partizip": "zugehört",
+      "praesens": [
+        "höre",
+        "hörst",
+        "hört",
+        "hören",
+        "hört",
+        "hören"
+      ],
+      "praeteritum": [
+        "hörte",
+        "hörtest",
+        "hörte",
+        "hörten",
+        "hörtet",
+        "hörten"
+      ],
+      "example": {
+        "de": "Hör mir bitte zu!",
+        "fr": "Écoute-moi, s'il te plaît !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Die Kinder [hören] dem Lehrer [zu].",
+          "fr": "Les enfants écoutent le professeur."
+        },
+        {
+          "t": "perfekt",
+          "de": "Du [hast] mir nicht [zugehört]!",
+          "fr": "Tu ne m'as pas écouté !"
+        }
+      ],
+      "sep": "zu",
+      "note": "Avec le **datif** : *Hör **mir** zu !* Impératif : *Hör zu ! Hört zu ! Hören Sie zu !*"
+    },
+    {
+      "inf": "vorlesen",
+      "fr": "lire à voix haute",
+      "kinds": [
+        "fort",
+        "separable"
+      ],
+      "aux": "haben",
+      "partizip": "vorgelesen",
+      "praesens": [
+        "lese",
+        "liest",
+        "liest",
+        "lesen",
+        "lest",
+        "lesen"
+      ],
+      "praeteritum": [
+        "las",
+        "last",
+        "las",
+        "lasen",
+        "last",
+        "lasen"
+      ],
+      "example": {
+        "de": "Lies den Text bitte vor!",
+        "fr": "Lis le texte à voix haute, s'il te plaît !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Mein Vater [liest] den Kindern eine Geschichte [vor].",
+          "fr": "Mon père lit une histoire aux enfants."
+        },
+        {
+          "t": "perfekt",
+          "de": "Die Lehrerin [hat] den Brief [vorgelesen].",
+          "fr": "L'institutrice a lu la lettre à voix haute."
+        }
+      ],
+      "sep": "vor",
+      "note": "Impératif : *Lies vor ! Lest vor ! Lesen Sie vor !*"
+    },
+    {
+      "inf": "sein",
+      "fr": "être",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "sein",
+      "partizip": "gewesen",
+      "praesens": [
+        "bin",
+        "bist",
+        "ist",
+        "sind",
+        "seid",
+        "sind"
+      ],
+      "praeteritum": [
+        "war",
+        "warst",
+        "war",
+        "waren",
+        "wart",
+        "waren"
+      ],
+      "example": {
+        "de": "Sei bitte pünktlich!",
+        "fr": "Sois à l'heure, s'il te plaît !"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Ihr [seid] heute sehr ruhig.",
+          "fr": "Vous êtes très calmes aujourd'hui."
+        },
+        {
+          "t": "praeteritum",
+          "de": "Gestern [war] ich sehr müde.",
+          "fr": "Hier, j'étais très fatiguée."
+        }
+      ],
+      "note": "Impératif irrégulier : *Sei ! Seid ! Seien Sie !*"
+    }
+  ],
+  "vocab": [
+    {
+      "de": "Durst",
+      "fr": "la soif",
+      "article": "der",
+      "plural": "-",
+      "ex": {
+        "de": "Ich habe Durst.",
+        "fr": "J'ai soif."
+      }
+    },
+    {
+      "de": "Kopfschmerz",
+      "fr": "le mal de tête (souvent au pluriel : Kopfschmerzen)",
+      "article": "der",
+      "plural": "Kopfschmerzen",
+      "ex": {
+        "de": "Ich habe Kopfschmerzen.",
+        "fr": "J'ai mal à la tête."
+      }
+    },
+    {
+      "de": "Zahnschmerz",
+      "fr": "le mal de dents (souvent au pluriel : Zahnschmerzen)",
+      "article": "der",
+      "plural": "Zahnschmerzen",
+      "ex": {
+        "de": "Sie hat Zahnschmerzen.",
+        "fr": "Elle a mal aux dents."
+      }
+    },
+    {
+      "de": "Tablette",
+      "fr": "le comprimé",
+      "article": "die",
+      "plural": "Tabletten",
+      "ex": {
+        "de": "Nimm eine Tablette!",
+        "fr": "Prends un comprimé !"
+      }
+    },
+    {
+      "de": "Zahnarzt",
+      "fr": "le dentiste",
+      "article": "der",
+      "plural": "Zahnärzte",
+      "ex": {
+        "de": "Geh zum Zahnarzt!",
+        "fr": "Va chez le dentiste !"
+      }
+    },
+    {
+      "de": "Urlaub",
+      "fr": "les vacances, le congé",
+      "article": "der",
+      "plural": "Urlaube",
+      "ex": {
+        "de": "Mach mal Urlaub!",
+        "fr": "Prends donc des vacances !"
+      }
+    },
+    {
+      "de": "Käsebrot",
+      "fr": "la tartine au fromage",
+      "article": "das",
+      "plural": "Käsebrote",
+      "ex": {
+        "de": "Iss ein Käsebrot!",
+        "fr": "Mange une tartine au fromage !"
+      }
+    },
+    {
+      "de": "Geduld",
+      "fr": "la patience",
+      "article": "die",
+      "plural": "-",
+      "ex": {
+        "de": "Hab Geduld!",
+        "fr": "Aie de la patience !"
+      }
+    },
+    {
+      "de": "lieber",
+      "fr": "plutôt, de préférence",
+      "ex": {
+        "de": "Trink lieber Wasser!",
+        "fr": "Bois plutôt de l'eau !"
+      }
+    },
+    {
+      "de": "ankreuzen",
+      "fr": "cocher",
+      "ex": {
+        "de": "Kreuzen Sie die richtige Antwort an!",
+        "fr": "Cochez la bonne réponse !"
+      }
+    },
+    {
+      "de": "müde",
+      "fr": "fatigué",
+      "ex": {
+        "de": "Ich bin müde, ich gehe ins Bett.",
+        "fr": "Je suis fatiguée, je vais au lit."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "gap",
+      "q": "arbeiten (du) : ___ nicht so viel !",
+      "answers": [
+        "Arbeite"
+      ],
+      "why": "Radical en -t : le -e est obligatoire → *Arbeite !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "geben (du) : ___ mir bitte das Buch !",
+      "answers": [
+        "Gib"
+      ],
+      "why": "*du gibst* → *Gib !* On garde le *i* et on n'ajoute pas de -e.",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "sprechen (du) : ___ bitte langsamer !",
+      "answers": [
+        "Sprich"
+      ],
+      "why": "e → i : *du sprichst* → *Sprich !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "fahren (du) : ___ vorsichtig !",
+      "answers": [
+        "Fahr",
+        "Fahre"
+      ],
+      "why": "Pas d'inflexion à l'impératif : *du fährst* mais *Fahr !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "essen (ihr) : ___ doch etwas !",
+      "answers": [
+        "Esst"
+      ],
+      "why": "Forme *ihr* sans le pronom : *ihr esst* → *Esst !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "mcq",
+      "q": "sein (Sie) : « ___ bitte pünktlich ! »",
+      "options": [
+        "Sind Sie",
+        "Seien Sie",
+        "Seid Sie"
+      ],
+      "answer": 1,
+      "why": "*sein* est irrégulier : *Seien Sie !* (*Sind Sie…?* est une question).",
+      "tag": "Impératif irrégulier"
+    },
+    {
+      "type": "mcq",
+      "q": "sein (du) : « ___ ruhig ! »",
+      "options": [
+        "Bist",
+        "Sei",
+        "Seid"
+      ],
+      "answer": 1,
+      "why": "*Sei ruhig !* (tais-toi / sois calme). *Seid* est la forme *ihr*.",
+      "tag": "Impératif irrégulier"
+    },
+    {
+      "type": "mcq",
+      "q": "Laquelle est correcte ?",
+      "options": [
+        "Du geh nach Hause !",
+        "Geh nach Hause !",
+        "Gehst nach Hause !"
+      ],
+      "answer": 1,
+      "why": "Pas de pronom pour *du* : *Geh !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "mcq",
+      "q": "lesen (du) : « ___ den Satz ! »",
+      "options": [
+        "Les",
+        "Lese",
+        "Lies"
+      ],
+      "answer": 2,
+      "why": "*du liest* → *Lies !* (e → ie).",
+      "tag": "Impératif"
+    },
+    {
+      "type": "cloze",
+      "text": "anrufen (du) : [Ruf|Rufe] mich morgen [an] !",
+      "hint": "le verbe, puis le préfixe à la fin",
+      "why": "Verbe séparable : le préfixe *an* part à la fin → *Ruf mich morgen an !*",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Hören Sie bitte gut zu"
+      ],
+      "why": "*zuhören* : *Hören Sie* en tête, *zu* à la fin.",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Steig schnell ein"
+      ],
+      "why": "*einsteigen* : *Steig* en tête, *ein* à la fin, sans pronom.",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe Kopfschmerzen. – Dann [nimm] eine Tablette und [schlaf|schlafe] ein bisschen !",
+      "hint": "nehmen, puis schlafen, à la forme du",
+      "why": "*nimm* (e → i) ; *schlaf* sans inflexion.",
+      "tag": "Impératif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Lisez le texte à voix haute, s'il vous plaît !",
+      "answers": [
+        "Lesen Sie bitte den Text vor!",
+        "Lesen Sie den Text bitte vor!",
+        "Bitte lesen Sie den Text vor!",
+        "Lesen Sie den Text vor, bitte!"
+      ],
+      "why": "Forme *Sie* + préfixe *vor* à la fin.",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Bois plutôt de l'eau !",
+      "answers": [
+        "Trink lieber Wasser!",
+        "Trinke lieber Wasser!"
+      ],
+      "why": "*lieber* = plutôt, pour un conseil.",
+      "tag": "Impératif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "N'aie pas peur !",
+      "answers": [
+        "Hab keine Angst!",
+        "Habe keine Angst!"
+      ],
+      "why": "*haben* → *Hab(e) !* ; « pas de » + nom = *kein(e)*.",
+      "tag": "Impératif irrégulier"
+    },
+    {
+      "type": "mcq",
+      "q": "À l'impératif, où se place le verbe ?",
+      "options": [
+        "En première position",
+        "En deuxième position",
+        "À la fin"
+      ],
+      "answer": 0,
+      "why": "*Komm her !* Le verbe ouvre la phrase (sauf après un mot comme *Dann* ou *Bitte*).",
+      "tag": "Impératif"
+    }
+  ],
+  "exam": [
+    {
+      "type": "gap",
+      "q": "antworten (du) : ___ bitte !",
+      "answers": [
+        "Antworte"
+      ],
+      "why": "Radical en -t : *Antworte !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "nehmen (du) : ___ den Bus !",
+      "answers": [
+        "Nimm"
+      ],
+      "why": "*du nimmst* → *Nimm !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "laufen (du) : ___ nicht so schnell !",
+      "answers": [
+        "Lauf",
+        "Laufe"
+      ],
+      "why": "Pas d'inflexion : *Lauf !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "kaufen (ihr) : ___ Brot !",
+      "answers": [
+        "Kauft"
+      ],
+      "why": "Forme *ihr* : *Kauft !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "gap",
+      "q": "schlafen (Sie) : ___ gut !",
+      "answers": [
+        "Schlafen Sie"
+      ],
+      "why": "Forme *Sie* : infinitif + *Sie*.",
+      "tag": "Impératif"
+    },
+    {
+      "type": "mcq",
+      "q": "sein (ihr) : « Kinder, ___ leise ! »",
+      "options": [
+        "seid",
+        "sind",
+        "seien"
+      ],
+      "answer": 0,
+      "why": "*ihr seid* → *Seid leise !*",
+      "tag": "Impératif irrégulier"
+    },
+    {
+      "type": "mcq",
+      "q": "reden (du) : « ___ nicht so laut ! »",
+      "options": [
+        "Red",
+        "Rede",
+        "Redest"
+      ],
+      "answer": 1,
+      "why": "Radical en -d : *Rede !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "mcq",
+      "q": "essen (du) : « ___ dein Gemüse ! »",
+      "options": [
+        "Esse",
+        "Iss",
+        "Isst"
+      ],
+      "answer": 1,
+      "why": "*du isst* → *Iss !*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "cloze",
+      "text": "einsteigen (Sie) : [Steigen] [Sie] bitte [ein] !",
+      "hint": "verbe, pronom, puis le préfixe",
+      "why": "*Steigen Sie bitte ein !*",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "cloze",
+      "text": "zuhören (du) : [Hör|Höre] mir [zu] !",
+      "hint": "le verbe, puis le préfixe",
+      "why": "*Hör mir zu !* (zuhören + datif)",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Kreuzen Sie die richtige Antwort an"
+      ],
+      "why": "*ankreuzen* : *an* à la fin.",
+      "tag": "Impératif des verbes séparables"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Sois patient !",
+      "answers": [
+        "Hab Geduld!",
+        "Habe Geduld!",
+        "Sei geduldig!"
+      ],
+      "why": "*Hab Geduld !* ou *Sei geduldig !*",
+      "tag": "Impératif irrégulier"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Ich habe Hunger. – Alors mange une tartine au fromage !",
+      "answers": [
+        "Dann iss ein Käsebrot!"
+      ],
+      "why": "Après *Dann*, le verbe à l'impératif, sans sujet : *Dann iss…*",
+      "tag": "Impératif"
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle phrase donne un conseil ?",
+      "options": [
+        "Geh lieber zum Arzt!",
+        "Du gehst zum Arzt.",
+        "Gehst du zum Arzt?"
+      ],
+      "answer": 0,
+      "why": "*lieber* + impératif = « tu ferais mieux de… ».",
+      "tag": "Impératif"
+    }
+  ]
+}

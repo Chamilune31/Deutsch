@@ -1,0 +1,647 @@
+{
+  "id": "cours-brayan-questions-indirectes",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "Les questions indirectes : ob, wo, wann…",
+  "topic": "Questions indirectes",
+  "tags": [
+    "Question indirecte",
+    "Question indirecte avec ob",
+    "Question indirecte avec un mot interrogatif"
+  ],
+  "summary": "Können Sie mir sagen, wo der Bahnhof ist ? Poser une question polie ou rapporter une question : ob pour oui/non, le mot interrogatif sinon, verbe à la fin.",
+  "source": "Support Brayan (Lektion 15.1, questions indirectes), reçu le 10/12/2026",
+  "createdAt": "2026-12-10",
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Une **question indirecte** est une question glissée dans une autre phrase : *Ich weiß nicht, **wo er wohnt**.* (Je ne sais pas où il habite.) On l'utilise beaucoup pour être **poli** : *Können Sie mir sagen, wo der Bahnhof ist ?* est plus aimable que *Wo ist der Bahnhof ?*"
+    },
+    {
+      "type": "h",
+      "text": "La règle : le verbe conjugué part à la fin"
+    },
+    {
+      "type": "p",
+      "text": "La question indirecte est une **subordonnée** : comme après *weil* ou *dass*, le **verbe conjugué va à la fin**, et l'on met une **virgule** avant."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question directe",
+        "Question indirecte"
+      ],
+      "rows": [
+        [
+          "Wo **wohnt** er ?",
+          "Ich weiß nicht, wo er **wohnt**."
+        ],
+        [
+          "Wann **beginnt** der Kurs ?",
+          "Weißt du, wann der Kurs **beginnt** ?"
+        ],
+        [
+          "**Kommt** sie heute ?",
+          "Kannst du mir sagen, **ob** sie heute **kommt** ?"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Deux cas"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question directe…",
+        "… devient",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "avec un **mot interrogatif** (wo, wann, warum, wie, was, wer, wie viel…)",
+          "on **garde** le mot interrogatif",
+          "Warum ist Eva traurig ? → Er fragt, **warum** Eva traurig ist."
+        ],
+        [
+          "**oui / non** (elle commence par le verbe)",
+          "on ajoute ***ob*** (« si »)",
+          "Hat Maria Zeit ? → Ich weiß nicht, **ob** Maria Zeit hat."
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Si » se traduit par ***ob*** dans une question indirecte, et par ***wenn*** dans une condition. *Ich weiß nicht, **ob** er kommt* (je ne sais pas s'il vient) / ***Wenn** er kommt, essen wir zusammen* (s'il vient, nous mangeons ensemble)."
+    },
+    {
+      "type": "h",
+      "text": "Les débuts de phrase utiles"
+    },
+    {
+      "type": "list",
+      "items": [
+        "*Können Sie mir sagen, … ?* (Pouvez-vous me dire… ?) : le plus poli",
+        "*Wissen Sie / Weißt du, … ?* (Savez-vous / sais-tu… ?)",
+        "*Ich möchte wissen, …* (J'aimerais savoir…)",
+        "*Ich weiß nicht, …* (Je ne sais pas…)",
+        "*Er fragt, …* (Il demande…)"
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "La ponctuation dépend de la **phrase principale** : *Können Sie mir sagen, wo der Bahnhof ist **?*** (la principale est une question) mais *Ich möchte wissen, wo der Bahnhof ist**.*** (la principale est une affirmation)."
+    },
+    {
+      "type": "h",
+      "text": "Trois pièges"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Verbe de modalité** : il va tout à la fin, après l'infinitif. *Kann Paul helfen ?* → *Ich möchte wissen, ob Paul helfen **kann**.*",
+        "**Verbe séparable** : le préfixe se recolle au verbe, à la fin. *Wann kommt der Zug an ?* → *Weißt du, wann der Zug **ankommt** ?*",
+        "**Pronoms** : on les adapte au point de vue. *Er fragt mich : « Wo wohnst **du** ? »* → *Er fragt, wo **ich** wohne.*"
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        {
+          "de": "Können Sie mir sagen, wo der Bahnhof ist ?",
+          "fr": "Pouvez-vous me dire où est la gare ?"
+        },
+        {
+          "de": "Ich möchte wissen, ob der Zug pünktlich ist.",
+          "fr": "J'aimerais savoir si le train est à l'heure."
+        },
+        {
+          "de": "Weißt du, wie viel das kostet ?",
+          "fr": "Sais-tu combien ça coûte ?"
+        },
+        {
+          "de": "Ich weiß nicht, ob ich morgen kommen kann.",
+          "fr": "Je ne sais pas si je peux venir demain."
+        }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Corrigé de la Lektion 15, Übung 1"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Question indirecte"
+      ],
+      "rows": [
+        [
+          "a) Hat Maria Zeit ?",
+          "Ich weiß nicht, **ob** Maria Zeit **hat**."
+        ],
+        [
+          "b) Wann beginnt der Film ?",
+          "Können Sie mir sagen, wann der Film **beginnt** ?"
+        ],
+        [
+          "c) Wo ist der Bahnhof ?",
+          "Wissen Sie, wo der Bahnhof **ist** ?"
+        ],
+        [
+          "d) Kann Paul helfen ?",
+          "Ich möchte wissen, **ob** Paul helfen **kann**."
+        ],
+        [
+          "e) Warum ist Eva traurig ?",
+          "Er fragt, warum Eva traurig **ist**."
+        ],
+        [
+          "f) Fährt der Zug pünktlich ?",
+          "Weißt du, **ob** der Zug pünktlich **fährt** ?"
+        ],
+        [
+          "g) Wie viel kostet das Buch ?",
+          "Können Sie mir sagen, wie viel das Buch **kostet** ?"
+        ],
+        [
+          "h) Wann kommt der Arzt ?",
+          "Ich möchte wissen, wann der Arzt **kommt**."
+        ]
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "wissen",
+      "fr": "savoir",
+      "kinds": [
+        "mixte"
+      ],
+      "aux": "haben",
+      "partizip": "gewusst",
+      "praesens": [
+        "weiß",
+        "weißt",
+        "weiß",
+        "wissen",
+        "wisst",
+        "wissen"
+      ],
+      "praeteritum": [
+        "wusste",
+        "wusstest",
+        "wusste",
+        "wussten",
+        "wusstet",
+        "wussten"
+      ],
+      "example": {
+        "de": "Ich weiß nicht, wo er wohnt.",
+        "fr": "Je ne sais pas où il habite."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "[Weißt] du, wann der Kurs beginnt?",
+          "fr": "Sais-tu quand le cours commence ?"
+        },
+        {
+          "t": "praeteritum",
+          "de": "Ich [wusste] nicht, ob sie kommt.",
+          "fr": "Je ne savais pas si elle venait."
+        }
+      ],
+      "note": "Attention : *ich weiß, er weiß* (sans -t à la 3e personne)."
+    },
+    {
+      "inf": "fragen",
+      "fr": "demander",
+      "kinds": [
+        "regulier"
+      ],
+      "aux": "haben",
+      "partizip": "gefragt",
+      "praesens": [
+        "frage",
+        "fragst",
+        "fragt",
+        "fragen",
+        "fragt",
+        "fragen"
+      ],
+      "praeteritum": [
+        "fragte",
+        "fragtest",
+        "fragte",
+        "fragten",
+        "fragtet",
+        "fragten"
+      ],
+      "example": {
+        "de": "Er fragt, warum Eva traurig ist.",
+        "fr": "Il demande pourquoi Eva est triste."
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Sie [fragt] mich, ob ich Zeit habe.",
+          "fr": "Elle me demande si j'ai le temps."
+        },
+        {
+          "t": "perfekt",
+          "de": "Ich [habe] den Lehrer [gefragt], wann die Prüfung ist.",
+          "fr": "J'ai demandé au professeur quand a lieu l'examen."
+        }
+      ],
+      "note": "*fragen* + accusatif : *Ich frage **dich**.*"
+    },
+    {
+      "inf": "beginnen",
+      "fr": "commencer",
+      "kinds": [
+        "fort"
+      ],
+      "aux": "haben",
+      "partizip": "begonnen",
+      "praesens": [
+        "beginne",
+        "beginnst",
+        "beginnt",
+        "beginnen",
+        "beginnt",
+        "beginnen"
+      ],
+      "praeteritum": [
+        "begann",
+        "begannst",
+        "begann",
+        "begannen",
+        "begannt",
+        "begannen"
+      ],
+      "example": {
+        "de": "Weißt du, wann der Film beginnt?",
+        "fr": "Sais-tu quand le film commence ?"
+      },
+      "ctx": [
+        {
+          "t": "praesens",
+          "de": "Der Kurs [beginnt] um neun Uhr.",
+          "fr": "Le cours commence à neuf heures."
+        },
+        {
+          "t": "perfekt",
+          "de": "Der Film [hat] schon [begonnen].",
+          "fr": "Le film a déjà commencé."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "de": "ob",
+      "fr": "si (dans une question indirecte)",
+      "ex": {
+        "de": "Ich weiß nicht, ob er kommt.",
+        "fr": "Je ne sais pas s'il vient."
+      }
+    },
+    {
+      "de": "Bahnhof",
+      "fr": "la gare",
+      "article": "der",
+      "plural": "Bahnhöfe",
+      "ex": {
+        "de": "Wo ist der Bahnhof?",
+        "fr": "Où est la gare ?"
+      }
+    },
+    {
+      "de": "Zug",
+      "fr": "le train",
+      "article": "der",
+      "plural": "Züge",
+      "ex": {
+        "de": "Der Zug ist pünktlich.",
+        "fr": "Le train est à l'heure."
+      }
+    },
+    {
+      "de": "Arzt",
+      "fr": "le médecin",
+      "article": "der",
+      "plural": "Ärzte",
+      "ex": {
+        "de": "Wann kommt der Arzt?",
+        "fr": "Quand vient le médecin ?"
+      }
+    },
+    {
+      "de": "Kurs",
+      "fr": "le cours",
+      "article": "der",
+      "plural": "Kurse",
+      "ex": {
+        "de": "Der Kurs beginnt um neun.",
+        "fr": "Le cours commence à neuf heures."
+      }
+    },
+    {
+      "de": "Film",
+      "fr": "le film",
+      "article": "der",
+      "plural": "Filme",
+      "ex": {
+        "de": "Der Film war spannend.",
+        "fr": "Le film était captivant."
+      }
+    },
+    {
+      "de": "traurig",
+      "fr": "triste",
+      "ex": {
+        "de": "Warum bist du traurig?",
+        "fr": "Pourquoi es-tu triste ?"
+      }
+    },
+    {
+      "de": "wie viel",
+      "fr": "combien",
+      "ex": {
+        "de": "Wie viel kostet das?",
+        "fr": "Combien ça coûte ?"
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Kommt er heute ? → Ich weiß nicht, ___ er heute kommt.",
+      "options": [
+        "wenn",
+        "ob",
+        "dass"
+      ],
+      "answer": 1,
+      "why": "Question oui/non → *ob*.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Wo wohnt sie ? → Weißt du, ___ ?",
+      "options": [
+        "wo wohnt sie",
+        "wo sie wohnt",
+        "ob sie wohnt"
+      ],
+      "answer": 1,
+      "why": "On garde *wo*, verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "gap",
+      "q": "Hat Maria Zeit ? → Ich weiß nicht, ob Maria Zeit ___.",
+      "answers": [
+        "hat"
+      ],
+      "why": "Verbe conjugué à la fin.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "gap",
+      "q": "Wann beginnt der Film ? → Können Sie mir sagen, wann der Film ___ ?",
+      "answers": [
+        "beginnt"
+      ],
+      "why": "Verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "cloze",
+      "text": "Kann Paul helfen ? → Ich möchte wissen, ob Paul [helfen] [kann].",
+      "hint": "l'infinitif, puis le modal",
+      "why": "Le modal va tout à la fin, après l'infinitif.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "gap",
+      "q": "Wann kommt der Zug an ? → Weißt du, wann der Zug ___ ?",
+      "answers": [
+        "ankommt"
+      ],
+      "why": "Le préfixe se recolle au verbe : *ankommt*.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Können Sie mir sagen, wo der Bahnhof ist"
+      ],
+      "why": "Question indirecte : *wo der Bahnhof ist*, verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Ich möchte wissen, ob der Zug pünktlich ist"
+      ],
+      "why": "*ob* + sujet + … + verbe à la fin.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "cloze",
+      "text": "Er fragt, [warum] Eva traurig [ist].",
+      "hint": "mot interrogatif, puis le verbe",
+      "why": "*warum* est conservé, *ist* passe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "cloze",
+      "text": "Ich weiß nicht, [ob] ich morgen kommen [kann].",
+      "hint": "question oui/non avec un modal",
+      "why": "*ob* ; le modal *kann* en dernier.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle traduction de « si » dans : « Je ne sais pas s'il a le temps » ?",
+      "options": [
+        "wenn",
+        "ob",
+        "so"
+      ],
+      "answer": 1,
+      "why": "Question indirecte → *ob* ; *wenn* sert aux conditions.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Er fragt mich : « Wo wohnst du ? » → Er fragt, ___",
+      "options": [
+        "wo du wohnst.",
+        "wo ich wohne.",
+        "wo wohne ich."
+      ],
+      "answer": 1,
+      "why": "On adapte le pronom : il me demande où **j'**habite.",
+      "tag": "Question indirecte"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Pouvez-vous me dire combien coûte le livre ?",
+      "answers": [
+        "Können Sie mir sagen, wie viel das Buch kostet?"
+      ],
+      "why": "*wie viel das Buch kostet* : verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'aimerais savoir si le cours commence à neuf heures.",
+      "answers": [
+        "Ich möchte wissen, ob der Kurs um neun Uhr beginnt.",
+        "Ich möchte wissen, ob der Kurs um neun beginnt."
+      ],
+      "why": "*ob* + verbe à la fin.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Quelle ponctuation ? « Ich möchte wissen, wann der Arzt kommt__ »",
+      "options": [
+        ".",
+        "?"
+      ],
+      "answer": 0,
+      "why": "La principale (*Ich möchte wissen*) est une affirmation : point.",
+      "tag": "Question indirecte"
+    }
+  ],
+  "exam": [
+    {
+      "type": "gap",
+      "q": "Wo ist der Bahnhof ? → Wissen Sie, wo der Bahnhof ___ ?",
+      "answers": [
+        "ist"
+      ],
+      "why": "Verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "gap",
+      "q": "Fährt der Zug pünktlich ? → Weißt du, ___ der Zug pünktlich fährt ?",
+      "answers": [
+        "ob"
+      ],
+      "why": "Question oui/non → *ob*.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "gap",
+      "q": "Warum ist Eva traurig ? → Er fragt, warum Eva traurig ___.",
+      "answers": [
+        "ist"
+      ],
+      "why": "Verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "gap",
+      "q": "Wie viel kostet das Buch ? → Können Sie mir sagen, wie viel das Buch ___ ?",
+      "answers": [
+        "kostet"
+      ],
+      "why": "Verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "gap",
+      "q": "Wann kommt der Arzt ? → Ich möchte wissen, ___ der Arzt kommt.",
+      "answers": [
+        "wann"
+      ],
+      "why": "On garde le mot interrogatif.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "gap",
+      "q": "Musst du arbeiten ? → Sie fragt, ob du arbeiten ___.",
+      "answers": [
+        "musst"
+      ],
+      "why": "Le modal à la toute fin.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Ruft er heute an ? → Ich weiß nicht, ob er heute ___.",
+      "options": [
+        "anruft",
+        "ruft an",
+        "an ruft"
+      ],
+      "answer": 0,
+      "why": "Le préfixe se recolle : *anruft*.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "mcq",
+      "q": "Laquelle est correcte ?",
+      "options": [
+        "Weißt du, wann beginnt der Kurs?",
+        "Weißt du, wann der Kurs beginnt?",
+        "Weißt du, ob wann der Kurs beginnt?"
+      ],
+      "answer": 1,
+      "why": "Mot interrogatif + verbe à la fin.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "mcq",
+      "q": "« Ich weiß nicht, ___ sie Zeit hat. »",
+      "options": [
+        "ob",
+        "wenn",
+        "was"
+      ],
+      "answer": 0,
+      "why": "Question oui/non → *ob*.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "order",
+      "q": "Remets les mots dans l'ordre",
+      "answers": [
+        "Weißt du, ob Paul heute kommt"
+      ],
+      "why": "*ob* + sujet + complément + verbe.",
+      "tag": "Question indirecte avec ob"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je ne sais pas où il habite.",
+      "answers": [
+        "Ich weiß nicht, wo er wohnt."
+      ],
+      "why": "*wo er wohnt*.",
+      "tag": "Question indirecte avec un mot interrogatif"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Sais-tu si le train est à l'heure ?",
+      "answers": [
+        "Weißt du, ob der Zug pünktlich ist?"
+      ],
+      "why": "*ob* + verbe à la fin, point d'interrogation car *Weißt du* est une question.",
+      "tag": "Question indirecte avec ob"
+    }
+  ]
+}
