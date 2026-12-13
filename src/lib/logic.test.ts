@@ -210,3 +210,31 @@ describe('traductions des leçons', () => {
     expect(lessonCandidates(pack)).toEqual(['Datif', 'Ich helfe dem Mann.', 'Guten Tag']);
   });
 });
+
+import { answerDrill, checkVocab, startDrill, vocabAnswers } from './vocabDrill';
+describe('vocabulaire : français → allemand', () => {
+  const bahnhof = { de: 'Bahnhof', fr: 'la gare', article: 'der' as const, plural: 'Bahnhöfe' };
+  it('exige l’article pour un nom et tolère casse et umlauts', () => {
+    expect(checkVocab(bahnhof, 'der bahnhof')).toBe('ok');
+    expect(checkVocab(bahnhof, 'Bahnhof')).toBe('article');
+    expect(checkVocab(bahnhof, 'die Bahnhof')).toBe('article');
+    expect(checkVocab(bahnhof, 'der Bahnhöfe')).toBe('ko');
+    expect(checkVocab(bahnhof, '')).toBe('ko');
+    expect(checkVocab({ de: 'nervös', fr: 'nerveux' }, 'nervoes')).toBe('ok');
+    expect(vocabAnswers({ de: 'sich ärgern', fr: "s'énerver" })).toEqual(['sich ärgern', 'ärgern']);
+  });
+  it('remet les mots ratés à la fin jusqu’à ce qu’ils soient justes', () => {
+    let s = startDrill(3, [2, 0, 1]);
+    s = answerDrill(s, false); // 2 raté
+    expect(s.queue).toEqual([0, 1, 2]);
+    s = answerDrill(s, true); // 0 juste
+    s = answerDrill(s, true); // 1 juste
+    expect(s.queue).toEqual([2]);
+    s = answerDrill(s, false); // 2 encore raté : il reste
+    expect(s.queue).toEqual([2]);
+    s = answerDrill(s, true);
+    expect(s.queue).toEqual([]);
+    expect(s.firstTry).toEqual([true, true, false]);
+    expect(s.tries).toEqual([1, 1, 3]);
+  });
+});

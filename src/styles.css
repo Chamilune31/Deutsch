@@ -568,3 +568,11 @@ s.wrong { color: var(--ko); text-decoration-thickness: 1.5px; }
   .verbs > .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .verbs > .chips .chip { padding: 0.35rem 0.75rem; white-space: nowrap; flex-shrink: 0; }
 }
+
+/* ---------- Vocabulaire : traduction français → allemand ---------- */
+.drill-card { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.4rem 0; }
+.drill-card .q.big { margin: 0; }
+.drill-card .text-input { font-size: 1.15rem; padding: 0.7rem 0.85rem; max-width: 28rem; }
+.drill-answer { font-size: 1.2rem; }
+.drill-hard { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+.drill-hard li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0.7rem; border: 1px solid var(--line); border-radius: 8px; }

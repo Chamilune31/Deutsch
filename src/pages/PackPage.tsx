@@ -7,6 +7,7 @@ import { isLessonRead, recordResults, setLessonRead, useProgress } from '../lib/
 import { Blocks, Rich, SpeakButton } from '../components/Rich';
 import { VerbTables } from '../components/VerbTable';
 import { Quiz } from '../components/Quiz';
+import { VocabDrill } from '../components/VocabDrill';
 import { fmtDate } from '../components/PackCard';
 import { AudioPlayer } from '../components/AudioPlayer';
 import { WritingPanel } from '../components/WritingPanel';
@@ -192,6 +193,8 @@ export function PackPage() {
     window.scrollTo({ top: 0 });
   };
   const nextLabel = tabs[1][1];
+  // Leçons de vocabulaire : traduction français → allemand, les mots ratés reviennent jusqu'à être justes.
+  const drill = pack.section === 'vocabulaire' && (pack.vocab?.length ?? 0) > 0;
 
   return (
     <div className={`page s-${pack.section}`}>
@@ -282,7 +285,13 @@ export function PackPage() {
         </div>
       )}
 
-      {tab === 'practice' && pack.section !== 'ecriture' && pack.section !== 'oral' && (
+      {tab === 'practice' && drill && (
+        <div className="card">
+          <VocabDrill key={`d${run}`} pack={pack} onFinish={(r) => recordResults('practice', pack.id, r)} onExam={() => setTab('exam')} />
+        </div>
+      )}
+
+      {tab === 'practice' && !drill && pack.section !== 'ecriture' && pack.section !== 'oral' && (
         <div className="card">
           <Support pack={pack}>
             <Quiz

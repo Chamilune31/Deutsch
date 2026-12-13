@@ -21,7 +21,7 @@ export function UmlautBar() {
   );
 }
 
-function TextInput({
+export function TextInput({
   value,
   onChange,
   disabled,
