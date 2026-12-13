@@ -1,0 +1,16 @@
+{
+ "fragments": {
+  "Liebe Anna,": "Chère Anna,",
+  "Lieber Tom,": "Cher Tom,",
+  "Hallo ihr Lieben,": "Bonjour mes chers,",
+  "viele Grüße aus Wien! Ich bin seit Montag hier.": "Bien le bonjour de Vienne ! Je suis ici depuis lundi.",
+  "Gestern habe ich das Schloss besichtigt.": "Hier, j'ai visité le château.",
+  "Das Wetter ist super. Die Stadt gefällt mir sehr.": "Il fait super beau. La ville me plaît beaucoup.",
+  "Morgen fahre ich nach Salzburg. Am Sonntag komme ich zurück. Bis bald! Liebe Grüße": "Demain, je vais à Salzbourg. Je rentre dimanche. À bientôt ! Bises",
+  "wir sind gewandert, ich bin geschwommen, wir sind nach Salzburg gefahren": "nous avons fait de la randonnée, j'ai nagé, nous sommes allés à Salzbourg",
+  "der See": "le lac",
+  "die See": "la mer",
+  "die Nordsee, die Ostsee": "la mer du Nord, la mer Baltique"
+ },
+ "sans": []
+}

@@ -1,0 +1,29 @@
+{
+ "fragments": {
+  "das Fundbüro": "le bureau des objets trouvés",
+  "halb zehn": "neuf heures et demie",
+  "verlieren": "perdre",
+  "vergessen": "oublier",
+  "meinen Rucksack": "mon sac à dos (accusatif)",
+  "meine Tasche": "mon sac (accusatif)",
+  "mein Handy": "mon portable (accusatif)",
+  "die Tasche": "le sac ; la poche"
+ },
+ "sans": [
+  "avant"
+ ],
+ "lines": [
+  "Bonjour ! Que puis-je faire pour vous ?",
+  "Bonjour ! Hier soir, j'ai oublié mon sac à dos dans le tram.",
+  "Oh, c'est embêtant. Quelle ligne avez-vous prise, et à peu près à quelle heure ?",
+  "La ligne quatre, vers neuf heures et demie. Je suis descendue à la gare centrale.",
+  "Bien. Et à quoi ressemble le sac à dos ?",
+  "Il est bleu foncé et assez petit. Devant, il a une poche rouge.",
+  "Et qu'est-ce qu'il y avait dedans ?",
+  "Mon ordinateur portable, un livre de la bibliothèque et une gourde verte. Heureusement, j'ai encore mon porte-monnaie !",
+  "Un instant, je vais regarder… C'est votre sac à dos ?",
+  "Oui, exactement, c'est lui ! Merci beaucoup !",
+  "Je vous en prie. J'ai juste encore besoin de votre pièce d'identité, et vous devez signer ici. Il y a trois euros de frais.",
+  "Pas de problème. Voici ma pièce d'identité et trois euros."
+ ]
+}

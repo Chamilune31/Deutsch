@@ -1,0 +1,36 @@
+{
+ "fragments": {
+  "des / eines": "du / d'un (génitif masc./neutre)",
+  "die Katze des Mannes, des Kindes, des Babys": "le chat de l'homme, de l'enfant, du bébé",
+  "der / einer": "de la / d'une (génitif féminin)",
+  "die Katze der Frau": "le chat de la femme",
+  "der": "des (génitif pluriel) / de la (génitif féminin)",
+  "der Ball der Kinder": "le ballon des enfants",
+  "des Hauses, des Platzes": "de la maison, de la place",
+  "des Mannes, des Kindes": "de l'homme, de l'enfant",
+  "des Lehrers, des Wochenendes, des Babys": "du professeur, du week-end, du bébé",
+  "Chamilas Katze": "le chat de Chamila",
+  "von": "de (+ datif)",
+  "aus, bei, mit, nach, seit, von, zu, gegenüber (en face de), ab (à partir de)": "de (provenance), chez, avec, après / vers, depuis, de, à / chez, en face de, à partir de",
+  "durch, für, gegen, ohne, um, bis, entlang (le long de, placé après le nom)": "à travers, pour, contre, sans, autour de / à (heure), jusqu'à, le long de",
+  "während (pendant), trotz (malgré), statt / anstatt (au lieu de), innerhalb (à l'intérieur de), außerhalb (à l'extérieur de), wegen (à cause de)": "pendant, malgré, au lieu de, à l'intérieur de, à l'extérieur de, à cause de",
+  "wo ?": "où ? (sans déplacement)",
+  "wohin ?": "où ? (vers où, avec déplacement)",
+  "an, auf, hinter, in, neben, über, unter, vor, zwischen : datif pour wo ?, accusatif pour wohin ?": "contre / à, sur, derrière, dans, à côté de, au-dessus de, sous, devant, entre : datif pour « où ? », accusatif pour « vers où ? »",
+  "wegen, trotz, während": "à cause de, malgré, pendant",
+  "wegen dem Regen": "à cause de la pluie (datif, langue parlée)",
+  "wegen des Regens": "à cause de la pluie (génitif)"
+ },
+ "sans": [
+  "Masculin / neutre",
+  "+ -s ou -es",
+  "Féminin",
+  "inchangé",
+  "Pluriel",
+  "-s, -ss, -ß, -x, -z",
+  "Datif",
+  "Accusatif",
+  "Génitif",
+  "Datif ou accusatif"
+ ]
+}

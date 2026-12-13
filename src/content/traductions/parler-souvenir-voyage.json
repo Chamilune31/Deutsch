@@ -1,0 +1,32 @@
+{
+ "fragments": {
+  "Als ich achtzehn war, bin ich nach Lissabon geflogen.": "Quand j'avais dix-huit ans, je suis allé à Lisbonne en avion.",
+  "Wir haben in einer Jugendherberge übernachtet.": "Nous avons dormi dans une auberge de jeunesse.",
+  "zuerst …, danach …, abends …": "d'abord …, ensuite …, le soir …",
+  "Am vierten Tag ist etwas Lustiges passiert.": "Le quatrième jour, il s'est passé quelque chose de drôle.",
+  "…, weil ich zum ersten Mal ganz selbstständig war.": "…, parce que j'étais pour la première fois totalement autonome.",
+  "fahren / fliegen": "aller (en véhicule) / prendre l'avion",
+  "ich bin gefahren / geflogen": "je suis allé (en véhicule) / en avion",
+  "passieren": "se passer, arriver",
+  "es ist passiert": "c'est arrivé",
+  "bleiben": "rester",
+  "wir sind geblieben": "nous sommes restés",
+  "übernachten": "passer la nuit, dormir (quelque part)",
+  "wir haben übernachtet": "nous avons passé la nuit",
+  "besichtigen": "visiter",
+  "wir haben besichtigt": "nous avons visité",
+  "sich verlaufen": "se perdre (à pied)",
+  "wir haben uns verlaufen": "nous nous sommes perdus",
+  "wenn": "quand (répété), si",
+  "Als ich achtzehn war, …": "Quand j'avais dix-huit ans, …",
+  "Als ich achtzehn war, bin ich …": "Quand j'avais dix-huit ans, je suis …"
+ },
+ "sans": [
+  "déplacement → sein",
+  "événement, changement → sein",
+  "exception à retenir → sein",
+  "pas de déplacement → haben",
+  "préfixe be- (pas de ge-) → haben",
+  "verbe réfléchi → haben"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "fragments": {
+  "bitten um": "demander (quelque chose), prier de",
+  "erzählt": "raconté",
+  "sprechen": "parler",
+  "lesen": "lire",
+  "du sprichst, er spricht": "tu parles, il parle",
+  "du liest, er liest": "tu lis, il lit"
+ },
+ "sans": [
+  "ge-",
+  "er-, be-, ver-"
+ ]
+}

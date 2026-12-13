@@ -1,0 +1,21 @@
+{
+ "fragments": {
+  "kaufen, bezahlen, kosten, sparen": "acheter, payer, coûter, économiser",
+  "leihen, ausgeben": "prêter / emprunter, dépenser",
+  "leihen": "prêter (ou emprunter avec sich)",
+  "Ich leihe dir mein Buch": "Je te prête mon livre",
+  "sich etwas leihen": "emprunter quelque chose",
+  "(sich) etwas ausleihen": "emprunter quelque chose",
+  "Ich leihe mir ein Buch in der Bibliothek aus.": "J'emprunte un livre à la bibliothèque.",
+  "mit Karte": "par carte",
+  "bar bezahlen": "payer en espèces",
+  "ausgeben": "dépenser",
+  "geben": "donner",
+  "du gibst … aus, er gibt … aus": "tu dépenses …, il dépense …",
+  "ausgegeben": "dépensé (participe passé de ausgeben)",
+  "verbringen": "passer (du temps)",
+  "gibt Geld aus": "dépense de l'argent",
+  "verbringt Zeit": "passe du temps"
+ },
+ "sans": []
+}

@@ -1,0 +1,15 @@
+{
+ "fragments": {
+  "Wie viel Zeit verbringst du am Bildschirm?": "Combien de temps passes-tu devant l'écran ?",
+  "posten → ich poste, ich habe gepostet": "poster → je poste, j'ai posté",
+  "chatten → wir haben gechattet": "chatter → nous avons chatté",
+  "herunterladen": "télécharger",
+  "laden": "charger",
+  "du lädst … herunter, ich habe … heruntergeladen": "tu télécharges…, j'ai téléchargé…",
+  "die Sendung": "l'émission",
+  "die Nachrichten": "les informations, le journal (télévisé)",
+  "die Werbung": "la publicité",
+  "die Anzeige": "l'annonce, la petite annonce"
+ },
+ "sans": []
+}

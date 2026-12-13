@@ -1,0 +1,34 @@
+{
+ "fragments": {
+  "reisen, abfliegen, landen": "voyager, décoller (partir en avion), atterrir",
+  "sein": "être",
+  "packen, buchen, übernachten": "faire (ses bagages), réserver, passer la nuit",
+  "haben": "avoir",
+  "reisen": "voyager",
+  "ich bin gereist": "j'ai voyagé",
+  "packen": "emballer, faire (ses bagages)",
+  "ich habe gepackt": "j'ai fait mes bagages",
+  "buchen": "réserver",
+  "ich habe gebucht": "j'ai réservé",
+  "übernachten": "passer la nuit, loger",
+  "ich habe übernachtet": "j'ai passé la nuit",
+  "abfliegen": "décoller, partir en avion",
+  "ich bin abgeflogen": "j'ai décollé, je suis parti(e) en avion",
+  "landen": "atterrir",
+  "ich bin gelandet": "j'ai atterri",
+  "übernachtet": "passé la nuit (participe passé de übernachten)",
+  "in einem Hotel, bei Freunden": "à l'hôtel, chez des amis",
+  "reservieren": "réserver",
+  "den Koffer packen": "faire sa valise"
+ },
+ "sans": [
+  "die Reise (le voyage)",
+  "das Gepäck (les bagages)",
+  "die Buchung (la réservation)",
+  "die Übernachtung (la nuitée)",
+  "der Abflug (le départ, le décollage)",
+  "die Landung (l'atterrissage)",
+  "ge-",
+  "-nach-"
+ ]
+}

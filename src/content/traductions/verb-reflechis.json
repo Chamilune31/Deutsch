@@ -1,0 +1,22 @@
+{
+ "fragments": {
+  "ich": "je",
+  "mich": "me (pronom réfléchi)",
+  "du": "tu",
+  "dich": "te (pronom réfléchi)",
+  "er/sie/es": "il / elle / (neutre)",
+  "sich": "se (pronom réfléchi)",
+  "wir": "nous",
+  "uns": "nous (pronom réfléchi)",
+  "ihr": "vous (pluriel)",
+  "euch": "vous (pronom réfléchi)",
+  "sie/Sie": "ils / elles / vous (politesse)",
+  "sich freuen auf": "se réjouir de (à l'avance), avoir hâte de",
+  "über": "de, au sujet de ; au-dessus de",
+  "sich erinnern an": "se souvenir de",
+  "sich interessieren für": "s'intéresser à"
+ },
+ "sans": [
+  "je me suis levée"
+ ]
+}

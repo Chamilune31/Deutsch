@@ -1,0 +1,18 @@
+{
+ "fragments": {
+  "Sehr geehrter Herr Wagner, / Sehr geehrte Frau Wagner,": "Monsieur Wagner, / Madame Wagner,",
+  "ich wohne seit September in Ihrer Wohnung in der … und schreibe Ihnen, weil …": "j'habite depuis septembre dans votre appartement, rue … et je vous écris parce que …",
+  "Seit Montag funktioniert die Heizung nicht mehr.": "Depuis lundi, le chauffage ne fonctionne plus.",
+  "Ich kann kaum schlafen und lernen.": "J'arrive à peine à dormir et à étudier.",
+  "Könnten Sie bitte einen Handwerker schicken? Ich bin ab 15 Uhr zu Hause.": "Pourriez-vous envoyer un artisan, s'il vous plaît ? Je suis chez moi à partir de 15 h.",
+  "Vielen Dank im Voraus. Mit freundlichen Grüßen": "Merci d'avance. Veuillez agréer mes salutations distinguées",
+  "seit": "depuis",
+  "Seit Montag funktioniert die Heizung nicht": "Depuis lundi, le chauffage ne fonctionne pas",
+  "seit einer Woche, seit drei Tagen": "depuis une semaine, depuis trois jours",
+  "Seit Montag": "Depuis lundi",
+  "Ihre Wohnung, Ihnen, Ihre Hilfe": "votre appartement, (à) vous, votre aide",
+  "Könnten Sie…?": "Pourriez-vous… ?",
+  "Können Sie…?": "Pouvez-vous… ?"
+ },
+ "sans": []
+}

@@ -1,0 +1,22 @@
+{
+ "fragments": {
+  "Das Buch liegt auf dem Tisch.": "Le livre est (posé) sur la table.",
+  "Ich lege das Buch auf den Tisch.": "Je pose le livre sur la table.",
+  "Ich gehe in die Stadt": "Je vais en ville",
+  "Ich bin in der Stadt": "Je suis en ville"
+ },
+ "sans": [
+  "Wo ? (où l'on est — pas de déplacement)",
+  "Datif",
+  "Wohin ? (où l'on va — direction)",
+  "Accusatif",
+  "liegen — être posé à plat",
+  "legen — poser à plat",
+  "stehen — être debout",
+  "stellen — poser debout",
+  "sitzen — être assis",
+  "sich setzen — s'asseoir",
+  "hängen — être accroché",
+  "hängen — accrocher"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "fragments": {
+  "liegen": "être couché, être posé (à plat)",
+  "stehen": "être debout, être posé (debout)",
+  "sitzen": "être assis",
+  "wo?": "où ?",
+  "wohin?": "où ? (direction)",
+  "liegen, stehen, sitzen": "être couché, être debout, être assis",
+  "legen, stellen, setzen": "poser (à plat), poser (debout), asseoir",
+  "gelegen": "été couché / posé (participe passé de liegen)",
+  "gelegt": "posé (participe passé de legen)",
+  "legen": "poser (à plat), coucher",
+  "sich setzen": "s'asseoir",
+  "ich setze mich": "je m'assois",
+  "wir haben uns gesetzt": "nous nous sommes assis",
+  "ich bin gesessen": "j'ai été assis (sud de l'Allemagne, Autriche)",
+  "ich habe gesessen": "j'ai été assis"
+ },
+ "sans": []
+}

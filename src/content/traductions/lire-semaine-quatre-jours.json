@@ -1,0 +1,25 @@
+{
+ "fragments": {
+  "der Zeitungsartikel": "l'article de journal",
+  "Doch funktioniert das wirklich? / Ist das eine gute Idee?": "Mais est-ce que cela fonctionne vraiment ? / Est-ce une bonne idée ?",
+  "„…“, erzählt … / sagt … / … ist begeistert.": "« … », raconte … / dit … / … est enthousiaste.",
+  "Nicht alle sind überzeugt. / … warnen, dass … / Kritiker meinen …": "Tout le monde n'est pas convaincu. / … préviennent que … / Les critiques estiment …",
+  "deshalb / Eines ist aber klar: … / Insgesamt …": "c'est pourquoi / Une chose est sûre, cependant : … / Dans l'ensemble …",
+  "nicht alle": "pas tous, tout le monde ne…",
+  "niemand": "personne"
+ },
+ "sans": [
+  "La question posée",
+  "Un exemple, un témoignage",
+  "Les critiques",
+  "La conclusion"
+ ],
+ "paragraphs": [
+  "De plus en plus d'entreprises en Allemagne testent la semaine de quatre jours. L'idée est simple : les employés ne travaillent plus que quatre jours par semaine, mais touchent le même salaire qu'avant. Mais est-ce que cela fonctionne vraiment ?",
+  "L'entreprise de logiciels Nordlicht, à Brême, a introduit ce modèle il y a un an. Depuis, le bureau est fermé le vendredi. « Au début, nous avions peur d'en faire moins », raconte la cheffe, Anna Petersen. « Mais c'est le contraire qui s'est produit : nos employés sont plus motivés et moins souvent malades. » L'entreprise a en outre moins de réunions et plus de temps pour travailler de façon concentrée.",
+  "L'employée Jana Koch, 29 ans, est elle aussi enthousiaste : « Le vendredi, je vais au sport, je fais des courses ou je rends visite à mes parents. Le lundi, je commence beaucoup plus détendue. » Il n'y a qu'une chose qu'elle trouve difficile : les quatre autres jours, elle travaille maintenant souvent neuf heures au lieu de huit.",
+  "Tout le monde n'est pas convaincu. De nombreuses organisations patronales préviennent que la semaine de quatre jours ne convient pas à tous les secteurs. Dans un hôpital, un restaurant ou un supermarché, il faut suffisamment de personnel chaque jour. On y a donc besoin de plus d'employés – et cela coûte cher, d'autant plus qu'il manque déjà aujourd'hui beaucoup de main-d'œuvre qualifiée.",
+  "",
+  "C'est pourquoi les experts pensent qu'il n'y aura pas de solution pour tout le monde. Pour les bureaux, le modèle peut bien fonctionner ; pour d'autres métiers, il faut des idées plus flexibles, par exemple des services plus courts ou plus de jours de congé dans l'année. Une chose est sûre, cependant : surtout pour les jeunes, le temps libre est aujourd'hui aussi important qu'un bon salaire."
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "fragments": {
+  "verstehen → verstanden, bekommen → bekommen": "comprendre → compris, recevoir → reçu",
+  "bekommen": "recevoir, obtenir",
+  "werden": "devenir",
+  "du arbeitest, er arbeitet, ich arbeitete": "tu travailles, il travaille, je travaillais"
+ },
+ "sans": [
+  "be-, ver-, er-, ent-, ge-, zer-"
+ ]
+}

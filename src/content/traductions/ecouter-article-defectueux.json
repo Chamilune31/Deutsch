@@ -1,0 +1,23 @@
+{
+ "fragments": {
+  "die Kopfhörer": "les écouteurs, le casque",
+  "Die Kopfhörer funktionieren nicht. Ich probiere sie aus.": "Les écouteurs ne fonctionnent pas. Je les essaie.",
+  "umtauschen": "échanger (un article)",
+  "Wir tauschen sie um.": "Nous les échangeons."
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour ! Je peux vous aider ?",
+  "Bonjour ! Oui, j'ai acheté ces écouteurs chez vous la semaine dernière. Malheureusement, ils ne fonctionnent pas bien.",
+  "Oh, je suis désolé. Quel est le problème ?",
+  "Du côté gauche, je n'entends rien du tout. Je les ai déjà rechargés deux fois, mais ça ne sert à rien.",
+  "Vous avez le ticket de caisse sur vous ?",
+  "Oui, le voici. J'ai acheté les écouteurs mardi. Ils ont coûté soixante-dix-neuf euros.",
+  "Merci. Vous avez deux possibilités : nous envoyons les écouteurs en réparation, ça prend environ trois semaines. Ou nous les échangeons tout de suite.",
+  "Trois semaines, c'est trop long, j'en ai besoin tous les jours dans le métro. Je ne peux pas simplement être remboursée ?",
+  "Malheureusement, ce n'est possible que si nous n'avons plus le modèle. Mais il est encore en stock.",
+  "Bon d'accord, alors on les échange. Je peux essayer les nouveaux ici tout de suite ?",
+  "Bien sûr, les voici. Essayez-les, je vous en prie.",
+  "Parfait, maintenant les deux côtés fonctionnent. Merci beaucoup pour votre aide !"
+ ]
+}

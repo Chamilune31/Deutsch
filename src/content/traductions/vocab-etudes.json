@@ -1,0 +1,10 @@
+{
+ "fragments": {
+  "eine Prüfung bestehen": "réussir un examen",
+  "durch eine Prüfung fallen": "échouer à un examen",
+  "eine Prüfung machen / schreiben": "passer un examen (écrit)"
+ },
+ "sans": [
+  "Passer un examen"
+ ]
+}

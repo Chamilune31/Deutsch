@@ -1,0 +1,25 @@
+{
+ "fragments": {
+  "heute, bis Freitag, nächsten Dienstag": "aujourd'hui, d'ici vendredi, mardi prochain",
+  "Nein, darum kümmert sich…": "Non, c'est … qui s'en occupe…",
+  "die Messe": "le salon (professionnel), la foire",
+  "die Buchmesse": "le salon du livre",
+  "bis": "jusqu'à, d'ici",
+  "bis Montag, bis nächste Woche": "d'ici lundi, d'ici la semaine prochaine"
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour Jonas, c'est bien que tu aies le temps. Tu le sais, dans trois semaines nous serons avec notre stand au salon de Cologne. Aujourd'hui, j'aimerais répartir les tâches avec toi.",
+  "Bien sûr. Qu'est-ce qui est le plus urgent ?",
+  "Les chambres d'hôtel. Pendant le salon, les hôtels de Cologne sont vite complets. Pourrais-tu réserver dès aujourd'hui deux chambres pour trois nuits ?",
+  "Pas de problème, je le fais juste après la réunion. Est-ce que je dois aussi acheter les billets de train ?",
+  "Non, c'est Mme Weber de la comptabilité qui s'en occupe. Mais nous avons besoin de nouveaux flyers. Les anciens datent de l'année dernière, et les prix ne sont plus bons.",
+  "Je peux écrire les textes. Mais le design, malheureusement, ce n'est pas mon point fort.",
+  "Ce n'est pas grave. Écris les textes d'ici vendredi, ensuite je les envoie à notre graphiste. Il lui faut environ une semaine.",
+  "Et qui prépare la présentation pour le stand ?",
+  "Je m'en occupe moi-même. Mais tu pourrais m'aider à rassembler les chiffres de l'année dernière. En plus, nous devons inviter nos clients les plus importants.",
+  "Est-ce que je dois écrire un e-mail à tout le monde ?",
+  "Oui, mais personnel, s'il te plaît, pas sous forme de newsletter. Je t'envoie la liste avec les adresses cet après-midi. Les invitations devraient partir d'ici mardi prochain.",
+  "D'accord. Donc : l'hôtel aujourd'hui, les textes d'ici vendredi et les invitations d'ici mardi."
+ ]
+}

@@ -3,7 +3,7 @@ import { g } from '../germanPath';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { releaseDate, SECTION_LABEL, usePacks } from '../lib/packs';
 import { examSet, practiceSet, rngFrom, wordLabel } from '../lib/generate';
-import { recordResults } from '../lib/storage';
+import { isLessonRead, recordResults, setLessonRead, useProgress } from '../lib/storage';
 import { Blocks, Rich, SpeakButton } from '../components/Rich';
 import { VerbTables } from '../components/VerbTable';
 import { Quiz } from '../components/Quiz';
@@ -12,6 +12,7 @@ import { AudioPlayer } from '../components/AudioPlayer';
 import { WritingPanel } from '../components/WritingPanel';
 import { ModelAnswer, SpeakingPanel } from '../components/SpeakingPanel';
 import type { Pack } from '../lib/types';
+import { TranslationBar, TranslationProvider, TrBlock, translationFor } from '../components/Translate';
 
 type Tab = 'lesson' | 'practice' | 'exam' | 'model';
 
@@ -42,6 +43,21 @@ const TABS: Record<string, [Tab, string][]> = {
     ['model', 'Réponse modèle'],
   ],
 };
+
+/** Case « J'ai lu cette leçon », cochée par l'utilisatrice (synchronisée avec la progression). */
+function ReadToggle({ pack }: { pack: Pack }) {
+  const read = isLessonRead(useProgress(), pack.id);
+  const label = pack.section === 'lecture' ? 'J’ai lu ce texte' : pack.section === 'ecoute' ? 'J’ai écouté ce document' : 'J’ai lu cette leçon';
+  return (
+    <label className={`read-toggle ${read ? 'on' : ''}`}>
+      <input type="checkbox" checked={read} onChange={(e) => setLessonRead(pack.id, e.target.checked)} />
+      <span className="read-box" aria-hidden>
+        {read ? '✓' : ''}
+      </span>
+      <span>{label}</span>
+    </label>
+  );
+}
 
 function VocabList({ pack }: { pack: Pack }) {
   return (
@@ -84,7 +100,7 @@ function Glossary({ items }: { items?: { de: string; fr: string }[] }) {
   );
 }
 
-function ReadingText({ pack }: { pack: Pack }) {
+function ReadingText({ pack, fr }: { pack: Pack; fr?: string[] }) {
   const r = pack.reading!;
   return (
     <article className="reading">
@@ -94,9 +110,21 @@ function ReadingText({ pack }: { pack: Pack }) {
         p.trim() === '---' ? (
           <hr key={i} />
         ) : (
-          <p key={i} className="pre">
-            <Rich text={p} />
-          </p>
+          <div key={i} className="reading-par">
+            <p className="pre">
+              <Rich text={p} />
+            </p>
+            {fr && (
+              <TrBlock
+                fr={fr[i]}
+                render={(t) => (
+                  <p className="pre">
+                    <Rich text={t} />
+                  </p>
+                )}
+              />
+            )}
+          </div>
         ),
       )}
     </article>
@@ -128,6 +156,8 @@ export function PackPage() {
   const { id } = useParams();
   const [params, setParams] = useSearchParams();
   const { byId, unlocked } = usePacks();
+  const progress = useProgress();
+  const tr = id ? translationFor(id) : undefined;
   const pack = byId.get(id ?? '');
   const tab = (params.get('tab') as Tab) || 'lesson';
   const [run, setRun] = useState(0);
@@ -173,6 +203,7 @@ export function PackPage() {
           <span className="level">{pack.level}</span>
           <span className="tag">{pack.topic}</span>
           {pack.teacher && <span className="tag">Cours avec {pack.teacher === 'logan' ? 'Logan' : 'Brayan'}</span>}
+          {isLessonRead(progress, pack.id) && <span className="tag ok">✓ Lue</span>}
         </div>
         <h1>{pack.title}</h1>
         <p className="lead">{pack.summary}</p>
@@ -187,16 +218,18 @@ export function PackPage() {
       </div>
 
       {tab === 'lesson' && (
+        <TranslationProvider t={tr}>
         <div className="card">
+          {tr && <TranslationBar />}
           {pack.section === 'lecture' && (
             <>
-              <ReadingText pack={pack} />
+              <ReadingText pack={pack} fr={tr?.paragraphs} />
               <Glossary items={pack.reading?.glossary} />
             </>
           )}
           {pack.section === 'ecoute' && (
             <>
-              <AudioPlayer doc={pack.listening!} />
+              <AudioPlayer doc={pack.listening!} fr={tr?.lines} />
               <Glossary items={pack.listening?.glossary} />
             </>
           )}
@@ -218,12 +251,14 @@ export function PackPage() {
           <Blocks blocks={pack.lesson} />
           {pack.verbs && pack.verbs.length > 0 && <VerbTables verbs={pack.verbs} />}
           {pack.vocab && pack.vocab.length > 0 && <VocabList pack={pack} />}
-          <div className="quiz-actions">
+          <div className="quiz-actions lesson-actions">
+            <ReadToggle pack={pack} />
             <button className="btn primary" type="button" onClick={() => setTab('practice')}>
               {pack.section === 'ecriture' ? 'Rédiger mon texte' : pack.section === 'oral' ? 'M’entraîner' : `Passer aux ${nextLabel.toLowerCase()}`}
             </button>
           </div>
         </div>
+        </TranslationProvider>
       )}
 
       {tab === 'practice' && pack.section === 'ecriture' && (

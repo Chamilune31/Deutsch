@@ -25,6 +25,8 @@ export interface Progress {
   tags: Record<string, { ok: number; ko: number }>;
   attempts: Attempt[];
   days: string[];
+  /** Leçons cochées « lue » par l'utilisatrice : id du pack → état et date du dernier changement. */
+  read?: Record<string, { on: boolean; at: string }>;
 }
 
 /** Intervalles de révision (jours) par boîte de Leitner. */
@@ -139,6 +141,15 @@ export function recordResults(mode: Attempt['mode'], pack: string | null, result
   p.attempts.push({ pack, mode, date: new Date().toISOString(), score, total: results.length });
   if (p.attempts.length > 500) p.attempts = p.attempts.slice(-500);
   setProgress(p);
+}
+
+/** Coche ou décoche une leçon comme lue. */
+export function setLessonRead(pack: string, on: boolean) {
+  setProgress({ ...progress, read: { ...(progress.read ?? {}), [pack]: { on, at: new Date().toISOString() } } });
+}
+
+export function isLessonRead(p: Progress, pack: string): boolean {
+  return p.read?.[pack]?.on === true;
 }
 
 /** Enregistre une séance sans exercices notés (rédaction, oral). */
@@ -279,6 +290,12 @@ export function mergeStates(a: SyncState, b: SyncState): SyncState {
     const cur = tags[k];
     if (!cur || v.ok + v.ko > cur.ok + cur.ko) tags[k] = v;
   }
+  // Leçons lues : le changement le plus récent l'emporte (pour qu'une leçon décochée ne revienne pas).
+  const lessons: NonNullable<Progress['read']> = { ...(a.progress.read ?? {}) };
+  for (const [k, v] of Object.entries(b.progress.read ?? {})) {
+    const cur = lessons[k];
+    if (!cur || v.at > cur.at) lessons[k] = v;
+  }
   const byId = <T extends { id: string }>(xs: T[], ys: T[]) => Array.from(new Map([...xs, ...ys].map((x) => [x.id, x])).values());
   return {
     progress: {
@@ -289,6 +306,7 @@ export function mergeStates(a: SyncState, b: SyncState): SyncState {
         .sort((x, y) => x.date.localeCompare(y.date))
         .slice(-500),
       days: Array.from(new Set([...a.progress.days, ...b.progress.days])).sort(),
+      ...(Object.keys(lessons).length ? { read: lessons } : {}),
     },
     imported: byId(a.imported, b.imported),
     writings: byId(a.writings, b.writings),

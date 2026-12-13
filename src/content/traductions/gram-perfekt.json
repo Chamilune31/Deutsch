@@ -1,0 +1,26 @@
+{
+ "fragments": {
+  "machen → gemacht, kaufen → gekauft": "faire → fait, acheter → acheté",
+  "schreiben → geschrieben, trinken → getrunken": "écrire → écrit, boire → bu",
+  "einkaufen → eingekauft, anrufen → angerufen": "faire les courses → fait les courses, appeler → appelé",
+  "besuchen → besucht, verstehen → verstanden": "rendre visite → rendu visite, comprendre → compris",
+  "studieren → studiert, telefonieren → telefoniert": "étudier → étudié, téléphoner → téléphoné",
+  "Ich bin zu Hause geblieben.": "Je suis resté(e) à la maison.",
+  "Ich habe mich gefreut.": "Je me suis réjoui(e). / J'étais content(e).",
+  "ich bin aufgestanden": "je me suis levé(e)",
+  "ich habe mich gewaschen": "je me suis lavé(e)"
+ },
+ "sans": [
+  "Régulier",
+  "ge- + radical + -t",
+  "Fort",
+  "ge- + radical (souvent modifié) + -en",
+  "Séparable",
+  "particule + ge + verbe",
+  "Inséparable (be-, ver-, er-…)",
+  "pas de ge-",
+  "En -ieren",
+  "je me suis levée",
+  "je me suis lavée"
+ ]
+}

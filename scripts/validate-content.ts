@@ -6,6 +6,8 @@ import { validateAllLessons } from '../src/apps/data-ia/validate';
 import type { Lesson } from '../src/apps/data-ia/types';
 import initSqlJs from 'sql.js';
 import { runOn } from '../src/apps/data-ia/sql';
+import { existsSync } from 'node:fs';
+import { validateTranslation, type TranslationFile } from '../src/lib/translate';
 
 const dir = join(import.meta.dirname, '..', 'src', 'content', 'packs');
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'));
@@ -21,8 +23,27 @@ for (const f of files) {
   }
 }
 errs.push(...validateAll(packs));
+// ---- Traductions des leçons : un fichier par pack, chaque passage allemand repéré doit être traduit (ou listé dans « sans »)
+const trDir = join(import.meta.dirname, '..', 'src', 'content', 'traductions');
+const packIds = new Set(packs.map((p) => p.id));
+let nTr = 0;
+for (const p of packs) {
+  const f = join(trDir, `${p.id}.json`);
+  let t: TranslationFile | undefined;
+  if (existsSync(f))
+    try {
+      t = JSON.parse(readFileSync(f, 'utf8')) as TranslationFile;
+      nTr += Object.keys(t.fragments ?? {}).length;
+    } catch (e) {
+      errs.push(`traductions/${p.id}.json : JSON invalide — ${(e as Error).message}`);
+      continue;
+    }
+  errs.push(...validateTranslation(p, t, true));
+}
+for (const f of readdirSync(trDir).filter((x) => x.endsWith('.json')))
+  if (!packIds.has(f.replace(/\.json$/, ''))) errs.push(`traductions/${f} : aucun pack ne porte ce nom`);
 const by = (s: string) => packs.filter((p) => p.section === s).length;
-console.log(`${packs.length} packs — grammaire ${by('grammaire')}, verbes ${by('verbes')}, vocabulaire ${by('vocabulaire')}, lire ${by('lecture')}, écouter ${by('ecoute')}, écrire ${by('ecriture')}, parler ${by('oral')}, cours ${by('cours')}`);
+console.log(`${packs.length} packs — grammaire ${by('grammaire')}, verbes ${by('verbes')}, vocabulaire ${by('vocabulaire')}, lire ${by('lecture')}, écouter ${by('ecoute')}, écrire ${by('ecriture')}, parler ${by('oral')}, cours ${by('cours')} ; ${nTr} passages traduits`);
 // ---- Data & IA : leçons et exercices SQL (chaque solution doit s'exécuter et renvoyer au moins une ligne)
 const diDir = join(import.meta.dirname, '..', 'src', 'content', 'data-ia');
 const lessons: Lesson[] = [];

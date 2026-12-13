@@ -2,9 +2,10 @@ import { useEffect, useRef, useState } from 'react';
 import type { Listening } from '../lib/types';
 import { canSpeak, speakLines, stopSpeaking } from '../lib/speech';
 import { Icon } from './Icons';
+import { TrBlock } from './Translate';
 
 /** Lecteur d'un document sonore : lecture par la voix allemande du navigateur, transcription masquable. */
-export function AudioPlayer({ doc, transcript = 'toggle' }: { doc: Listening; transcript?: 'toggle' | 'hidden' | 'shown' }) {
+export function AudioPlayer({ doc, transcript = 'toggle', fr }: { doc: Listening; transcript?: 'toggle' | 'hidden' | 'shown'; fr?: string[] }) {
   const [current, setCurrent] = useState(-1);
   const [rate, setRate] = useState(0.9);
   const [show, setShow] = useState(transcript === 'shown');
@@ -24,7 +25,7 @@ export function AudioPlayer({ doc, transcript = 'toggle' }: { doc: Listening; tr
     return (
       <div className="player">
         <p className="muted">La lecture audio n’est pas disponible sur ce navigateur. Lis la transcription à voix haute.</p>
-        <Transcript doc={doc} current={-1} onPick={() => {}} />
+        <Transcript doc={doc} current={-1} onPick={() => {}} fr={fr} />
       </div>
     );
 
@@ -69,14 +70,14 @@ export function AudioPlayer({ doc, transcript = 'toggle' }: { doc: Listening; tr
               {show ? 'Masquer la transcription' : 'Afficher la transcription'}
             </button>
           )}
-          {show && <Transcript doc={doc} current={current} onPick={(i) => play(i)} />}
+          {show && <Transcript doc={doc} current={current} onPick={(i) => play(i)} fr={fr} />}
         </>
       )}
     </div>
   );
 }
 
-function Transcript({ doc, current, onPick }: { doc: Listening; current: number; onPick: (i: number) => void }) {
+function Transcript({ doc, current, onPick, fr }: { doc: Listening; current: number; onPick: (i: number) => void; fr?: string[] }) {
   return (
     <ol className="transcript">
       {doc.lines.map((l, i) => (
@@ -85,6 +86,7 @@ function Transcript({ doc, current, onPick }: { doc: Listening; current: number;
             {l.who && <span className="who">{l.who}</span>}
             <span>{l.de}</span>
           </button>
+          {fr && <TrBlock fr={fr[i]} render={(t) => <p className="tr-line">{t}</p>} />}
         </li>
       ))}
     </ol>

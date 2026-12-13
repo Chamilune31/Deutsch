@@ -1,0 +1,37 @@
+{
+ "fragments": {
+  "der / ein": "le / un (masculin)",
+  "die / eine": "la / une (féminin)",
+  "das / ein": "le, la / un, une (neutre)",
+  "die / –": "les / des (pluriel)",
+  "den / einen": "le / un (masculin, accusatif)",
+  "dem / einem": "au / à un (masculin ou neutre, datif)",
+  "der / einer": "à la / à une (féminin, datif)",
+  "den + nom en -n": "aux (datif pluriel, le nom prend -n)",
+  "Ich helfe dir.": "Je t'aide.",
+  "ich": "je",
+  "mich": "me, moi (accusatif)",
+  "mir": "me, à moi (datif)",
+  "du": "tu",
+  "dich": "te, toi (accusatif)",
+  "dir": "te, à toi (datif)",
+  "er": "il",
+  "ihn": "le, lui (accusatif)",
+  "ihm": "lui, à lui (datif)",
+  "sie": "elle ; ils / elles",
+  "ihr": "lui, à elle (datif) ; vous (sujet)",
+  "es": "il / elle (neutre) ; le, la",
+  "wir": "nous",
+  "uns": "nous, à nous",
+  "euch": "vous, à vous",
+  "sie / Sie": "ils, elles ; les / vous (vouvoiement)",
+  "ihnen / Ihnen": "leur, à eux / à vous (vouvoiement)",
+  "Ich gebe dem Mann das Buch": "Je donne le livre à l'homme",
+  "Ich gebe es dem Mann": "Je le donne à l'homme"
+ },
+ "sans": [
+  "Nominatif (sujet)",
+  "Accusatif (COD)",
+  "Datif (COI)"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "fragments": {
+  "Wir sind … / Wir suchen …": "Nous sommes… / Nous recherchons…",
+  "Ihre Aufgaben: …": "Vos tâches : …",
+  "Das bieten wir: …": "Ce que nous offrons : …",
+  "Das erwarten wir: … / Ihr Profil: …": "Ce que nous attendons : … / Votre profil : …",
+  "Interesse? Schicken Sie …": "Intéressé(e) ? Envoyez…",
+  "mindestens": "au moins, minimum",
+  "höchstens": "au maximum, tout au plus",
+  "nötig": "nécessaire",
+  "wichtig": "important",
+  "nur": "seulement, ne… que",
+  "auch": "aussi",
+  "(m/w/d)": "(h/f/d : homme / femme / divers)",
+  "männlich / weiblich / divers": "masculin / féminin / divers (non binaire)"
+ },
+ "sans": [
+  "Qui recrute ?",
+  "l'entreprise, le poste, les dates",
+  "Les tâches",
+  "ce que tu vas faire",
+  "Ce qu'on t'offre",
+  "salaire, horaires, logement, avantages",
+  "Ce qu'on attend",
+  "âge, langues, expérience, qualités",
+  "Comment postuler",
+  "documents, date limite, contact"
+ ],
+ "paragraphs": [
+  "**Hôtel Seeblick – Constance, au bord du lac de Constance**",
+  "Nous sommes un hôtel familial de 40 chambres, directement au bord du lac. Nos clients viennent du monde entier. Pour la saison d'été, du 1er juillet au 31 août, nous recherchons des aides saisonniers (h/f/d) aimables et fiables.",
+  "**Vos tâches :**\n• Réception : accueillir les clients, téléphone, réservations, répondre aux questions\n• Service du petit-déjeuner : préparer le buffet, servir le café, débarrasser les tables\n• Ménage des chambres : ranger et nettoyer les chambres",
+  "**Ce que nous offrons :**\n• 13,50 euros de l'heure\n• 30 heures par semaine, aussi le week-end\n• une chambre gratuite dans la résidence du personnel pour les employés venant de l'extérieur\n• un déjeuner gratuit\n• une équipe sympa et internationale",
+  "**Ce que nous attendons :**\n• Vous avez au moins 18 ans.\n• Pour la réception, vous avez besoin de bonnes connaissances en allemand et en anglais. Pour le service du petit-déjeuner et le ménage des chambres, des connaissances de base en allemand suffisent.\n• Vous pouvez travailler chez nous au moins six semaines.\n• L'expérience n'est pas nécessaire. Ce qui compte pour nous, c'est la ponctualité et la bonne humeur !",
+  "",
+  "Intéressé(e) ? Alors envoyez, s'il vous plaît, votre CV et une courte lettre de motivation par e-mail à Madame Keller avant le 15 avril. Elle répond aussi volontiers à vos questions par téléphone (du lundi au vendredi, de 9 h à 17 h). Au plaisir de vous rencontrer !"
+ ]
+}

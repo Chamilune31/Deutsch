@@ -1,0 +1,34 @@
+{
+ "fragments": {
+  "Sehr geehrte Frau Dr. Weber,": "Chère Madame Weber, (Madame le Docteur Weber)",
+  "leider konnte ich …": "malheureusement, je n'ai pas pu …",
+  "Das tut mir sehr leid, vor allem weil wir an diesem Tag unsere Präsentation halten sollten.": "J'en suis vraiment désolé(e), surtout parce que nous devions faire notre présentation ce jour-là.",
+  "Am Montagabend habe ich hohes Fieber bekommen.": "Lundi soir, j'ai eu une forte fièvre.",
+  "Wäre es möglich, dass ich meinen Teil nächste Woche präsentiere?": "Serait-il possible que je présente ma partie la semaine prochaine ?",
+  "Könnten Sie mir bitte mitteilen, was ich nacharbeiten muss?": "Pourriez-vous me dire ce que je dois rattraper ?",
+  "Vielen Dank für Ihr Verständnis. Mit freundlichen Grüßen": "Merci beaucoup de votre compréhension. Veuillez agréer mes salutations distinguées.",
+  "ich konnte": "je pouvais / j'ai pu",
+  "ich habe … gekonnt": "j'ai pu …",
+  "konnte": "pouvais, pouvait (prétérit)",
+  "konnten": "pouvions, pouvaient (prétérit)",
+  "musste": "devais, devait (prétérit)",
+  "mussten": "devions, devaient (prétérit)",
+  "wollte": "voulais, voulait (prétérit)",
+  "wollten": "voulions, voulaient (prétérit)",
+  "sollte": "étais censé(e), devais (prétérit)",
+  "sollten": "étions censés, devions (prétérit)",
+  "obwohl": "bien que",
+  "weil": "parce que",
+  "als": "quand, lorsque (passé)",
+  "Obwohl ich krank war, habe ich gearbeitet.": "Bien que j'aie été malade, j'ai travaillé.",
+  "Sie": "vous (forme de politesse)",
+  "Ihr": "votre (forme de politesse)",
+  "Ihnen": "vous, à vous (forme de politesse, datif)"
+ },
+ "sans": [
+  "können (pouvoir)",
+  "müssen (devoir)",
+  "wollen (vouloir)",
+  "sollen (être censé)"
+ ]
+}

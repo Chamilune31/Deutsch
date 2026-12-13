@@ -1,0 +1,20 @@
+{
+ "fragments": {
+  "das Vorstellungsgespräch": "l'entretien d'embauche",
+  "Letzten Sommer habe ich bei einer Agentur gearbeitet.": "L'été dernier, j'ai travaillé dans une agence."
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour Madame Martin, ici Sabine Keller de GreenBox. Je suis ravie que vous ayez le temps ! Parlez-nous un peu de vous, s'il vous plaît.",
+  "Volontiers. J'ai vingt-deux ans et je suis en troisième année dans une école de commerce à Paris. Ma spécialité est le marketing.",
+  "Avez-vous déjà de l'expérience professionnelle ?",
+  "Oui, l'été dernier, j'ai travaillé deux mois dans une agence à Lyon. Là-bas, j'ai surtout écrit des textes pour Instagram.",
+  "Très bien, cela correspond à notre poste. Pourquoi voulez-vous faire votre stage en Allemagne ?",
+  "Je voudrais améliorer mon allemand et découvrir une nouvelle culture du travail. En plus, je trouve vos produits géniaux, parce qu'ils sont bons pour l'environnement.",
+  "Ça me fait plaisir. À partir de quand pourriez-vous commencer ?",
+  "Mon semestre se termine fin février, donc à partir du premier mars.",
+  "Parfait. Avez-vous aussi des questions pour nous ?",
+  "Oui, une : aidez-vous vos stagiaires à trouver un logement à Fribourg ?",
+  "Nous n'avons malheureusement pas de logements à nous, mais nous vous enverrons une liste de chambres en colocation. Vous aurez de nos nouvelles la semaine prochaine."
+ ]
+}

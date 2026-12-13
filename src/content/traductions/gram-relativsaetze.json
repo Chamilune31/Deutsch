@@ -1,0 +1,17 @@
+{
+ "fragments": {
+  "der": "qui / que (relatif masculin)",
+  "die": "qui / que (relatif féminin ou pluriel)",
+  "das": "qui / que (relatif neutre)",
+  "den": "que (relatif masculin, accusatif)",
+  "dem": "à qui, auquel (relatif masculin ou neutre, datif)",
+  "denen": "à qui, auxquels (relatif pluriel, datif)",
+  "die Stadt, in der ich wohne": "la ville où j'habite (dans laquelle j'habite)",
+  "dass": "que (conjonction)"
+ },
+ "sans": [
+  "Nominatif",
+  "Accusatif",
+  "Datif"
+ ]
+}

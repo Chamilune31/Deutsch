@@ -1,0 +1,25 @@
+{
+ "fragments": {
+  "in einer Woche, nächsten Dienstag": "dans une semaine, mardi prochain",
+  "sich beim Bürgeramt anmelden": "se déclarer (déclarer son domicile) au bureau des citoyens",
+  "Meldebescheinigung": "l'attestation de domicile",
+  "die Anmeldung": "la déclaration de domicile, l'inscription",
+  "vorbeibringen": "passer déposer, apporter",
+  "Ich bringe sie später vorbei.": "Je la dépose plus tard."
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour ! Que puis-je faire pour vous ?",
+  "Bonjour ! Je suis étudiante, je viens de France et je voudrais ouvrir un compte.",
+  "Volontiers. Nous avons un compte spécialement pour les étudiants. Il est sans frais jusqu'à vos trente ans.",
+  "Super ! De quoi avez-vous besoin de ma part ?",
+  "Votre passeport ou votre carte d'identité, votre certificat de scolarité et votre attestation de domicile.",
+  "J'ai sur moi ma pièce d'identité et le certificat de l'université. Mais au bureau des citoyens, je n'ai rendez-vous que mardi prochain.",
+  "Pas de problème. Alors nous ouvrons le compte aujourd'hui, et vous nous apportez l'attestation de domicile plus tard.",
+  "Très bien. Est-ce que j'aurai aussi une carte ?",
+  "Oui, la carte arrive par la poste dans une semaine environ. Le code PIN vous sera envoyé dans un courrier séparé.",
+  "Et est-ce que je peux retirer de l'argent gratuitement partout ?",
+  "À nos distributeurs, oui. Aux autres distributeurs, vous payez deux euros par retrait. Mais avec la carte, vous pouvez payer presque partout.",
+  "Parfait, alors on fait comme ça. Merci beaucoup !"
+ ]
+}

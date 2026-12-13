@@ -1,0 +1,33 @@
+{
+ "fragments": {
+  "als, wenn, bevor, nachdem…": "quand, quand / si, avant que, après que…",
+  "als": "quand (une seule fois dans le passé)",
+  "wenn": "quand, si (répétition, présent, futur)",
+  "immer wenn": "chaque fois que",
+  "wenn (souvent immer wenn)": "quand (souvent « chaque fois que »)",
+  "wann": "quand (question)",
+  "Wann kommt der Zug?": "Quand le train arrive-t-il ?",
+  "Weißt du, wann der Zug kommt?": "Tu sais quand le train arrive ?",
+  "Wenn es regnet, bleibe ich zu Hause.": "Quand il pleut, je reste à la maison.",
+  "bevor": "avant que, avant de",
+  "nachdem": "après que, après avoir…",
+  "nachdem ich gegessen habe": "après avoir mangé",
+  "Perfekt : nachdem ich gegessen habe": "Perfekt (passé composé) : après avoir mangé",
+  "Präteritum ou Perfekt": "prétérit ou Perfekt (passé composé)",
+  "nachdem ich gegessen hatte": "après avoir mangé (plus-que-parfait)",
+  "Plusquamperfekt : nachdem ich gegessen hatte": "Plus-que-parfait : après avoir mangé",
+  "bevor ich esse": "avant de manger",
+  "vor dem Essen": "avant le repas",
+  "nach dem Essen": "après le repas",
+  "Während ich koche, hört mein Mitbewohner Musik.": "Pendant que je cuisine, mon colocataire écoute de la musique.",
+  "Seit ich in Köln wohne, fahre ich mehr Fahrrad.": "Depuis que j'habite à Cologne, je fais plus de vélo.",
+  "Ich warte, bis du fertig bist.": "J'attends que tu aies fini.",
+  "Sobald ich meine Noten habe, rufe ich dich an.": "Dès que j'ai mes notes, je t'appelle."
+ },
+ "sans": [
+  "…, verbe sujet…",
+  "Une seule fois, une seule période",
+  "Plusieurs fois (« chaque fois que »)",
+  "Présent"
+ ]
+}

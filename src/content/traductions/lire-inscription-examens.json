@@ -1,0 +1,26 @@
+{
+ "fragments": {
+  "wer…": "celui qui…, quiconque…",
+  "ohne…": "sans…",
+  "nicht bestanden": "non admis, échoué",
+  "eine Prüfung bestehen": "réussir un examen",
+  "eine Prüfung machen / schreiben": "passer un examen"
+ },
+ "sans": [
+  "jusqu'à quand ?",
+  "à partir de quand ?",
+  "qu'est-ce qui est obligatoire ?",
+  "que se passe-t-il si… ?"
+ ],
+ "paragraphs": [
+  "**De :** Service des examens – Faculté des sciences économiques\n**À :** tous les étudiants de licence en gestion\n**Objet :** Inscription aux examens du semestre d'hiver",
+  "Chers étudiants,",
+  "l'inscription aux examens du semestre d'hiver est possible du 1er au 15 décembre. Veuillez vous inscrire en ligne sur le portail étudiant. Sans inscription, vous ne pouvez participer à aucun examen, même si vous avez suivi le cours régulièrement.",
+  "Les examens ont lieu du 2 au 13 février. Nous publierons le calendrier précis des examens, avec les horaires et les salles, à la mi-janvier sur le portail. Apportez à chaque examen votre carte d'étudiant et une pièce d'identité avec photo. Les portables doivent rester éteints dans le sac.",
+  "Jusqu'au 20 janvier, vous pouvez vous désinscrire sans donner de raison. Ensuite, une désinscription n'est possible qu'avec un certificat médical. Celui qui est malade le jour de l'examen doit remettre le certificat au service des examens dans un délai de trois jours ouvrables. Celui qui ne se présente pas à l'examen sans s'être désinscrit ni avoir de certificat reçoit la note « non admis » (5,0).",
+  "Les étudiants en situation de handicap ou atteints d'une maladie chronique peuvent demander plus de temps pour l'examen. Pour cela, veuillez nous écrire un e-mail d'ici le 15 décembre.",
+  "",
+  "Pour toute question, vous pouvez nous joindre par e-mail ou pendant nos heures de permanence : le mardi et le jeudi de 10 h à 12 h, salle B 104. Attention : le service des examens est fermé du 23 décembre au 6 janvier.",
+  "Nous vous souhaitons beaucoup de réussite !\nVotre service des examens"
+ ]
+}

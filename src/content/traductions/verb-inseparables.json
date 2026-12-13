@@ -1,0 +1,11 @@
+{
+ "fragments": {
+  "besuchen → besucht": "rendre visite → rendu visite",
+  "verlieren → verloren": "perdre → perdu",
+  "verkaufen": "vendre",
+  "kaufen": "acheter",
+  "verlieren": "perdre",
+  "gewinnen": "gagner"
+ },
+ "sans": []
+}

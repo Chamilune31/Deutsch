@@ -133,6 +133,26 @@ Texte de 180 à 300 mots, au format de l'examen B1 (mail, annonce, article, foru
 ```
 `minWords` pour l'écriture, `prepSeconds` / `speakSeconds` pour l'oral. 6 à 8 `phrases`. Le modèle reste au niveau visé.
 
+## Traductions des leçons
+
+Chaque pack a un fichier `src/content/traductions/<id>.json` (même `<id>`). Dans l'onglet Leçon, chaque passage allemand
+traduit est souligné en pointillé : un toucher affiche la traduction, et le bouton « Tout traduire » les affiche toutes.
+```json
+{
+  "fragments": { "Reg dich nicht auf!": "Ne t'énerve pas !", "deshalb": "c'est pourquoi, donc" },
+  "sans": ["Subordonnant (verbe à la fin)"],
+  "paragraphs": ["Traduction du paragraphe 1", "", "…"],
+  "lines": ["Traduction de la réplique 1", "…"]
+}
+```
+- `fragments` : clé = passage allemand **tel qu'il s'affiche** (sans `**`, `*`, espaces multiples), valeur = traduction courte.
+  Les passages repérés automatiquement sont : l'allemand en *italique* dans les paragraphes, astuces, listes et titres,
+  et les cellules de tableau **sans colonne « Sens »** (ou situées après elle).
+- `sans` : passages repérés mais à ne pas traduire (texte français, terminaisons seules, notation de grammaire).
+- `paragraphs` (lecture) : une traduction par paragraphe de `reading.paragraphs`, `""` pour un `"---"`.
+- `lines` (écoute) : une traduction par réplique de `listening.lines`.
+- `npm run traductions -- <id>` liste ce qu'il reste à traduire ; `npm run validate` refuse un passage oublié.
+
 ## Corrections de rédactions
 
 Les rédactions envoyées depuis le site arrivent dans `ecrits/<id>.md` (en-tête `pack:` et `date:`, puis le texte après `---`).
@@ -150,4 +170,5 @@ La correction s'écrit dans `src/content/corrections/<id>.json` (même `<id>`) :
 2. Une seule bonne réponse par QCM ; toutes les réponses acceptables listées dans `answers`.
 3. Chaque exercice a un `why` utile, en français.
 4. Le niveau correspond (A2 ou B1) ; phrases courtes et naturelles, du quotidien d'une étudiante.
-5. `npm run validate` passe sans erreur.
+5. Le fichier de traductions du pack est complet (`npm run traductions -- <id>` ne liste plus rien).
+6. `npm run validate` passe sans erreur.

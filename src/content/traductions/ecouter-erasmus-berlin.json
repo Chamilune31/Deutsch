@@ -1,0 +1,27 @@
+{
+ "fragments": {
+  "Seit wann…?": "Depuis quand… ?",
+  "Warum…?": "Pourquoi… ?",
+  "Was war am schwierigsten?": "Qu'est-ce qui a été le plus difficile ?",
+  "Gibt es Unterschiede…?": "Y a-t-il des différences… ?",
+  "seit": "depuis",
+  "Ich bin seit September hier": "Je suis ici depuis septembre",
+  "Erasmus-Semester": "semestre Erasmus",
+  "das Wintersemester": "le semestre d'hiver"
+ },
+ "sans": [],
+ "lines": [
+  "Bienvenue sur Campus Radio ! Aujourd'hui, Camille est avec nous. Elle vient de Bordeaux et fait en ce moment un semestre Erasmus à Berlin. Bonjour, Camille !",
+  "Bonjour ! Merci pour l'invitation.",
+  "Depuis quand es-tu à Berlin, et qu'est-ce que tu étudies ici ?",
+  "Je suis ici depuis septembre et j'étudie la gestion. Je reste jusqu'à fin février, donc six mois.",
+  "Pourquoi as-tu choisi Berlin ?",
+  "Je voulais absolument améliorer mon allemand. Et à Berlin, il se passe toujours quelque chose : des concerts, des musées, des expositions.",
+  "Qu'est-ce qui a été le plus difficile au début ?",
+  "Sans hésiter, la recherche de logement ! J'ai habité trois semaines dans une auberge de jeunesse avant de trouver une chambre en colocation. Maintenant, j'habite avec deux Allemands à Kreuzberg.",
+  "Et comment ça se passe à l'université ? Il y a de grandes différences avec la France ?",
+  "Oui, les cours sont plus petits, et les étudiants discutent beaucoup plus avec les professeurs. Au début, j'osais à peine dire quelque chose. Mais maintenant, ça va déjà mieux.",
+  "Tu parles allemand au quotidien ou plutôt anglais ?",
+  "Beaucoup de Berlinois répondent tout de suite en anglais quand ils entendent mon accent. C'est pourquoi je dis toujours : en allemand, s'il vous plaît, je voudrais m'entraîner ! Après mes études, j'aimerais bien faire un stage dans une entreprise allemande."
+ ]
+}

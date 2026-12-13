@@ -176,4 +176,37 @@ describe('synchronisation', () => {
     expect(m.writings).toHaveLength(1);
     expect(mergeStates(m, m)).toEqual(m);
   });
+
+  it('garde le dernier état « leçon lue », même décochée', () => {
+    const base = { v: 1 as const, srs: {}, tags: {}, attempts: [], days: [] };
+    const a = { progress: { ...base, read: { p1: { on: true, at: '2026-12-10T10:00:00Z' }, p2: { on: true, at: '2026-12-10T10:00:00Z' } } }, imported: [], writings: [] };
+    const b = { progress: { ...base, read: { p1: { on: false, at: '2026-12-11T10:00:00Z' }, p3: { on: true, at: '2026-12-11T09:00:00Z' } } }, imported: [], writings: [] };
+    const m = mergeStates(a, b);
+    expect(m.progress.read).toEqual({
+      p1: { on: false, at: '2026-12-11T10:00:00Z' },
+      p2: { on: true, at: '2026-12-10T10:00:00Z' },
+      p3: { on: true, at: '2026-12-11T09:00:00Z' },
+    });
+    expect(mergeStates(b, a).progress.read).toEqual(m.progress.read);
+    expect(mergeStates({ ...a, progress: base }, { ...b, progress: base }).progress.read).toBeUndefined();
+  });
+});
+
+import { italicRuns, lessonCandidates, plainKey } from './translate';
+describe('traductions des leçons', () => {
+  it('regroupe les passages en italique, même avec du gras à l’intérieur', () => {
+    expect(italicRuns('Ex. : *Ich lerne viel, **weil** ich will* = *deshalb* et ~~*faux*~~.')).toEqual(['Ich lerne viel, weil ich will', 'deshalb']);
+    expect(plainKey('**Frag** auf jeden Fall  **nach**!')).toBe('Frag auf jeden Fall nach!');
+  });
+  it('ignore les tableaux qui ont déjà une colonne « Sens »', () => {
+    const pack = {
+      id: 'x',
+      lesson: [
+        { type: 'table', head: ['Allemand', 'Sens'], rows: [['die Miete', 'le loyer']] },
+        { type: 'table', head: ['Cas', 'Exemple'], rows: [['Datif', 'Ich helfe **dem** Mann.']] },
+        { type: 'p', text: 'On dit *Guten Tag*.' },
+      ],
+    };
+    expect(lessonCandidates(pack)).toEqual(['Datif', 'Ich helfe dem Mann.', 'Guten Tag']);
+  });
 });

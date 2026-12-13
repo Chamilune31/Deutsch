@@ -1,54 +1,55 @@
-import type { ReactNode } from 'react';
+import { useContext, type ReactNode } from 'react';
 import type { Block } from '../lib/types';
 import { canSpeak, speak } from '../lib/speech';
+import { richSegments } from '../lib/richText';
+import { plainKey } from '../lib/translate';
+import { TrContext, TrWord } from './Translate';
+
+export { richSegments };
 
 export { speak };
 
-/** Découpe un texte en segments **gras** / *italique* (imbrication possible). */
-export function richSegments(text: string): { t: string; b: boolean; i: boolean; s?: boolean }[] {
-  const out: { t: string; b: boolean; i: boolean; s?: boolean }[] = [];
-  let b = false;
-  let i = false;
-  let st = false;
-  let buf = '';
-  const flush = () => {
-    if (buf) out.push(st ? { t: buf, b, i, s: true } : { t: buf, b, i });
-    buf = '';
-  };
-  for (let k = 0; k < text.length; ) {
-    if (text.startsWith('~~', k)) {
-      flush();
-      st = !st;
-      k += 2;
-    } else if (text.startsWith('***', k)) {
-      flush();
-      b = !b;
-      i = !i;
-      k += 3;
-    } else if (text.startsWith('**', k)) {
-      flush();
-      b = !b;
-      k += 2;
-    } else if (text[k] === '*') {
-      flush();
-      i = !i;
-      k += 1;
-    } else buf += text[k++];
-  }
-  flush();
-  return out;
+type Seg = ReturnType<typeof richSegments>[number];
+
+function renderSeg(s: Seg, k: number): ReactNode {
+  let node: ReactNode = s.t;
+  if (s.i) node = <em>{node}</em>;
+  if (s.b) node = <strong>{node}</strong>;
+  if (s.s) node = <s className="wrong">{node}</s>;
+  return <span key={k}>{node}</span>;
 }
 
-/** Rend **gras** et *italique*. */
-export function Rich({ text }: { text: string }) {
-  const parts: ReactNode[] = richSegments(text).map((s, k) => {
-    let node: ReactNode = s.t;
-    if (s.i) node = <em>{node}</em>;
-    if (s.b) node = <strong>{node}</strong>;
-    if (s.s) node = <s className="wrong">{node}</s>;
-    return <span key={k}>{node}</span>;
+/**
+ * Rend **gras** et *italique*. Dans une leçon qui a des traductions, chaque passage allemand en italique
+ * (ou toute la cellule de tableau avec `whole`) devient touchable pour afficher sa traduction.
+ */
+export function Rich({ text, whole }: { text: string; whole?: boolean }) {
+  const tr = useContext(TrContext);
+  const segs = richSegments(text);
+  if (!tr) return <>{segs.map(renderSeg)}</>;
+  if (whole) {
+    const fr = tr.fragments[plainKey(text)];
+    if (fr) return <TrWord fr={fr}>{segs.map(renderSeg)}</TrWord>;
+  }
+  const out: ReactNode[] = [];
+  let run: [Seg, number][] = [];
+  const flush = () => {
+    if (!run.length) return;
+    const key = run.map(([s]) => s.t).join('').replace(/\s+/g, ' ').trim();
+    const fr = tr.fragments[key];
+    const nodes = run.map(([s, k]) => renderSeg(s, k));
+    out.push(fr ? <TrWord key={`tr${run[0][1]}`} fr={fr}>{nodes}</TrWord> : nodes);
+    run = [];
+  };
+  segs.forEach((s, k) => {
+    if (s.i && !s.s) run.push([s, k]);
+    else {
+      flush();
+      out.push(renderSeg(s, k));
+    }
   });
-  return <>{parts}</>;
+  flush();
+  return <>{out}</>;
 }
 
 export function SpeakButton({ text }: { text: string }) {
@@ -116,7 +117,7 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                       <tr key={j}>
                         {r.map((c, k) => (
                           <td key={k}>
-                            <Rich text={c} />
+                            <Rich text={c} whole />
                           </td>
                         ))}
                       </tr>

@@ -1,0 +1,41 @@
+{
+ "fragments": {
+  "der Advent": "l'Avent",
+  "Karneval / Fasching": "le carnaval",
+  "Ostern": "Pâques",
+  "Osterhase": "lapin de Pâques",
+  "Tag der Deutschen Einheit": "Jour de l'unité allemande",
+  "Sankt Martin": "la Saint-Martin",
+  "Nikolaus": "la Saint-Nicolas / saint Nicolas",
+  "Heiligabend": "la veille de Noël, le réveillon de Noël",
+  "die Bescherung": "la distribution des cadeaux (le soir de Noël)",
+  "Silvester": "la Saint-Sylvestre, le réveillon du Nouvel An",
+  "Guten Rutsch!": "Bon réveillon ! / Bonne fin d'année !",
+  "Frohes neues Jahr!": "Bonne année !",
+  "der Weihnachtsmann": "le père Noël",
+  "das Christkind": "l'enfant Jésus (qui apporte les cadeaux)",
+  "an": "à, le (fête d'un jour : an Silvester)",
+  "zu Weihnachten / Ostern": "à Noël / à Pâques",
+  "an Silvester": "à la Saint-Sylvestre",
+  "im Advent": "pendant l'Avent",
+  "am 24. Dezember": "le 24 décembre",
+  "Weihnachten": "Noël",
+  "Wo feierst du Weihnachten?": "Où fêtes-tu Noël ?"
+ },
+ "sans": [
+  "février (ou début mars)",
+  "costumes, défilés, surtout à Cologne, Mayence et Düsseldorf",
+  "mars ou avril",
+  "œufs peints, les enfants cherchent les œufs du Osterhase (lapin de Pâques)",
+  "3 octobre",
+  "fête nationale (réunification de 1990)",
+  "11 novembre",
+  "les enfants défilent le soir avec des lanternes",
+  "6 décembre",
+  "les enfants trouvent des friandises dans leurs bottes",
+  "24 décembre",
+  "on ouvre les cadeaux le soir (die Bescherung)",
+  "31 décembre",
+  "fête et feu d'artifice à minuit"
+ ]
+}

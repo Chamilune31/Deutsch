@@ -1,0 +1,21 @@
+{
+ "fragments": {
+  "vom zwölften bis zum vierzehnten Dezember": "du douze au quatorze décembre",
+  "vom / am / bis zum": "du / le / jusqu'au"
+ },
+ "sans": [],
+ "lines": [
+  "Hôtel Seeblick à Constance, bonjour ! Je m'appelle Peters. Que puis-je faire pour vous ?",
+  "Bonjour ! Je voudrais réserver une chambre, du douze au quatorze décembre.",
+  "Volontiers. Pour combien de personnes ?",
+  "Pour deux personnes. Vous avez encore une chambre double de libre ?",
+  "Un instant, s'il vous plaît… Oui, nous avons encore une chambre double avec vue sur le lac. Elle coûte cent vingt euros la nuit.",
+  "Le petit-déjeuner est-il compris dans le prix ?",
+  "Oui, le petit-déjeuner est inclus. Il est servi de sept à dix heures.",
+  "Très bien. Y a-t-il aussi un parking ? Nous venons en voiture.",
+  "Oui, nous avons un parking souterrain. Il coûte dix euros par jour.",
+  "Pas de problème. Alors je prends la chambre. Mais nous n'arriverons sans doute que vers vingt et une heures. Est-ce que ça va ?",
+  "Bien sûr, la réception est ouverte jusqu'à minuit. Puis-je encore avoir votre nom et votre adresse e-mail ?",
+  "Volontiers. Je m'appelle Léa Martin. J'épelle : M – A – R – T – I – N."
+ ]
+}

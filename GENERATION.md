@@ -45,6 +45,10 @@ Le site débloque un créneau tous les `intervalDays` jours à partir de `startD
      prendre le premier sujet de `a_venir` dans `docs/programme.json`, créer le pack avec `release = maxRelease + 1`,
      puis déplacer le sujet vers `faits` (en y mettant l'id du pack).
 3. Si `a_venir` d'une section est vide, proposer 5 nouveaux sujets cohérents (A2 → B1, utiles pour une étudiante en école de commerce) et les ajouter.
+4. Pour **chaque nouveau pack** (y compris les packs « cours » de l'étape 2), écrire `src/content/traductions/<id>.json`
+   (format dans FORMAT-CONTENU.md, « Traductions des leçons ») : `npm run traductions -- <id>` liste les passages allemands
+   à traduire ; traduire aussi chaque paragraphe de lecture et chaque réplique d'écoute. Si l'on corrige un passage
+   allemand d'une leçon existante, mettre la clé correspondante à jour.
 
 Rappels de contenu :
 - Grammaire : leçon claire (tableaux, exemples traduits, pièges pour francophones), 8 `exercises` + 8 `exam` variés (mcq, gap, cloze, translate, order).

@@ -1,0 +1,21 @@
+{
+ "fragments": {
+  "haben": "avoir",
+  "sein": "être",
+  "fahren (aller en véhicule)": "aller (en véhicule), conduire",
+  "gefahren": "allé / conduit (participe passé de fahren)",
+  "gehen (aller à pied)": "aller (à pied)",
+  "gegangen": "allé (participe passé de gehen)",
+  "bleiben (rester)": "rester",
+  "geblieben": "resté (participe passé de bleiben)",
+  "besichtigen (visiter)": "visiter",
+  "besichtigt": "visité (participe passé de besichtigen)",
+  "essen (manger)": "manger",
+  "gegessen": "mangé (participe passé de essen)",
+  "treffen (retrouver)": "retrouver, rencontrer",
+  "getroffen": "retrouvé, rencontré (participe passé de treffen)",
+  "Zuerst, Danach, Am Abend, Leider…": "D'abord, Ensuite, Le soir, Malheureusement…",
+  "Danach haben wir …": "Ensuite, nous avons…"
+ },
+ "sans": []
+}

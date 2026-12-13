@@ -1,0 +1,29 @@
+{
+ "fragments": {
+  "nicht": "ne… pas",
+  "Ich esse nicht. Das ist nicht teuer. Ich sehe den Film nicht.": "Je ne mange pas. Ce n'est pas cher. Je ne regarde pas le film.",
+  "kein (= k + ein)": "pas de, aucun (= k + ein)",
+  "Ich habe kein Geld. Das ist keine gute Idee.": "Je n'ai pas d'argent. Ce n'est pas une bonne idée.",
+  "kein": "pas de, aucun",
+  "keine": "pas de, aucune",
+  "keinen": "pas de, aucun (accusatif masculin / datif pluriel)",
+  "keinem": "(à) aucun (datif masculin / neutre)",
+  "keiner": "(à) aucune (datif / génitif féminin)",
+  "keinen (+ -n)": "(à) aucun(e)s (datif pluriel)",
+  "keines (+ -s)": "d'aucun (génitif masculin / neutre)",
+  "ich gehe mit einem Auto": "je vais avec une voiture",
+  "Ich fahre mit dem Auto": "Je vais en voiture",
+  "fahren": "aller (en véhicule), conduire",
+  "Ich schlafe nicht.": "Je ne dors pas.",
+  "Das ist nicht schön. Ich gehe nicht ins Kino.": "Ce n'est pas beau. Je ne vais pas au cinéma.",
+  "Ich kann nicht kommen. Ich habe nicht geschlafen. Ich rufe dich nicht an.": "Je ne peux pas venir. Je n'ai pas dormi. Je ne t'appelle pas."
+ },
+ "sans": [
+  "un verbe, un adjectif, un adverbe, un nom avec article défini ou possessif",
+  "un nom sans article ou avec article indéfini",
+  "Nominatif",
+  "Accusatif",
+  "Datif",
+  "Génitif"
+ ]
+}

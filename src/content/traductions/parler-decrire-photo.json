@@ -1,0 +1,24 @@
+{
+ "fragments": {
+  "Auf dem Foto sieht man …": "Sur la photo, on voit …",
+  "Vielleicht …": "Peut-être …",
+  "Ich glaube, dass …": "Je crois que …",
+  "Das erinnert mich an …": "Ça me rappelle …",
+  "Bei uns …": "Chez nous …",
+  "im Vordergrund": "au premier plan",
+  "Im Vordergrund steht ein Tisch.": "Au premier plan, il y a une table.",
+  "im Hintergrund": "à l'arrière-plan",
+  "Im Hintergrund sieht man einen Kellner.": "À l'arrière-plan, on voit un serveur.",
+  "in der Mitte": "au milieu",
+  "In der Mitte sitzt die Großmutter.": "Au milieu est assise la grand-mère.",
+  "links / rechts": "à gauche / à droite",
+  "Links lacht der Vater.": "À gauche, le père rit.",
+  "Vor ihr steht ein Kuchen.": "Devant elle, il y a un gâteau.",
+  "Links sitzt der Vater.": "À gauche est assis le père.",
+  "wo?": "où ?",
+  "am Tisch, vor dem Fenster": "à table, devant la fenêtre"
+ },
+ "sans": [
+  "vor / neben + datif"
+ ]
+}

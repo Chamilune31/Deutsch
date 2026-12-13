@@ -1,0 +1,26 @@
+{
+ "fragments": {
+  "denken → dachte → gedacht": "penser → pensais → pensé",
+  "bringen": "apporter",
+  "brachte": "apportais / apportait (prétérit)",
+  "gebracht": "apporté",
+  "denken": "penser",
+  "dachte": "pensais / pensait (prétérit)",
+  "gedacht": "pensé",
+  "kennen": "connaître",
+  "kannte": "connaissais / connaissait (prétérit)",
+  "gekannt": "connu",
+  "nennen": "nommer, appeler",
+  "nannte": "nommais / nommait (prétérit)",
+  "genannt": "nommé, appelé",
+  "rennen": "courir",
+  "rannte": "courais / courait (prétérit)",
+  "ist gerannt": "a couru",
+  "wissen": "savoir",
+  "wusste": "savais / savait (prétérit)",
+  "gewusst": "su",
+  "ich kenne, du kennst, er kennt": "je connais, tu connais, il connaît",
+  "ich weiß": "je sais"
+ },
+ "sans": []
+}

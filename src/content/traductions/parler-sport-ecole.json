@@ -1,0 +1,19 @@
+{
+ "fragments": {
+  "Ich möchte heute über das Thema … sprechen. Zuerst erzähle ich …, dann …, am Ende …": "Aujourd'hui, je voudrais parler du thème … D'abord, je raconte …, puis …, à la fin …",
+  "Als ich in der Schule war, hatte ich Sport nicht besonders gern.": "Quand j'étais à l'école, je n'aimais pas particulièrement le sport.",
+  "In Frankreich haben Schüler im Collège drei bis vier Stunden Sport pro Woche.": "En France, les élèves ont trois à quatre heures de sport par semaine au collège.",
+  "Ein Vorteil ist, dass … / Ein Nachteil ist, dass …": "Un avantage, c'est que … / Un inconvénient, c'est que …",
+  "Meiner Meinung nach ist … Vielen Dank für Ihre Aufmerksamkeit!": "À mon avis, … est … Merci beaucoup pour votre attention !",
+  "Meiner Meinung nach": "À mon avis",
+  "Einerseits": "D'un côté",
+  "Außerdem": "En outre, de plus",
+  "Meiner Meinung nach ist Sport wichtig": "À mon avis, le sport est important",
+  "obwohl": "bien que",
+  "dass": "que"
+ },
+ "sans": [
+  "verbe en 2e position",
+  "dass → verbe à la fin"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "fragments": {
+  "getrunken, gegessen, genommen, geschnitten": "bu, mangé, pris, coupé",
+  "essen": "manger",
+  "du isst / er isst": "tu manges / il mange",
+  "aß": "mangea, mangeait (prétérit de essen)",
+  "hat gegessen": "a mangé",
+  "nehmen": "prendre",
+  "du nimmst / er nimmt": "tu prends / il prend",
+  "nahm": "prit, prenait (prétérit de nehmen)",
+  "hat genommen": "a pris",
+  "trinken": "boire",
+  "du trinkst / er trinkt": "tu bois / il boit",
+  "trank": "but, buvait (prétérit de trinken)",
+  "hat getrunken": "a bu",
+  "schneiden": "couper",
+  "du schneidest / er schneidet": "tu coupes / il coupe",
+  "schnitt": "coupa, coupait (prétérit de schneiden)",
+  "hat geschnitten": "a coupé",
+  "du": "tu",
+  "er/sie/es": "il / elle / (neutre)",
+  "du isst, er nimmt": "tu manges, il prend",
+  "du isst": "tu manges",
+  "nimmst": "(tu) prends",
+  "backen": "faire cuire au four, faire (un gâteau, du pain)",
+  "du backst, sie backte": "tu fais cuire, elle faisait cuire",
+  "gebacken": "cuit au four (participe passé de backen)",
+  "du bäckst, er bäckt": "tu fais cuire, il fait cuire (forme ancienne)"
+ },
+ "sans": []
+}

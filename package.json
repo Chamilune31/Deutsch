@@ -10,7 +10,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "predev": "node scripts/copy-pyodide.mjs"
+    "predev": "node scripts/copy-pyodide.mjs",
+    "traductions": "tsx scripts/traductions.ts"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.0",

@@ -1,0 +1,33 @@
+{
+ "fragments": {
+  "Der Film ist neu": "Le film est nouveau",
+  "der neue Film": "le nouveau film",
+  "die neue Jacke": "la nouvelle veste",
+  "das neue Auto": "la nouvelle voiture",
+  "die neuen Schuhe": "les nouvelles chaussures",
+  "den neuen Film": "le nouveau film (accusatif)",
+  "dem neuen Film": "au nouveau film (datif)",
+  "der neuen Jacke": "à la nouvelle veste (datif)",
+  "dem neuen Auto": "à la nouvelle voiture (datif)",
+  "den neuen Schuhen": "aux nouvelles chaussures (datif)",
+  "ein neuer Film": "un nouveau film",
+  "eine neue Jacke": "une nouvelle veste",
+  "ein neues Auto": "une nouvelle voiture",
+  "keine neuen Schuhe": "pas de nouvelles chaussures",
+  "einen neuen Film": "un nouveau film (accusatif)",
+  "einem neuen Film": "à un nouveau film (datif)",
+  "einer neuen Jacke": "à une nouvelle veste (datif)",
+  "einem neuen Auto": "à une nouvelle voiture (datif)",
+  "keinen neuen Schuhen": "à aucune nouvelle chaussure (datif)",
+  "ein": "un (article indéfini)",
+  "kalter Kaffee": "du café froid",
+  "frische Milch": "du lait frais",
+  "kaltes Wasser": "de l'eau froide",
+  "Ich trinke schwarzen Kaffee.": "Je bois du café noir."
+ },
+ "sans": [
+  "Nominatif",
+  "Accusatif",
+  "Datif"
+ ]
+}

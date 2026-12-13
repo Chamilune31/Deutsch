@@ -1,0 +1,29 @@
+{
+ "fragments": {
+  "Stellenanzeige": "l'offre d'emploi, l'annonce",
+  "Wir sind … / Über uns": "Nous sommes … / À propos de nous",
+  "Ihre Aufgaben": "Vos missions",
+  "Ihr Profil": "Votre profil",
+  "Wir bieten": "Nous offrons",
+  "die Vergütung": "la rémunération, la gratification",
+  "Bewerbung": "la candidature",
+  "Sie helfen bei …": "Vous aidez à …",
+  "von Vorteil": "un plus, un atout",
+  "Voraussetzung": "la condition requise, le prérequis"
+ },
+ "sans": [
+  "l'entreprise : secteur, taille, ville",
+  "les missions du stagiaire",
+  "les études, les langues, les qualités demandées",
+  "la rémunération (die Vergütung), les avantages",
+  "comment et jusqu'à quand postuler"
+ ],
+ "paragraphs": [
+  "GreenBox GmbH est une jeune entreprise de Fribourg-en-Brisgau qui compte 45 collaboratrices et collaborateurs. Nous vendons des emballages durables pour les produits alimentaires – en Allemagne, en Autriche et en Suisse. Pour notre équipe marketing, nous recherchons à partir du 1er mars 2027 une ou un stagiaire pour six mois.",
+  "Vos missions\n– Vous gérez nos réseaux sociaux et rédigez de courts textes pour Instagram et LinkedIn.\n– Vous aidez à organiser deux salons professionnels à Francfort et à Vienne.\n– Vous analysez les résultats de nos campagnes en ligne et les présentez à l'équipe une fois par mois.",
+  "Votre profil\n– Vous étudiez la gestion, le marketing ou la communication.\n– Vous parlez bien allemand (au moins B1) et très bien anglais. Des connaissances en français sont un plus, car nous voulons bientôt vendre nos produits en France aussi.\n– Vous aimez travailler en équipe et avez des idées créatives.",
+  "Nous offrons\n– une rémunération de 1 000 euros par mois\n– des horaires flexibles et un jour de télétravail par semaine\n– votre propre ordinateur portable et un abonnement gratuit pour le bus et le train\n– une équipe sympathique et des entretiens de feedback réguliers",
+  "",
+  "Intéressé(e) ? Alors envoyez votre CV et une courte lettre de motivation par e-mail avant le 15 janvier à Mme Sabine Keller, du service des ressources humaines. Indiquez aussi à partir de quand vous pouvez commencer. Pour toute question, Mme Keller est joignable par téléphone du lundi au jeudi, de 9 h à 12 h."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "fragments": {
+  "in der Stadt wohnen": "habiter en ville",
+  "in die Stadt ziehen": "s'installer en ville",
+  "auf dem Land leben": "vivre à la campagne",
+  "aufs Land ziehen": "s'installer à la campagne",
+  "in einem Dorf aufwachsen": "grandir dans un village",
+  "in ein Dorf ziehen": "s'installer dans un village",
+  "auf dem Land": "à la campagne (lieu)",
+  "aufs Land": "à la campagne (direction)",
+  "in der Kampagne": "dans la campagne (publicitaire / électorale)",
+  "die Kampagne": "la campagne (publicitaire, électorale)"
+ },
+ "sans": [
+  "la ville",
+  "la campagne",
+  "le village"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "fragments": {
+  "deshalb, trotzdem, außerdem, sonst…": "c'est pourquoi, quand même, en plus, sinon…",
+  "also": "donc, alors",
+  "auch": "aussi",
+  "Ich komme auch.": "Je viens aussi.",
+  "denn, aber, und": "car, mais, et",
+  "weil, obwohl": "parce que, bien que",
+  "deshalb, trotzdem": "c'est pourquoi, quand même",
+  "Ich lerne viel, weil ich die Prüfung bestehen will.": "J'étudie beaucoup parce que je veux réussir l'examen.",
+  "Obwohl ich müde bin, gehe ich zur Party.": "Bien que je sois fatigué(e), je vais à la fête.",
+  "Ich lerne viel, denn ich will die Prüfung bestehen.": "J'étudie beaucoup, car je veux réussir l'examen.",
+  "Ich bin müde, aber ich gehe zur Party.": "Je suis fatigué(e), mais je vais à la fête.",
+  "Ich will die Prüfung bestehen, deshalb lerne ich viel.": "Je veux réussir l'examen, c'est pourquoi j'étudie beaucoup.",
+  "Ich bin müde, trotzdem gehe ich zur Party.": "Je suis fatigué(e), je vais quand même à la fête.",
+  "weil": "parce que",
+  "denn": "car",
+  "deshalb": "c'est pourquoi, donc",
+  "Ich lerne viel, weil ich die Prüfung bestehen will": "J'étudie beaucoup parce que je veux réussir l'examen",
+  "deshalb bleibe ich": "c'est pourquoi je reste",
+  "trotzdem gehen wir": "nous y allons quand même",
+  "Ich bin deshalb zu Hause geblieben.": "C'est pour ça que je suis resté(e) à la maison.",
+  "Wir gehen trotzdem spazieren.": "Nous allons quand même nous promener.",
+  "trotzdem": "quand même, malgré tout",
+  "trotz": "malgré",
+  "trotz des Regens": "malgré la pluie",
+  "Ich habe kein Auto, deshalb fahre ich mit dem Rad.": "Je n'ai pas de voiture, c'est pourquoi je me déplace à vélo.",
+  "Das Essen war teuer, trotzdem waren wir zufrieden.": "Le repas était cher, nous étions quand même contents.",
+  "Der Job ist interessant. Außerdem verdient man gut.": "Le travail est intéressant. En plus, on gagne bien sa vie.",
+  "Nimm eine Jacke mit, sonst frierst du.": "Prends une veste, sinon tu vas avoir froid.",
+  "Der Zug fällt aus, also nehmen wir den Bus.": "Le train est annulé, donc nous prenons le bus.",
+  "Zuerst lerne ich, danach treffe ich Freunde.": "D'abord je révise, ensuite je retrouve des amis."
+ },
+ "sans": [
+  "Subordonnant (verbe à la fin)",
+  "Coordination (position 0)",
+  "Adverbe (inversion)"
+ ]
+}

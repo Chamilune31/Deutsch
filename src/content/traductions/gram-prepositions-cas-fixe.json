@@ -1,0 +1,24 @@
+{
+ "fragments": {
+  "nach": "à, vers (ville, pays) ; après",
+  "nach Berlin": "à Berlin (direction)",
+  "nach Hause": "à la maison (direction : rentrer chez soi)",
+  "zu": "à, chez, vers",
+  "zum Bäcker, zur Uni": "chez le boulanger, à la fac"
+ },
+ "sans": [
+  "aus (de, hors de)",
+  "durch (à travers)",
+  "bei (chez, près de)",
+  "für (pour)",
+  "mit (avec, en)",
+  "gegen (contre)",
+  "nach (après, vers)",
+  "ohne (sans)",
+  "seit (depuis)",
+  "um (autour de, à … heures)",
+  "von (de, par)",
+  "bis (jusqu'à)",
+  "zu (chez, à, vers)"
+ ]
+}

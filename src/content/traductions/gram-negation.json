@@ -1,0 +1,23 @@
+{
+ "fragments": {
+  "ein": "un / une",
+  "kein": "pas de (masculin, neutre)",
+  "keine": "pas de (féminin, pluriel)",
+  "keinen": "pas de (accusatif masculin)",
+  "keinem": "pas de (datif masculin, neutre)",
+  "keiner": "pas de (datif féminin)",
+  "Ich komme heute nicht.": "Je ne viens pas aujourd'hui.",
+  "Das ist nicht teuer.": "Ce n'est pas cher.",
+  "Ich wohne nicht in Berlin.": "Je n'habite pas à Berlin.",
+  "Ich kann nicht schwimmen. Ich habe nicht geschlafen.": "Je ne sais pas nager. Je n'ai pas dormi.",
+  "sondern": "mais (au contraire), mais plutôt",
+  "Das ist kein Tee, sondern Kaffee": "Ce n'est pas du thé, mais du café.",
+  "doch": "si (réponse positive à une question négative)",
+  "Kommst du nicht? — Doch!": "Tu ne viens pas ? — Si !"
+ },
+ "sans": [
+  "Nominatif",
+  "Accusatif",
+  "Datif"
+ ]
+}

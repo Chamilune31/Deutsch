@@ -1,0 +1,13 @@
+{
+ "fragments": {
+  "Sehr geehrte Damen und Herren,": "Madame, Monsieur,",
+  "Sehr geehrte Frau Weber, / Sehr geehrter Herr Weber,": "Madame Weber, / Monsieur Weber,",
+  "Könnten Sie mir… ?": "Pourriez-vous me… ?",
+  "Ich würde gern wissen, ob…": "J'aimerais savoir si…",
+  "Mit freundlichen Grüßen": "Cordialement / Veuillez agréer mes salutations distinguées",
+  "ob": "si (question indirecte)",
+  "wann, wie viel": "quand, combien",
+  "Ich würde gern wissen, wann der Kurs beginnt.": "J'aimerais savoir quand le cours commence."
+ },
+ "sans": []
+}

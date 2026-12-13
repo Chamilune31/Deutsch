@@ -1,0 +1,23 @@
+{
+ "fragments": {
+  "der Wetterbericht": "le bulletin météo",
+  "Freitag – Samstag – Sonntag": "vendredi – samedi – dimanche",
+  "Es wird kälter": "Il va faire plus froid",
+  "Es wird warm": "Il va faire chaud",
+  "Morgen regnet es.": "Demain, il pleut."
+ },
+ "sans": [],
+ "lines": [
+  "Et maintenant, comme chaque vendredi, la météo du week-end. Bonjour Sophie, qu'est-ce qui nous attend ?",
+  "Bonjour Tom ! Aujourd'hui, malheureusement, le temps reste gris et humide. Dans tout le nord, il pleut régulièrement, et le vent est assez fort.",
+  "Et quelle température fera-t-il aujourd'hui ?",
+  "Pas très chaud : les températures sont comprises entre sept et neuf degrés. La nuit, il peut même y avoir une tempête sur la côte.",
+  "Ça n'a pas l'air agréable. Est-ce que ça ira mieux samedi ?",
+  "Oui, samedi, la pluie s'arrête dans la matinée. L'après-midi, le soleil sort même – parfait pour une promenade au bord de l'Elbe.",
+  "Voilà enfin une bonne nouvelle ! Et dimanche ?",
+  "Dimanche, il fera plus froid. Le matin, il y aura du brouillard, et les températures tomberont entre deux et quatre degrés. Dans la nuit de dimanche à lundi, il peut même geler.",
+  "Donc il ne faut pas oublier la veste d'hiver ?",
+  "Exactement ! Et ceux qui prennent la voiture lundi matin devront être prudents, car les routes peuvent être glissantes.",
+  "Merci, Sophie ! Bon week-end à vous tous !"
+ ]
+}
