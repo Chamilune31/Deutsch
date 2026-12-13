@@ -1,0 +1,195 @@
+{
+  "id": "de-cloud-azure",
+  "track": "de",
+  "order": 12,
+  "title": "Une plateforme data sur Azure : stockage, ingestion, calcul",
+  "summary": "Comment Azure range ses ressources, quelles briques forment une plateforme de données (ADLS Gen2, Data Factory, Event Hubs, Databricks, Fabric, Power BI) et comment on les sécurise sans mot de passe.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "azure",
+      "where": "Les pages « Vue d’ensemble » de chaque service cité, puis les architectures de référence analytiques de l’Architecture Center"
+    },
+    {
+      "book": "fode",
+      "where": "Le chapitre sur le choix des technologies : cloud, services gérés ou à administrer, coûts"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Les leçons précédentes décrivent des idées valables partout : lac de données, médaillon, Spark, streaming, orchestration. Dans une entreprise, ces idées prennent la forme de **services d’un fournisseur cloud**. Cette leçon fait la correspondance avec Azure. La page **Azure** de l’application détaille chaque service, avec ses usages et ses pièges."
+    },
+    {
+      "type": "h",
+      "text": "Comment Azure range les ressources"
+    },
+    {
+      "type": "schema",
+      "schema": "azure-organisation"
+    },
+    {
+      "type": "p",
+      "text": "Retiens la chaîne **tenant → abonnement → groupe de ressources → ressource**. Les droits (RBAC) et les règles (Azure Policy) se posent à n’importe quel niveau et descendent vers tout ce qu’il contient. En pratique, une équipe data reçoit un groupe de ressources par projet et par environnement, par exemple `rg-ventes-dev` et `rg-ventes-prod`."
+    },
+    {
+      "type": "table",
+      "head": ["Modèle", "Tu gères", "Exemples sur Azure"],
+      "rows": [
+        ["IaaS (infrastructure)", "Le système, les mises à jour, le logiciel", "Machines virtuelles"],
+        ["PaaS (plateforme)", "Ton code, tes données, la configuration", "Azure SQL, Data Factory, Databricks, Container Apps, AI Search"],
+        ["SaaS (logiciel)", "Tes données et l’usage", "Microsoft Fabric, Power BI"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les briques d’une plateforme data"
+    },
+    {
+      "type": "schema",
+      "schema": "azure-data"
+    },
+    {
+      "type": "table",
+      "head": ["Étape du cycle de vie", "Service Azure", "Ce qu’il apporte"],
+      "rows": [
+        ["Stockage", "Azure Data Lake Storage Gen2", "Un lac avec de vrais dossiers et des droits par dossier, lu par Spark ; zones bronze, silver, gold"],
+        ["Ingestion par lots", "Azure Data Factory (ou Data Factory dans Fabric)", "Connecteurs vers les sources, pipelines planifiées, orchestration"],
+        ["Ingestion en flux", "Azure Event Hubs", "Un journal d’événements partitionné, compatible avec les clients Kafka"],
+        ["Transformation", "Azure Databricks ou Spark dans Fabric", "Spark, tables Delta, catalogue (Unity Catalog ou OneLake)"],
+        ["Service et restitution", "Entrepôt Fabric, Azure SQL, Power BI", "SQL pour les analystes, tableaux de bord pour les métiers"]
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "code": "# Notebook Databricks : bronze → silver\nchemin = \"abfss://bronze@stventesprod.dfs.core.windows.net/erp/commandes/\"\ncommandes = spark.read.format(\"parquet\").load(chemin)\n\n(commandes\n   .dropDuplicates([\"id_commande\"])\n   .filter(\"montant IS NOT NULL\")\n   .write.format(\"delta\").mode(\"overwrite\")\n   .saveAsTable(\"ventes.silver.commandes\"))   # catalogue.schéma.table",
+      "caption": "Le chemin abfss:// désigne un conteneur d’un compte ADLS Gen2 ; l’accès passe par l’identité du cluster, pas par une clé dans le code"
+    },
+    {
+      "type": "tip",
+      "text": "**Databricks ou Fabric ?** Les deux font du Spark sur des tables Delta. Fabric est un produit tout-en-un (SaaS) très intégré à Power BI et à Microsoft 365, facturé à la capacité. Databricks est une plateforme plus ouverte et plus fine à régler, présente sur les trois grands clouds. Synapse, plus ancien, reste supporté mais Microsoft oriente ses clients vers Fabric."
+    },
+    {
+      "type": "h",
+      "text": "Sécuriser sans mot de passe"
+    },
+    {
+      "type": "schema",
+      "schema": "azure-securite"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Identité managée + RBAC** : la Data Factory ou le cluster se connecte au lac avec sa propre identité, à laquelle on donne le rôle le plus petit possible (par exemple « Contributeur aux données Blob du stockage » sur un seul compte).",
+        "**Key Vault** pour les secrets qui restent (mot de passe d’une API externe) : jamais dans le code ni dans Git.",
+        "**Points de terminaison privés** et accès public désactivé pour les données de production.",
+        "**Infrastructure as code** (Bicep ou Terraform) : dev et prod identiques, chaque changement relu."
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "bicep",
+      "code": "resource lac 'Microsoft.Storage/storageAccounts@2023-05-01' = {\n  name: 'stventesdev001'\n  location: resourceGroup().location\n  kind: 'StorageV2'\n  sku: {\n    name: 'Standard_ZRS'            // 3 copies réparties sur 3 zones\n  }\n  properties: {\n    isHnsEnabled: true              // espace de noms hiérarchique = ADLS Gen2\n    allowBlobPublicAccess: false\n    publicNetworkAccess: 'Disabled' // accès seulement par point de terminaison privé\n    minimumTlsVersion: 'TLS1_2'\n  }\n}",
+      "caption": "Un lac de données décrit en Bicep : le même fichier crée l’environnement de dev et celui de prod"
+    },
+    {
+      "type": "warn",
+      "text": "Les coûts du cloud viennent surtout de ce qui **tourne sans servir** : un cluster interactif oublié, un pool SQL jamais mis en pause, une machine virtuelle arrêtée mais pas désallouée. Pose un budget avec alerte dans Cost Management dès le premier jour."
+    },
+    {
+      "type": "h",
+      "text": "Et pour l’IA ?"
+    },
+    {
+      "type": "p",
+      "text": "La même logique s’applique à un assistant qui répond à partir des documents de l’entreprise : le stockage Blob garde les documents, **Azure AI Search** les indexe, **Microsoft Foundry** héberge le modèle de langage et le modèle d’embeddings, une API en conteneur orchestre le tout. Le schéma « Assistant IA (RAG) » de la page Azure montre chaque étape."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Hiérarchie : tenant Entra ID → (groupe d’administration) → abonnement → groupe de ressources → ressource ; droits et règles hérités vers le bas.",
+        "Plateforme data type : ADLS Gen2 (bronze, silver, gold) + Data Factory et Event Hubs pour l’ingestion + Databricks ou Fabric pour Spark + Power BI.",
+        "Synapse reste supporté, mais la direction de Microsoft est Fabric.",
+        "Sécurité : identité managée + RBAC plutôt que des clés ; Key Vault pour le reste ; points de terminaison privés pour la production.",
+        "Coûts : arrêter ce qui ne sert pas et poser des budgets."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dans quel ordre Azure range-t-il les éléments, du plus large au plus précis ?",
+      "options": [
+        "Tenant, abonnement, groupe de ressources, ressource",
+        "Abonnement, tenant, ressource, groupe de ressources",
+        "Groupe de ressources, abonnement, tenant, ressource",
+        "Région, ressource, abonnement, tenant"
+      ],
+      "answer": 0,
+      "why": "Le tenant Entra ID contient les abonnements, qui contiennent des groupes de ressources, qui contiennent les ressources."
+    },
+    {
+      "q": "Quel service choisir pour stocker un lac de données en zones bronze, silver et gold lu par Spark ?",
+      "options": [
+        "Un compte de stockage avec espace de noms hiérarchique (ADLS Gen2)",
+        "Azure Key Vault",
+        "Azure Cosmos DB",
+        "Azure Functions"
+      ],
+      "answer": 0,
+      "why": "ADLS Gen2 apporte de vrais dossiers, des droits par dossier et des performances adaptées à Spark."
+    },
+    {
+      "q": "Une Data Factory doit lire le lac de données. Quelle est la meilleure façon de lui donner l’accès ?",
+      "options": [
+        "Son identité managée, avec un rôle RBAC sur le compte de stockage",
+        "Copier la clé du compte de stockage dans la pipeline",
+        "Rendre le conteneur public",
+        "Utiliser le compte personnel d’une data engineer"
+      ],
+      "answer": 0,
+      "why": "Pas de secret à stocker ni à faire tourner, et un droit limité au strict nécessaire."
+    },
+    {
+      "q": "Des clics de site web arrivent en continu, des milliers par seconde. Quel service les reçoit ?",
+      "options": ["Azure Event Hubs", "Azure Data Factory", "Power BI", "Azure Policy"],
+      "answer": 0,
+      "why": "Event Hubs est un journal d’événements partitionné, proche de Kafka ; Data Factory travaille par lots."
+    },
+    {
+      "q": "À quoi sert un point de terminaison privé sur un compte de stockage ?",
+      "options": [
+        "Lui donner une adresse dans le réseau virtuel pour pouvoir couper l’accès depuis Internet",
+        "Accélérer l’écriture des fichiers",
+        "Chiffrer les données",
+        "Réduire le prix du stockage"
+      ],
+      "answer": 0,
+      "why": "Avec l’accès public désactivé, seules les ressources du réseau privé peuvent joindre le service."
+    },
+    {
+      "q": "Le budget d’un projet explose alors que personne ne lance de traitement. Quelle est la cause la plus probable ?",
+      "options": [
+        "Une ressource qui tourne sans servir (cluster interactif, pool SQL ou machine virtuelle non arrêtés)",
+        "Le nombre de groupes de ressources",
+        "Les attributions de rôles RBAC",
+        "Les stratégies Azure Policy"
+      ],
+      "answer": 0,
+      "why": "Groupes de ressources, RBAC et Policy sont gratuits ; le calcul allumé est facturé à l’heure."
+    },
+    {
+      "q": "Quelle affirmation sur Azure Synapse Analytics est juste fin 2026 ?",
+      "options": [
+        "Il reste supporté, mais Microsoft oriente les nouveaux projets vers Microsoft Fabric",
+        "Il a été supprimé et ne fonctionne plus",
+        "C’est le nouveau nom de Power BI",
+        "Il remplace Azure Data Factory"
+      ],
+      "answer": 0,
+      "why": "Aucun retrait global n’est annoncé ; Microsoft propose des assistants pour migrer pipelines, Spark et entrepôt vers Fabric."
+    }
+  ],
+  "updatedAt": "2026-12-13"
+}

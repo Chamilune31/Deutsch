@@ -159,12 +159,26 @@ export const BOOKS: Book[] = [
     free: true,
     kind: 'doc',
   },
+  {
+    id: 'azure',
+    title: 'Documentation Microsoft Azure (Microsoft Learn) et Azure Architecture Center',
+    authors: 'Microsoft',
+    publisher: 'learn.microsoft.com',
+    year: 'mise à jour continue',
+    tracks: ['de', 'ia'],
+    level: 'debutant',
+    why: 'La source officielle sur chaque service Azure : rôle, limites, tarification, bonnes pratiques. L’Architecture Center propose des architectures de référence (plateforme data, applications d’IA).',
+    readFirst: 'Les pages « Vue d’ensemble » de chaque service, puis les architectures de référence « analytics » et « AI » de l’Architecture Center.',
+    url: 'https://learn.microsoft.com/azure/architecture/',
+    free: true,
+    kind: 'doc',
+  },
 ];
 
 export const bookById = (id: string) => BOOKS.find((b) => b.id === id);
 
 /** Ordre de lecture conseillé par parcours. */
 export const READING_ORDER: Record<'de' | 'ia', string[]> = {
-  de: ['fode', 'kimball', 'ddia', 'spark', 'kafka', 'streaming', 'iceberg'],
+  de: ['fode', 'kimball', 'ddia', 'spark', 'kafka', 'streaming', 'iceberg', 'azure'],
   ia: ['geron', 'udl', 'raschka', 'aie', 'dmls', 'mcp'],
 };

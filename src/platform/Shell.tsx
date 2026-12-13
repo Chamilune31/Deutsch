@@ -7,6 +7,7 @@ import { getImmo, visible } from '../apps/immobilier/store';
 import { auth } from './auth';
 import { LESSONS } from '../apps/data-ia/content';
 import { TRACKS } from '../apps/data-ia/types';
+import { AZURE_RESOURCES } from '../apps/data-ia/azureData';
 import { APPS, type AppDef } from './apps';
 import { toggleTheme, useTheme } from './theme';
 
@@ -52,6 +53,8 @@ function useSearchIndex(open: boolean): Hit[] {
     hits.push({ kind: 'Immobilier', label: 'Comparer des biens', to: '/immobilier/comparer' });
     hits.push({ kind: 'Réglages', label: 'Paramètres : mot de passe, thème, GitHub, sauvegarde', to: '/parametres' });
     hits.push({ kind: 'Data & IA', label: 'Bibliothèque des ouvrages de référence', to: '/data-ia/bibliotheque' });
+    hits.push({ kind: 'Data & IA', label: 'Azure : les ressources expliquées, avec schémas', to: '/data-ia/azure' });
+    for (const r of AZURE_RESOURCES) hits.push({ kind: 'Data & IA, Azure', label: r.ancienNom ? `${r.nom} (ex-${r.ancienNom})` : r.nom, to: `/data-ia/azure?r=${r.id}` });
     for (const l of LESSONS) hits.push({ kind: `Data & IA, ${TRACKS[l.track].name.toLowerCase()}`, label: l.title, to: `/data-ia/lecon/${l.id}` });
     for (const p of visible(getImmo())) hits.push({ kind: 'Bien immobilier', label: `${p.title} (${p.city || 'ville inconnue'})`, to: `/immobilier/bien/${p.id}` });
     for (const p of STATIC_PACKS) hits.push({ kind: `Allemand, ${SECTION_LABEL[p.section].toLowerCase()}`, label: `${p.title} ${p.topic ? `(${p.topic})` : ''}`, to: g(`/pack/${p.id}`) });

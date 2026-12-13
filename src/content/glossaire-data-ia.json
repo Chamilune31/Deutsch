@@ -1,8 +1,20 @@
 [
  {
+  "terme": "Abonnement Azure",
+  "def": "Compte de facturation et frontière de gestion d’Azure : toute ressource appartient à un abonnement, qui reçoit la facture et porte des quotas.",
+  "lecon": "de-cloud-azure",
+  "en": "subscription"
+ },
+ {
   "terme": "ACID",
   "def": "Garanties d’une transaction : atomicité (tout ou rien), cohérence, isolation entre transactions concurrentes, durabilité après validation.",
   "lecon": "de-replication-partitionnement"
+ },
+ {
+  "terme": "ADLS Gen2",
+  "def": "Compte de stockage Azure avec espace de noms hiérarchique : vrais dossiers, droits par dossier, socle des lacs de données lus par Spark.",
+  "lecon": "de-cloud-azure",
+  "en": "Azure Data Lake Storage Gen2"
  },
  {
   "terme": "Agent",
@@ -233,6 +245,12 @@
   "en": "consumer group"
  },
  {
+  "terme": "Groupe de ressources",
+  "def": "Dossier d’un abonnement Azure qui rassemble les ressources d’un même projet, gérées, protégées et supprimées ensemble.",
+  "lecon": "de-cloud-azure",
+  "en": "resource group"
+ },
+ {
   "terme": "Hallucination",
   "def": "Affirmation fausse mais plausible produite par un modèle de langage.",
   "lecon": "ia-transformers-llm"
@@ -249,6 +267,12 @@
   "lecon": "de-orchestration-qualite"
  },
  {
+  "terme": "Identité managée",
+  "def": "Identité qu’Azure attribue à une ressource (Data Factory, Function…) pour qu’elle se connecte à d’autres services sans mot de passe ni clé.",
+  "lecon": "de-cloud-azure",
+  "en": "managed identity"
+ },
+ {
   "terme": "Impureté de Gini",
   "def": "Mesure du mélange des classes dans un nœud : 1 moins la somme des carrés des proportions ; 0 pour un nœud pur.",
   "lecon": "ia-arbres-ensembles",
@@ -258,6 +282,12 @@
   "terme": "Index",
   "def": "Structure annexe qui permet de retrouver des lignes sans parcourir toute la table ; elle accélère les lectures mais ralentit les écritures.",
   "lecon": "de-index-btree-lsm"
+ },
+ {
+  "terme": "Infrastructure as code",
+  "def": "Décrire les ressources cloud dans des fichiers versionnés (Bicep, Terraform) pour les créer de façon reproductible et relue.",
+  "lecon": "de-cloud-azure",
+  "en": "IaC"
  },
  {
   "terme": "Injection de prompt",
@@ -318,9 +348,20 @@
   "lecon": "de-stockage-olap"
  },
  {
+  "terme": "OneLake",
+  "def": "Lac de données unique de Microsoft Fabric pour toute l’organisation, où les données sont stockées au format Delta.",
+  "lecon": "de-cloud-azure"
+ },
+ {
   "terme": "Parquet",
   "def": "Format de fichier ouvert, en colonnes, compressé et autodescriptif, standard de l’analytique.",
   "lecon": "de-stockage-olap"
+ },
+ {
+  "terme": "Point de terminaison privé",
+  "def": "Adresse IP privée donnée à un service Azure dans un réseau virtuel, qui permet de désactiver son accès depuis Internet.",
+  "lecon": "de-cloud-azure",
+  "en": "private endpoint"
  },
  {
   "terme": "Précision",
@@ -338,6 +379,12 @@
   "def": "Part des cas réellement positifs retrouvés : VP / (VP + FN).",
   "lecon": "ia-evaluer-modele",
   "en": "recall"
+ },
+ {
+  "terme": "RBAC (Azure)",
+  "def": "Contrôle d’accès en fonction du rôle : une attribution associe une identité, un rôle et un périmètre, hérité vers le bas.",
+  "lecon": "de-cloud-azure",
+  "en": "role-based access control"
  },
  {
   "terme": "Registre de schémas",

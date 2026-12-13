@@ -92,3 +92,19 @@ describe('progression', () => {
     expect(statusOf({ quizBest: 3, quizTotal: 6 })).toBe('a-revoir');
   });
 });
+
+import { RES_BY_ID, validateAzure } from './azureData';
+import { SCHEMAS } from './schemaIds';
+import { SCHEMA_STEPS } from './azureSchemas';
+describe('Azure', () => {
+  it('le catalogue est cohérent', () => {
+    expect(validateAzure()).toEqual([]);
+  });
+  it('chaque boîte des schémas renvoie à une ressource du catalogue', () => {
+    const src = readFileSync(join(__dirname, 'azureSchemas.tsx'), 'utf8');
+    const refs = [...src.matchAll(/res="([^"]+)"/g), ...src.matchAll(/\['[^']+', '([a-z-]+)'\]/g)].map((m) => m[1]);
+    expect(refs.length).toBeGreaterThan(30);
+    for (const r of refs) expect(RES_BY_ID.has(r), r).toBe(true);
+    for (const id of Object.keys(SCHEMAS)) expect(SCHEMA_STEPS[id]?.etapes.length, id).toBeGreaterThan(2);
+  });
+});

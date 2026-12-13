@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 const PATHS: Record<string, ReactNode> = {
+  cloud: <path d="M7.5 18.5h9.5a4 4 0 0 0 .55-7.96A5.5 5.5 0 0 0 7 9.2a4.65 4.65 0 0 0 .5 9.3z" />,
   book: (
     <>
       <path d="M5 4.5h5.5A2.5 2.5 0 0 1 13 7v12.5a2 2 0 0 0-2-2H5z" />

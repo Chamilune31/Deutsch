@@ -27,7 +27,8 @@ export type Block =
   | { type: 'tip'; text: string }
   | { type: 'warn'; text: string }
   | { type: 'key'; items: string[] }
-  | { type: 'lab'; lab: string; caption?: string };
+  | { type: 'lab'; lab: string; caption?: string }
+  | { type: 'schema'; schema: string; caption?: string };
 
 export interface Question {
   q: string;

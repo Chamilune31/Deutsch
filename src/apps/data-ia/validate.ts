@@ -1,5 +1,6 @@
 import { bookById } from './books';
 import { LABS } from './labIds';
+import { SCHEMAS } from './schemaIds';
 import type { Block, Lesson } from './types';
 
 /** Vérifie une leçon. Renvoie la liste des problèmes (vide = valide). Utilisé par les tests et par npm run validate. */
@@ -55,6 +56,8 @@ function validateBlock(b: Block): string[] {
       return nonEmpty(b.code) && nonEmpty(b.lang) ? [] : ['code ou langage manquant'];
     case 'lab':
       return LABS[b.lab] ? [] : [`laboratoire inconnu « ${b.lab} »`];
+    case 'schema':
+      return SCHEMAS[b.schema] ? [] : [`schéma inconnu « ${b.schema} »`];
     default:
       return [`type de bloc inconnu`];
   }

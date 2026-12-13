@@ -3,6 +3,9 @@ import type { SqlJsStatic } from 'sql.js';
 import wasmUrl from 'sql.js/dist/sql-wasm.wasm?url';
 import { Icon } from '../../components/Icons';
 import { Lab } from './labs';
+import { useNavigate } from 'react-router-dom';
+import { AzureSchema, SCHEMA_STEPS } from './azureSchemas';
+import { SCHEMAS } from './schemaIds';
 import { qKey, recordAnswers, recordPy, recordQuiz, recordSql, useDataIa } from './progress';
 import { runPython } from './python';
 import type { PyResult } from './pyHarness';
@@ -114,11 +117,37 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
             );
           case 'lab':
             return <Lab key={i} id={b.lab} />;
+          case 'schema':
+            return <SchemaBlock key={i} id={b.schema} caption={b.caption} />;
           default:
             return <Fragment key={i} />;
         }
       })}
     </>
+  );
+}
+
+/** Schéma d'architecture dans une leçon : un clic sur une boîte ouvre la fiche de la ressource. */
+function SchemaBlock({ id, caption }: { id: string; caption?: string }) {
+  const navigate = useNavigate();
+  const steps = SCHEMA_STEPS[id];
+  return (
+    <figure className="di-schema">
+      <figcaption>
+        <span className="di-lab-tag">Schéma</span>
+        <strong>{caption ?? SCHEMAS[id]}</strong>
+      </figcaption>
+      <AzureSchema id={id} onPick={(r) => navigate(`/data-ia/azure?r=${r}`)} />
+      {steps && (
+        <ol className="az-steps">
+          {steps.etapes.map((e) => (
+            <li key={e}>
+              <Inline text={e} />
+            </li>
+          ))}
+        </ol>
+      )}
+    </figure>
   );
 }
 

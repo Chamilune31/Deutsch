@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { validateAll } from '../src/lib/validate';
 import type { Pack } from '../src/lib/types';
 import { validateAllLessons } from '../src/apps/data-ia/validate';
+import { AZURE_RESOURCES, validateAzure } from '../src/apps/data-ia/azureData';
 import type { Lesson } from '../src/apps/data-ia/types';
 import initSqlJs from 'sql.js';
 import { runOn } from '../src/apps/data-ia/sql';
@@ -57,6 +58,7 @@ for (const f of readdirSync(diDir).filter((x) => x.endsWith('.json'))) {
   }
 }
 errs.push(...validateAllLessons(lessons));
+errs.push(...validateAzure());
 const SQL = await initSqlJs();
 let nSql = 0;
 for (const l of lessons)
@@ -71,7 +73,7 @@ for (const l of lessons)
 const t = (k: string) => lessons.filter((l) => l.track === k).length;
 const nPy = lessons.reduce((n, l) => n + (l.python?.length ?? 0), 0);
 const nLab = lessons.reduce((n, l) => n + l.blocks.filter((b) => b.type === 'lab').length, 0);
-console.log(`Data & IA : ${lessons.length} leçons (data engineering ${t('de')}, IA ${t('ia')}), ${nSql} exercices SQL, ${nPy} exercices Python, ${nLab} laboratoires`);
+console.log(`Data & IA : ${lessons.length} leçons (data engineering ${t('de')}, IA ${t('ia')}), ${nSql} exercices SQL, ${nPy} exercices Python, ${nLab} laboratoires, ${AZURE_RESOURCES.length} ressources Azure`);
 
 if (errs.length) {
   console.error(`\n❌ ${errs.length} erreur(s) :\n- ` + errs.join('\n- '));

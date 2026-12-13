@@ -7,6 +7,8 @@ import { dueReviews, markRead, statusOf, useDataIa, type DataIaState, type Lesso
 import { EXAM_SIZE, ExamPage, GLOSSARY, GlossaryPage, ReviewPage } from './pages';
 import { LEVEL_LABEL, TRACKS, type Lesson, type TrackId } from './types';
 import { Blocks, PyBox, Quiz, SqlBox } from './ui';
+import { AzurePage } from './AzurePage';
+import { AZURE_RESOURCES } from './azureData';
 import './data.css';
 
 const STATUS: Record<LessonStatus, { label: string; cls: string }> = {
@@ -41,6 +43,9 @@ function Nav() {
       </NavLink>
       <NavLink to="/data-ia/parcours/ia">
         <Icon name="ia" size={17} /> IA
+      </NavLink>
+      <NavLink to="/data-ia/azure">
+        <Icon name="cloud" size={17} /> Azure
       </NavLink>
       <NavLink to="/data-ia/revision">
         <Icon name="revision" size={17} /> Révision
@@ -159,6 +164,11 @@ function Home() {
           <Icon name="vocabulaire" size={22} />
           <strong>Glossaire</strong>
           <span className="small muted">{GLOSSARY.length} termes français et anglais</span>
+        </Link>
+        <Link to="/data-ia/azure" className="p-card di-tool">
+          <Icon name="cloud" size={22} />
+          <strong>Azure expliqué</strong>
+          <span className="small muted">{AZURE_RESOURCES.length} ressources, leur rôle et 4 schémas d’architecture</span>
         </Link>
         <div className="p-card di-tool">
           <Icon name="calc" size={22} />
@@ -426,6 +436,7 @@ export function DataIaApp() {
       <Route path="revision" element={<ReviewPage nav={<Nav />} />} />
       <Route path="examen/:track" element={<ExamPage nav={<Nav />} />} />
       <Route path="glossaire" element={<GlossaryPage nav={<Nav />} />} />
+      <Route path="azure" element={<AzurePage nav={<Nav />} />} />
       <Route path="*" element={<Home />} />
     </Routes>
   );
