@@ -166,6 +166,18 @@
   "lecon": "ia-rag"
  },
  {
+  "terme": "Encodage one-hot",
+  "def": "Transformation d’une variable catégorielle en une colonne 0/1 par catégorie. Adapté quand les catégories sont peu nombreuses.",
+  "lecon": "ia-features-donnees",
+  "en": "one-hot encoding"
+ },
+ {
+  "terme": "Encodage par la cible",
+  "def": "Remplacement de chaque catégorie par la moyenne de la cible observée pour elle sur l’entraînement, avec lissage et validation croisée pour éviter la fuite.",
+  "lecon": "ia-features-donnees",
+  "en": "target encoding"
+ },
+ {
   "terme": "Entropie croisée",
   "def": "Fonction de perte des classifieurs : elle pénalise une faible probabilité attribuée à la bonne classe.",
   "lecon": "ia-reseaux-neurones",
@@ -178,9 +190,21 @@
   "en": "lazy evaluation"
  },
  {
+  "terme": "Extraction incrémentale",
+  "def": "Ne relire que les lignes modifiées depuis le dernier passage, grâce à une colonne de date ou d’identifiant croissant. Légère, mais aveugle aux suppressions.",
+  "lecon": "de-cdc-ingestion",
+  "en": "incremental extraction"
+ },
+ {
   "terme": "Fait",
   "def": "Mesure numérique d’un processus métier (montant, quantité) stockée dans la table centrale d’un schéma en étoile.",
   "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Feature",
+  "def": "Variable explicative : une colonne donnée en entrée au modèle, brute ou construite (ratio, agrégat sur 30 jours, jour de la semaine…).",
+  "lecon": "ia-features-donnees",
+  "en": "feature"
  },
  {
   "terme": "Feature store",
@@ -279,6 +303,12 @@
   "en": "Gini impurity"
  },
  {
+  "terme": "Imputation",
+  "def": "Remplacement des valeurs manquantes par une valeur estimée (médiane, valeur la plus fréquente, constante), apprise sur le jeu d’entraînement.",
+  "lecon": "ia-features-donnees",
+  "en": "imputation"
+ },
+ {
   "terme": "Index",
   "def": "Structure annexe qui permet de retrouver des lignes sans parcourir toute la table ; elle accélère les lectures mais ralentit les écritures.",
   "lecon": "de-index-btree-lsm"
@@ -296,10 +326,22 @@
   "en": "prompt injection"
  },
  {
+  "terme": "Instantané initial",
+  "def": "Première lecture complète d’une table par un connecteur CDC, avant de suivre le journal de transactions à partir de la position notée à ce moment-là.",
+  "lecon": "de-cdc-ingestion",
+  "en": "initial snapshot"
+ },
+ {
   "terme": "Jointure par diffusion",
   "def": "Jointure où la petite table est copiée sur chaque machine, ce qui évite de déplacer la grande.",
   "lecon": "de-spark-batch",
   "en": "broadcast join"
+ },
+ {
+  "terme": "Journal de transactions",
+  "def": "Fichier en ajout seul où la base écrit chaque changement avant de l’appliquer : il sert à redémarrer après une panne, à alimenter les répliques et à la capture des changements.",
+  "lecon": "de-cdc-ingestion",
+  "en": "write-ahead log (WAL), binlog"
  },
  {
   "terme": "Lakehouse",
@@ -356,6 +398,12 @@
   "terme": "Parquet",
   "def": "Format de fichier ouvert, en colonnes, compressé et autodescriptif, standard de l’analytique.",
   "lecon": "de-stockage-olap"
+ },
+ {
+  "terme": "Pattern outbox",
+  "def": "L’application écrit l’événement à publier dans une table outbox, dans la même transaction que la donnée métier ; la CDC publie ensuite cette table. Évite la double écriture base + Kafka.",
+  "lecon": "de-cdc-ingestion",
+  "en": "transactional outbox"
  },
  {
   "terme": "Point de terminaison privé",
@@ -435,6 +483,12 @@
   "def": "Fichier immuable de couples clé-valeur triés par clé, produit par un arbre LSM quand la structure en mémoire est pleine.",
   "lecon": "de-index-btree-lsm",
   "en": "Sorted String Table"
+ },
+ {
+  "terme": "Standardisation",
+  "def": "Mise à l’échelle z = (x − moyenne) / écart-type, avec la moyenne et l’écart-type appris sur l’entraînement. Utile pour les modèles linéaires, les distances et les réseaux.",
+  "lecon": "ia-features-donnees",
+  "en": "standardization"
  },
  {
   "terme": "Sur-apprentissage",

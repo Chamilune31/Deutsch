@@ -1,0 +1,153 @@
+{
+  "id": "ecouter-annonces-aeroport",
+  "section": "ecoute",
+  "title": "Annonces à l'aéroport : retard et changement de porte",
+  "level": "B1",
+  "topic": "Voyage",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "summary": "À l'aéroport de Francfort, le vol de Lea pour Lyon a du retard et change de porte : comprendre les annonces (heure, porte, compensation) et le message qu'elle laisse à son ami.",
+  "tags": ["Annonces", "Aéroport", "Heures", "Message vocal"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À l'examen B1, les annonces (aéroport, gare, magasin) sont courtes et on ne les entend qu'**une ou deux fois**. Avant d'écouter, lis les questions et note ce que tu cherches : une **heure**, un **numéro de porte**, une **raison**. Les annonces commencent souvent par *Achtung* ou *Eine Information für…* : c'est le signal pour te concentrer."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Verspätung, -en", "le retard"],
+        ["Der Flug hat 45 Minuten Verspätung.", "Le vol a 45 minutes de retard."],
+        ["die Abflugzeit, -en", "l'heure de départ"],
+        ["planmäßig", "prévu (selon l'horaire)"],
+        ["die Bordkarte, -n", "la carte d'embarquement"],
+        ["der letzte Aufruf", "le dernier appel"],
+        ["abholen (holte ab)", "aller chercher quelqu'un"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Flug startet **nicht** von Gate A 12, **sondern** von Gate B 24.", "fr": "Le vol ne part pas de la porte A12, mais de la porte B24." },
+        { "de": "Passagierin Lea Moreau **wird gebeten**, sofort zum Gate zu kommen.", "fr": "La passagère Lea Moreau est priée de se présenter immédiatement à la porte." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les horaires officiels se disent sur 24 heures : *siebzehn Uhr fünfzehn* = 17 h 15. À l'oral entre amis, on dit plutôt *Viertel nach fünf*. Attention : *halb sieben* = **6 h 30** (« la moitié vers sept »), pas 7 h 30 ! Et *eine Dreiviertelstunde* = trois quarts d'heure."
+    },
+    {
+      "type": "tip",
+      "text": "*nicht …, sondern …* corrige une information : ce qui suit *sondern* est la **bonne** réponse. Dans les annonces, le passif est fréquent : *Sie **werden gebeten**…* (vous êtes prié(e)s de…), *Das Boarding **wird** gleich **beendet**.*"
+    }
+  ],
+  "listening": {
+    "title": "Am Flughafen Frankfurt",
+    "situation": "Lea attend son vol pour Lyon à l'aéroport de Francfort. Son ami Max doit venir la chercher à l'arrivée. On entend les annonces de l'aéroport et le message vocal que Lea laisse à Max.",
+    "lines": [
+      { "who": "Durchsage", "de": "Guten Tag, meine Damen und Herren. Eine Information für alle Passagiere des Fluges nach Lyon, planmäßiger Abflug sechzehn Uhr dreißig." },
+      { "who": "Durchsage", "de": "Wegen eines technischen Problems hat Ihr Flug leider etwa fünfundvierzig Minuten Verspätung. Die neue Abflugzeit ist siebzehn Uhr fünfzehn." },
+      { "who": "Durchsage", "de": "Bitte beachten Sie außerdem: Der Flug startet heute nicht von Gate A zwölf, sondern von Gate B vierundzwanzig. Wir bitten um Ihr Verständnis." },
+      { "who": "Durchsage", "de": "Als kleine Entschädigung bekommen alle Passagiere an der Bar neben Gate B vierundzwanzig ein kostenloses Getränk. Zeigen Sie dazu bitte Ihre Bordkarte." },
+      { "who": "Lea", "de": "Hallo Max, hier ist Lea. Ich bin noch am Flughafen in Frankfurt, und mein Flug hat eine Dreiviertelstunde Verspätung." },
+      { "who": "Lea", "de": "Ich lande also nicht um Viertel vor sechs, sondern erst um halb sieben. Kannst du mich trotzdem abholen? Sonst nehme ich einfach den Zug in die Stadt." },
+      { "who": "Lea", "de": "Ich muss jetzt noch schnell zum anderen Gate, das ist ziemlich weit weg. Ruf mich bitte kurz zurück! Bis später!" },
+      { "who": "Durchsage", "de": "Letzter Aufruf für den Flug nach Lyon. Passagierin Lea Moreau wird gebeten, sofort zu Gate B vierundzwanzig zu kommen. Das Boarding wird in fünf Minuten beendet." },
+      { "who": "Lea", "de": "Max, ich bin's noch mal. Ich habe es gerade noch geschafft und sitze jetzt im Flugzeug. Bis heute Abend!" }
+    ],
+    "glossary": [
+      { "de": "die Durchsage, -n", "fr": "l'annonce (au haut-parleur)" },
+      { "de": "beachten", "fr": "faire attention à, noter" },
+      { "de": "das Verständnis", "fr": "la compréhension" },
+      { "de": "die Entschädigung, -en", "fr": "le dédommagement" },
+      { "de": "kostenlos", "fr": "gratuit" },
+      { "de": "Ich habe es gerade noch geschafft.", "fr": "J'y suis arrivée de justesse." }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wohin fliegt Lea?",
+      "options": ["Nach Frankfurt", "Nach Lyon", "Nach Paris"],
+      "answer": 1,
+      "why": "*Eine Information für alle Passagiere des Fluges **nach Lyon**.* Lea est à Francfort, elle en part."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum hat der Flug Verspätung?",
+      "options": ["Wegen eines technischen Problems", "Wegen des schlechten Wetters", "Weil ein Passagier fehlt"],
+      "answer": 0,
+      "why": "*Wegen eines **technischen Problems** hat Ihr Flug leider etwa fünfundvierzig Minuten Verspätung.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie viel Verspätung hat der Flug?",
+      "options": ["Eine Viertelstunde", "Eine halbe Stunde", "Eine Dreiviertelstunde"],
+      "answer": 2,
+      "why": "45 minutes = *eine Dreiviertelstunde* (trois quarts d'heure). Lea utilise justement ce mot dans son message."
+    },
+    {
+      "type": "gap",
+      "q": "Der Flug startet heute von Gate ___.",
+      "answers": ["B24", "B 24", "B vierundzwanzig"],
+      "hint": "une lettre et un nombre",
+      "why": "*nicht von Gate A zwölf, **sondern** von Gate **B vierundzwanzig***. L'information correcte vient après *sondern*."
+    },
+    {
+      "type": "dictation",
+      "text": "Wir bitten um Ihr Verständnis.",
+      "fr": "Nous vous remercions de votre compréhension.",
+      "why": "Formule fixe des annonces : *bitten um* + accusatif. *Verständnis* s'écrit avec *ä* et une majuscule (c'est un nom)."
+    },
+    {
+      "type": "dictation",
+      "text": "Kannst du mich trotzdem abholen?",
+      "fr": "Tu peux quand même venir me chercher ?",
+      "why": "*abholen* est séparable, mais après un modal (*kannst*), il reste entier à la fin : *mich … **abholen***."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Alle Passagiere bekommen an der Bar ein Getränk umsonst.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Als kleine Entschädigung bekommen alle Passagiere … ein **kostenloses** Getränk.* *kostenlos* = *umsonst* = gratuit."
+    },
+    {
+      "type": "mcq",
+      "q": "Was müssen die Passagiere an der Bar zeigen?",
+      "options": ["Ihren Reisepass", "Ihr Zugticket", "Ihre Bordkarte"],
+      "answer": 2,
+      "why": "*Zeigen Sie dazu bitte **Ihre Bordkarte**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wann landet Lea in Lyon?",
+      "options": ["Um Viertel vor sechs", "Um halb sieben", "Um siebzehn Uhr fünfzehn"],
+      "answer": 1,
+      "why": "*Ich lande also **nicht** um Viertel vor sechs, **sondern** erst um halb sieben.* 17 h 15 est la nouvelle heure de **départ**."
+    },
+    {
+      "type": "mcq",
+      "q": "Was macht Lea, wenn Max sie nicht abholen kann?",
+      "options": ["Sie nimmt ein Taxi.", "Sie nimmt den Zug in die Stadt.", "Sie wartet am Flughafen auf ihn."],
+      "answer": 1,
+      "why": "*Kannst du mich trotzdem abholen? **Sonst** nehme ich einfach den Zug in die Stadt.* *sonst* = sinon."
+    },
+    {
+      "type": "mcq",
+      "q": "Beim letzten Aufruf wird Lea gebeten, sofort zum Gate zu kommen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Passagierin Lea Moreau **wird gebeten**, sofort zu Gate B vierundzwanzig zu kommen.* Elle y arrive de justesse."
+    },
+    {
+      "type": "dictation",
+      "text": "Ich muss jetzt noch schnell zum anderen Gate.",
+      "fr": "Je dois encore vite aller à l'autre porte.",
+      "why": "*zu dem* → ***zum***, et *anderen* prend *-en* au datif : *zum ander**en** Gate*."
+    }
+  ]
+}

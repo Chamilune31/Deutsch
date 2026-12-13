@@ -1,0 +1,85 @@
+{
+  "id": "ecrire-premier-jour-stage",
+  "section": "ecriture",
+  "title": "Mail personnel : raconter son premier jour de stage",
+  "level": "B1",
+  "topic": "Mail personnel",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "summary": "Raconter à un ami sa première journée de stage : ordonner les étapes avec zuerst, danach, am Nachmittag, mélanger Perfekt et Präteritum de sein, haben et des modaux, et dire ce qu'on a ressenti.",
+  "tags": ["Mail personnel", "Stage", "Perfekt", "Präteritum", "Connecteurs"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formule d'appel** : *Lieber Jonas,* / *Liebe Lena,* puis **minuscule** à la ligne suivante",
+        "**Entrée en matière** : *Wie geht's dir? Stell dir vor: Gestern war mein erster Tag im Praktikum!*",
+        "**Le récit dans l'ordre** : *zuerst, dann, danach, am Nachmittag, am Ende*",
+        "**Tes impressions** : ce qui t'a plu, ce qui était difficile",
+        "**Conclusion** : une question à ton ami, une proposition, puis *Viele Grüße* ou *Liebe Grüße* et ton prénom"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Quel temps du passé ?"
+    },
+    {
+      "type": "p",
+      "text": "Dans un mail, on raconte surtout au **Perfekt** (*ich habe … bekommen, ich bin … gefahren*). Mais pour ***sein***, ***haben*** et les **modaux**, on préfère le **Präteritum**, plus court et plus naturel."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["ich war aufgeregt / müde / glücklich", "j'étais nerveuse / fatiguée / heureuse"],
+        ["ich hatte keine Zeit", "je n'avais pas le temps"],
+        ["ich musste viele Formulare ausfüllen", "j'ai dû remplir beaucoup de formulaires"],
+        ["ich durfte an einer Besprechung teilnehmen", "j'ai pu (j'avais le droit de) participer à une réunion"],
+        ["ich konnte nicht alles verstehen", "je n'ai pas pu tout comprendre"],
+        ["die Chefin hat mich allen vorgestellt", "la cheffe m'a présentée à tout le monde"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Zuerst hat** mir meine Chefin das Büro **gezeigt**.", "fr": "D'abord, ma cheffe m'a montré le bureau." },
+        { "de": "**Danach musste** ich viele Formulare **ausfüllen**.", "fr": "Ensuite, j'ai dû remplir beaucoup de formulaires." },
+        { "de": "**Am Abend war** ich total müde, aber glücklich.", "fr": "Le soir, j'étais complètement épuisée, mais heureuse." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*zuerst, dann, danach, am Nachmittag* occupent la **position 1** : le verbe conjugué vient juste après. On écrit *Danach **habe ich** gegessen* et non ~~Danach ich habe gegessen~~."
+    },
+    {
+      "type": "tip",
+      "text": "Les verbes de déplacement et de changement d'état prennent ***sein*** au Perfekt : *ich **bin** mit der U-Bahn **gefahren***, *ich **bin** um sieben Uhr **aufgestanden***, *ich **bin** pünktlich **angekommen***. Et *teilnehmen* garde la particule collée au participe : *ich habe **teilgenommen***."
+    }
+  ],
+  "task": {
+    "prompt": "Tu as commencé hier un stage dans une agence de publicité à Munich. Écris un mail à ton ami allemand Jonas pour lui raconter ta première journée (environ **90 mots**).",
+    "points": [
+      "Dis où tu fais ton stage et comment tu y es allée",
+      "Raconte ta journée dans l'ordre (accueil, tâches, réunion…)",
+      "Dis ce qui t'a plu et ce qui a été difficile",
+      "Pose une question à Jonas ou propose-lui de vous voir"
+    ],
+    "minWords": 90,
+    "phrases": [
+      { "de": "Lieber Jonas,", "fr": "Cher Jonas," },
+      { "de": "Stell dir vor: Gestern war mein erster Tag im Praktikum!", "fr": "Imagine : hier, c'était mon premier jour de stage !" },
+      { "de": "Ich war ziemlich aufgeregt.", "fr": "J'étais assez nerveuse." },
+      { "de": "Zuerst hat mich meine Chefin allen Kollegen vorgestellt.", "fr": "D'abord, ma cheffe m'a présentée à tous les collègues." },
+      { "de": "Danach musste ich …", "fr": "Ensuite, j'ai dû…" },
+      { "de": "Am Nachmittag durfte ich schon …", "fr": "L'après-midi, j'ai déjà pu…" },
+      { "de": "Am schwierigsten war …", "fr": "Le plus difficile, c'était…" },
+      { "de": "Hast du nächstes Wochenende Zeit? Dann erzähle ich dir mehr.", "fr": "Tu as le temps le week-end prochain ? Je te raconterai plus." }
+    ],
+    "model": "Lieber Jonas,\nwie geht's dir? Stell dir vor: Gestern war mein erster Tag im Praktikum bei einer Werbeagentur in München! Ich war ziemlich aufgeregt und bin schon um sechs Uhr aufgestanden. Mit der U-Bahn bin ich dann in zwanzig Minuten ins Büro gefahren.\nZuerst hat mich meine Chefin, Frau Berger, allen Kollegen vorgestellt. Alle waren sehr freundlich. Danach habe ich meinen Computer bekommen und musste viele Formulare ausfüllen. Am Nachmittag durfte ich schon an einer Besprechung teilnehmen. Das war spannend, aber die Kollegen haben sehr schnell gesprochen, deshalb habe ich nicht alles verstanden.\nAm Abend war ich total müde, aber auch glücklich. Hast du nächstes Wochenende Zeit? Dann erzähle ich dir mehr!\nViele Grüße\nCamille",
+    "modelFr": "Cher Jonas,\ncomment vas-tu ? Imagine : hier, c'était mon premier jour de stage dans une agence de publicité à Munich ! J'étais assez nerveuse et je me suis levée dès six heures. Ensuite, je suis allée au bureau en métro en vingt minutes.\nD'abord, ma cheffe, Madame Berger, m'a présentée à tous les collègues. Tout le monde était très gentil. Ensuite, j'ai reçu mon ordinateur et j'ai dû remplir beaucoup de formulaires. L'après-midi, j'ai déjà pu participer à une réunion. C'était passionnant, mais les collègues parlaient très vite, c'est pourquoi je n'ai pas tout compris.\nLe soir, j'étais complètement épuisée, mais aussi heureuse. Tu as le temps le week-end prochain ? Je te raconterai plus !\nBien amicalement,\nCamille"
+  }
+}

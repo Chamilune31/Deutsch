@@ -1,0 +1,76 @@
+{
+  "id": "parler-pique-nique-semestre",
+  "section": "oral",
+  "title": "Planifier ensemble : un pique-nique de fin de semestre",
+  "level": "B1",
+  "topic": "Planifier",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "summary": "Organiser à deux un pique-nique pour fêter la fin du semestre : date et lieu, invités, qui apporte quoi, et un plan B en cas de pluie, avec Wie wäre es…?, Lass uns…, Und was machen wir, wenn…?",
+  "tags": ["Gemeinsam planen", "Konjunktiv II", "Études", "wenn"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Même exercice que pour le cadeau : vous planifiez **à deux**. Le jury écoute si tu **proposes**, si tu **réagis** aux idées de l'autre et si vous **décidez** ensemble. Ici, pense aussi à un **problème possible** (la pluie !) : c'est l'occasion d'utiliser *wenn* et *falls*."
+    },
+    {
+      "type": "table",
+      "head": ["Pour…", "Allemand", "Sens"],
+      "rows": [
+        ["proposer une date", "Wie wäre es mit Samstag nach der letzten Prüfung?", "Que dirais-tu de samedi, après le dernier examen ?"],
+        ["proposer un lieu", "Lass uns doch in den Stadtpark gehen!", "Allons donc au parc municipal !"],
+        ["accepter", "Das passt mir gut. / Klingt super!", "Ça me convient. / Ça a l'air super !"],
+        ["refuser poliment", "Samstag geht bei mir leider nicht.", "Samedi, malheureusement, je ne peux pas."],
+        ["répartir", "Wer bringt die Getränke mit?", "Qui apporte les boissons ?"],
+        ["prévoir un problème", "Und was machen wir, wenn es regnet?", "Et qu'est-ce qu'on fait s'il pleut ?"],
+        ["conclure", "Gut, dann ist alles klar.", "Bien, alors tout est réglé."]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Falls** es **regnet**, **gehen** wir ins Café an der Uni.", "fr": "Au cas où il pleuvrait, nous irons au café de l'université." },
+        { "de": "Jeder **könnte** etwas zu essen **mitbringen**.", "fr": "Chacun pourrait apporter quelque chose à manger." },
+        { "de": "**Ich kümmere mich um** die Einladung in der WhatsApp-Gruppe.", "fr": "Je m'occupe de l'invitation dans le groupe WhatsApp." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*Lass uns …* + infinitif = « Allons…, Faisons… » : *Lass uns um zwei Uhr anfangen!* C'est direct mais amical. Avec plusieurs personnes : *Lasst uns …!* Pour être plus prudente : *Wir **könnten** …* ou *Wie **wäre** es mit …?*"
+    },
+    {
+      "type": "tip",
+      "text": "Après ***wenn*** et ***falls***, le verbe va **à la fin** ; si la subordonnée est en tête, la principale commence par le **verbe** : *Wenn es regnet, **gehen** wir ins Café.* Pour dire qui apporte quoi : *mitbringen* est séparable (*Ich **bringe** einen Kuchen **mit**.*)."
+    }
+  ],
+  "task": {
+    "prompt": "Le semestre se termine bientôt. Avec un ou une camarade de ton cours d'allemand, vous voulez organiser un pique-nique pour fêter la fin des examens. Joue le dialogue en parlant des points ci-dessous (environ **2 minutes**).",
+    "points": [
+      "Quand et où ? (propose et réagis aux propositions de l'autre)",
+      "Qui invitez-vous ?",
+      "Qui apporte quoi (nourriture, boissons, musique, jeux) ?",
+      "Que faire s'il pleut ?"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 120,
+    "phrases": [
+      { "de": "Wollen wir zum Semesterende ein Picknick machen?", "fr": "On fait un pique-nique pour la fin du semestre ?" },
+      { "de": "Wie wäre es mit …?", "fr": "Que dirais-tu de… ?" },
+      { "de": "Lass uns doch …!", "fr": "Faisons donc… !" },
+      { "de": "… geht bei mir leider nicht. Ich fände … besser.", "fr": "… je ne peux malheureusement pas. Je trouverais … mieux." },
+      { "de": "Wen sollen wir einladen?", "fr": "Qui devrions-nous inviter ?" },
+      { "de": "Ich bringe … mit. / Ich kümmere mich um …", "fr": "J'apporte… / Je m'occupe de…" },
+      { "de": "Und was machen wir, wenn es regnet?", "fr": "Et qu'est-ce qu'on fait s'il pleut ?" },
+      { "de": "Gut, dann machen wir es so.", "fr": "Bien, alors faisons comme ça." }
+    ],
+    "model": "A: Du, das Semester ist bald zu Ende. Wollen wir nach den Prüfungen ein Picknick machen?\nB: Ja, gute Idee! Wann denn? Wie wäre es mit Freitagabend?\nA: Freitag geht bei mir leider nicht, da arbeite ich. Ich fände Samstagnachmittag besser.\nB: Das passt mir auch. Und wo? Lass uns doch in den Stadtpark gehen, am See ist es sehr schön.\nA: Einverstanden. Wen sollen wir einladen? Nur unseren Deutschkurs oder auch Freunde?\nB: Ich würde den ganzen Kurs einladen, und unsere Lehrerin natürlich auch. Ich kümmere mich um die Einladung in der WhatsApp-Gruppe.\nA: Super. Jeder könnte etwas zu essen mitbringen. Ich mache einen Nudelsalat und bringe Getränke mit.\nB: Dann bringe ich Musik und ein paar Spiele mit, zum Beispiel ein Frisbee.\nA: Und was machen wir, wenn es regnet?\nB: Falls es regnet, gehen wir einfach ins Café an der Uni. Dort ist genug Platz.\nA: Gut, dann machen wir es so!",
+    "modelFr": "A : Dis, le semestre se termine bientôt. On fait un pique-nique après les examens ?\nB : Oui, bonne idée ! Quand ça ? Que dirais-tu de vendredi soir ?\nA : Vendredi, je ne peux malheureusement pas, je travaille. Je trouverais samedi après-midi mieux.\nB : Ça me va aussi. Et où ? Allons donc au parc municipal, c'est très joli au bord du lac.\nA : D'accord. Qui devrions-nous inviter ? Seulement notre cours d'allemand ou aussi des amis ?\nB : J'inviterais tout le cours, et notre professeure bien sûr. Je m'occupe de l'invitation dans le groupe WhatsApp.\nA : Super. Chacun pourrait apporter quelque chose à manger. Je fais une salade de pâtes et j'apporte des boissons.\nB : Alors j'apporte de la musique et quelques jeux, par exemple un frisbee.\nA : Et qu'est-ce qu'on fait s'il pleut ?\nB : S'il pleut, on va simplement au café de l'université. Il y a assez de place.\nA : Bien, alors faisons comme ça !",
+    "criteria": [
+      "J'ai fait au moins deux propositions (Wie wäre es mit …? / Lass uns …)",
+      "J'ai refusé une proposition poliment et proposé autre chose",
+      "Nous avons décidé qui inviter",
+      "J'ai dit ce que j'apporte ou ce dont je m'occupe",
+      "Nous avons prévu une solution en cas de pluie (wenn / falls)"
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "lire-stage-vienne",
+  "section": "lecture",
+  "title": "Mail : une amie raconte son stage à Vienne",
+  "level": "B1",
+  "topic": "Stage",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "summary": "Hannah écrit à son amie depuis Vienne : son stage dans un hôtel, ses collègues, ses tâches, sa colocation et une invitation. Repérer le but du mail et les informations précises.",
+  "tags": ["Mail personnel", "Stage", "Autriche", "Travail"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans un mail personnel, le **but** est souvent donné au début et répété à la fin (une nouvelle, une invitation, une demande). Lis d'abord la première et la dernière ligne. Ensuite, pour chaque question, cherche le **paragraphe** qui en parle : le travail, le logement, les loisirs…"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Marketingabteilung, -en", "le service marketing"],
+        ["abwechslungsreich", "varié"],
+        ["die Aufgabe, -n", "la tâche, la mission"],
+        ["übersetzen", "traduire"],
+        ["die Veranstaltung, -en", "l'événement, la manifestation"],
+        ["stattfinden (fand statt)", "avoir lieu"],
+        ["der Ausflug, Ausflüge", "l'excursion, la sortie"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Seit** sechs Wochen **mache** ich mein Praktikum in Wien.", "fr": "Je fais mon stage à Vienne depuis six semaines." },
+        { "de": "Das Zimmer ist klein, aber **dafür** nicht so teuer.", "fr": "La chambre est petite, mais en contrepartie, elle n'est pas très chère." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*seit* + **présent** : l'action dure encore. *Seit sechs Wochen mache ich…* = « Je fais … depuis six semaines » (et je le fais toujours). Ne confonds pas avec *vor* (il y a) : *vor sechs Wochen* = il y a six semaines."
+    },
+    {
+      "type": "tip",
+      "text": "En Autriche, certains mots changent : on va boire un café dans un ***Kaffeehaus***, janvier se dit souvent ***Jänner*** et la tomate ***Paradeiser***. Dans un texte d'examen, ils sont en général expliqués."
+    }
+  ],
+  "reading": {
+    "title": "Liebe Grüße aus Wien!",
+    "kind": "Mail personnel",
+    "paragraphs": [
+      "Liebe Camille,\nwie geht es dir? Entschuldige, dass ich so lange nicht geschrieben habe. Seit sechs Wochen mache ich jetzt mein Praktikum in Wien, und die Zeit vergeht unglaublich schnell!",
+      "Ich arbeite in der Marketingabteilung eines Hotels mitten in der Stadt, nicht weit vom Stephansdom. Am Anfang war ich ziemlich nervös, denn alle haben sehr schnell gesprochen, und der Wiener Dialekt ist gar nicht so leicht. Aber meine Kolleginnen und Kollegen sind total nett und haben mir viel erklärt. Inzwischen verstehe ich fast alles – nur am Telefon habe ich manchmal noch Probleme.",
+      "Meine Aufgaben sind sehr abwechslungsreich: Ich schreibe Texte für die Website und für Instagram, ich übersetze Broschüren ins Französische, und letzte Woche durfte ich sogar bei einem Fotoshooting helfen. Nur die Arbeitszeiten gefallen mir nicht so gut. Manchmal muss ich auch am Samstag arbeiten, wenn im Hotel eine Veranstaltung stattfindet.",
+      "Ich wohne in einer WG mit zwei Studentinnen aus Graz. Mein Zimmer ist klein, aber dafür nicht so teuer: Ich zahle 450 Euro im Monat. Am Wochenende gehen wir oft ins Kaffeehaus oder machen Ausflüge. Letzten Sonntag sind wir mit dem Fahrrad an der Donau entlanggefahren – wunderschön!",
+      "Mein Praktikum dauert noch bis Ende März. Hast du nicht Lust, mich im Februar zu besuchen? Du könntest bei mir übernachten, auf unserem Sofa ist genug Platz. Schreib mir bald!\nLiebe Grüße\nHannah"
+    ],
+    "glossary": [
+      { "de": "vergehen (verging, ist vergangen)", "fr": "passer (le temps)" },
+      { "de": "mitten in der Stadt", "fr": "en plein centre-ville" },
+      { "de": "inzwischen", "fr": "entre-temps, maintenant" },
+      { "de": "die Broschüre, -n", "fr": "la brochure" },
+      { "de": "entlangfahren (an + dat.)", "fr": "longer (en vélo, en voiture)" },
+      { "de": "die Donau", "fr": "le Danube" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum schreibt Hannah diese Mail?",
+      "options": ["Sie sucht noch ein Praktikum in Wien.", "Sie erzählt von ihrem Praktikum und lädt Camille ein.", "Sie bittet Camille um Hilfe bei der Wohnungssuche."],
+      "answer": 1,
+      "why": "Elle raconte son stage (*Seit sechs Wochen mache ich jetzt mein Praktikum…*) et, à la fin, elle invite Camille : *Hast du nicht Lust, mich im Februar zu besuchen?*"
+    },
+    {
+      "type": "mcq",
+      "q": "Hannah macht ihr Praktikum seit sechs Monaten.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Seit sechs **Wochen** mache ich jetzt mein Praktikum.* Six semaines, pas six mois."
+    },
+    {
+      "type": "mcq",
+      "q": "Wo arbeitet Hannah?",
+      "options": ["In einem Reisebüro in Graz", "In einem Kaffeehaus an der Donau", "In einem Hotel im Stadtzentrum"],
+      "answer": 2,
+      "why": "*Ich arbeite in der Marketingabteilung **eines Hotels mitten in der Stadt**.* Graz est la ville de ses colocataires."
+    },
+    {
+      "type": "mcq",
+      "q": "Am Anfang hatte Hannah Probleme, ihre Kollegen zu verstehen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Am Anfang war ich ziemlich nervös, denn alle haben sehr schnell gesprochen, und der Wiener Dialekt ist gar nicht so leicht.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was ist für Hannah heute noch manchmal schwierig?",
+      "options": ["Texte für Instagram zu schreiben", "Am Telefon alles zu verstehen", "Mit ihren Kollegen zu sprechen"],
+      "answer": 1,
+      "why": "*Inzwischen verstehe ich fast alles – nur **am Telefon** habe ich manchmal noch Probleme.*"
+    },
+    {
+      "type": "gap",
+      "q": "Hannah übersetzt Broschüren ins ___.",
+      "answers": ["Französische"],
+      "hint": "une langue",
+      "why": "*ich übersetze Broschüren **ins Französische***. Après *ins*, le nom de la langue prend une majuscule et la terminaison *-e*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Hannah arbeitet nie am Wochenende.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Manchmal muss ich auch **am Samstag** arbeiten, wenn im Hotel eine Veranstaltung stattfindet.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was gefällt Hannah an ihrem Praktikum nicht so gut?",
+      "options": ["Die Arbeitszeiten", "Die Kollegen", "Die Aufgaben"],
+      "answer": 0,
+      "why": "*Nur **die Arbeitszeiten** gefallen mir nicht so gut.* Elle trouve ses collègues *total nett* et ses tâches *abwechslungsreich*."
+    },
+    {
+      "type": "mcq",
+      "q": "Mit wem wohnt Hannah zusammen?",
+      "options": ["Mit einer Kollegin aus dem Hotel", "Mit zwei Studentinnen aus Graz", "Sie wohnt allein in einer kleinen Wohnung."],
+      "answer": 1,
+      "why": "*Ich wohne in einer WG **mit zwei Studentinnen aus Graz**.*"
+    },
+    {
+      "type": "gap",
+      "q": "Für ihr Zimmer zahlt Hannah ___ Euro im Monat.",
+      "answers": ["450", "vierhundertfünfzig"],
+      "hint": "un nombre",
+      "why": "*Mein Zimmer ist klein, aber dafür nicht so teuer: Ich zahle **450 Euro** im Monat.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Letzten Sonntag hat Hannah eine Radtour gemacht.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Letzten Sonntag sind wir **mit dem Fahrrad** an der Donau entlanggefahren.* Une sortie à vélo = *eine Radtour*."
+    },
+    {
+      "type": "mcq",
+      "q": "Was schlägt Hannah Camille vor?",
+      "options": ["Im März zusammen ein Praktikum zu machen", "Ein Hotelzimmer in Wien zu buchen", "Sie im Februar in Wien zu besuchen"],
+      "answer": 2,
+      "why": "*Hast du nicht Lust, mich **im Februar zu besuchen**? Du könntest bei mir übernachten* : pas besoin d'hôtel, elle dormira sur le canapé."
+    }
+  ]
+}

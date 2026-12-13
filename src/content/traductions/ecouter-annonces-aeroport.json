@@ -1,0 +1,26 @@
+{
+ "fragments": {
+  "Achtung": "Attention",
+  "Eine Information für…": "Une information pour…",
+  "siebzehn Uhr fünfzehn": "dix-sept heures quinze",
+  "Viertel nach fünf": "cinq heures et quart",
+  "halb sieben": "six heures et demie",
+  "eine Dreiviertelstunde": "trois quarts d'heure",
+  "nicht …, sondern …": "pas…, mais…",
+  "sondern": "mais (au contraire)",
+  "Sie werden gebeten…": "Vous êtes prié(e)s de…",
+  "Das Boarding wird gleich beendet.": "L'embarquement va bientôt se terminer."
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour, Mesdames et Messieurs. Une information pour tous les passagers du vol à destination de Lyon, départ prévu à seize heures trente.",
+  "En raison d'un problème technique, votre vol a malheureusement environ quarante-cinq minutes de retard. La nouvelle heure de départ est dix-sept heures quinze.",
+  "Veuillez noter également : aujourd'hui, le vol ne part pas de la porte A12, mais de la porte B24. Nous vous remercions de votre compréhension.",
+  "En petit dédommagement, tous les passagers reçoivent une boisson gratuite au bar à côté de la porte B24. Pour cela, veuillez présenter votre carte d'embarquement.",
+  "Salut Max, c'est Lea. Je suis encore à l'aéroport de Francfort, et mon vol a trois quarts d'heure de retard.",
+  "Donc je n'atterris pas à six heures moins le quart, mais seulement à six heures et demie. Tu peux quand même venir me chercher ? Sinon, je prends simplement le train jusqu'en ville.",
+  "Là, je dois encore vite aller à l'autre porte, c'est assez loin. Rappelle-moi vite, s'il te plaît ! À plus tard !",
+  "Dernier appel pour le vol à destination de Lyon. La passagère Lea Moreau est priée de se présenter immédiatement à la porte B24. L'embarquement se termine dans cinq minutes.",
+  "Max, c'est encore moi. J'y suis arrivée de justesse, je suis maintenant assise dans l'avion. À ce soir !"
+ ]
+}

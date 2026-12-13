@@ -1,0 +1,15 @@
+{
+ "fragments": {
+  "Kaltmiete": "loyer hors charges",
+  "Warmmiete": "loyer charges comprises",
+  "die Kaution": "le dépôt de garantie",
+  "der Bürge": "le garant",
+  "die Bürgin": "la garante",
+  "der Vermieter": "le propriétaire (bailleur)",
+  "der Mieter": "le locataire",
+  "mieten": "louer (prendre en location)",
+  "vermieten": "louer (donner en location)",
+  "Nachmieter": "nouveau locataire qui reprend le bail"
+ },
+ "sans": []
+}

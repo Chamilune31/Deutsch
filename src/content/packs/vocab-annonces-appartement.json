@@ -1,0 +1,54 @@
+{
+  "id": "vocab-annonces-appartement",
+  "section": "vocabulaire",
+  "title": "Chercher un appartement : les annonces",
+  "level": "B1",
+  "topic": "Logement",
+  "summary": "Comprendre une annonce immobilière allemande : loyer hors charges et charges comprises, caution, visite, bail, rez-de-chaussée, cuisine équipée et abréviations.",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "tags": ["Logement", "Annonces", "Ville"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "En Allemagne, une annonce de logement est courte et pleine d'abréviations. Le point le plus important est le **loyer** : la ***Kaltmiete*** (loyer « froid ») ne comprend **pas** les charges ; la ***Warmmiete*** (loyer « chaud ») les comprend, avec le chauffage. Compare toujours les annonces avec la Warmmiete."
+    },
+    {
+      "type": "table",
+      "head": ["Abréviation", "En entier", "Sens"],
+      "rows": [
+        ["2-Zi.-Whg.", "Zweizimmerwohnung", "appartement de deux pièces (sans compter cuisine et salle de bains)"],
+        ["NK", "Nebenkosten", "les charges (eau, ordures, entretien…)"],
+        ["EBK", "Einbauküche", "cuisine équipée"],
+        ["EG / OG / DG", "Erdgeschoss / Obergeschoss / Dachgeschoss", "rez-de-chaussée / étage / sous les toits"],
+        ["qm / m²", "Quadratmeter", "mètre carré"],
+        ["ab sofort", "ab sofort", "disponible immédiatement"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Faux ami : ***die Kaution*** est le **dépôt de garantie** que tu verses au propriétaire (souvent deux ou trois Kaltmieten), pas la personne qui se porte garante. Celle-ci se dit *der Bürge* ou *die Bürgin*."
+    },
+    {
+      "type": "tip",
+      "text": "*der Vermieter* = le propriétaire qui **loue** ; *der Mieter* = le **locataire**. Le verbe *mieten* veut dire « prendre en location », et *vermieten* « donner en location ». Pour une chambre en colocation, on cherche souvent un ***Nachmieter*** : quelqu'un qui reprend le bail de l'ancien locataire."
+    }
+  ],
+  "vocab": [
+    { "de": "Anzeige", "fr": "l'annonce", "article": "die", "plural": "Anzeigen", "ex": { "de": "Ich habe eine interessante Anzeige im Internet gefunden.", "fr": "J'ai trouvé une annonce intéressante sur Internet." } },
+    { "de": "Kaltmiete", "fr": "le loyer hors charges", "article": "die", "plural": "Kaltmieten", "ex": { "de": "Die Kaltmiete beträgt 520 Euro im Monat.", "fr": "Le loyer hors charges s'élève à 520 euros par mois." } },
+    { "de": "Warmmiete", "fr": "le loyer charges comprises", "article": "die", "plural": "Warmmieten", "ex": { "de": "Mit Heizung und Wasser liegt die Warmmiete bei 680 Euro.", "fr": "Avec le chauffage et l'eau, le loyer charges comprises est de 680 euros." } },
+    { "de": "Kaution", "fr": "le dépôt de garantie, la caution", "article": "die", "plural": "Kautionen", "ex": { "de": "Die Kaution bekommt man beim Auszug zurück.", "fr": "On récupère le dépôt de garantie en quittant le logement." } },
+    { "de": "Vermieter", "fr": "le propriétaire (bailleur)", "article": "der", "plural": "Vermieter", "ex": { "de": "Der Vermieter wohnt im selben Haus.", "fr": "Le propriétaire habite dans le même immeuble." } },
+    { "de": "Besichtigung", "fr": "la visite (d'un logement)", "article": "die", "plural": "Besichtigungen", "ex": { "de": "Zur Besichtigung sind fast zwanzig Leute gekommen.", "fr": "Presque vingt personnes sont venues à la visite." } },
+    { "de": "Mietvertrag", "fr": "le bail, le contrat de location", "article": "der", "plural": "Mietverträge", "ex": { "de": "Lies den Mietvertrag genau, bevor du unterschreibst.", "fr": "Lis bien le bail avant de signer." } },
+    { "de": "Quadratmeter", "fr": "le mètre carré", "article": "der", "plural": "Quadratmeter", "ex": { "de": "Das Zimmer hat nur zwölf Quadratmeter.", "fr": "La chambre ne fait que douze mètres carrés." } },
+    { "de": "Altbau", "fr": "l'immeuble ancien", "article": "der", "plural": "Altbauten", "ex": { "de": "Ich liebe die hohen Decken im Altbau.", "fr": "J'adore les hauts plafonds dans l'ancien." } },
+    { "de": "Erdgeschoss", "fr": "le rez-de-chaussée", "article": "das", "plural": "Erdgeschosse", "ex": { "de": "Die Wohnung liegt im Erdgeschoss und hat einen kleinen Garten.", "fr": "L'appartement est au rez-de-chaussée et a un petit jardin." } },
+    { "de": "Einbauküche", "fr": "la cuisine équipée", "article": "die", "plural": "Einbauküchen", "ex": { "de": "Die Einbauküche kostet zusätzlich 1.000 Euro Ablöse.", "fr": "La cuisine équipée coûte en plus 1 000 euros de reprise." } },
+    { "de": "Nachmieter", "fr": "le nouveau locataire (qui reprend le bail)", "article": "der", "plural": "Nachmieter", "ex": { "de": "Wir suchen ab März einen Nachmieter für unsere Wohnung.", "fr": "Nous cherchons quelqu'un pour reprendre notre appartement à partir de mars." } },
+    { "de": "möbliert", "fr": "meublé", "ex": { "de": "Das WG-Zimmer ist möbliert, du brauchst nur deine Bettwäsche.", "fr": "La chambre en colocation est meublée, tu n'as besoin que de tes draps." } },
+    { "de": "besichtigen", "fr": "visiter (un logement)", "ex": { "de": "Kann ich die Wohnung am Donnerstag besichtigen?", "fr": "Est-ce que je peux visiter l'appartement jeudi ?" } },
+    { "de": "einziehen", "fr": "emménager", "ex": { "de": "Wann können wir einziehen?", "fr": "Quand est-ce que nous pouvons emménager ?" } }
+  ]
+}

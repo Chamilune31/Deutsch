@@ -1,0 +1,136 @@
+{
+  "id": "verb-prepositions",
+  "section": "verbes",
+  "title": "Verbes à préposition : warten auf, denken an, sprechen über, sich kümmern um",
+  "level": "B1",
+  "topic": "Verbes à préposition",
+  "summary": "Six verbes qui vont toujours avec la même préposition : attendre, penser à, parler de, s'occuper de, participer à, se plaindre de, avec le bon cas et darauf, daran…",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "tags": ["Verbes à préposition", "Accusatif", "Datif", "da- / wo-"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Ces verbes s'apprennent **avec leur préposition et son cas**, comme un seul bloc. La préposition ne se traduit souvent pas mot à mot : on attend **« sur »** quelqu'un (*warten **auf***) et on pense **« à »** avec *an*. Avec *auf* et *über*, c'est presque toujours l'**accusatif**."
+    },
+    {
+      "type": "table",
+      "head": ["Verbe + préposition", "Cas", "Sens", "Exemple"],
+      "rows": [
+        ["warten auf", "accusatif", "attendre", "Ich warte auf **den** Bus."],
+        ["denken an", "accusatif", "penser à", "Ich denke oft an **meine** Großeltern."],
+        ["sprechen über", "accusatif", "parler de (un sujet)", "Wir sprechen über **den** Film."],
+        ["sich kümmern um", "accusatif", "s'occuper de", "Sie kümmert sich um **die** Kinder."],
+        ["teilnehmen an", "datif", "participer à", "Ich nehme an **der** Konferenz teil."],
+        ["sich beschweren über", "accusatif", "se plaindre de", "Er beschwert sich über **den** Lärm."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Attendre le bus » : *Ich warte **auf** den Bus* et jamais ~~Ich warte den Bus~~. Et pour une opinion, on dit ***Was denkst du über …?*** ou *Was hältst du von …?* ; *denken an* veut seulement dire « penser à, ne pas oublier »."
+    },
+    {
+      "type": "tip",
+      "text": "Pour reprendre une **chose**, on utilise *da(r)-* + préposition : *Ich warte **darauf**. Ich denke **daran**. Ich kümmere mich **darum**.* Pour une **personne**, on garde préposition + pronom : *Ich warte **auf dich**. Ich denke **an sie**.* La question : ***Worauf** wartest du?* / ***Auf wen** wartest du?*"
+    },
+    {
+      "type": "tip",
+      "text": "*teilnehmen* est **séparable** : *Ich **nehme** am Kurs **teil**. Ich habe am Kurs **teilgenommen**.* Avec *an* + datif, *an dem* se contracte en ***am*** : *am Workshop, an der Konferenz*."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "warten",
+      "fr": "attendre (auf + acc.)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gewartet",
+      "praesens": ["warte", "wartest", "wartet", "warten", "wartet", "warten"],
+      "praeteritum": ["wartete", "wartetest", "wartete", "warteten", "wartetet", "warteten"],
+      "example": { "de": "Wartest du auf mich?", "fr": "Tu m'attends ?" },
+      "note": "Radical en -t : on ajoute un e (du wartest, er wartet). Worauf wartest du? = Qu'est-ce que tu attends ?",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [warte] schon seit zwanzig Minuten auf den Bus.", "fr": "J'attends le bus depuis déjà vingt minutes." },
+        { "t": "perfekt", "de": "Wir [haben] lange auf eure Antwort [gewartet].", "fr": "Nous avons longtemps attendu votre réponse." }
+      ]
+    },
+    {
+      "inf": "denken",
+      "fr": "penser (an + acc. : penser à)",
+      "kinds": ["mixte"],
+      "aux": "haben",
+      "partizip": "gedacht",
+      "praesens": ["denke", "denkst", "denkt", "denken", "denkt", "denken"],
+      "praeteritum": ["dachte", "dachtest", "dachte", "dachten", "dachtet", "dachten"],
+      "example": { "de": "Ich denke oft an meine Familie in Frankreich.", "fr": "Je pense souvent à ma famille en France." },
+      "note": "Verbe mixte : dachte, gedacht. Denk daran! = N'oublie pas !",
+      "ctx": [
+        { "t": "praesens", "de": "[Denkst] du bitte an das Geschenk für Oma?", "fr": "Tu penses au cadeau pour mamie, s'il te plaît ?" },
+        { "t": "praeteritum", "de": "Im Urlaub [dachte] ich kaum an die Arbeit.", "fr": "En vacances, je ne pensais presque pas au travail." }
+      ]
+    },
+    {
+      "inf": "sprechen",
+      "fr": "parler (über + acc. : parler de)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gesprochen",
+      "praesens": ["spreche", "sprichst", "spricht", "sprechen", "sprecht", "sprechen"],
+      "praeteritum": ["sprach", "sprachst", "sprach", "sprachen", "spracht", "sprachen"],
+      "example": { "de": "Wir müssen über das Projekt sprechen.", "fr": "Nous devons parler du projet." },
+      "note": "e → i au présent (du sprichst, er spricht). sprechen mit + datif = parler avec quelqu'un.",
+      "ctx": [
+        { "t": "praesens", "de": "In der Pause [sprechen] wir oft über unsere Pläne für das Wochenende.", "fr": "À la pause, nous parlons souvent de nos projets pour le week-end." },
+        { "t": "perfekt", "de": "[Hast] du schon mit deiner Chefin über den Urlaub [gesprochen]?", "fr": "Tu as déjà parlé de tes congés avec ta cheffe ?" }
+      ]
+    },
+    {
+      "inf": "kümmern",
+      "fr": "s'occuper de (sich kümmern um + acc.)",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "gekümmert",
+      "praesens": ["kümmere", "kümmerst", "kümmert", "kümmern", "kümmert", "kümmern"],
+      "praeteritum": ["kümmerte", "kümmertest", "kümmerte", "kümmerten", "kümmertet", "kümmerten"],
+      "example": { "de": "Ich kümmere mich um die Getränke.", "fr": "Je m'occupe des boissons." },
+      "note": "Darum kümmere ich mich. = Je m'en occupe. Très utile pour se répartir les tâches.",
+      "ctx": [
+        { "t": "praesens", "de": "Für die Party [kümmere] ich [mich] um die Musik.", "fr": "Pour la fête, je m'occupe de la musique." },
+        { "t": "perfekt", "de": "Wer [hat] [sich] während des Urlaubs um die Katze [gekümmert]?", "fr": "Qui s'est occupé du chat pendant les vacances ?" }
+      ]
+    },
+    {
+      "inf": "teilnehmen",
+      "fr": "participer (an + dat. : participer à)",
+      "kinds": ["fort", "separable"],
+      "sep": "teil",
+      "aux": "haben",
+      "partizip": "teilgenommen",
+      "praesens": ["nehme", "nimmst", "nimmt", "nehmen", "nehmt", "nehmen"],
+      "praeteritum": ["nahm", "nahmst", "nahm", "nahmen", "nahmt", "nahmen"],
+      "example": { "de": "Ich möchte am Workshop teilnehmen.", "fr": "Je voudrais participer à l'atelier." },
+      "note": "Se conjugue comme nehmen (du nimmst, er nimmt). Le nom : die Teilnahme ; la participante : die Teilnehmerin.",
+      "ctx": [
+        { "t": "praesens", "de": "[Nimmst] du am Samstag auch an der Stadtführung [teil]?", "fr": "Tu participes aussi à la visite guidée de la ville samedi ?" },
+        { "t": "perfekt", "de": "Letztes Jahr [habe] ich an einem Stadtlauf [teilgenommen].", "fr": "L'année dernière, j'ai participé à une course à pied en ville." }
+      ]
+    },
+    {
+      "inf": "beschweren",
+      "fr": "se plaindre (sich beschweren über + acc.)",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "beschwert",
+      "praesens": ["beschwere", "beschwerst", "beschwert", "beschweren", "beschwert", "beschweren"],
+      "praeteritum": ["beschwerte", "beschwertest", "beschwerte", "beschwerten", "beschwertet", "beschwerten"],
+      "example": { "de": "Die Gäste beschweren sich über das kalte Essen.", "fr": "Les clients se plaignent du repas froid." },
+      "note": "be- est inséparable : pas de ge- au participe (beschwert). sich bei jemandem (dat.) beschweren = se plaindre auprès de quelqu'un.",
+      "ctx": [
+        { "t": "praesens", "de": "Die Nachbarn [beschweren] [sich] oft über die laute Musik.", "fr": "Les voisins se plaignent souvent de la musique trop forte." },
+        { "t": "praeteritum", "de": "Im Hotel [beschwerte] ich [mich] an der Rezeption über das schmutzige Zimmer.", "fr": "À l'hôtel, je me suis plainte à la réception de la chambre sale." }
+      ]
+    }
+  ]
+}

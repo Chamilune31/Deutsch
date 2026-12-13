@@ -1,0 +1,231 @@
+{
+  "id": "ia-features-donnees",
+  "track": "ia",
+  "order": 11,
+  "title": "Préparer les données et construire des features",
+  "summary": "Ce qui fait souvent la différence entre deux modèles : traiter les valeurs manquantes et aberrantes, encoder les catégories, mettre les nombres à l’échelle sans fuite de données, et calculer des features temporelles justes à la date de la prédiction.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "geron",
+      "where": "Le chapitre sur le projet de bout en bout : préparation des données, transformateurs et pipelines"
+    },
+    {
+      "book": "dmls",
+      "where": "Le chapitre sur l’ingénierie des features (valeurs manquantes, mise à l’échelle, encodage, fuites de données)"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Une **feature** (variable explicative) est une colonne que le modèle reçoit en entrée. Sur des données tabulaires, de meilleures features apportent souvent plus qu’un algorithme plus sophistiqué. La préparation suit toujours la même logique : **nettoyer**, **encoder**, **mettre à l’échelle**, puis **créer** de nouvelles variables utiles, le tout dans un pipeline reproductible."
+    },
+    {
+      "type": "h",
+      "text": "Nettoyer : valeurs manquantes, aberrantes, doublons"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Problème",
+        "Options",
+        "Attention"
+      ],
+      "rows": [
+        [
+          "Valeurs manquantes",
+          "Supprimer les lignes ; imputer (médiane, valeur la plus fréquente, constante) ; ajouter une colonne indicatrice « était manquant »",
+          "L’absence elle-même est souvent informative (un revenu non déclaré n’arrive pas au hasard)"
+        ],
+        [
+          "Valeurs aberrantes",
+          "Vérifier s’il s’agit d’une erreur de saisie ; plafonner aux percentiles extrêmes ; transformer (logarithme)",
+          "Ne pas supprimer une valeur extrême sans comprendre d’où elle vient : c’est parfois le cas le plus important (fraude)"
+        ],
+        [
+          "Doublons",
+          "Dédoublonner sur la clé métier",
+          "Un même client présent dans l’entraînement et dans le test gonfle artificiellement le score"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Encoder les variables catégorielles"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Méthode",
+        "Principe",
+        "Quand l’utiliser"
+      ],
+      "rows": [
+        [
+          "One-hot",
+          "Une colonne 0/1 par catégorie",
+          "Peu de catégories (canal : web, magasin, téléphone)"
+        ],
+        [
+          "Ordinal",
+          "Un entier qui respecte l’ordre",
+          "Catégories naturellement ordonnées (S < M < L) ; acceptable aussi pour les arbres"
+        ],
+        [
+          "Encodage par la cible",
+          "Remplacer la catégorie par la moyenne de la cible pour cette catégorie, calculée sur l’entraînement",
+          "Beaucoup de catégories (code postal, produit) ; risque de fuite : calcul en validation croisée et lissage"
+        ],
+        [
+          "Hachage",
+          "Une fonction de hachage répartit les catégories dans un nombre fixe de colonnes",
+          "Très grand nombre de catégories, ou nouvelles catégories qui apparaissent sans cesse"
+        ]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Mettre les nombres à l’échelle"
+    },
+    {
+      "type": "p",
+      "text": "La **standardisation** transforme chaque valeur en `z = (x − moyenne) / écart-type` ; la **normalisation min-max** ramène les valeurs entre 0 et 1. Elles sont indispensables pour les modèles sensibles aux distances ou aux gradients (régression régularisée, k plus proches voisins, réseaux de neurones), inutiles pour les arbres, qui ne regardent que l’ordre des valeurs. Pour une variable très asymétrique (revenus, montants), un **logarithme** appliqué avant aide beaucoup."
+    },
+    {
+      "type": "warn",
+      "text": "Toutes ces statistiques (médiane d’imputation, moyenne et écart-type, liste des catégories, moyennes de la cible) s’apprennent **sur le jeu d’entraînement seulement**, puis s’appliquent telles quelles à la validation, au test et à la production. Les calculer sur toutes les données, c’est une **fuite** : le score sera trop optimiste."
+    },
+    {
+      "type": "code",
+      "lang": "python",
+      "caption": "Un pipeline scikit-learn : la préparation est apprise avec le modèle, sur l’entraînement",
+      "code": "from sklearn.compose import ColumnTransformer\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import OneHotEncoder, StandardScaler\n\nnumeriques = [\"age\", \"revenu\", \"nb_commandes_30j\"]\ncategorielles = [\"canal\", \"pays\"]\n\npreparation = ColumnTransformer([\n    (\"num\", make_pipeline(SimpleImputer(strategy=\"median\", add_indicator=True),\n                          StandardScaler()), numeriques),\n    (\"cat\", make_pipeline(SimpleImputer(strategy=\"most_frequent\"),\n                          OneHotEncoder(handle_unknown=\"ignore\")), categorielles),\n])\nmodele = make_pipeline(preparation, LogisticRegression(max_iter=1000))\nmodele.fit(X_train, y_train)     # imputation, échelle et catégories apprises ici\nmodele.score(X_test, y_test)     # puis simplement appliquées au test"
+    },
+    {
+      "type": "h",
+      "text": "Construire de bonnes features"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ratios** qui ont un sens métier : panier moyen = montant total / nombre de commandes.",
+        "**Dates** décomposées : jour de la semaine, mois, ancienneté du client en jours, jours depuis le dernier achat.",
+        "**Agrégats sur une fenêtre de temps** : nombre de commandes et montant des 30 derniers jours, souvent calculés en SQL dans l’entrepôt.",
+        "**Croisements** de deux variables quand leur effet combiné compte (catégorie de produit × saison)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Une feature doit être calculée **à la date de la prédiction**, avec uniquement ce qu’on savait à ce moment-là (*point-in-time correctness*). Pour prédire le désabonnement au 1er décembre, les commandes du 3 décembre sont interdites. Un feature store garantit justement que le même calcul sert à l’entraînement et en production."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Une feature est une colonne d’entrée ; de bonnes features valent souvent mieux qu’un modèle plus complexe.",
+        "Valeurs manquantes : imputer et garder un indicateur, car l’absence est souvent informative.",
+        "One-hot pour peu de catégories ; encodage par la cible ou hachage pour beaucoup de catégories.",
+        "Mise à l’échelle utile pour les modèles linéaires, les distances et les réseaux, inutile pour les arbres.",
+        "Toute statistique de préparation s’apprend sur l’entraînement seulement : un pipeline l’impose.",
+        "Les features temporelles se calculent à la date de la prédiction, sans information future."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sur quelles données faut-il calculer la médiane utilisée pour imputer les valeurs manquantes ?",
+      "options": [
+        "Sur toutes les données disponibles, test compris",
+        "Sur le jeu d’entraînement seulement",
+        "Sur le jeu de test seulement",
+        "Peu importe"
+      ],
+      "answer": 1,
+      "why": "Le test doit simuler des données jamais vues. Une médiane calculée avec le test y fait entrer de l’information : c’est une fuite, et le score devient trop optimiste."
+    },
+    {
+      "q": "Pourquoi ajouter une colonne indicatrice « revenu manquant » en plus de l’imputation ?",
+      "options": [
+        "Pour accélérer l’entraînement",
+        "Parce que le fait qu’une valeur manque peut lui-même prédire la cible",
+        "Parce que scikit-learn l’exige",
+        "Pour supprimer ensuite ces lignes"
+      ],
+      "answer": 1,
+      "why": "Les valeurs ne manquent pas toujours au hasard : ne pas déclarer son revenu peut être lié au comportement étudié. L’indicateur garde cette information que l’imputation efface."
+    },
+    {
+      "q": "Une variable « code postal » a 6 000 valeurs différentes. Quel encodage est le plus adapté ?",
+      "options": [
+        "One-hot",
+        "Ordinal selon l’ordre alphabétique",
+        "Encodage par la cible (avec validation croisée) ou hachage",
+        "Supprimer toujours la variable"
+      ],
+      "answer": 2,
+      "why": "Le one-hot créerait 6 000 colonnes très creuses ; un ordre alphabétique n’a aucun sens. L’encodage par la cible ou le hachage gardent l’information en peu de colonnes."
+    },
+    {
+      "q": "Pour quel modèle la standardisation des features change-t-elle le moins le résultat ?",
+      "options": [
+        "Une forêt aléatoire",
+        "Les k plus proches voisins",
+        "Une régression logistique régularisée",
+        "Un réseau de neurones"
+      ],
+      "answer": 0,
+      "why": "Un arbre ne fait que comparer une valeur à un seuil : seul l’ordre des valeurs compte, et la standardisation ne le modifie pas."
+    },
+    {
+      "q": "On veut prédire au 1er décembre si un client va se désabonner. Quelle feature pose problème ?",
+      "options": [
+        "Le nombre de commandes en novembre",
+        "L’ancienneté du client au 1er décembre",
+        "Le nombre de commandes entre le 1er et le 15 décembre",
+        "Le canal d’inscription du client"
+      ],
+      "answer": 2,
+      "why": "Ces commandes n’étaient pas connues au moment de la prédiction : c’est de l’information future. Le modèle paraîtrait excellent hors ligne et décevrait en production."
+    },
+    {
+      "q": "Quel est l’intérêt principal de mettre la préparation et le modèle dans un même pipeline ?",
+      "options": [
+        "Le modèle devient plus rapide à prédire",
+        "Les transformations sont apprises sur l’entraînement et appliquées à l’identique au test et en production",
+        "Il n’y a plus besoin de jeu de test",
+        "Le pipeline choisit seul les meilleures features"
+      ],
+      "answer": 1,
+      "why": "Avec un pipeline, `fit` apprend imputation, échelle et encodage sur l’entraînement uniquement, et `predict` les rejoue à l’identique : moins de fuites et pas d’écart entre entraînement et production."
+    }
+  ],
+  "sql": [
+    {
+      "id": "feat-imputation",
+      "prompt": "Dans `clients`, certains revenus manquent. Renvoie pour chaque client son `id`, une colonne `revenu_impute` (le revenu, ou la **moyenne des revenus connus** s’il manque) et une colonne `revenu_manquant` qui vaut 1 si le revenu manquait, 0 sinon. Trie par `id`.",
+      "setup": "CREATE TABLE clients (id INTEGER, age INTEGER, revenu REAL);\nINSERT INTO clients VALUES (1,24,1800),(2,31,NULL),(3,45,3200),(4,38,2600),(5,22,NULL),(6,51,4400);",
+      "solution": "SELECT id, COALESCE(revenu, (SELECT AVG(revenu) FROM clients)) AS revenu_impute, CASE WHEN revenu IS NULL THEN 1 ELSE 0 END AS revenu_manquant FROM clients ORDER BY id",
+      "ordered": true,
+      "hint": "AVG ignore les NULL. COALESCE(revenu, (SELECT AVG(revenu) FROM clients)) remplace un revenu manquant ; CASE WHEN revenu IS NULL THEN 1 ELSE 0 END crée l’indicateur."
+    },
+    {
+      "id": "feat-agregats-30j",
+      "prompt": "On prédit au **1er décembre 2026**. Pour chaque client, calcule `nb_cmd_30j` (nombre de commandes) et `montant_30j` (somme des montants) sur les 30 jours **avant** cette date, du 1er au 30 novembre inclus. Les commandes passées à partir du 1er décembre ne doivent pas compter. Trie par `client_id`.",
+      "setup": "CREATE TABLE commandes (client_id INTEGER, date_cmd TEXT, montant REAL);\nINSERT INTO commandes VALUES\n (1,'2026-10-28',40),(1,'2026-11-03',25),(1,'2026-11-19',60),(1,'2026-12-02',90),\n (2,'2026-11-30',15),(2,'2026-12-01',200),\n (3,'2026-10-15',80),\n (4,'2026-11-01',35),(4,'2026-11-12',45),(4,'2026-11-25',20);",
+      "solution": "SELECT client_id, COUNT(*) AS nb_cmd_30j, SUM(montant) AS montant_30j FROM commandes WHERE date_cmd >= '2026-11-01' AND date_cmd < '2026-12-01' GROUP BY client_id ORDER BY client_id",
+      "ordered": true,
+      "hint": "Filtre avec date_cmd >= '2026-11-01' AND date_cmd < '2026-12-01' (borne de fin exclue), puis GROUP BY client_id."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-standardisation",
+      "prompt": "Écris `ajuster(train)` qui renvoie le couple `(moyenne, ecart_type)` calculé **sur le jeu d’entraînement** (écart-type de population : division par n), puis `transformer(valeurs, params)` qui standardise chaque valeur avec ces paramètres : `(x − moyenne) / ecart_type`. Si l’écart-type est nul, renvoie une liste de `0.0`. C’est exactement ce que fait `StandardScaler` : `fit` sur l’entraînement, `transform` partout.",
+      "starter": "def ajuster(train):\n    \"\"\"Renvoie (moyenne, écart-type) calculés sur l'entraînement seulement.\"\"\"\n    return 0.0, 1.0\n\n\ndef transformer(valeurs, params):\n    \"\"\"Standardise chaque valeur avec les paramètres appris.\"\"\"\n    moyenne, ecart = params\n    return list(valeurs)\n\n\nprint(transformer([5, 9, 1], ajuster([2, 4, 4, 4, 5, 5, 7, 9])))\n",
+      "solution": "def ajuster(train):\n    n = len(train)\n    moyenne = sum(train) / n\n    variance = sum((x - moyenne) ** 2 for x in train) / n\n    return moyenne, variance ** 0.5\n\n\ndef transformer(valeurs, params):\n    moyenne, ecart = params\n    if ecart == 0:\n        return [0.0 for _ in valeurs]\n    return [(x - moyenne) / ecart for x in valeurs]\n",
+      "tests": "p = ajuster([2, 4, 4, 4, 5, 5, 7, 9])\nassert abs(p[0] - 5) < 1e-9, \"La moyenne de [2, 4, 4, 4, 5, 5, 7, 9] vaut 5.\"\nassert abs(p[1] - 2) < 1e-9, \"L'écart-type de population (division par n) vaut 2.\"\nz = transformer([5, 9, 1], p)\nassert all(abs(a - b) < 1e-9 for a, b in zip(z, [0.0, 2.0, -2.0])), \"Avec moyenne 5 et écart-type 2 : 5 → 0, 9 → 2, 1 → −2.\"\nassert transformer([3, 3], ajuster([3, 3, 3])) == [0.0, 0.0], \"Si l'écart-type est nul, renvoie des 0.0 (pas de division par zéro).\"\nassert abs(transformer([100], ajuster([0, 10]))[0] - 19.0) < 1e-9, \"Le test se transforme avec les paramètres de l'entraînement (moyenne 5, écart-type 5) : (100 − 5) / 5 = 19.\"\n",
+      "hint": "Moyenne = sum(train) / n ; variance = somme des (x − moyenne)² divisée par n ; écart-type = variance ** 0.5. Puis une compréhension de liste."
+    }
+  ],
+  "updatedAt": "2026-12-13"
+}

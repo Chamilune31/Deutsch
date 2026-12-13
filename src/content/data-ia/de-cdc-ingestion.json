@@ -1,0 +1,211 @@
+{
+  "id": "de-cdc-ingestion",
+  "track": "de",
+  "order": 13,
+  "title": "Ingestion et capture des changements (CDC)",
+  "summary": "Copier une base opérationnelle vers la plateforme data sans la surcharger : extraction complète, incrémentale ou lecture du journal de transactions, application des changements côté cible, et le piège de la double écriture.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "fode",
+      "where": "Le chapitre sur l’ingestion (modes batch et streaming, CDC, points d’attention)"
+    },
+    {
+      "book": "ddia",
+      "where": "Le chapitre sur le traitement de flux : capture des changements et sourcing d’événements"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "L’**ingestion** déplace les données des systèmes sources (bases applicatives, API, fichiers, événements) vers la plateforme analytique. La source la plus fréquente est une **base opérationnelle** (OLTP) : commandes, clients, stocks. La question centrale est simple : comment savoir **ce qui a changé** depuis la dernière fois, sans ralentir l’application qui utilise cette base ?"
+    },
+    {
+      "type": "h",
+      "text": "Trois façons d’extraire une table"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Méthode",
+        "Principe",
+        "Points forts",
+        "Limites"
+      ],
+      "rows": [
+        [
+          "Extraction complète",
+          "Relire toute la table à chaque passage et remplacer la copie",
+          "Très simple, toujours juste",
+          "Coûteuse et lente sur une grosse table, charge la base à chaque fois"
+        ],
+        [
+          "Incrémentale par requête",
+          "`WHERE maj_le > dernier_point_de_reprise`",
+          "Légère, une simple requête SQL",
+          "Ne voit **pas les suppressions** ; dépend d’une colonne de date toujours bien mise à jour ; les états intermédiaires entre deux passages sont perdus"
+        ],
+        [
+          "CDC par le journal",
+          "Lire le **journal de transactions** de la base (WAL de PostgreSQL, binlog de MySQL)",
+          "Capte insertions, mises à jour **et suppressions**, dans l’ordre, presque en temps réel, avec peu de charge",
+          "Plus complexe à exploiter : droits, configuration de la base, surveillance du retard"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Règle pratique : petite table et fraîcheur quotidienne suffisante → extraction complète. Colonne `maj_le` fiable et pas de suppressions physiques → incrémental. Besoin des suppressions, de l’historique complet ou d’une fraîcheur à la minute → CDC."
+    },
+    {
+      "type": "h",
+      "text": "Comment fonctionne la CDC par le journal"
+    },
+    {
+      "type": "p",
+      "text": "Avant de modifier ses fichiers de données, une base écrit chaque changement dans un **journal append-only** : c’est ce qui lui permet de redémarrer après une panne et d’alimenter ses répliques (voir la leçon sur la réplication). Un connecteur CDC se branche sur ce journal **comme une réplique** et transforme chaque changement en événement : le type d’opération, l’état **avant**, l’état **après**, et la **position** dans le journal (LSN, offset), qui sert de point de reprise. Debezium, un projet open source qui s’appuie sur Kafka Connect, est l’exemple le plus connu."
+    },
+    {
+      "type": "code",
+      "lang": "json",
+      "caption": "Un événement de mise à jour, simplifié",
+      "code": "{\n  \"op\": \"u\",\n  \"before\": { \"id_client\": 42, \"ville\": \"Lyon\" },\n  \"after\":  { \"id_client\": 42, \"ville\": \"Toulouse\" },\n  \"source\": { \"table\": \"clients\", \"lsn\": 98123456, \"ts_ms\": 1797163200000 }\n}"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Instantané initial** : le connecteur lit d’abord toute la table (le journal ne contient pas l’historique depuis la création de la base), en notant la position du journal à ce moment-là.",
+        "**Flux continu** : il lit ensuite le journal à partir de cette position et publie chaque changement (souvent dans un topic Kafka par table).",
+        "**Point de reprise** : il enregistre régulièrement la dernière position traitée, pour repartir au bon endroit après un arrêt."
+      ]
+    },
+    {
+      "type": "warn",
+      "text": "Sur PostgreSQL, la CDC utilise un **slot de réplication** : la base conserve le journal tant que le connecteur ne l’a pas lu. Un connecteur arrêté pendant des jours peut ainsi **remplir le disque du serveur de production**. Surveille le retard du slot et supprime les slots abandonnés."
+    },
+    {
+      "type": "h",
+      "text": "Appliquer les changements côté cible"
+    },
+    {
+      "type": "p",
+      "text": "Deux usages, souvent combinés. On peut **garder tous les événements** (une table de changements, en ajout seul) : c’est l’historique complet, idéal pour construire une dimension à versions (SCD de type 2). Ou on peut maintenir un **miroir** de la table source avec un `MERGE` (upsert) : pour chaque clé, on garde le **dernier événement** selon la position dans le journal, et on supprime (ou marque comme supprimée) la ligne si cette dernière opération est une suppression."
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "État courant reconstruit à partir des événements",
+      "code": "SELECT id_client, nom, ville\nFROM (\n  SELECT *, ROW_NUMBER() OVER (PARTITION BY id_client ORDER BY lsn DESC) AS rang\n  FROM changements\n) AS t\nWHERE rang = 1 AND op <> 'd';"
+    },
+    {
+      "type": "tip",
+      "text": "La plupart des chaînes CDC livrent les événements **au moins une fois** : après un redémarrage, certains reviennent en double. L’application côté cible doit donc être **idempotente** : n’appliquer un événement que si sa position est plus récente que celle déjà enregistrée pour la clé."
+    },
+    {
+      "type": "h",
+      "text": "Le piège de la double écriture"
+    },
+    {
+      "type": "p",
+      "text": "Tentation fréquente : l’application écrit dans sa base **puis** publie un message dans Kafka. Ce sont deux systèmes différents, sans transaction commune : si le programme plante entre les deux, ou si l’un des deux échoue, la base et le flux divergent pour toujours. Deux solutions sûres : lire la base par CDC (la base reste la seule source de vérité), ou le **pattern outbox** : l’application écrit l’événement dans une table `outbox` **dans la même transaction** que la donnée métier, et la CDC publie le contenu de cette table."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Extraction complète : simple mais coûteuse ; incrémentale : légère mais aveugle aux suppressions.",
+        "La CDC lit le journal de transactions : toutes les opérations, dans l’ordre, avec peu de charge sur la source.",
+        "Instantané initial, puis flux continu à partir d’une position enregistrée (LSN, offset).",
+        "Côté cible : garder l’historique des événements ou maintenir un miroir avec le dernier événement par clé.",
+        "Livraison au moins une fois → application idempotente, guidée par la position dans le journal.",
+        "Ne jamais écrire à la fois dans la base et dans Kafka depuis l’application : CDC ou pattern outbox."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Quelle limite a l’extraction incrémentale fondée sur une colonne `maj_le` ?",
+      "options": [
+        "Elle ne voit pas les lignes supprimées dans la source",
+        "Elle ne fonctionne qu’avec PostgreSQL",
+        "Elle relit toute la table à chaque passage",
+        "Elle ne peut pas être planifiée"
+      ],
+      "answer": 0,
+      "why": "Une ligne supprimée n’apparaît plus dans la source : aucune requête `WHERE maj_le > …` ne peut la renvoyer. La copie la garde donc à tort."
+    },
+    {
+      "q": "D’où la CDC par le journal tire-t-elle les changements ?",
+      "options": [
+        "D’une comparaison quotidienne de deux copies de la table",
+        "Du journal de transactions que la base écrit avant chaque modification",
+        "Des logs d’accès du serveur web",
+        "De déclencheurs ajoutés par l’équipe data dans l’application"
+      ],
+      "answer": 1,
+      "why": "La base écrit chaque changement dans son journal (WAL, binlog) pour sa durabilité et sa réplication ; le connecteur CDC le lit comme une réplique."
+    },
+    {
+      "q": "Pourquoi un connecteur CDC commence-t-il par un instantané de la table ?",
+      "options": [
+        "Pour vérifier les droits d’accès",
+        "Parce que le journal ne contient pas tout l’historique depuis la création des données",
+        "Pour compresser la table",
+        "Parce que Kafka l’exige"
+      ],
+      "answer": 1,
+      "why": "Le journal est purgé au fil du temps : il ne contient que les changements récents. L’instantané fournit l’état de départ, puis le flux du journal prend le relais à partir de la position notée."
+    },
+    {
+      "q": "Un connecteur CDC branché sur PostgreSQL est arrêté depuis une semaine. Quel risque principal ?",
+      "options": [
+        "Les données de la table sont supprimées",
+        "La base conserve le journal pour le slot de réplication et son disque peut se remplir",
+        "Les requêtes des utilisateurs renvoient des erreurs de syntaxe",
+        "Aucun : le journal est purgé automatiquement"
+      ],
+      "answer": 1,
+      "why": "Tant que le slot n’a pas confirmé la lecture, PostgreSQL garde les segments du journal. Un slot abandonné peut saturer le disque du serveur de production."
+    },
+    {
+      "q": "Une chaîne CDC livre les événements « au moins une fois ». Que doit faire le traitement côté cible ?",
+      "options": [
+        "Rien de particulier",
+        "Désactiver les reprises après erreur",
+        "Être idempotent, par exemple en ignorant un événement dont la position est déjà appliquée",
+        "Trier les événements par ordre alphabétique"
+      ],
+      "answer": 2,
+      "why": "Un même événement peut arriver deux fois après un redémarrage. En comparant sa position (LSN) à la dernière appliquée pour la clé, on obtient le même résultat qu’il soit traité une ou deux fois."
+    },
+    {
+      "q": "Quel est l’intérêt du pattern outbox ?",
+      "options": [
+        "Accélérer les requêtes analytiques",
+        "Écrire la donnée métier et l’événement à publier dans la même transaction",
+        "Remplacer la base de données par Kafka",
+        "Chiffrer les messages"
+      ],
+      "answer": 1,
+      "why": "L’événement est enregistré dans une table `outbox` dans la même transaction que la donnée : les deux réussissent ou échouent ensemble. La CDC publie ensuite cette table, sans double écriture fragile."
+    }
+  ],
+  "sql": [
+    {
+      "id": "cdc-etat-courant",
+      "prompt": "La table `changements` contient les événements CDC de la table `clients` (`op` : `c` création, `u` mise à jour, `d` suppression ; `lsn` : position dans le journal). Reconstruis **l’état courant** : une ligne par client encore présent, avec `id_client`, `nom` et `ville` de son **dernier** événement. Les clients dont le dernier événement est une suppression ne doivent pas apparaître.",
+      "setup": "CREATE TABLE changements (lsn INTEGER, op TEXT, id_client INTEGER, nom TEXT, ville TEXT);\nINSERT INTO changements VALUES\n (101,'c',1,'Alice','Lyon'),(102,'c',2,'Bruno','Paris'),(103,'c',3,'Chloé','Nantes'),\n (104,'u',1,'Alice','Toulouse'),(105,'c',4,'David','Lille'),(106,'d',2,'Bruno','Paris'),\n (107,'u',3,'Chloé Martin','Nantes'),(108,'u',4,'David','Bordeaux'),(109,'u',1,'Alice','Montpellier');",
+      "solution": "SELECT id_client, nom, ville FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY id_client ORDER BY lsn DESC) AS rang FROM changements) AS t WHERE rang = 1 AND op <> 'd' ORDER BY id_client",
+      "hint": "ROW_NUMBER() OVER (PARTITION BY id_client ORDER BY lsn DESC) numérote les événements de chaque client du plus récent au plus ancien ; garde le rang 1, puis écarte op = 'd'."
+    },
+    {
+      "id": "cdc-suppressions-ratees",
+      "prompt": "Une extraction incrémentale a alimenté `copie` à partir de `source`. Trouve les `id` qui sont encore dans la copie mais **n’existent plus** dans la source : ce sont les suppressions que la méthode incrémentale n’a pas vues. Une colonne.",
+      "setup": "CREATE TABLE source (id INTEGER, produit TEXT, maj_le TEXT);\nCREATE TABLE copie (id INTEGER, produit TEXT, maj_le TEXT);\nINSERT INTO source VALUES (1,'Clavier','2026-12-01'),(2,'Souris','2026-12-03'),(4,'Écran','2026-12-05'),(6,'Casque','2026-12-06');\nINSERT INTO copie VALUES (1,'Clavier','2026-12-01'),(2,'Souris','2026-12-03'),(3,'Webcam','2026-11-20'),(4,'Écran','2026-12-05'),(5,'Tapis','2026-11-28'),(6,'Casque','2026-12-06');",
+      "solution": "SELECT c.id FROM copie AS c LEFT JOIN source AS s ON s.id = c.id WHERE s.id IS NULL ORDER BY c.id",
+      "hint": "Une jointure externe gauche de copie vers source, puis WHERE s.id IS NULL (ou NOT EXISTS)."
+    }
+  ],
+  "updatedAt": "2026-12-13"
+}

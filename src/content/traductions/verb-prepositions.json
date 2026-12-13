@@ -1,0 +1,29 @@
+{
+ "fragments": {
+  "warten auf": "attendre",
+  "an": "à, près de",
+  "auf": "sur",
+  "über": "au-dessus de ; au sujet de",
+  "Ich warte auf den Bus.": "J'attends le bus.",
+  "Ich warte auf den Bus": "J'attends le bus",
+  "Ich denke oft an meine Großeltern.": "Je pense souvent à mes grands-parents.",
+  "Wir sprechen über den Film.": "Nous parlons du film.",
+  "Sie kümmert sich um die Kinder.": "Elle s'occupe des enfants.",
+  "Er beschwert sich über den Lärm.": "Il se plaint du bruit.",
+  "Was denkst du über …?": "Que penses-tu de… ?",
+  "Was hältst du von …?": "Que penses-tu de… ? (ton avis)",
+  "denken an": "penser à",
+  "da(r)-": "da(r)- (y, en : reprend une chose)",
+  "Ich warte darauf. Ich denke daran. Ich kümmere mich darum.": "Je l'attends. J'y pense. Je m'en occupe.",
+  "Ich warte auf dich. Ich denke an sie.": "Je t'attends. Je pense à elle.",
+  "Worauf wartest du?": "Qu'est-ce que tu attends ?",
+  "Auf wen wartest du?": "Qui attends-tu ?",
+  "teilnehmen": "participer",
+  "Ich nehme am Kurs teil. Ich habe am Kurs teilgenommen.": "Je participe au cours. J'ai participé au cours.",
+  "an dem": "à le (non contracté)",
+  "am": "au (an + dem)",
+  "am Workshop, an der Konferenz": "à l'atelier, à la conférence",
+  "Ich nehme an der Konferenz teil.": "Je participe à la conférence."
+ },
+ "sans": []
+}

@@ -1,0 +1,182 @@
+{
+  "id": "gram-passif-present-preterit",
+  "section": "grammaire",
+  "title": "Le passif au présent et au Präteritum",
+  "level": "B1",
+  "topic": "Passif",
+  "summary": "Das Paket wird geliefert, das Haus wurde 1920 gebaut : former le passif avec werden + participe, passer de l'actif au passif, et ne pas confondre les trois emplois de werden.",
+  "release": 13,
+  "createdAt": "2026-12-13",
+  "tags": ["Passif", "werden", "Participe passé", "Place du verbe"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Le **passif** met l'accent sur l'**action**, pas sur la personne qui la fait. On l'emploie beaucoup dans les modes d'emploi, les règlements, les articles et au travail. Il se forme avec ***werden*** conjugué + le **participe passé à la fin** de la phrase. Tu l'as déjà vu avec Logan ; ici, on s'entraîne sur les deux temps les plus fréquents."
+    },
+    {
+      "type": "table",
+      "head": ["Personne", "Präsens", "Präteritum"],
+      "rows": [
+        ["ich", "werde … gefragt", "wurde … gefragt"],
+        ["du", "wirst … gefragt", "wurdest … gefragt"],
+        ["er / sie / es", "wird … gefragt", "wurde … gefragt"],
+        ["wir", "werden … gefragt", "wurden … gefragt"],
+        ["ihr", "werdet … gefragt", "wurdet … gefragt"],
+        ["sie / Sie", "werden … gefragt", "wurden … gefragt"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Das Paket **wird** morgen **geliefert**.", "fr": "Le colis sera livré demain. (est livré demain)" },
+        { "de": "Die Rechnung **wird** per E-Mail **geschickt**.", "fr": "La facture est envoyée par e-mail." },
+        { "de": "Das Rathaus **wurde** 1920 **gebaut**.", "fr": "La mairie a été construite en 1920." },
+        { "de": "Die Gäste **wurden** vom Bürgermeister **begrüßt**.", "fr": "Les invités ont été accueillis par le maire." }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "De l'actif au passif"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Le **complément à l'accusatif** devient le **sujet** (nominatif) : *den Kaffee* → *der Kaffee*.",
+        "*werden* s'accorde avec ce nouveau sujet et prend la **position 2** ; le participe va **à la fin**.",
+        "L'ancien sujet devient ***von*** **+ datif** (*vom Kellner*), ou disparaît s'il n'est pas important.",
+        "Une phrase avec ***man*** se met très souvent au passif, sans complément : *Man spricht hier Deutsch.* → *Hier wird Deutsch gesprochen.*"
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Kellner bringt **den** Kaffee. → **Der** Kaffee **wird** (vom Kellner) **gebracht**.", "fr": "Le serveur apporte le café. → Le café est apporté (par le serveur)." },
+        { "de": "Man renovierte die Bibliothek. → Die Bibliothek **wurde renoviert**.", "fr": "On a rénové la bibliothèque. → La bibliothèque a été rénovée." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Piège pour les francophones : « la maison **a été construite** » ne se traduit **pas** avec *sein*. On écrit *Das Haus **wurde** 1920 gebaut* et non ~~Das Haus ist 1920 gebaut~~. Avec *sein*, on décrit seulement un **état** (le Zustandspassiv vu en cours) : *Das Geschäft **ist** geschlossen.* (Le magasin est fermé.)"
+    },
+    {
+      "type": "tip",
+      "text": "***werden*** a trois emplois. Regarde ce qui l'accompagne : un **nom ou un adjectif** = « devenir » (*Sie **wird** Ärztin.*) ; un **infinitif** = futur (*Ich **werde** morgen **kommen**.*) ; un **participe passé** = passif (*Das Auto **wird repariert**.*)."
+    },
+    {
+      "type": "tip",
+      "text": "Dans une **subordonnée**, *werden* conjugué passe **tout à la fin**, après le participe : *Ich weiß, dass das Paket morgen **geliefert wird**.* Et avec un verbe au **datif** (*helfen, danken*), le datif reste : *Man hilft mir.* → ***Mir** wird geholfen.* (pas de sujet, verbe au singulier)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Das Paket ___ morgen geliefert.",
+      "options": ["wird", "ist", "hat"],
+      "answer": 0,
+      "why": "Passif présent = *werden* conjugué + participe : *das Paket **wird** … geliefert*. *ist geliefert* décrirait seulement un état (déjà livré)."
+    },
+    {
+      "type": "mcq",
+      "q": "Die Brücke ___ 1890 gebaut.",
+      "options": ["wird", "wurden", "wurde"],
+      "answer": 2,
+      "why": "1890 → passé, donc Präteritum : ***wurde***. Le sujet *die Brücke* est au singulier, donc pas *wurden*."
+    },
+    {
+      "type": "gap",
+      "q": "Die Fenster ___ jeden Freitag geputzt.",
+      "answers": ["werden"],
+      "hint": "werden, présent, 3ᵉ personne du pluriel",
+      "why": "*die Fenster* est au pluriel → ***werden*** … *geputzt*. Le participe reste à la fin."
+    },
+    {
+      "type": "cloze",
+      "text": "In dieser Bäckerei [wird] das Brot jeden Morgen frisch [gebacken].",
+      "hint": "backen, passif présent",
+      "why": "*werden* en position 2 (*wird*, accordé avec *das Brot*), participe de *backen* à la fin : ***gebacken***."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Der Brief wurde gestern geschickt.", "Gestern wurde der Brief geschickt."],
+      "why": "*wurde* toujours en 2ᵉ position, le participe *geschickt* à la fin. On peut commencer par le sujet ou par *gestern*."
+    },
+    {
+      "type": "mcq",
+      "q": "Mets au passif : « Der Chef begrüßt die Gäste. »",
+      "options": ["Die Gäste werden vom Chef begrüßt.", "Die Gäste wird vom Chef begrüßt.", "Die Gäste werden von den Chef begrüßt."],
+      "answer": 0,
+      "why": "*die Gäste* (pluriel) devient le sujet → ***werden***. L'ancien sujet devient *von* + datif : *von dem Chef* = ***vom Chef***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Ici, on parle allemand. (au passif)",
+      "answers": ["Hier wird Deutsch gesprochen.", "Deutsch wird hier gesprochen.", "Hier spricht man Deutsch.", "Man spricht hier Deutsch."],
+      "why": "La phrase avec *man* devient un passif sans complément : *Hier **wird** Deutsch **gesprochen**.* (participe de *sprechen* : *gesprochen*)."
+    },
+    {
+      "type": "mcq",
+      "q": "« Meine Schwester wird Ärztin. » Ici, « werden » sert à exprimer…",
+      "options": ["le futur", "le passif", "« devenir »"],
+      "answer": 2,
+      "why": "*werden* + un **nom** (*Ärztin*) = devenir : « Ma sœur devient médecin. » Il n'y a ni infinitif (futur) ni participe (passif)."
+    }
+  ],
+  "exam": [
+    {
+      "type": "gap",
+      "q": "Das Museum ___ 1905 eröffnet.",
+      "answers": ["wurde"],
+      "hint": "werden au Präteritum",
+      "why": "Événement passé, sujet singulier → ***wurde*** *eröffnet* (« a été inauguré »)."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich weiß, dass die Rechnung per E-Mail ___.",
+      "options": ["wird geschickt", "geschickt wird", "geschickt werden"],
+      "answer": 1,
+      "why": "Après *dass*, le verbe conjugué va tout à la fin : participe puis *werden* → ***geschickt wird***."
+    },
+    {
+      "type": "cloze",
+      "text": "Früher [wurden] die Briefe mit der Hand [geschrieben].",
+      "hint": "schreiben, passif Präteritum",
+      "why": "*die Briefe* est au pluriel → ***wurden***, et le participe de *schreiben* est ***geschrieben***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "La voiture est réparée aujourd'hui.",
+      "answers": ["Das Auto wird heute repariert.", "Heute wird das Auto repariert.", "Der Wagen wird heute repariert.", "Heute wird der Wagen repariert."],
+      "why": "Une action en cours → passif avec *werden* : *Das Auto **wird** heute **repariert**.* (*ist repariert* voudrait dire « est déjà réparée »)."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Die Prüfungen werden im Februar geschrieben.", "Im Februar werden die Prüfungen geschrieben."],
+      "why": "*werden* en position 2, *geschrieben* à la fin. Les examens « sont passés » (on les écrit) en février."
+    },
+    {
+      "type": "mcq",
+      "q": "Mir ___ von meiner Mitbewohnerin geholfen.",
+      "options": ["werde", "wird", "bin"],
+      "answer": 1,
+      "why": "*helfen* se construit avec le datif : *mir* n'est pas un sujet. Sans sujet, *werden* se met à la 3ᵉ personne du singulier : ***wird***."
+    },
+    {
+      "type": "mcq",
+      "q": "Mets au passif : « In Bayern trinkt man viel Bier. »",
+      "options": ["In Bayern wird viel Bier trinkt.", "In Bayern ist viel Bier getrunken.", "In Bayern wird viel Bier getrunken."],
+      "answer": 2,
+      "why": "*man* disparaît, *werden* + participe : *wird … **getrunken*** (participe de *trinken*)."
+    },
+    {
+      "type": "gap",
+      "q": "Die Gäste wurden ___ Bürgermeister begrüßt.",
+      "answers": ["vom", "von dem"],
+      "hint": "von + datif ; der Bürgermeister",
+      "why": "L'auteur de l'action se met avec *von* + datif : *von dem* = ***vom*** *Bürgermeister*."
+    }
+  ]
+}
