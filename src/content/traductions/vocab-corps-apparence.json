@@ -1,0 +1,20 @@
+{
+ "fragments": {
+  "sein": "être",
+  "Sie ist groß und schlank": "Elle est grande et mince",
+  "haben": "avoir",
+  "Er hat einen Bart": "Il a une barbe",
+  "Wie sieht sie aus?": "À quoi ressemble-t-elle ?",
+  "Mir tut der Rücken weh.": "J'ai mal au dos.",
+  "Mir tun die Füße weh.": "J'ai mal aux pieds.",
+  "Ich habe Kopfschmerzen / Bauchschmerzen / Rückenschmerzen / Zahnschmerzen.": "J'ai mal à la tête / au ventre / au dos / aux dents.",
+  "Ich wasche mir die Hände": "Je me lave les mains",
+  "Ich putze mir die Zähne": "Je me brosse les dents",
+  "mir, dir, sich": "me, te, se (datif)",
+  "die Brille": "les lunettes",
+  "Wo ist meine Brille?": "Où sont mes lunettes ?",
+  "die Haare": "les cheveux",
+  "Ich lasse mir die Haare schneiden.": "Je me fais couper les cheveux."
+ },
+ "sans": []
+}

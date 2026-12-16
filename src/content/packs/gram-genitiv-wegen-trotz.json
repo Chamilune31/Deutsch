@@ -1,0 +1,192 @@
+{
+  "id": "gram-genitiv-wegen-trotz",
+  "section": "grammaire",
+  "title": "Le génitif et wegen, trotz, während",
+  "level": "B1",
+  "topic": "Génitif",
+  "summary": "Dire « de » avec le génitif (des Chefs, der Stadt), l'utiliser après wegen, trotz, während et statt, et choisir entre préposition et conjonction : trotz ou obwohl, wegen ou weil.",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "tags": ["Génitif", "Prépositions", "weil / obwohl"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Le **génitif** répond à la question ***Wessen?*** (de qui ? à qui ?). Il correspond au « de » français entre deux noms : « le bureau **du** chef » = *das Büro **des** Chefs*. Tu l'as vu avec Logan ; ici, on ajoute les **possessifs**, les **adjectifs** et les prépositions les plus utiles à l'examen B1."
+    },
+    {
+      "type": "table",
+      "head": ["", "Masculin", "Neutre", "Féminin", "Pluriel"],
+      "rows": [
+        ["article défini", "**des** Chef**s**", "**des** Jahr**es**", "**der** Stadt", "**der** Gäste"],
+        ["article indéfini", "**eines** Chef**s**", "**eines** Jahr**es**", "**einer** Stadt", "von Gästen"],
+        ["possessif", "**meines** Bruder**s**", "**meines** Zimmer**s**", "**meiner** Schwester", "**meiner** Eltern"],
+        ["avec un adjectif", "des neu**en** Chefs", "des letzt**en** Jahres", "der neu**en** Chefin", "der neu**en** Gäste"]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Masculin et neutre** : deux marques, l'article en **-es** et le nom en **-s** ou **-es** (*des Kurses, des Wetters*).",
+        "**Féminin et pluriel** : une seule marque, l'article en **-er** ; le nom ne change pas (*der Stadt, der Gäste*).",
+        "**Adjectif** : après un article ou un possessif, il prend toujours **-en**."
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Bruder **meiner Freundin** studiert in Köln.", "fr": "Le frère de mon amie fait ses études à Cologne." },
+        { "de": "**Am Ende des Monats** bekomme ich mein Gehalt.", "fr": "À la fin du mois, je reçois mon salaire." },
+        { "de": "**Wessen** Tasche ist das?", "fr": "À qui est ce sac ?" }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Quatre prépositions avec le génitif"
+    },
+    {
+      "type": "table",
+      "head": ["Préposition + génitif", "Sens", "Avec un verbe conjugué, on dit"],
+      "rows": [
+        ["wegen", "à cause de", "weil + verbe à la fin"],
+        ["trotz", "malgré", "obwohl + verbe à la fin"],
+        ["während", "pendant", "während + verbe à la fin"],
+        ["statt", "au lieu de", "statt … zu + infinitif"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Wegen des schlechten Wetters** bleiben wir zu Hause.", "fr": "À cause du mauvais temps, nous restons à la maison." },
+        { "de": "**Weil** das Wetter schlecht **ist**, bleiben wir zu Hause.", "fr": "Parce que le temps est mauvais, nous restons à la maison." },
+        { "de": "**Trotz der Kälte** fahre ich mit dem Fahrrad.", "fr": "Malgré le froid, je prends le vélo." },
+        { "de": "**Obwohl** es kalt **ist**, fahre ich mit dem Fahrrad.", "fr": "Bien qu'il fasse froid, je prends le vélo." },
+        { "de": "**Während der Vorlesung** bleiben die Handys in der Tasche.", "fr": "Pendant le cours, les portables restent dans le sac." },
+        { "de": "**Statt des Autos** nehme ich den Zug.", "fr": "Au lieu de la voiture, je prends le train." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regarde ce qui suit. Un **groupe nominal** → préposition : *trotz des Regens*. Une **phrase avec un verbe** → conjonction : *obwohl es regnet*. Une **phrase complète avant** → adverbe : *Es regnet. **Trotzdem** gehe ich raus.* Donc jamais ~~trotz es regnet~~."
+    },
+    {
+      "type": "tip",
+      "text": "Dans la conversation, tu entendras souvent le datif : *wegen dem Regen*, *die Freundin von meinem Bruder*. C'est courant à l'oral, mais à l'écrit et à l'examen, choisis le génitif : *wegen **des Regens***, *die Freundin **meines Bruders***."
+    },
+    {
+      "type": "tip",
+      "text": "Quand le groupe avec *wegen*, *trotz* ou *während* ouvre la phrase, il occupe la **position 1** : le verbe vient **juste après**, sans virgule. *Trotz des Staus **bin** ich pünktlich.*"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wegen ___ Streiks fahren heute keine Züge.",
+      "options": ["dem", "des", "der"],
+      "answer": 1,
+      "why": "*wegen* + génitif ; *der Streik* est masculin → ***des** Streik**s***."
+    },
+    {
+      "type": "gap",
+      "q": "Das Büro ___ Chefin ist im dritten Stock.",
+      "answers": ["der"],
+      "hint": "die Chefin, article défini au génitif",
+      "why": "Au génitif, le féminin *die* devient ***der***, et le nom ne change pas : *das Büro **der** Chefin*."
+    },
+    {
+      "type": "mcq",
+      "q": "Trotz ___ bin ich pünktlich angekommen.",
+      "options": ["des Staus", "den Stau", "dem Staus"],
+      "answer": 0,
+      "why": "*trotz* + génitif ; *der Stau* → ***des Staus***, avec le *-s* sur le nom."
+    },
+    {
+      "type": "cloze",
+      "text": "Während [der] Ferien arbeite ich im Café [meines] Onkels.",
+      "hint": "die Ferien (article défini) ; mein Onkel",
+      "why": "Génitif pluriel : *während **der** Ferien*. Génitif masculin : *das Café **meines** Onkel**s***."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Wegen des Regens haben wir den Ausflug abgesagt.", "Wir haben den Ausflug wegen des Regens abgesagt.", "Wir haben wegen des Regens den Ausflug abgesagt.", "Den Ausflug haben wir wegen des Regens abgesagt."],
+      "why": "*Wegen des Regens* occupe la position 1, donc *haben* vient juste après ; le participe *abgesagt* est à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "___ ich müde bin, gehe ich heute noch zum Sport.",
+      "options": ["Trotz", "Trotzdem", "Obwohl"],
+      "answer": 2,
+      "why": "Il y a un sujet et un verbe à la fin (*ich müde **bin***) : il faut une conjonction, ***obwohl***. *trotz* serait suivi d'un nom : *trotz der Müdigkeit*."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Le frère de mon amie habite à Cologne.",
+      "answers": ["Der Bruder meiner Freundin wohnt in Köln.", "Der Bruder meiner Freundin lebt in Köln.", "Der Bruder von meiner Freundin wohnt in Köln.", "Der Bruder von meiner Freundin lebt in Köln."],
+      "why": "« de mon amie » = génitif féminin ***meiner Freundin***. À l'oral, *von meiner Freundin* est possible aussi."
+    },
+    {
+      "type": "mcq",
+      "q": "___ Jacke liegt hier auf dem Stuhl?",
+      "options": ["Wessen", "Wem", "Wer"],
+      "answer": 0,
+      "why": "***Wessen*** demande le propriétaire (« la veste **de qui** ? »). *Wer* = qui (sujet), *wem* = à qui (datif)."
+    }
+  ],
+  "exam": [
+    {
+      "type": "gap",
+      "q": "Am Ende ___ Jahres mache ich immer eine Liste mit neuen Zielen.",
+      "answers": ["des", "jedes"],
+      "hint": "das Jahr, article défini",
+      "why": "Génitif neutre : *am Ende **des** Jahr**es***, « à la fin de l'année »."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie ist der Titel ___?",
+      "options": ["dem neuen Films", "des neuen Film", "des neuen Films"],
+      "answer": 2,
+      "why": "Génitif masculin : article ***des***, adjectif en ***-en***, nom avec ***-s*** → *des neuen Films*."
+    },
+    {
+      "type": "mcq",
+      "q": "Während ___ darf man nicht telefonieren.",
+      "options": ["der Vorstellung", "die Vorstellung", "des Vorstellungs"],
+      "answer": 0,
+      "why": "*während* + génitif ; *die Vorstellung* est féminin → ***der** Vorstellung*, sans *-s*."
+    },
+    {
+      "type": "mcq",
+      "q": "« Wegen des Umbaus bleibt die Bibliothek geschlossen. » Das bedeutet:",
+      "options": ["Obwohl die Bibliothek umgebaut wird, bleibt sie geschlossen.", "Weil die Bibliothek umgebaut wird, bleibt sie geschlossen.", "Bevor die Bibliothek umgebaut wird, bleibt sie geschlossen."],
+      "answer": 1,
+      "why": "*wegen* + nom exprime la **cause**, comme ***weil*** + phrase : la bibliothèque est fermée parce qu'on la rénove."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Malgré le froid, nous mangeons dehors. (la préposition + die Kälte)",
+      "answers": ["Trotz der Kälte essen wir draußen.", "Wir essen trotz der Kälte draußen."],
+      "why": "*trotz* + génitif féminin : ***trotz der Kälte***. Le verbe suit immédiatement : *… **essen** wir draußen*."
+    },
+    {
+      "type": "cloze",
+      "text": "[Trotz] des schlechten [Wetters] hatten wir im Urlaub viel Spaß.",
+      "hint": "malgré ; das Wetter",
+      "why": "***Trotz*** + génitif ; *das Wetter* est neutre, donc il prend un *-s* : *des schlechten Wetter**s***."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Die Wohnung meiner Eltern liegt am Rand der Stadt.", "Am Rand der Stadt liegt die Wohnung meiner Eltern."],
+      "why": "Deux génitifs placés **après** le nom qu'ils précisent : *die Wohnung **meiner Eltern***, *am Rand **der Stadt***."
+    },
+    {
+      "type": "mcq",
+      "q": "___ des Aufzugs nehme ich lieber die Treppe.",
+      "options": ["Mit", "Statt", "Während"],
+      "answer": 1,
+      "why": "« **Au lieu de** l'ascenseur, je préfère prendre l'escalier » : ***statt*** + génitif. *mit* demande le datif (*mit dem Aufzug*)."
+    }
+  ]
+}

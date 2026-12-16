@@ -1,0 +1,140 @@
+{
+  "id": "verb-forts-b1",
+  "section": "verbes",
+  "title": "Verbes forts B1 : ziehen, schließen, fallen, bieten, steigen, sterben",
+  "level": "B1",
+  "topic": "Verbes forts",
+  "summary": "Six verbes forts très fréquents dans les textes B1 (tirer, fermer, tomber, offrir, monter, mourir), rangés par famille de voyelles pour retenir leurs formes.",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "tags": ["Verbes forts", "Präteritum", "Perfekt avec sein"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Les verbes forts changent de **voyelle**, mais pas au hasard : ils se rangent en **familles**. Si tu connais déjà un verbe de la famille, tu peux deviner les formes des autres. Et comme ces six verbes servent de base à beaucoup de verbes à particule (*umziehen, einsteigen, anbieten*), tu en apprends bien plus que six."
+    },
+    {
+      "type": "table",
+      "head": ["Famille", "Infinitif", "Präteritum (er)", "Participe", "Même modèle"],
+      "rows": [
+        ["ie – o – o", "ziehen", "zog", "gezogen", "fliegen"],
+        ["ie – o – o", "schließen", "schloss", "geschlossen", "verlieren"],
+        ["ie – o – o", "bieten", "bot", "geboten", "verbieten"],
+        ["ei – ie – ie", "steigen", "stieg", "gestiegen", "bleiben, schreiben"],
+        ["e – a – o", "sterben", "starb", "gestorben", "helfen, sprechen"],
+        ["a – ie – a", "fallen", "fiel", "gefallen", "schlafen, lassen"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "***fallen*, *steigen* et *sterben*** forment leur Perfekt avec ***sein*** : mouvement ou changement d'état. *Die Preise **sind** gestiegen. Er **ist** 2019 gestorben.* Pour *ziehen*, cela dépend du sens : « tirer » → *haben* (*Ich **habe** den Koffer gezogen*), « s'installer ailleurs » → *sein* (*Ich **bin** nach Berlin gezogen*)."
+    },
+    {
+      "type": "tip",
+      "text": "Deux pièges avec *gefallen* : *Das Glas **ist** gefallen* (le verre est tombé, verbe *fallen*) et *Der Film **hat** mir gefallen* (le film m'a plu, verbe *gefallen* + datif). C'est l'auxiliaire qui fait la différence."
+    },
+    {
+      "type": "table",
+      "head": ["Verbe à particule", "Sens"],
+      "rows": [
+        ["umziehen / sich anziehen", "déménager / s'habiller"],
+        ["abschließen", "fermer à clé ; terminer (des études, un contrat)"],
+        ["anbieten", "proposer, offrir"],
+        ["einsteigen / aussteigen / umsteigen", "monter (dans un train) / descendre / changer de train"],
+        ["auffallen", "se remarquer, sauter aux yeux"]
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "ziehen",
+      "fr": "tirer ; s'installer (dans une autre ville)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gezogen",
+      "praesens": ["ziehe", "ziehst", "zieht", "ziehen", "zieht", "ziehen"],
+      "praeteritum": ["zog", "zogst", "zog", "zogen", "zogt", "zogen"],
+      "example": { "de": "An dieser Tür muss man ziehen, nicht drücken.", "fr": "Cette porte, il faut la tirer, pas la pousser." },
+      "note": "Le h devient g : zog, gezogen. Au sens de « s'installer ailleurs », Perfekt avec sein : Sie ist nach Wien gezogen.",
+      "ctx": [
+        { "t": "praesens", "de": "Nach dem Studium [ziehe] ich vielleicht nach München.", "fr": "Après mes études, je m'installerai peut-être à Munich." },
+        { "t": "perfekt", "de": "Der Zahnarzt [hat] mir gestern einen Zahn [gezogen].", "fr": "Le dentiste m'a arraché une dent hier." }
+      ]
+    },
+    {
+      "inf": "schließen",
+      "fr": "fermer",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "geschlossen",
+      "praesens": ["schließe", "schließt", "schließt", "schließen", "schließt", "schließen"],
+      "praeteritum": ["schloss", "schlossest", "schloss", "schlossen", "schlosst", "schlossen"],
+      "example": { "de": "Die Bibliothek schließt um 22 Uhr.", "fr": "La bibliothèque ferme à 22 h." },
+      "note": "ß après le ie long (schließen), ss après le o court (schloss, geschlossen). Plus familier : zumachen.",
+      "ctx": [
+        { "t": "praesens", "de": "Das Museum [schließt] heute schon um siebzehn Uhr.", "fr": "Le musée ferme déjà à dix-sept heures aujourd'hui." },
+        { "t": "perfekt", "de": "[Hast] du das Fenster im Schlafzimmer [geschlossen]?", "fr": "Tu as fermé la fenêtre de la chambre ?" }
+      ]
+    },
+    {
+      "inf": "fallen",
+      "fr": "tomber",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "gefallen",
+      "praesens": ["falle", "fällst", "fällt", "fallen", "fallt", "fallen"],
+      "praeteritum": ["fiel", "fielst", "fiel", "fielen", "fielt", "fielen"],
+      "example": { "de": "Im Herbst fallen die Blätter von den Bäumen.", "fr": "En automne, les feuilles tombent des arbres." },
+      "note": "a → ä avec du et er (du fällst, er fällt). Une personne qui tombe par accident : hinfallen.",
+      "ctx": [
+        { "t": "praeteritum", "de": "In der Nacht [fiel] der erste Schnee.", "fr": "La première neige est tombée dans la nuit." },
+        { "t": "perfekt", "de": "Mein Handy [ist] mir auf den Boden [gefallen].", "fr": "Mon portable m'est tombé par terre." }
+      ]
+    },
+    {
+      "inf": "bieten",
+      "fr": "offrir, proposer (une possibilité, un prix)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "geboten",
+      "praesens": ["biete", "bietest", "bietet", "bieten", "bietet", "bieten"],
+      "praeteritum": ["bot", "botest", "bot", "boten", "botet", "boten"],
+      "example": { "de": "Die Stadt bietet viele Möglichkeiten für Studierende.", "fr": "La ville offre beaucoup de possibilités aux étudiants." },
+      "note": "Radical en -t : du bietest, er bietet. Ne pas confondre avec bitten (bat, gebeten) = demander, prier.",
+      "ctx": [
+        { "t": "praesens", "de": "Die Firma [bietet] ihren Praktikanten flexible Arbeitszeiten.", "fr": "L'entreprise offre des horaires flexibles à ses stagiaires." },
+        { "t": "perfekt", "de": "Auf dem Flohmarkt [hat] mir jemand zwanzig Euro für die Lampe [geboten].", "fr": "Au marché aux puces, quelqu'un m'a proposé vingt euros pour la lampe." }
+      ]
+    },
+    {
+      "inf": "steigen",
+      "fr": "monter, augmenter",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "gestiegen",
+      "praesens": ["steige", "steigst", "steigt", "steigen", "steigt", "steigen"],
+      "praeteritum": ["stieg", "stiegst", "stieg", "stiegen", "stiegt", "stiegen"],
+      "example": { "de": "Die Temperaturen steigen am Wochenende auf 25 Grad.", "fr": "Les températures montent à 25 degrés ce week-end." },
+      "note": "Contraire pour les prix et les chiffres : sinken (baisser). steigen um 5 % = augmenter de 5 % ; steigen auf = atteindre.",
+      "ctx": [
+        { "t": "praesens", "de": "In den Großstädten [steigen] die Mieten jedes Jahr.", "fr": "Dans les grandes villes, les loyers augmentent chaque année." },
+        { "t": "perfekt", "de": "Im letzten Jahr [ist] der Umsatz um zehn Prozent [gestiegen].", "fr": "L'année dernière, le chiffre d'affaires a augmenté de dix pour cent." }
+      ]
+    },
+    {
+      "inf": "sterben",
+      "fr": "mourir",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "gestorben",
+      "praesens": ["sterbe", "stirbst", "stirbt", "sterben", "sterbt", "sterben"],
+      "praeteritum": ["starb", "starbst", "starb", "starben", "starbt", "starben"],
+      "example": { "de": "Viele Pflanzen sterben ohne Wasser.", "fr": "Beaucoup de plantes meurent sans eau." },
+      "note": "e → i au présent (er stirbt). sterben an + datif = mourir de. L'adjectif : tot (mort) ; le nom : der Tod.",
+      "ctx": [
+        { "t": "praeteritum", "de": "Goethe [starb] 1832 in Weimar.", "fr": "Goethe est mort en 1832 à Weimar." },
+        { "t": "perfekt", "de": "Mein Großvater [ist] vor zwei Jahren [gestorben].", "fr": "Mon grand-père est mort il y a deux ans." }
+      ]
+    }
+  ]
+}

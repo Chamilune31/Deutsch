@@ -1,0 +1,300 @@
+{
+  "id": "de-dbt-transformation",
+  "track": "de",
+  "order": 14,
+  "title": "Transformer avec dbt : modèles, tests, documentation",
+  "summary": "Le T de l’ELT traité comme du logiciel : des modèles SQL reliés par ref(), quatre façons de les matérialiser, des tests qui bloquent les mauvaises données et une documentation générée à partir du projet.",
+  "level": "intermediaire",
+  "minutes": 25,
+  "books": [
+    {
+      "book": "fode",
+      "where": "Le chapitre sur les requêtes, la modélisation et la transformation"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En **ELT**, les données brutes sont d’abord chargées dans l’entrepôt, puis transformées **sur place en SQL**. Sans outil, on accumule vite des dizaines de scripts dont personne ne connaît plus l’ordre ni l’auteur. **dbt** apporte à ce SQL les habitudes du développement logiciel : fichiers versionnés dans Git, dépendances explicites, environnements séparés, tests et documentation. dbt **ne déplace pas** les données et ne les calcule pas lui-même : il génère du SQL et l’envoie à l’entrepôt, qui fait le travail."
+    },
+    {
+      "type": "h",
+      "text": "Un modèle = un fichier SELECT"
+    },
+    {
+      "type": "p",
+      "text": "Un **modèle** est un fichier `.sql` qui contient un seul `SELECT`. On n’écrit ni `CREATE TABLE` ni `INSERT` : dbt les ajoute. Pour lire un autre modèle, on écrit `{{ ref('nom') }}` ; pour lire une table brute chargée par un autre outil, `{{ source('nom_source', 'table') }}`. Ces appels, écrits en Jinja (un langage de gabarits), font deux choses : ils sont remplacés par le vrai nom de la table selon l’environnement (développement ou production), et ils permettent à dbt de construire le **graphe de dépendances** (DAG)."
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "models/staging/stg_commandes.sql : on nettoie une table source, rien de plus",
+      "code": "select\n    id                        as commande_id,\n    client                    as client_id,\n    cast(date_cmd as date)    as date_commande,\n    lower(trim(statut))       as statut,\n    montant_cents / 100.0     as montant_eur\nfrom {{ source('boutique', 'commandes') }}"
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "models/marts/fct_ventes_jour.sql : un modèle métier construit sur le précédent",
+      "code": "select\n    date_commande,\n    count(*)          as nb_commandes,\n    sum(montant_eur)  as chiffre_affaires\nfrom {{ ref('stg_commandes') }}\nwhere statut <> 'annulee'\ngroup by date_commande"
+    },
+    {
+      "type": "h",
+      "text": "Organiser le projet en couches"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Couche",
+        "Rôle",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          "Staging",
+          "Un modèle par table source : renommer, typer, nettoyer. Aucune jointure, aucune règle métier",
+          "`stg_commandes`, `stg_clients`"
+        ],
+        [
+          "Intermédiaire",
+          "Étapes réutilisées par plusieurs modèles : jointures, dédoublonnage, calculs communs",
+          "`int_commandes_payees`"
+        ],
+        [
+          "Marts",
+          "Tables finales pour les utilisateurs, souvent en étoile : faits et dimensions",
+          "`fct_ventes_jour`, `dim_clients`"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Une table brute n’est lue qu’à **un seul endroit** : son modèle de staging. Si la source renomme une colonne, tu corriges un fichier, pas quinze."
+    },
+    {
+      "type": "h",
+      "text": "Choisir la matérialisation"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Matérialisation",
+        "Ce que dbt crée",
+        "Quand l’utiliser"
+      ],
+      "rows": [
+        [
+          "`view`",
+          "Une vue : le SQL est recalculé à chaque lecture",
+          "Staging, petits volumes ; rien à stocker, toujours à jour"
+        ],
+        [
+          "`table`",
+          "Une table entièrement reconstruite à chaque exécution",
+          "Marts lus souvent ; simple et fiable tant que la reconstruction reste courte"
+        ],
+        [
+          "`incremental`",
+          "Une table à laquelle on ajoute ou met à jour seulement les lignes récentes",
+          "Grosses tables d’événements, quand la reconstruction devient trop longue ou trop chère"
+        ],
+        [
+          "`ephemeral`",
+          "Rien dans la base : le SQL est inséré comme CTE dans les modèles qui l’utilisent",
+          "Petite étape intermédiaire que personne n’interroge directement"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Un modèle incrémental avec une fenêtre de rattrapage de 3 jours (syntaxe de date à adapter à ton entrepôt)",
+      "code": "{{ config(materialized='incremental', unique_key='commande_id') }}\n\nselect commande_id, client_id, statut, montant_eur, maj_le\nfrom {{ ref('stg_commandes') }}\n\n{% if is_incremental() %}\n  -- {{ this }} désigne la table déjà construite par ce modèle\n  where maj_le >= (select max(maj_le) - interval '3 days' from {{ this }})\n{% endif %}"
+    },
+    {
+      "type": "list",
+      "items": [
+        "`is_incremental()` est vrai seulement si la table **existe déjà**, si le modèle est configuré en incrémental et si l’on n’a pas demandé `--full-refresh`. Au premier passage, tout est donc chargé.",
+        "`unique_key` évite les doublons : une ligne dont la clé existe déjà est **remplacée** au lieu d’être ajoutée. Sans cette clé, la plupart des entrepôts se contentent d’ajouter.",
+        "La **fenêtre de rattrapage** relit quelques jours déjà traités pour attraper les données arrivées en retard. Grâce à `unique_key`, relire ne crée pas de doublon : le modèle reste idempotent."
+      ]
+    },
+    {
+      "type": "warn",
+      "text": "Commence par `table`. L’incrémental ajoute des cas difficiles : retards, suppressions dans la source, changement de logique. Si tu modifies le calcul d’un modèle incrémental, les anciennes lignes **gardent l’ancienne formule** jusqu’à un `dbt build --full-refresh --select mon_modele`."
+    },
+    {
+      "type": "h",
+      "text": "Tester les données"
+    },
+    {
+      "type": "p",
+      "text": "Un **test de données** est une requête qui cherche les lignes **fautives** : zéro ligne trouvée, le test passe. Quatre tests génériques sont fournis : `unique`, `not_null`, `accepted_values` (valeurs autorisées) et `relationships` (chaque clé étrangère existe dans la table liée). On les déclare dans un fichier YAML, à côté des descriptions des colonnes."
+    },
+    {
+      "type": "code",
+      "lang": "yaml",
+      "caption": "models/staging/stg_commandes.yml",
+      "code": "models:\n  - name: stg_commandes\n    description: \"Une ligne par commande, nettoyée depuis la boutique en ligne.\"\n    columns:\n      - name: commande_id\n        description: \"Identifiant unique de la commande.\"\n        data_tests:\n          - unique\n          - not_null\n      - name: statut\n        data_tests:\n          - accepted_values:\n              arguments:\n                values: ['payee', 'expediee', 'annulee']\n      - name: client_id\n        data_tests:\n          - relationships:\n              arguments:\n                to: ref('stg_clients')\n                field: client_id"
+    },
+    {
+      "type": "p",
+      "text": "Pour une règle particulière (« aucun jour sans vente »), on écrit un **test singulier** : un fichier SQL dans le dossier `tests/` qui renvoie les lignes en erreur. Les **tests unitaires**, eux, vérifient la **logique** d’un modèle sur quelques lignes d’exemple inventées, avant même de toucher aux vraies données."
+    },
+    {
+      "type": "h",
+      "text": "Exécuter et documenter"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Commande",
+        "Effet"
+      ],
+      "rows": [
+        [
+          "`dbt run`",
+          "Construit les modèles dans l’ordre du graphe"
+        ],
+        [
+          "`dbt test`",
+          "Lance les tests"
+        ],
+        [
+          "`dbt build`",
+          "Construit **et** teste, modèle après modèle : si un test échoue, les modèles en aval sont ignorés"
+        ],
+        [
+          "`dbt build --select +fct_ventes_jour`",
+          "Le modèle et tous ses ancêtres (le `+` devant) ; un `+` derrière ajoute les descendants"
+        ],
+        [
+          "`dbt docs generate`",
+          "Génère la documentation : descriptions, colonnes, tests et graphe de lignage"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Côté versions (vérifié en décembre 2026 sur la documentation officielle) : **dbt v2** est disponible depuis septembre 2026, avec un moteur réécrit en Rust ; la série 1.x, en Python, existe toujours dans beaucoup d’entreprises. Les notions de cette leçon valent pour les deux. Dans un ancien projet, tu verras `tests:` au lieu de `data_tests:` et des tests sans le niveau `arguments:`, devenu obligatoire en v2."
+    },
+    {
+      "type": "key",
+      "items": [
+        "dbt s’occupe du T de l’ELT : il génère du SQL et l’entrepôt l’exécute.",
+        "Un modèle = un SELECT ; `ref()` et `source()` créent le graphe de dépendances et donc l’ordre d’exécution.",
+        "Couches : staging (nettoyer), intermédiaire (partager), marts (servir).",
+        "`view` et `table` d’abord ; `incremental` seulement quand la reconstruction coûte trop cher, avec une `unique_key`.",
+        "Un test de données renvoie les lignes fautives : zéro ligne = réussi.",
+        "`dbt build` construit et teste dans l’ordre, et arrête la propagation d’une donnée fausse."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Que fait dbt quand on exécute un modèle ?",
+      "options": [
+        "Il copie les données sur le poste de travail pour les transformer",
+        "Il génère du SQL et le fait exécuter par l’entrepôt",
+        "Il extrait les données des API sources",
+        "Il remplace l’entrepôt par un moteur Python"
+      ],
+      "answer": 1,
+      "why": "dbt transforme des données déjà chargées. Il compile le modèle en SQL et l’entrepôt (Snowflake, BigQuery, Fabric, PostgreSQL…) fait le calcul."
+    },
+    {
+      "q": "Pourquoi écrire `{{ ref('stg_commandes') }}` plutôt que le nom réel de la table ?",
+      "options": [
+        "Pour que la requête soit plus rapide",
+        "Parce que SQL l’exige",
+        "Pour que dbt connaisse la dépendance et adapte le nom à l’environnement",
+        "Pour chiffrer le nom de la table"
+      ],
+      "answer": 2,
+      "why": "`ref()` construit le graphe (donc l’ordre d’exécution et le lignage) et pointe vers la bonne table en développement comme en production."
+    },
+    {
+      "q": "Un test de données renvoie 12 lignes. Que faut-il comprendre ?",
+      "options": [
+        "Le test a échoué : 12 lignes ne respectent pas la règle",
+        "Le test a réussi sur 12 lignes",
+        "Il reste 12 tests à lancer",
+        "La table contient 12 lignes"
+      ],
+      "answer": 0,
+      "why": "Un test est une requête qui sélectionne les lignes fautives. Il réussit quand elle n’en renvoie aucune."
+    },
+    {
+      "q": "Dans un modèle incrémental, à quoi sert `unique_key` ?",
+      "options": [
+        "À trier la table",
+        "À créer un index obligatoire",
+        "À limiter le nombre de lignes chargées",
+        "À remplacer une ligne déjà présente au lieu d’en ajouter un doublon"
+      ],
+      "answer": 3,
+      "why": "Si la clé existe déjà dans la table cible, la ligne est mise à jour. C’est ce qui permet de relire quelques jours sans créer de doublons."
+    },
+    {
+      "q": "Tu corriges la formule du montant dans un modèle incrémental. Que faire pour l’historique ?",
+      "options": [
+        "Rien : dbt recalcule tout à chaque passage",
+        "Lancer le modèle avec `--full-refresh`",
+        "Supprimer la `unique_key`",
+        "Passer le modèle en `ephemeral`"
+      ],
+      "answer": 1,
+      "why": "Un passage normal ne retraite que les lignes récentes : les anciennes gardent l’ancienne formule. `--full-refresh` reconstruit la table entière."
+    },
+    {
+      "q": "Où faut-il renommer et typer les colonnes d’une table source ?",
+      "options": [
+        "Dans chaque rapport",
+        "Dans chaque mart qui l’utilise",
+        "Dans son modèle de staging",
+        "Dans la base source"
+      ],
+      "answer": 2,
+      "why": "Le staging est l’unique point de lecture de la source : le nettoyage y est fait une fois, et tous les modèles en aval en profitent."
+    },
+    {
+      "q": "Avec `dbt build`, un test échoue sur `stg_commandes`. Que deviennent les modèles qui en dépendent ?",
+      "options": [
+        "Ils sont ignorés",
+        "Ils sont construits normalement",
+        "Ils sont supprimés",
+        "Ils passent en vue"
+      ],
+      "answer": 0,
+      "why": "`dbt build` alterne construction et tests dans l’ordre du graphe : une erreur en amont empêche la construction de l’aval, donc la diffusion de chiffres faux."
+    }
+  ],
+  "sql": [
+    {
+      "id": "dbt-test-relationships",
+      "prompt": "Écris la requête d’un test `relationships` : renvoie les commandes de `stg_commandes` dont le `client_id` **n’existe pas** dans `stg_clients` (colonnes `commande_id` et `client_id`). Comme dans dbt, ignore les commandes dont le `client_id` est NULL. Trie par `commande_id`.",
+      "setup": "CREATE TABLE stg_clients (client_id INTEGER, nom TEXT);\nINSERT INTO stg_clients VALUES (1,'Amel'),(2,'Jonas'),(3,'Lena');\nCREATE TABLE stg_commandes (commande_id INTEGER, client_id INTEGER, montant_eur REAL);\nINSERT INTO stg_commandes VALUES (101,1,40),(102,7,25),(103,2,60),(104,NULL,15),(105,9,80),(106,3,12);",
+      "solution": "SELECT c.commande_id, c.client_id FROM stg_commandes c LEFT JOIN stg_clients cl ON cl.client_id = c.client_id WHERE c.client_id IS NOT NULL AND cl.client_id IS NULL ORDER BY c.commande_id",
+      "ordered": true,
+      "hint": "LEFT JOIN vers stg_clients, puis garde les lignes sans correspondance (cl.client_id IS NULL) dont le client_id de la commande n’est pas NULL."
+    },
+    {
+      "id": "dbt-incremental-rattrapage",
+      "prompt": "`fct_commandes` est la table déjà construite par un modèle incrémental, `stg_commandes` la source nettoyée. Renvoie les lignes que le prochain passage doit charger : celles dont `maj_le` est **postérieur ou égal à la date maximale de `fct_commandes` moins 3 jours**. Colonnes `commande_id`, `statut`, `maj_le`, triées par `commande_id`.",
+      "setup": "CREATE TABLE fct_commandes (commande_id INTEGER, statut TEXT, maj_le TEXT);\nINSERT INTO fct_commandes VALUES (1,'payee','2026-12-02'),(2,'payee','2026-12-08'),(3,'payee','2026-12-10');\nCREATE TABLE stg_commandes (commande_id INTEGER, statut TEXT, maj_le TEXT);\nINSERT INTO stg_commandes VALUES (1,'payee','2026-12-02'),(2,'expediee','2026-12-11'),(3,'payee','2026-12-10'),(4,'payee','2026-12-07'),(5,'annulee','2026-12-06'),(6,'payee','2026-12-12');",
+      "solution": "SELECT commande_id, statut, maj_le FROM stg_commandes WHERE maj_le >= (SELECT DATE(MAX(maj_le), '-3 days') FROM fct_commandes) ORDER BY commande_id",
+      "ordered": true,
+      "hint": "En SQLite : DATE(MAX(maj_le), '-3 days'). La date maximale est le 10 décembre, la fenêtre commence donc le 7. La commande 4, arrivée en retard, est rattrapée."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-dag-ref",
+      "prompt": "Reproduis le cœur de dbt : `ordre_execution(modeles)` reçoit un dictionnaire `nom → SQL` et renvoie une liste des noms dans un ordre où chaque modèle vient **après** tous ceux qu’il cite avec `ref('…')`. S’il y a une dépendance circulaire, lève une `ValueError`. Chaque nom cité existe dans le dictionnaire.",
+      "starter": "import re\n\n\ndef dependances(sql):\n    \"\"\"Noms cités avec ref('...') dans un modèle.\"\"\"\n    return set(re.findall(r\"ref\\(\\s*['\\\"](\\w+)['\\\"]\\s*\\)\", sql))\n\n\ndef ordre_execution(modeles):\n    # À toi\n    return sorted(modeles)\n\n\nprint(ordre_execution({\n    \"fct_ventes\": \"select * from {{ ref('stg_commandes') }}\",\n    \"stg_commandes\": \"select * from {{ source('boutique', 'commandes') }}\",\n}))\n",
+      "solution": "import re\n\n\ndef dependances(sql):\n    return set(re.findall(r\"ref\\(\\s*['\\\"](\\w+)['\\\"]\\s*\\)\", sql))\n\n\ndef ordre_execution(modeles):\n    restants = {nom: dependances(sql) for nom, sql in modeles.items()}\n    ordre = []\n    while restants:\n        prets = sorted(nom for nom, deps in restants.items() if deps <= set(ordre))\n        if not prets:\n            raise ValueError(\"Dépendance circulaire entre : \" + \", \".join(sorted(restants)))\n        for nom in prets:\n            ordre.append(nom)\n            del restants[nom]\n    return ordre\n",
+      "tests": "m = {\n    \"fct_ventes\": \"select * from {{ ref('int_paye') }} join {{ ref('stg_clients') }} using (client_id)\",\n    \"int_paye\": \"select * from {{ ref('stg_commandes') }} where statut = 'payee'\",\n    \"stg_clients\": \"select * from {{ source('boutique', 'clients') }}\",\n    \"stg_commandes\": \"select * from {{ source('boutique', 'commandes') }}\",\n}\no = ordre_execution(m)\nassert sorted(o) == sorted(m), \"Chaque modèle doit apparaître exactement une fois.\"\nfor a, b in [(\"stg_commandes\", \"int_paye\"), (\"int_paye\", \"fct_ventes\"), (\"stg_clients\", \"fct_ventes\")]:\n    assert o.index(a) < o.index(b), f\"{a} doit être construit avant {b}.\"\nassert ordre_execution({}) == [], \"Un projet vide donne une liste vide.\"\ntry:\n    ordre_execution({\"a\": \"select * from {{ ref('b') }}\", \"b\": \"select * from {{ ref('a') }}\"})\n    boucle = False\nexcept ValueError:\n    boucle = True\nassert boucle, \"a dépend de b et b dépend de a : il faut lever une ValueError.\"\n",
+      "hint": "À chaque tour, prends les modèles dont toutes les dépendances sont déjà dans `ordre`. S’il reste des modèles mais qu’aucun n’est prêt, c’est une boucle."
+    }
+  ],
+  "updatedAt": "2026-12-16"
+}

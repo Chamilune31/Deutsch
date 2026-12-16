@@ -1,0 +1,23 @@
+{
+ "fragments": {
+  "Öffnungszeiten, Ausleihe, Rückgabe…": "horaires d'ouverture, prêt, retour…",
+  "Sie müssen sich nicht anmelden": "Vous n'êtes pas obligé(e) de vous inscrire",
+  "nicht dürfen": "ne pas avoir le droit de",
+  "Sie dürfen hier nicht essen.": "Vous n'avez pas le droit de manger ici.",
+  "leihen": "emprunter ; prêter",
+  "ein Buch ausleihen": "emprunter un livre",
+  "die Leihfrist verlängern": "prolonger la durée du prêt",
+  "ein Buch zurückgeben": "rendre un livre"
+ },
+ "sans": [],
+ "paragraphs": [
+  "Chères étudiantes, chers étudiants,\nbienvenue à la bibliothèque universitaire ! Pour que tout le monde puisse bien travailler ici, merci de respecter les règles suivantes.",
+  "1. Horaires d'ouverture\nLa bibliothèque est ouverte du lundi au vendredi de 8 h à 22 h et le samedi de 10 h à 18 h. Elle reste fermée le dimanche et les jours fériés. C'est seulement en période d'examens (février et juillet) que vous pouvez aussi venir le dimanche, de 10 h à 18 h.",
+  "2. Prêt\nPour emprunter, vous avez besoin de votre carte d'étudiant. Vous pouvez emprunter jusqu'à 20 livres en même temps. La durée du prêt est de quatre semaines. Vous pouvez prolonger un livre deux fois en ligne, mais seulement si personne ne l'a réservé. Vous n'avez pas le droit d'emporter chez vous les revues et les dictionnaires.",
+  "3. Retour\nQuand la bibliothèque est fermée, vous pouvez déposer vos livres dans la boîte de retour à côté de l'entrée. Celui qui rend des livres en retard paie 50 centimes par livre et par jour.",
+  "4. Places de travail\nAu rez-de-chaussée, vous avez le droit de parler à voix basse. Au premier et au deuxième étage, le silence doit être complet : merci d'y éteindre votre portable. Pour les travaux de groupe, il y a six salles au sous-sol. Vous pouvez réserver une salle en ligne pour trois heures au maximum.",
+  "5. Nourriture, boissons et sacs\nL'eau en bouteille fermée est autorisée partout. Le café et la nourriture ne sont autorisés qu'à la cafétéria. Les vestes et les grands sacs doivent être rangés dans les casiers à l'entrée. Pour cela, vous avez besoin d'une pièce de 2 euros, que vous récupérez ensuite.",
+  "",
+  "Vous avez des questions ? Notre équipe à l'accueil vous aide volontiers. Pour les nouveaux étudiants, il y a chaque mercredi à 14 h une visite guidée gratuite. Vous n'avez pas besoin de vous inscrire.\nVotre bibliothèque universitaire"
+ ]
+}

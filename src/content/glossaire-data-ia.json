@@ -28,6 +28,18 @@
   "en": "write amplification"
  },
  {
+  "terme": "ANN",
+  "def": "Recherche approchée des plus proches voisins : beaucoup plus rapide que la comparaison à tous les vecteurs, au prix de quelques oublis.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "approximate nearest neighbors"
+ },
+ {
+  "terme": "Apprentissage contrastif",
+  "def": "Entraînement qui rapproche les vecteurs des paires liées et éloigne les autres.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "contrastive learning"
+ },
+ {
   "terme": "Arbre de décision",
   "def": "Modèle qui prédit en posant une suite de questions binaires sur les features ; chaque feuille donne une classe ou une valeur.",
   "lecon": "ia-arbres-ensembles",
@@ -134,6 +146,11 @@
   "lecon": "de-orchestration-qualite"
  },
  {
+  "terme": "dbt",
+  "def": "Outil de transformation en SQL dans l’entrepôt : modèles versionnés, reliés par ref(), testés et documentés.",
+  "lecon": "de-dbt-transformation"
+ },
+ {
   "terme": "Dérive de concept",
   "def": "Changement de la relation entre les entrées et la sortie : les mêmes profils ne se comportent plus pareil.",
   "lecon": "ia-ml-production",
@@ -176,6 +193,12 @@
   "def": "Remplacement de chaque catégorie par la moyenne de la cible observée pour elle sur l’entraînement, avec lissage et validation croisée pour éviter la fuite.",
   "lecon": "ia-features-donnees",
   "en": "target encoding"
+ },
+ {
+  "terme": "Encodeur croisé",
+  "def": "Modèle qui lit la question et le document ensemble pour noter leur correspondance ; précis mais lent, utilisé pour reclasser.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "cross-encoder, reranker"
  },
  {
   "terme": "Entropie croisée",
@@ -280,6 +303,12 @@
   "lecon": "ia-transformers-llm"
  },
  {
+  "terme": "HNSW",
+  "def": "Index vectoriel en graphe à plusieurs étages : très bon compromis vitesse/rappel, plus gourmand en mémoire.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "hierarchical navigable small world"
+ },
+ {
   "terme": "IA juge",
   "def": "Utilisation d’un modèle pour noter les réponses d’un autre ; utile mais sujet à des biais (position, longueur).",
   "lecon": "ia-evaluation-genai",
@@ -332,6 +361,12 @@
   "en": "initial snapshot"
  },
  {
+  "terme": "IVF",
+  "def": "Index vectoriel qui répartit les vecteurs en paquets et ne fouille que les plus proches de la question.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "inverted file index"
+ },
+ {
   "terme": "Jointure par diffusion",
   "def": "Jointure où la petite table est copiée sur chaque machine, ce qui évite de déplacer la grande.",
   "lecon": "de-spark-batch",
@@ -365,6 +400,12 @@
   "lecon": "ia-transformers-llm"
  },
  {
+  "terme": "Matérialisation",
+  "def": "Façon dont un modèle dbt est créé dans la base : vue, table, table incrémentale ou simple CTE.",
+  "lecon": "de-dbt-transformation",
+  "en": "materialization"
+ },
+ {
   "terme": "MCP",
   "def": "Model Context Protocol : protocole ouvert qui relie les applications d’IA à des serveurs exposant outils, ressources et prompts.",
   "lecon": "ia-agents-mcp"
@@ -373,6 +414,12 @@
   "terme": "Médaillon",
   "def": "Organisation d’un lakehouse en couches bronze (brut), argent (propre) et or (métier).",
   "lecon": "de-lakehouse"
+ },
+ {
+  "terme": "Modèle incrémental",
+  "def": "Table mise à jour en ne traitant que les lignes nouvelles ou modifiées, au lieu d’être reconstruite.",
+  "lecon": "de-dbt-transformation",
+  "en": "incremental model"
  },
  {
   "terme": "Offset",
@@ -418,6 +465,12 @@
   "en": "precision"
  },
  {
+  "terme": "Quantification",
+  "def": "Réduction de la précision des nombres d’un vecteur ou d’un modèle pour économiser de la mémoire.",
+  "lecon": "ia-embeddings-recherche",
+  "en": "quantization"
+ },
+ {
   "terme": "RAG",
   "def": "Génération augmentée par la recherche : retrouver des passages pertinents puis générer la réponse à partir d’eux.",
   "lecon": "ia-rag"
@@ -458,6 +511,12 @@
   "en": "backpropagation"
  },
  {
+  "terme": "RRF",
+  "def": "Fusion de plusieurs classements à partir des rangs : somme des 1 / (60 + rang).",
+  "lecon": "ia-embeddings-recherche",
+  "en": "reciprocal rank fusion"
+ },
+ {
   "terme": "SCD de type 2",
   "def": "Dimension à évolution lente qui ajoute une ligne par version, avec dates de validité.",
   "lecon": "de-modelisation-dimensionnelle"
@@ -483,6 +542,11 @@
   "def": "Fichier immuable de couples clé-valeur triés par clé, produit par un arbre LSM quand la structure en mémoire est pleine.",
   "lecon": "de-index-btree-lsm",
   "en": "Sorted String Table"
+ },
+ {
+  "terme": "Staging",
+  "def": "Première couche de transformation : un modèle par table source, qui renomme, type et nettoie.",
+  "lecon": "de-dbt-transformation"
  },
  {
   "terme": "Standardisation",
@@ -512,6 +576,12 @@
   "def": "Moment où l’événement s’est réellement produit, par opposition au moment où le système le traite.",
   "lecon": "de-streaming-kafka",
   "en": "event time"
+ },
+ {
+  "terme": "Test de données",
+  "def": "Requête qui cherche les lignes ne respectant pas une règle ; elle réussit si elle n’en trouve aucune.",
+  "lecon": "de-dbt-transformation",
+  "en": "data test"
  },
  {
   "terme": "Token",

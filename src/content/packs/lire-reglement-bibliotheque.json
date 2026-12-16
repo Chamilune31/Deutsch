@@ -1,0 +1,152 @@
+{
+  "id": "lire-reglement-bibliotheque",
+  "section": "lecture",
+  "title": "Le règlement de la bibliothèque universitaire",
+  "level": "A2",
+  "topic": "Études",
+  "summary": "Horaires, prêt, retards, places de travail : repérer dans un règlement ce qui est permis, interdit ou limité.",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "tags": ["Études", "Règlement", "Verbes de modalité"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À l'examen, un règlement se lit **en cherchant une information**, pas mot à mot : lis d'abord la question, repère le **titre de la rubrique** (*Öffnungszeiten, Ausleihe, Rückgabe…*), puis lis seulement ce paragraphe avec attention."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["Sie dürfen …", "Vous avez le droit de…"],
+        ["Sie dürfen … nicht / kein …", "Vous n'avez pas le droit de…"],
+        ["Sie müssen … nicht", "Vous n'êtes pas obligé(e) de…"],
+        ["… ist erlaubt / verboten", "… est autorisé / interdit"],
+        ["bis zu 20 Bücher", "jusqu'à 20 livres (maximum)"],
+        ["höchstens drei Stunden", "trois heures au maximum"],
+        ["Wer …, bezahlt …", "Celui qui… paie…"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Le piège classique : *Sie **müssen** sich **nicht** anmelden* = vous n'avez **pas besoin** de vous inscrire (c'est facultatif). Pour une interdiction, l'allemand emploie *nicht dürfen* : *Sie **dürfen** hier **nicht** essen.*"
+    },
+    {
+      "type": "tip",
+      "text": "*leihen* veut dire « emprunter » **et** « prêter ». À la bibliothèque, on dit *ein Buch **ausleihen*** (emprunter), *die Leihfrist **verlängern*** (prolonger le prêt) et *ein Buch **zurückgeben*** (rendre)."
+    }
+  ],
+  "reading": {
+    "title": "Benutzungsregeln der Universitätsbibliothek",
+    "kind": "Règlement",
+    "paragraphs": [
+      "Liebe Studierende,\nherzlich willkommen in der Universitätsbibliothek! Damit alle hier gut lernen können, beachten Sie bitte die folgenden Regeln.",
+      "1. Öffnungszeiten\nDie Bibliothek ist montags bis freitags von 8 bis 22 Uhr und samstags von 10 bis 18 Uhr geöffnet. Sonntags und an Feiertagen bleibt sie geschlossen. Nur in der Prüfungszeit (Februar und Juli) können Sie auch sonntags von 10 bis 18 Uhr kommen.",
+      "2. Ausleihe\nZum Ausleihen brauchen Sie Ihren Studierendenausweis. Sie dürfen bis zu 20 Bücher gleichzeitig ausleihen. Die Leihfrist beträgt vier Wochen. Sie können ein Buch zweimal online verlängern, aber nur, wenn niemand es reserviert hat. Zeitschriften und Wörterbücher dürfen Sie nicht mit nach Hause nehmen.",
+      "3. Rückgabe\nWenn die Bibliothek geschlossen ist, können Sie Ihre Bücher in den Rückgabekasten neben dem Eingang werfen. Wer Bücher zu spät zurückgibt, bezahlt 50 Cent pro Buch und Tag.",
+      "4. Arbeitsplätze\nIm Erdgeschoss dürfen Sie leise sprechen. Im ersten und zweiten Stock muss es ganz ruhig sein: Schalten Sie dort bitte Ihr Handy aus. Für Gruppenarbeiten gibt es sechs Räume im Untergeschoss. Sie können einen Raum online für höchstens drei Stunden reservieren.",
+      "5. Essen, Trinken und Taschen\nWasser in geschlossenen Flaschen ist überall erlaubt. Kaffee und Essen sind nur in der Cafeteria erlaubt. Jacken und große Taschen gehören in die Schließfächer am Eingang. Dafür brauchen Sie eine 2-Euro-Münze, die Sie danach zurückbekommen.",
+      "---",
+      "Haben Sie Fragen? Unser Team an der Information hilft Ihnen gern. Für neue Studierende gibt es jeden Mittwoch um 14 Uhr eine kostenlose Führung. Sie müssen sich dafür nicht anmelden.\nIhre Universitätsbibliothek"
+    ],
+    "glossary": [
+      { "de": "die Ausleihe / ausleihen", "fr": "le prêt / emprunter" },
+      { "de": "die Leihfrist", "fr": "la durée du prêt" },
+      { "de": "verlängern", "fr": "prolonger" },
+      { "de": "die Zeitschrift, -en", "fr": "la revue, le magazine" },
+      { "de": "der Rückgabekasten", "fr": "la boîte de retour" },
+      { "de": "das Untergeschoss", "fr": "le sous-sol" },
+      { "de": "ausschalten", "fr": "éteindre" },
+      { "de": "das Schließfach, -fächer", "fr": "le casier, la consigne" },
+      { "de": "die Münze, -n", "fr": "la pièce de monnaie" },
+      { "de": "die Führung, -en", "fr": "la visite guidée" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wann schließt die Bibliothek am Samstag?",
+      "options": ["Um 18 Uhr", "Um 20 Uhr", "Um 22 Uhr"],
+      "answer": 0,
+      "why": "*samstags von 10 bis 18 Uhr geöffnet*. 22 heures, c'est du lundi au vendredi."
+    },
+    {
+      "type": "mcq",
+      "q": "Im Februar ist die Bibliothek auch am Sonntag geöffnet.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "Février fait partie de la période d'examens : *Nur in der Prüfungszeit (Februar und Juli) können Sie auch sonntags … kommen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was braucht man, wenn man ein Buch ausleihen möchte?",
+      "options": ["Eine 2-Euro-Münze", "Den Studierendenausweis", "Eine Reservierung"],
+      "answer": 1,
+      "why": "*Zum Ausleihen brauchen Sie Ihren Studierendenausweis.* La pièce de 2 euros sert pour les casiers."
+    },
+    {
+      "type": "mcq",
+      "q": "Man kann jedes Buch so oft verlängern, wie man möchte.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "Seulement *zweimal* (deux fois), et *nur, wenn niemand es reserviert hat*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wo darf man leise sprechen?",
+      "options": ["Im ersten Stock", "Im zweiten Stock", "Im Erdgeschoss"],
+      "answer": 2,
+      "why": "*Im Erdgeschoss dürfen Sie leise sprechen.* Aux étages, il faut un silence complet."
+    },
+    {
+      "type": "gap",
+      "q": "Wer ein Buch zu spät ___, bezahlt 50 Cent pro Tag.",
+      "answers": ["zurückgibt", "zurückbringt", "abgibt"],
+      "hint": "rendre, 3ᵉ personne",
+      "why": "*Wer Bücher zu spät **zurückgibt**, bezahlt …* Dans la subordonnée avec *wer*, la particule reste collée au verbe, à la fin."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Was darf man nicht mit nach Hause nehmen?",
+      "options": ["Romane", "Wörterbücher", "Lehrbücher"],
+      "answer": 1,
+      "why": "*Zeitschriften und Wörterbücher dürfen Sie nicht mit nach Hause nehmen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Es ist Sonntag im November und du möchtest ein Buch zurückgeben. Was machst du?",
+      "options": ["Ich werfe es in den Rückgabekasten.", "Ich gebe es an der Information ab.", "Ich lege es in ein Schließfach."],
+      "answer": 0,
+      "why": "En novembre, la bibliothèque est fermée le dimanche, mais *Sie können Ihre Bücher in den Rückgabekasten neben dem Eingang werfen*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie lange kann man einen Gruppenraum höchstens reservieren?",
+      "options": ["Zwei Stunden", "Den ganzen Tag", "Drei Stunden"],
+      "answer": 2,
+      "why": "*online für **höchstens drei Stunden** reservieren*."
+    },
+    {
+      "type": "mcq",
+      "q": "Im ersten Stock darf man beim Lernen Kaffee trinken.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Kaffee und Essen sind nur in der Cafeteria erlaubt.* Seule l'eau en bouteille fermée est autorisée partout."
+    },
+    {
+      "type": "mcq",
+      "q": "Für die Führung am Mittwoch muss man sich anmelden.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Sie müssen sich dafür **nicht** anmelden* = ce n'est pas nécessaire."
+    },
+    {
+      "type": "gap",
+      "q": "Große Taschen gehören in die ___ am Eingang.",
+      "answers": ["Schließfächer"],
+      "hint": "casiers (pluriel)",
+      "why": "*das Schließfach* → pluriel ***die Schließfächer***. *gehören in* + accusatif = « doivent être rangés dans »."
+    }
+  ]
+}

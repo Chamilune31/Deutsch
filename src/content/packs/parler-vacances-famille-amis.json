@@ -1,0 +1,78 @@
+{
+  "id": "parler-vacances-famille-amis",
+  "section": "oral",
+  "title": "Présenter : partir en vacances en famille ou entre amis ?",
+  "level": "B1",
+  "topic": "Présentation",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "summary": "Une présentation de 3 minutes sur les vacances : raconter un souvenir d'enfance avec als, comparer deux façons de voyager et donner une préférence avec lieber et am liebsten.",
+  "tags": ["Voyage", "Famille", "Comparer"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Ce sujet te permet de parler de **deux périodes** : ton enfance (*Als Kind bin ich … gefahren*) et aujourd'hui (*Heute fahre ich lieber …*). C'est un bon moyen de montrer plusieurs temps sans te compliquer la tâche. Garde le plan habituel : sujet et plan, expérience, situation dans ton pays, avantages et inconvénients, opinion."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["verreisen / wegfahren", "partir en voyage / partir (en vacances)"],
+        ["Urlaub machen / in den Urlaub fahren", "être en vacances / partir en vacances"],
+        ["die Ferien verbringen", "passer les vacances"],
+        ["Rücksicht nehmen auf (+ acc.)", "tenir compte de, faire attention à"],
+        ["sich streiten / der Streit", "se disputer / la dispute"],
+        ["etwas gemeinsam entscheiden", "décider quelque chose ensemble"],
+        ["Zeit füreinander haben", "avoir du temps les uns pour les autres"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Als ich klein war**, sind wir jeden Sommer ans Meer gefahren.", "fr": "Quand j'étais petite, nous allions chaque été à la mer." },
+        { "de": "**Letztes Jahr bin ich** zum ersten Mal mit Freundinnen verreist.", "fr": "L'année dernière, je suis partie en voyage avec des amies pour la première fois." },
+        { "de": "Mit Freunden ist man **freier als** mit der Familie.", "fr": "Entre amis, on est plus libre qu'en famille." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Les vacances » : *die Ferien* (toujours au pluriel) pour l'école et l'université, *der Urlaub* (singulier) pour les congés au travail et les voyages. *Ich fahre **in den Urlaub**. Ich bin **im Urlaub**.* Et « partir **à** la mer » = ***ans** Meer*, « partir **à** la montagne » = ***in die** Berge*."
+    },
+    {
+      "type": "tip",
+      "text": "Pour dire ta préférence : *Ich fahre **lieber** mit Freunden weg **als** mit meinen Eltern.* (préférer… à…) et ***Am liebsten** fahre ich ans Meer.* (ce que je préfère). On ne traduit pas « je préfère » mot à mot : le verbe de l'action reste le verbe principal."
+    }
+  ],
+  "task": {
+    "prompt": "Présente le sujet « **Urlaub mit der Familie oder mit Freunden?** » pendant environ **3 minutes**.",
+    "points": [
+      "Présente le sujet et le plan",
+      "Ton expérience : des vacances en famille et un voyage entre amis",
+      "La situation dans ton pays (avec qui part-on, à quel âge ?)",
+      "Avantages et inconvénients des deux façons de voyager",
+      "Ton opinion pour conclure"
+    ],
+    "prepSeconds": 120,
+    "speakSeconds": 180,
+    "phrases": [
+      { "de": "Mein Thema heute ist: „Urlaub mit der Familie oder mit Freunden?“", "fr": "Mon sujet aujourd'hui : « Vacances en famille ou entre amis ? »" },
+      { "de": "Als Kind bin ich jeden Sommer … gefahren.", "fr": "Enfant, j'allais chaque été…" },
+      { "de": "Letztes Jahr bin ich zum ersten Mal mit … verreist.", "fr": "L'année dernière, je suis partie pour la première fois avec…" },
+      { "de": "In Frankreich verbringen viele Familien die Sommerferien zusammen.", "fr": "En France, beaucoup de familles passent les vacances d'été ensemble." },
+      { "de": "Ein Vorteil ist, dass man Zeit füreinander hat.", "fr": "Un avantage, c'est qu'on a du temps les uns pour les autres." },
+      { "de": "Andererseits gibt es manchmal Streit, weil …", "fr": "D'un autre côté, il y a parfois des disputes parce que…" },
+      { "de": "Ich fahre lieber mit … weg als mit …", "fr": "Je préfère partir avec… plutôt qu'avec…" },
+      { "de": "Vielen Dank fürs Zuhören! Haben Sie noch Fragen?", "fr": "Merci de m'avoir écoutée ! Avez-vous des questions ?" }
+    ],
+    "model": "Mein Thema heute ist: „Urlaub mit der Familie oder mit Freunden?“ Zuerst erzähle ich von meinen Erfahrungen, dann spreche ich über die Situation in Frankreich. Danach nenne ich Vor- und Nachteile, und am Ende sage ich meine Meinung.\nAls Kind bin ich jeden Sommer mit meiner Familie ans Meer gefahren. Wir waren immer auf demselben Campingplatz, und ich erinnere mich gern an diese Zeit. Letztes Jahr bin ich zum ersten Mal mit drei Freundinnen verreist. Wir waren eine Woche in Lissabon und haben jeden Tag etwas Neues gesehen.\nIn Frankreich verbringen viele Familien die Sommerferien zusammen, oft im Juli oder im August. Viele junge Erwachsene fahren aber lieber mit Freunden weg, zum Beispiel nach der Schule oder während des Studiums.\nEin Urlaub mit der Familie ist oft bequemer und billiger, weil die Eltern viel organisieren und bezahlen. Außerdem hat man endlich Zeit füreinander. Andererseits gibt es manchmal Streit, weil jeder etwas anderes machen möchte. Mit Freunden ist man freier: Man kann spät aufstehen, abends ausgehen und alles gemeinsam entscheiden. Ein Nachteil ist aber, dass man alles selbst planen muss. Außerdem haben nicht alle das gleiche Budget.\nMeiner Meinung nach braucht man beides. Im Sommer fahre ich am liebsten mit Freunden weg, weil man dabei viel erlebt. Aber die Zeit mit meiner Familie ist mir auch sehr wichtig, deshalb verbringe ich die Feiertage immer zu Hause.\nVielen Dank fürs Zuhören! Haben Sie noch Fragen?",
+    "modelFr": "Mon sujet aujourd'hui : « Vacances en famille ou entre amis ? » D'abord, je vais parler de mes expériences, puis de la situation en France. Ensuite, je citerai des avantages et des inconvénients, et à la fin, je donnerai mon avis. Enfant, j'allais chaque été à la mer avec ma famille. Nous étions toujours dans le même camping, et j'aime me souvenir de cette époque. L'année dernière, je suis partie en voyage pour la première fois avec trois amies. Nous avons passé une semaine à Lisbonne et nous avons vu chaque jour quelque chose de nouveau. En France, beaucoup de familles passent les vacances d'été ensemble, souvent en juillet ou en août. Mais beaucoup de jeunes adultes préfèrent partir avec des amis, par exemple après le lycée ou pendant les études. Des vacances en famille sont souvent plus confortables et moins chères, parce que les parents organisent et paient beaucoup de choses. En plus, on a enfin du temps les uns pour les autres. D'un autre côté, il y a parfois des disputes, parce que chacun veut faire autre chose. Entre amis, on est plus libre : on peut se lever tard, sortir le soir et tout décider ensemble. Mais un inconvénient, c'est qu'il faut tout planifier soi-même. De plus, tout le monde n'a pas le même budget. À mon avis, on a besoin des deux. En été, je préfère partir avec des amis, parce qu'on vit beaucoup de choses. Mais le temps passé avec ma famille est aussi très important pour moi, c'est pourquoi je passe toujours les fêtes à la maison. Merci de m'avoir écoutée ! Avez-vous des questions ?",
+    "criteria": [
+      "J'ai annoncé le plan au début (Zuerst …, dann …, am Ende …)",
+      "J'ai raconté un souvenir d'enfance (Als Kind bin ich … gefahren)",
+      "J'ai utilisé sein au Perfekt avec les verbes de déplacement (ich bin verreist)",
+      "J'ai donné au moins un avantage et un inconvénient pour chaque façon de voyager",
+      "J'ai exprimé une préférence avec lieber ou am liebsten",
+      "J'ai donné mon avis clairement pour conclure (Meiner Meinung nach …)"
+    ]
+  }
+}

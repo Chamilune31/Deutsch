@@ -1,0 +1,42 @@
+{
+ "fragments": {
+  "umziehen, einsteigen, anbieten": "déménager, monter (dans un train), proposer",
+  "ziehen": "tirer ; s'installer ailleurs",
+  "zog": "tirait, a tiré",
+  "gezogen": "tiré",
+  "fliegen": "voler, prendre l'avion (flog, geflogen)",
+  "schließen": "fermer",
+  "schloss": "fermait, a fermé",
+  "geschlossen": "fermé",
+  "verlieren": "perdre (verlor, verloren)",
+  "bieten": "offrir, proposer",
+  "bot": "offrait, a offert",
+  "geboten": "offert, proposé",
+  "verbieten": "interdire (verbot, verboten)",
+  "steigen": "monter, augmenter",
+  "stieg": "montait, est monté",
+  "gestiegen": "monté, augmenté",
+  "bleiben, schreiben": "rester (blieb, geblieben), écrire (schrieb, geschrieben)",
+  "sterben": "mourir",
+  "starb": "mourait, est mort",
+  "gestorben": "mort (participe)",
+  "helfen, sprechen": "aider (half, geholfen), parler (sprach, gesprochen)",
+  "fallen": "tomber",
+  "fiel": "tombait, est tombé",
+  "gefallen": "tombé ; aussi l'infinitif « plaire »",
+  "schlafen, lassen": "dormir (schlief, geschlafen), laisser (ließ, gelassen)",
+  "sein": "être",
+  "Die Preise sind gestiegen. Er ist 2019 gestorben.": "Les prix ont augmenté. Il est mort en 2019.",
+  "haben": "avoir",
+  "Ich habe den Koffer gezogen": "J'ai tiré la valise",
+  "Ich bin nach Berlin gezogen": "Je me suis installée à Berlin",
+  "Das Glas ist gefallen": "Le verre est tombé",
+  "Der Film hat mir gefallen": "Le film m'a plu"
+ },
+ "sans": [
+  "ie – o – o",
+  "ei – ie – ie",
+  "e – a – o",
+  "a – ie – a"
+ ]
+}

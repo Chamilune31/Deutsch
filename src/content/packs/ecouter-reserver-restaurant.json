@@ -1,0 +1,144 @@
+{
+  "id": "ecouter-reserver-restaurant",
+  "section": "ecoute",
+  "title": "Au téléphone : réserver une table pour un anniversaire",
+  "level": "A2",
+  "topic": "Restaurant",
+  "summary": "Un appel au restaurant : nombre de personnes, heure, emplacement de la table, plats végétariens et gâteau d'anniversaire.",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "tags": ["Téléphone", "Restaurant", "Heure"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans un appel pour réserver, il y a presque toujours un **changement** : l'heure ou la table demandée n'est pas libre, et on en propose une autre. Les questions portent sur la solution **finale**. Attends donc le récapitulatif, souvent annoncé par *Also, …*."
+    },
+    {
+      "type": "table",
+      "head": ["Au téléphone", "Sens"],
+      "rows": [
+        ["Krüger am Apparat.", "Krüger à l'appareil."],
+        ["Ich möchte einen Tisch reservieren.", "Je voudrais réserver une table."],
+        ["Wir sind leider schon voll.", "Nous sommes malheureusement déjà complets."],
+        ["auf den Namen Moreau", "au nom de Moreau"],
+        ["Auf Wiederhören!", "Au revoir ! (au téléphone)"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les heures officielles se disent sur 24 heures : *neunzehn Uhr* (19 h), *zwanzig Uhr* (20 h). Entre amis, on dit plutôt *um sieben*, *um acht*. Et attention : *halb acht* = **sept** heures et demie !"
+    }
+  ],
+  "listening": {
+    "title": "Ein Tisch für neun Personen",
+    "situation": "Inès organise le dîner d'anniversaire d'une amie. Elle appelle un restaurant.",
+    "lines": [
+      { "who": "Frau Krüger", "de": "Restaurant Lindenhof, guten Tag! Krüger am Apparat." },
+      { "who": "Inès", "de": "Guten Tag, hier ist Inès Moreau. Ich möchte gern einen Tisch für Samstagabend reservieren." },
+      { "who": "Frau Krüger", "de": "Gern. Für wie viele Personen und um wie viel Uhr?" },
+      { "who": "Inès", "de": "Für neun Personen, um neunzehn Uhr. Eine Freundin von mir hat Geburtstag." },
+      { "who": "Frau Krüger", "de": "Einen Moment, ich schaue nach … Um neunzehn Uhr sind wir leider schon voll. Aber um zwanzig Uhr habe ich noch einen großen Tisch frei." },
+      { "who": "Inès", "de": "Zwanzig Uhr passt auch. Können wir vielleicht am Fenster sitzen?" },
+      { "who": "Frau Krüger", "de": "Am Fenster haben wir nur kleine Tische. Aber ich kann Ihnen einen Tisch im Wintergarten geben. Dort ist es auch ruhiger." },
+      { "who": "Inès", "de": "Das klingt gut! Zwei Gäste essen kein Fleisch. Haben Sie auch vegetarische Gerichte? Und dürfen wir einen Kuchen mitbringen?" },
+      { "who": "Frau Krüger", "de": "Ja, wir haben fünf vegetarische Gerichte auf der Karte. Einen Kuchen dürfen Sie gern mitbringen. Das kostet aber zwei Euro pro Person für Teller und Besteck." },
+      { "who": "Inès", "de": "Das ist in Ordnung. Dann reservieren Sie bitte auf den Namen Moreau." },
+      { "who": "Frau Krüger", "de": "Sehr gern. Also, Samstag, zwanzig Uhr, neun Personen, auf den Namen Moreau. Wenn sich etwas ändert, rufen Sie uns bitte bis Freitag an." },
+      { "who": "Inès", "de": "Das mache ich. Vielen Dank und bis Samstag! Auf Wiederhören!" }
+    ],
+    "glossary": [
+      { "de": "nachschauen", "fr": "vérifier, regarder" },
+      { "de": "Das passt auch.", "fr": "Ça convient aussi." },
+      { "de": "der Wintergarten", "fr": "la véranda" },
+      { "de": "das Gericht, -e", "fr": "le plat" },
+      { "de": "der Teller, -", "fr": "l'assiette" },
+      { "de": "das Besteck", "fr": "les couverts" },
+      { "de": "sich ändern", "fr": "changer" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum möchte Inès einen Tisch reservieren?",
+      "options": ["Sie hat selbst Geburtstag.", "Sie feiert ihre Prüfung.", "Eine Freundin hat Geburtstag."],
+      "answer": 2,
+      "why": "*Eine Freundin von mir hat Geburtstag.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Um wie viel Uhr ist der Tisch am Ende reserviert?",
+      "options": ["Um 19 Uhr", "Um 20 Uhr", "Um 21 Uhr"],
+      "answer": 1,
+      "why": "À 19 heures, le restaurant est complet (*schon voll*) ; Inès accepte *zwanzig Uhr*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wo sitzt die Gruppe?",
+      "options": ["Im Wintergarten", "Am Fenster", "Im Garten"],
+      "answer": 0,
+      "why": "Près de la fenêtre, il n'y a que de petites tables ; Frau Krüger propose *einen Tisch im Wintergarten*."
+    },
+    {
+      "type": "mcq",
+      "q": "Alle Gäste essen Fleisch.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Zwei Gäste essen kein Fleisch.*"
+    },
+    {
+      "type": "dictation",
+      "text": "Ich möchte gern einen Tisch für Samstagabend reservieren.",
+      "fr": "Je voudrais réserver une table pour samedi soir.",
+      "why": "*der Tisch* → accusatif *einen Tisch*. *Samstagabend* s'écrit en un seul mot, avec une majuscule."
+    },
+    {
+      "type": "dictation",
+      "text": "Dürfen wir einen Kuchen mitbringen?",
+      "fr": "Est-ce que nous pouvons apporter un gâteau ?",
+      "why": "Avec un verbe de modalité, *mitbringen* reste à l'infinitif, en un seul mot, à la fin."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Für wie viele Personen ist der Tisch?",
+      "options": ["Für fünf Personen", "Für neun Personen", "Für neunzehn Personen"],
+      "answer": 1,
+      "why": "*Für **neun** Personen, um neunzehn Uhr.* Ne confonds pas *neun* (9) et *neunzehn* (19). *fünf*, c'est le nombre de plats végétariens."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum bekommt Inès keinen Tisch am Fenster?",
+      "options": ["Dort sind die Tische zu klein.", "Dort ist es zu laut.", "Dort ist es zu teuer."],
+      "answer": 0,
+      "why": "*Am Fenster haben wir nur kleine Tische.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Den Kuchen darf man kostenlos mitbringen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "C'est permis, mais *das kostet zwei Euro pro Person für Teller und Besteck*."
+    },
+    {
+      "type": "mcq",
+      "q": "Bis wann soll Inès anrufen, wenn sich etwas ändert?",
+      "options": ["Bis Donnerstag", "Bis Samstag", "Bis Freitag"],
+      "answer": 2,
+      "why": "*Wenn sich etwas ändert, rufen Sie uns bitte **bis Freitag** an.* La fête a lieu samedi."
+    },
+    {
+      "type": "dictation",
+      "text": "Um zwanzig Uhr habe ich noch einen großen Tisch frei.",
+      "fr": "À vingt heures, j'ai encore une grande table de libre.",
+      "why": "Le verbe *habe* suit le complément d'heure (position 2) ; accusatif masculin : *ein**en** groß**en** Tisch*."
+    },
+    {
+      "type": "gap",
+      "q": "Das Restaurant hat fünf ___ Gerichte auf der Karte.",
+      "answers": ["vegetarische"],
+      "hint": "sans viande, au pluriel",
+      "why": "Pluriel sans article (après un nombre) : l'adjectif prend *-e* → *fünf **vegetarische** Gerichte*."
+    }
+  ]
+}

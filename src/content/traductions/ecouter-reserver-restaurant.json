@@ -1,0 +1,25 @@
+{
+ "fragments": {
+  "Also, …": "Donc, … / Alors, …",
+  "neunzehn Uhr": "dix-neuf heures",
+  "zwanzig Uhr": "vingt heures",
+  "um sieben": "à sept heures",
+  "um acht": "à huit heures",
+  "halb acht": "sept heures et demie"
+ },
+ "sans": [],
+ "lines": [
+  "Restaurant Lindenhof, bonjour ! Krüger à l'appareil.",
+  "Bonjour, ici Inès Moreau. Je voudrais réserver une table pour samedi soir.",
+  "Volontiers. Pour combien de personnes et à quelle heure ?",
+  "Pour neuf personnes, à dix-neuf heures. C'est l'anniversaire d'une de mes amies.",
+  "Un instant, je regarde… À dix-neuf heures, nous sommes malheureusement déjà complets. Mais à vingt heures, j'ai encore une grande table de libre.",
+  "Vingt heures, ça convient aussi. Est-ce que nous pourrions être assis près de la fenêtre ?",
+  "Près de la fenêtre, nous n'avons que de petites tables. Mais je peux vous donner une table dans la véranda. C'est aussi plus calme là-bas.",
+  "Ça me paraît bien ! Deux invités ne mangent pas de viande. Avez-vous aussi des plats végétariens ? Et pouvons-nous apporter un gâteau ?",
+  "Oui, nous avons cinq plats végétariens à la carte. Vous pouvez tout à fait apporter un gâteau. Mais cela coûte deux euros par personne pour les assiettes et les couverts.",
+  "C'est d'accord. Alors réservez au nom de Moreau, s'il vous plaît.",
+  "Très volontiers. Donc, samedi, vingt heures, neuf personnes, au nom de Moreau. Si quelque chose change, appelez-nous d'ici vendredi, s'il vous plaît.",
+  "Je n'y manquerai pas. Merci beaucoup et à samedi ! Au revoir !"
+ ]
+}

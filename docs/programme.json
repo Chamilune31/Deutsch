@@ -18,13 +18,10 @@
       "gram-verbes-prepositions",
       "gram-als-wenn-nachdem-bevor",
       "gram-connecteurs",
-      "gram-passif-present-preterit"
+      "gram-passif-present-preterit",
+      "gram-genitiv-wegen-trotz"
     ],
     "a_venir": [
-      {
-        "topic": "Le génitif et wegen, trotz, während",
-        "level": "B1"
-      },
       {
         "topic": "Le Plusquamperfekt",
         "level": "B1"
@@ -61,11 +58,28 @@
       "verb-argent",
       "verb-emotions",
       "verb-voyage",
-      "verb-prepositions"
+      "verb-prepositions",
+      "verb-forts-b1"
     ],
     "a_venir": [
       {
-        "topic": "Verbes forts B1 : ziehen, schließen, verlieren, bieten, steigen, sterben",
+        "topic": "Verbes du travail en équipe : vorschlagen, besprechen, entscheiden, lösen, planen, zustimmen",
+        "level": "B1"
+      },
+      {
+        "topic": "Verbes du changement : sich ändern, wachsen, sinken, sich entwickeln, verschwinden, entstehen",
+        "level": "B1"
+      },
+      {
+        "topic": "Verbes de l'opinion : meinen, glauben, behaupten, überzeugen, ablehnen, diskutieren",
+        "level": "B1"
+      },
+      {
+        "topic": "Verbes du logement : mieten, einziehen, ausziehen, einrichten, reparieren, putzen",
+        "level": "B1"
+      },
+      {
+        "topic": "La famille de lassen : lassen, verlassen, sich verlassen auf, überlassen, loslassen, hinterlassen",
         "level": "B1"
       }
     ]
@@ -88,13 +102,10 @@
       "vocab-argent-banque",
       "vocab-fetes-traditions",
       "vocab-marketing-commerce",
-      "vocab-annonces-appartement"
+      "vocab-annonces-appartement",
+      "vocab-corps-apparence"
     ],
     "a_venir": [
-      {
-        "topic": "Le corps et l'apparence",
-        "level": "A2"
-      },
       {
         "topic": "Société et politique",
         "level": "B1"
@@ -121,13 +132,10 @@
       "lire-inscription-examens",
       "lire-premier-appartement",
       "lire-courses-sans-emballage",
-      "lire-stage-vienne"
+      "lire-stage-vienne",
+      "lire-reglement-bibliotheque"
     ],
     "a_venir": [
-      {
-        "topic": "Règlement : la bibliothèque universitaire",
-        "level": "A2"
-      },
       {
         "topic": "Article : les jeunes et le permis de conduire",
         "level": "B1"
@@ -158,13 +166,10 @@
       "ecouter-ouvrir-compte",
       "ecouter-erasmus-berlin",
       "ecouter-reunion-equipe",
-      "ecouter-annonces-aeroport"
+      "ecouter-annonces-aeroport",
+      "ecouter-reserver-restaurant"
     ],
     "a_venir": [
-      {
-        "topic": "Au téléphone : réserver une table pour un anniversaire",
-        "level": "A2"
-      },
       {
         "topic": "Podcast : conseils pour gérer son budget étudiant",
         "level": "B1"
@@ -194,13 +199,10 @@
       "ecrire-mail-proprietaire",
       "ecrire-forum-voitures-centre-ville",
       "ecrire-candidature-stage",
-      "ecrire-premier-jour-stage"
+      "ecrire-premier-jour-stage",
+      "ecrire-forum-portable-cours"
     ],
     "a_venir": [
-      {
-        "topic": "Forum : faut-il interdire le portable en cours ?",
-        "level": "B1"
-      },
       {
         "topic": "Mail formel : demander le report d'un examen",
         "level": "B1"
@@ -230,13 +232,10 @@
       "parler-cadeau-collegue",
       "parler-travailler-pendant-etudes",
       "parler-achats-en-ligne",
-      "parler-pique-nique-semestre"
+      "parler-pique-nique-semestre",
+      "parler-vacances-famille-amis"
     ],
     "a_venir": [
-      {
-        "topic": "Présenter : partir en vacances en famille ou entre amis ?",
-        "level": "B1"
-      },
       {
         "topic": "Décrire une photo : au bureau",
         "level": "A2"

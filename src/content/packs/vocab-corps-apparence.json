@@ -1,0 +1,63 @@
+{
+  "id": "vocab-corps-apparence",
+  "section": "vocabulaire",
+  "title": "Le corps et l'apparence",
+  "level": "A2",
+  "topic": "Corps",
+  "summary": "Les parties du corps et quelques adjectifs pour décrire quelqu'un, dire où l'on a mal et parler de sa coiffure ou de ses lunettes.",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "tags": ["Corps", "Description", "Santé"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour décrire une personne, deux verbes suffisent : ***sein*** + adjectif (*Sie ist groß und schlank*) et ***haben*** + accusatif (*Er hat einen Bart*). La question : *Wie sieht sie aus?* (À quoi ressemble-t-elle ?)"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Sie hat **lange, dunkle Haare** und **grüne Augen**.", "fr": "Elle a de longs cheveux foncés et les yeux verts." },
+        { "de": "Er ist mittelgroß und trägt eine Brille.", "fr": "Il est de taille moyenne et porte des lunettes." },
+        { "de": "Du siehst deiner Mutter ähnlich!", "fr": "Tu ressembles à ta mère !" }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Dire où l'on a mal"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Une seule partie du corps : *Mir **tut** der Rücken **weh**.*",
+        "Plusieurs : *Mir **tun** die Füße **weh**.*",
+        "Pour la tête, le ventre, le dos ou les dents, on peut aussi dire : *Ich habe **Kopfschmerzen / Bauchschmerzen / Rückenschmerzen / Zahnschmerzen**.*"
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Comme en français, on ne dit pas « mes » mains quand on parle d'un soin : *Ich wasche **mir die** Hände* (je **me** lave **les** mains), *Ich putze **mir die** Zähne*. Le pronom est au **datif** : *mir, dir, sich*."
+    },
+    {
+      "type": "tip",
+      "text": "*die Brille* est au **singulier** : *Wo ist meine Brille?* (Où sont mes lunettes ?). Et pour les cheveux, on emploie surtout le pluriel *die Haare* : *Ich lasse mir die Haare schneiden.* (Je vais chez le coiffeur me faire couper les cheveux.)"
+    }
+  ],
+  "vocab": [
+    { "de": "Gesicht", "fr": "le visage", "article": "das", "plural": "Gesichter", "ex": { "de": "Er hat ein rundes Gesicht und lacht viel.", "fr": "Il a un visage rond et rit beaucoup." } },
+    { "de": "Auge", "fr": "l'œil", "article": "das", "plural": "Augen", "ex": { "de": "Mein linkes Auge ist ganz rot.", "fr": "Mon œil gauche est tout rouge." } },
+    { "de": "Ohr", "fr": "l'oreille", "article": "das", "plural": "Ohren", "ex": { "de": "Nach dem Flug tat mir das rechte Ohr weh.", "fr": "Après le vol, j'avais mal à l'oreille droite." } },
+    { "de": "Nase", "fr": "le nez", "article": "die", "plural": "Nasen", "ex": { "de": "Im Winter ist meine Nase immer kalt.", "fr": "En hiver, j'ai toujours le nez froid." } },
+    { "de": "Mund", "fr": "la bouche", "article": "der", "plural": "Münder", "ex": { "de": "Machen Sie bitte den Mund auf!", "fr": "Ouvrez la bouche, s'il vous plaît !" } },
+    { "de": "Schulter", "fr": "l'épaule", "article": "die", "plural": "Schultern", "ex": { "de": "Sie trägt ihre Tasche über der Schulter.", "fr": "Elle porte son sac à l'épaule." } },
+    { "de": "Rücken", "fr": "le dos", "article": "der", "plural": "Rücken", "ex": { "de": "Nach acht Stunden am Computer tut mir der Rücken weh.", "fr": "Après huit heures à l'ordinateur, j'ai mal au dos." } },
+    { "de": "Hand", "fr": "la main", "article": "die", "plural": "Hände", "ex": { "de": "Ich schreibe mit der linken Hand.", "fr": "J'écris de la main gauche." } },
+    { "de": "Bein", "fr": "la jambe", "article": "das", "plural": "Beine", "ex": { "de": "Mein Bruder hat sich beim Skifahren das Bein gebrochen.", "fr": "Mon frère s'est cassé la jambe au ski." } },
+    { "de": "Fuß", "fr": "le pied", "article": "der", "plural": "Füße", "ex": { "de": "Ich gehe jeden Morgen zu Fuß zur Uni.", "fr": "Je vais tous les matins à pied à la fac." } },
+    { "de": "Knie", "fr": "le genou", "article": "das", "plural": "Knie", "ex": { "de": "Beim Joggen tut mir manchmal das Knie weh.", "fr": "Quand je fais du jogging, j'ai parfois mal au genou." } },
+    { "de": "Haar", "fr": "le cheveu, les cheveux", "article": "das", "plural": "Haare", "ex": { "de": "Ich habe ein Haar in meiner Suppe gefunden.", "fr": "J'ai trouvé un cheveu dans ma soupe." } },
+    { "de": "Bart", "fr": "la barbe", "article": "der", "plural": "Bärte", "ex": { "de": "Mein Cousin trägt seit Kurzem einen Bart.", "fr": "Mon cousin porte la barbe depuis peu." } },
+    { "de": "Brille", "fr": "les lunettes", "article": "die", "plural": "Brillen", "ex": { "de": "Ohne Brille kann ich die Tafel nicht lesen.", "fr": "Sans lunettes, je ne peux pas lire le tableau." } },
+    { "de": "schlank", "fr": "mince", "ex": { "de": "Meine Tante ist groß und schlank.", "fr": "Ma tante est grande et mince." } },
+    { "de": "lockig", "fr": "bouclé", "ex": { "de": "Ihre Haare sind kurz und lockig.", "fr": "Ses cheveux sont courts et bouclés." } }
+  ]
+}

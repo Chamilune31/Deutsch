@@ -1,0 +1,275 @@
+{
+  "id": "ia-embeddings-recherche",
+  "track": "ia",
+  "order": 12,
+  "title": "Embeddings et recherche vectorielle en détail",
+  "summary": "D’où viennent les embeddings, comment comparer deux vecteurs, et comment chercher parmi des millions : index IVF et HNSW, compression, filtres, fusion avec les mots-clés et mesure du rappel.",
+  "level": "intermediaire",
+  "minutes": 30,
+  "books": [
+    {
+      "book": "aie",
+      "where": "Le chapitre sur RAG et les agents : algorithmes de recherche, recherche vectorielle, optimisation"
+    },
+    {
+      "book": "raschka",
+      "where": "Le chapitre sur les données textuelles : des tokens aux vecteurs d’embedding"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La leçon sur RAG présentait un **embedding** comme un vecteur qui représente le sens d’un texte. Ici, on ouvre la boîte : comment ce vecteur est appris, comment on mesure la proximité, et comment on retrouve les bons voisins en quelques millisecondes parmi des millions de textes."
+    },
+    {
+      "type": "h",
+      "text": "Deux choses différentes portent le même nom"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Les embeddings de tokens**, à l’entrée d’un LLM : une table qui associe un vecteur à chaque token. À ce stade, « avocat » a un seul vecteur, qu’il s’agisse du fruit ou du métier.",
+        "**Les embeddings de textes**, utilisés pour la recherche : un modèle lit toute la phrase, puis résume ses vecteurs en **un seul** (par exemple en faisant leur moyenne). Le contexte est pris en compte : « manger un avocat » et « consulter un avocat » sont éloignés."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Comment on apprend un modèle d’embedding"
+    },
+    {
+      "type": "p",
+      "text": "L’entraînement est **contrastif**. On montre au modèle des paires qui vont ensemble (une question et le passage qui y répond) et on ajuste ses poids pour **rapprocher** les deux vecteurs tout en **éloignant** ceux des autres passages du lot. Les exemples les plus utiles sont les **négatifs difficiles** : des passages qui parlent du même sujet sans répondre à la question."
+    },
+    {
+      "type": "warn",
+      "text": "Deux modèles d’embedding produisent des espaces **incompatibles**, même avec le même nombre de dimensions. Les documents et les questions doivent passer par le **même modèle**, et changer de modèle oblige à **tout réencoder**. Certains modèles attendent aussi un préfixe différent pour une question et pour un document : lis leur fiche."
+    },
+    {
+      "type": "h",
+      "text": "Mesurer la proximité"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Mesure",
+        "Ce qu’elle regarde",
+        "À savoir"
+      ],
+      "rows": [
+        [
+          "Similarité cosinus",
+          "L’angle entre les deux vecteurs",
+          "Ignore la longueur ; le choix le plus courant pour du texte"
+        ],
+        [
+          "Produit scalaire",
+          "L’angle et les longueurs",
+          "Égal au cosinus si les vecteurs sont **normalisés** (longueur 1), et plus rapide à calculer"
+        ],
+        [
+          "Distance euclidienne",
+          "L’écart entre les deux points",
+          "Sur des vecteurs normalisés, donne le **même classement** que le cosinus"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Normalise les vecteurs une fois pour toutes au moment de l’indexation : les trois mesures donnent alors le même classement, et tu peux utiliser la plus rapide. Un score de 0,82 n’a pas de sens absolu : il dépend du modèle. Compare des **rangs**, pas des seuils copiés d’un tutoriel."
+    },
+    {
+      "type": "h",
+      "text": "Chercher vite : exact ou approché"
+    },
+    {
+      "type": "p",
+      "text": "La recherche **exacte** compare la question à tous les vecteurs. Résultat parfait, coût proportionnel au volume : très bien jusqu’à quelques dizaines de milliers de textes. Au-delà, on utilise un index de **plus proches voisins approchés** (*approximate nearest neighbors*, ANN), qui ne regarde qu’une petite partie des vecteurs et accepte d’en manquer quelques-uns."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Index",
+        "Principe",
+        "Réglage à la requête",
+        "Points forts et limites"
+      ],
+      "rows": [
+        [
+          "IVF",
+          "Regroupe les vecteurs en paquets autour de centres ; on ne fouille que les paquets les plus proches de la question",
+          "Nombre de paquets visités (`probes`)",
+          "Construction rapide, peu de mémoire ; rapport vitesse/rappel moins bon, centres à recalculer si les données changent beaucoup"
+        ],
+        [
+          "HNSW",
+          "Graphe de voisins à plusieurs étages : on saute loin en haut, on affine en bas",
+          "Taille de la liste de candidats (`ef_search`)",
+          "Très bon rapport vitesse/rappel ; construction plus lente, plus gourmand en mémoire"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Avec pgvector, l’extension vectorielle de PostgreSQL (<=> est la distance cosinus)",
+      "code": "CREATE TABLE passages (\n  id bigserial PRIMARY KEY,\n  langue text,\n  contenu text,\n  embedding vector(768)\n);\n\nCREATE INDEX ON passages USING hnsw (embedding vector_cosine_ops);\n\nSET hnsw.ef_search = 100;   -- 40 par défaut ; plus haut = meilleur rappel, plus lent\n\nSELECT id, contenu, 1 - (embedding <=> $1) AS similarite\nFROM passages\nORDER BY embedding <=> $1\nLIMIT 10;"
+    },
+    {
+      "type": "h",
+      "text": "Réduire la mémoire"
+    },
+    {
+      "type": "p",
+      "text": "Un million de vecteurs de 1 536 dimensions en nombres de 4 octets occupent 1 000 000 × 1 536 × 4 ≈ **6,1 Go**, sans compter l’index. Trois leviers : passer à un octet par dimension (**quantification scalaire**, environ 1,5 Go), coder des morceaux de vecteur par le numéro d’un centre (**quantification produit**), ou choisir un modèle qui accepte d’être **tronqué** à moins de dimensions. On perd un peu de précision ; on la récupère souvent en reclassant les 100 premiers candidats avec les vecteurs d’origine."
+    },
+    {
+      "type": "h",
+      "text": "Les filtres, piège classique"
+    },
+    {
+      "type": "p",
+      "text": "« Les 10 passages les plus proches, **en allemand seulement** » paraît simple. Mais un index approché trouve d’abord ses candidats, puis applique le filtre : si 10 % des passages sont en allemand et que l’index examine 40 candidats, il n’en reste qu’environ 4. Solutions : élargir la liste de candidats, laisser l’index poursuivre son parcours jusqu’à avoir assez de résultats (parcours itératif de pgvector), ou créer un index par langue quand il y a peu de valeurs."
+    },
+    {
+      "type": "h",
+      "text": "Combiner avec les mots-clés, puis reclasser"
+    },
+    {
+      "type": "p",
+      "text": "Les scores de BM25 et du cosinus ne sont pas sur la même échelle : les additionner n’a pas de sens. La **fusion par rangs réciproques** (*reciprocal rank fusion*, RRF) n’utilise que les rangs : chaque liste donne à un document `1 / (60 + rang)`, et on fait la somme. Un document bien placé dans les deux listes passe devant."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Bi-encodeur** : la question et le document sont encodés **séparément**. Les documents sont calculés d’avance, la recherche est rapide. C’est le modèle d’embedding.",
+        "**Encodeur croisé** (*cross-encoder*, ou *reranker*) : il lit la question **et** le document ensemble. Plus précis, mais trop lent pour tout le corpus : on le réserve aux 50 ou 100 meilleurs candidats."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Mesurer avant de régler"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Qualité de l’index** : compare-le à la recherche exacte sur quelques centaines de questions. Le rappel@10 de l’index est la part des 10 vrais voisins qu’il retrouve.",
+        "**Qualité du modèle** : avec des paires question → bon passage tirées de **tes** données, calcule le rappel@k et le MRR (moyenne de 1 / rang du premier bon passage).",
+        "**Vitesse** : regarde le 95ᵉ centile du temps de réponse, pas seulement la moyenne."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Si la recherche **exacte** rate aussi le bon passage, inutile de régler l’index : le problème vient du modèle d’embedding ou du découpage. Si l’exacte le trouve et pas l’index, augmente `ef_search` ou `probes`."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Un modèle d’embedding apprend par contraste : rapprocher les paires qui vont ensemble, éloigner les autres.",
+        "Même modèle pour les questions et les documents ; changer de modèle oblige à tout réencoder.",
+        "Sur des vecteurs normalisés, cosinus, produit scalaire et distance euclidienne donnent le même classement.",
+        "Petit corpus : recherche exacte. Gros corpus : HNSW (rapide, gourmand) ou IVF (léger, rappel moindre).",
+        "Un filtre appliqué après un index approché peut vider les résultats.",
+        "Fusionner mots-clés et vecteurs par les rangs (RRF), puis reclasser les meilleurs avec un encodeur croisé.",
+        "Séparer l’erreur de l’index (contre la recherche exacte) de l’erreur du modèle (contre les bons passages)."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Tu remplaces ton modèle d’embedding par un meilleur, qui a le même nombre de dimensions. Que faut-il faire ?",
+      "options": [
+        "Réencoder tous les documents avec le nouveau modèle",
+        "Encoder seulement les nouvelles questions avec lui",
+        "Rien, les dimensions sont identiques",
+        "Augmenter ef_search"
+      ],
+      "answer": 0,
+      "why": "Chaque modèle crée son propre espace : un vecteur de l’un n’est pas comparable à un vecteur de l’autre. Documents et questions doivent venir du même modèle."
+    },
+    {
+      "q": "Pourquoi normaliser les vecteurs avant de les indexer ?",
+      "options": [
+        "Pour réduire le nombre de dimensions",
+        "Pour supprimer les doublons",
+        "Pour que le produit scalaire, plus rapide, soit égal au cosinus",
+        "Pour chiffrer les textes"
+      ],
+      "answer": 2,
+      "why": "Avec des vecteurs de longueur 1, la division par les normes disparaît : le produit scalaire donne directement le cosinus."
+    },
+    {
+      "q": "Quel est le principal avantage de HNSW par rapport à IVF ?",
+      "options": [
+        "Il est construit plus vite",
+        "Il consomme moins de mémoire",
+        "Il donne toujours le résultat exact",
+        "Il offre un meilleur compromis entre vitesse et rappel"
+      ],
+      "answer": 3,
+      "why": "HNSW retrouve plus de vrais voisins à vitesse égale. En échange, sa construction est plus lente et il occupe plus de mémoire. Il reste approché."
+    },
+    {
+      "q": "Une recherche filtrée « langue = allemand » ne renvoie que 3 résultats au lieu de 10. Cause la plus probable ?",
+      "options": [
+        "Le corpus contient 3 passages",
+        "Le filtre est appliqué après que l’index a choisi ses candidats",
+        "Les vecteurs ne sont pas normalisés",
+        "La température est trop basse"
+      ],
+      "answer": 1,
+      "why": "L’index propose un nombre limité de candidats, puis le filtre en élimine la plupart. Il faut plus de candidats, un parcours itératif ou un index par langue."
+    },
+    {
+      "q": "Pourquoi la fusion RRF utilise-t-elle les rangs plutôt que les scores ?",
+      "options": [
+        "Parce que BM25 ne produit pas de score",
+        "Parce que les rangs sont plus rapides à stocker",
+        "Parce que les scores BM25 et cosinus ne sont pas sur la même échelle",
+        "Pour éviter de calculer les embeddings"
+      ],
+      "answer": 2,
+      "why": "Un BM25 de 14 et un cosinus de 0,8 ne s’additionnent pas. Les rangs, eux, sont comparables d’une liste à l’autre."
+    },
+    {
+      "q": "Pourquoi ne pas utiliser un encodeur croisé sur tout le corpus ?",
+      "options": [
+        "Il doit relire chaque document avec chaque question : trop lent",
+        "Il est moins précis qu’un bi-encodeur",
+        "Il ne comprend pas les phrases longues",
+        "Il exige une base PostgreSQL"
+      ],
+      "answer": 0,
+      "why": "Il n’y a rien à calculer d’avance : chaque paire question-document demande un passage dans le modèle. On le réserve aux meilleurs candidats."
+    },
+    {
+      "q": "La recherche exacte trouve le bon passage, mais pas ton index HNSW. Que régler en premier ?",
+      "options": [
+        "Le découpage des documents",
+        "Le modèle d’embedding",
+        "Le prompt",
+        "Le paramètre ef_search, à augmenter"
+      ],
+      "answer": 3,
+      "why": "Le modèle fait son travail, puisque la recherche exacte réussit. C’est l’approximation qui rate le voisin : une liste de candidats plus longue améliore le rappel."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-ivf",
+      "prompt": "Écris `chercher_ivf(paquets, question, nprobe, k)`. `paquets` est une liste de couples `(centre, documents)`, où `documents` est un dictionnaire `id → vecteur`. Choisis les `nprobe` paquets dont le **centre** a le plus grand produit scalaire avec la question, puis renvoie les ids des `k` documents les plus proches (produit scalaire décroissant) **parmi ces paquets seulement**. Tous les vecteurs sont normalisés.",
+      "starter": "def scalaire(a, b):\n    return sum(x * y for x, y in zip(a, b))\n\n\ndef chercher_ivf(paquets, question, nprobe, k):\n    # À toi : 1) choisir les paquets, 2) classer leurs documents\n    return []\n\n\npaquets = [\n    ((1.0, 0.0), {\"velo\": (0.96, 0.28), \"train\": (1.0, 0.0)}),\n    ((0.0, 1.0), {\"soupe\": (0.0, 1.0), \"gateau\": (0.6, 0.8)}),\n]\nprint(chercher_ivf(paquets, (0.8, 0.6), 1, 2))\n",
+      "solution": "def scalaire(a, b):\n    return sum(x * y for x, y in zip(a, b))\n\n\ndef chercher_ivf(paquets, question, nprobe, k):\n    visites = sorted(paquets, key=lambda p: scalaire(p[0], question), reverse=True)[:nprobe]\n    candidats = [(scalaire(v, question), i) for _, docs in visites for i, v in docs.items()]\n    candidats.sort(key=lambda c: c[0], reverse=True)\n    return [i for _, i in candidats[:k]]\n",
+      "tests": "paquets = [\n    ((1.0, 0.0), {\"velo\": (0.96, 0.28), \"train\": (1.0, 0.0)}),\n    ((0.0, 1.0), {\"soupe\": (0.0, 1.0), \"gateau\": (0.6, 0.8)}),\n]\nq = (0.8, 0.6)\nassert chercher_ivf(paquets, q, 1, 2) == [\"velo\", \"train\"], \"Avec nprobe = 1, seul le premier paquet est visité : velo (0,936) puis train (0,8).\"\nassert chercher_ivf(paquets, q, 2, 2) == [\"gateau\", \"velo\"], \"Avec nprobe = 2, on retrouve gateau (0,96), le vrai plus proche voisin, que nprobe = 1 avait manqué.\"\nassert chercher_ivf(paquets, (0.0, 1.0), 1, 1) == [\"soupe\"], \"Pour la question (0, 1), le paquet le plus proche est le second.\"\nassert len(chercher_ivf(paquets, q, 1, 10)) == 2, \"S’il y a moins de k candidats, renvoie ceux qui existent.\"\n",
+      "hint": "`sorted(paquets, key=lambda p: scalaire(p[0], question), reverse=True)[:nprobe]` donne les paquets à visiter. Rassemble ensuite leurs documents et trie-les de la même façon."
+    },
+    {
+      "id": "py-rrf",
+      "prompt": "Écris `fusion_rrf(listes, c=60)` : `listes` contient plusieurs classements (listes d’ids, du meilleur au moins bon). Chaque document reçoit `1 / (c + rang)` pour chaque liste où il apparaît, avec un rang qui **commence à 1**. Renvoie les ids triés par score décroissant ; en cas d’égalité, par ordre alphabétique.",
+      "starter": "def fusion_rrf(listes, c=60):\n    scores = {}\n    # À toi\n    return sorted(scores)\n\n\nprint(fusion_rrf([[\"a\", \"b\", \"c\"], [\"c\", \"d\"]]))\n",
+      "solution": "def fusion_rrf(listes, c=60):\n    scores = {}\n    for liste in listes:\n        for rang, doc in enumerate(liste, start=1):\n            scores[doc] = scores.get(doc, 0.0) + 1 / (c + rang)\n    return sorted(scores, key=lambda d: (-scores[d], d))\n",
+      "tests": "assert fusion_rrf([[\"a\", \"b\", \"c\"], [\"c\", \"d\"]]) == [\"c\", \"a\", \"b\", \"d\"], \"c est dans les deux listes : il passe premier. b et d ont le même score (rang 2) : ordre alphabétique.\"\nassert fusion_rrf([[\"x\", \"y\"]]) == [\"x\", \"y\"], \"Avec une seule liste, l’ordre ne change pas.\"\nassert fusion_rrf([]) == [], \"Aucune liste : résultat vide.\"\nassert fusion_rrf([[\"a\", \"b\", \"z\"], [\"c\", \"z\"]], c=0) == [\"a\", \"c\", \"z\", \"b\"], \"Avec c = 0, le premier rang domine : a et c valent 1, z vaut 1/3 + 1/2, b vaut 1/2.\"\n",
+      "hint": "`for rang, doc in enumerate(liste, start=1)` ; additionne dans un dictionnaire, puis trie avec la clé `(-score, id)`."
+    }
+  ],
+  "updatedAt": "2026-12-16"
+}

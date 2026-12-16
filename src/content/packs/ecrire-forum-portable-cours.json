@@ -1,0 +1,77 @@
+{
+  "id": "ecrire-forum-portable-cours",
+  "section": "ecriture",
+  "title": "Forum : faut-il interdire le portable en cours ?",
+  "level": "B1",
+  "topic": "Opinion",
+  "release": 14,
+  "createdAt": "2026-12-16",
+  "summary": "Donner un avis nuancé sur le portable en classe : dire ce qui gêne et ce qui aide, donner un exemple de son propre cours, puis proposer une règle claire.",
+  "tags": ["Forum", "Opinion", "Études", "Génitif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Tu n'es pas obligée d'être totalement pour ou totalement contre. Un avis **nuancé** (« pas d'interdiction totale, mais des règles claires ») est souvent plus facile à défendre, et il te permet de montrer plus de connecteurs."
+    },
+    {
+      "type": "h",
+      "text": "Le plan de ta contribution"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ton avis en une phrase** : *Ich finde, dass man Handys im Unterricht nicht ganz verbieten sollte.*",
+        "**Ce qui gêne** : *Einerseits lenken Handys viele Schüler ab.*",
+        "**Ce qui aide** : *Andererseits kann das Handy auch nützlich sein, zum Beispiel als Wörterbuch.*",
+        "**Ton expérience** : *In meinem Deutschkurs benutzen wir manchmal …*",
+        "**Ta proposition** : *Mein Vorschlag: Während des Unterrichts bleiben die Handys in der Tasche.*"
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les verbes du sujet et leur construction"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens", "Exemple"],
+      "rows": [
+        ["jemandem etwas verbieten", "interdire quelque chose à quelqu'un", "Die Schule verbietet **den Schülern** das Handy."],
+        ["jemandem etwas erlauben", "permettre quelque chose à quelqu'un", "Die Lehrerin erlaubt **uns** das Handy."],
+        ["sich konzentrieren auf (+ acc.)", "se concentrer sur", "Ich kann mich nicht **auf den Text** konzentrieren."],
+        ["jemanden ablenken", "distraire quelqu'un", "Die Nachrichten **lenken** mich **ab**."],
+        ["umgehen mit (+ dat.)", "se servir de, gérer", "Man muss lernen, **mit dem Handy** um**zu**gehen."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Réutilise le génitif de cette semaine : ***während** des Unterrichts* (pendant le cours), ***trotz** des Verbots* (malgré l'interdiction), ***wegen** der vielen Nachrichten* (à cause des nombreux messages). Un correcteur B1 le remarque tout de suite."
+    },
+    {
+      "type": "tip",
+      "text": "« Le cours » a trois traductions : *der Unterricht* (l'enseignement, sans pluriel ; « en cours » = *im Unterricht*), *der Kurs* (le cours auquel on est inscrit) et *die Vorlesung* (le cours magistral à l'université). Et *in der Klasse* désigne le groupe ou la salle (« dans la classe »), pas le moment du cours."
+    }
+  ],
+  "task": {
+    "prompt": "Sur le forum d'un magazine pour étudiants, on discute : « **Handyverbot im Unterricht – eine gute Idee?** » Écris ton opinion (environ **100 mots**).",
+    "points": [
+      "Donne ton avis général",
+      "Explique un ou deux problèmes liés au portable en cours",
+      "Cite au moins un avantage du portable pour apprendre",
+      "Donne un exemple tiré de tes propres cours",
+      "Conclus avec une règle que tu proposes"
+    ],
+    "minWords": 100,
+    "phrases": [
+      { "de": "Ich finde, dass man … (nicht) verbieten sollte.", "fr": "Je trouve qu'on (ne) devrait (pas) interdire…" },
+      { "de": "Einerseits …, andererseits …", "fr": "D'un côté…, de l'autre…" },
+      { "de": "Wer ständig Nachrichten liest, kann sich nicht konzentrieren.", "fr": "Quand on lit sans cesse des messages, on ne peut pas se concentrer." },
+      { "de": "Das Handy kann auch nützlich sein, zum Beispiel als …", "fr": "Le portable peut aussi être utile, par exemple comme…" },
+      { "de": "In meinem Deutschkurs benutzen wir …, um … zu lernen.", "fr": "Dans mon cours d'allemand, nous utilisons… pour apprendre…" },
+      { "de": "Während des Unterrichts sollte das Handy …", "fr": "Pendant le cours, le portable devrait…" },
+      { "de": "Mein Vorschlag: …", "fr": "Ma proposition :…" },
+      { "de": "Nur wenn der Lehrer es erlaubt, darf man …", "fr": "C'est seulement si le professeur le permet qu'on a le droit de…" }
+    ],
+    "model": "Ich finde, dass man Handys im Unterricht nicht ganz verbieten sollte. Aber es muss klare Regeln geben.\nEinerseits lenken Handys viele Schüler ab. Wer ständig Nachrichten liest, kann sich nicht auf den Unterricht konzentrieren. Außerdem ist es unhöflich, wenn jemand auf sein Handy schaut, während die Lehrerin spricht.\nAndererseits kann das Handy auch nützlich sein, zum Beispiel als Wörterbuch oder für eine schnelle Recherche. In meinem Deutschkurs benutzen wir manchmal eine App, um neue Wörter zu lernen. Das macht Spaß und motiviert uns.\nMein Vorschlag: Während des Unterrichts bleiben die Handys in der Tasche. Nur wenn der Lehrer es erlaubt, darf man sie benutzen. So lernen die Schüler, vernünftig mit dem Handy umzugehen.",
+    "modelFr": "Je trouve qu'on ne devrait pas interdire complètement les portables en cours. Mais il faut des règles claires. D'un côté, les portables distraient beaucoup d'élèves. Quand on lit sans cesse des messages, on ne peut pas se concentrer sur le cours. De plus, il est impoli de regarder son portable pendant que la professeure parle. De l'autre, le portable peut aussi être utile, par exemple comme dictionnaire ou pour une recherche rapide. Dans mon cours d'allemand, nous utilisons parfois une application pour apprendre de nouveaux mots. C'est amusant et cela nous motive. Ma proposition : pendant le cours, les portables restent dans le sac. C'est seulement si le professeur le permet qu'on a le droit de les utiliser. Ainsi, les élèves apprennent à se servir raisonnablement de leur portable."
+  }
+}
