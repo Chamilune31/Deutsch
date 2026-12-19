@@ -1,0 +1,90 @@
+{
+  "id": "parler-photo-bureau",
+  "section": "oral",
+  "title": "Décrire une photo : au bureau",
+  "level": "A2",
+  "topic": "Décrire une photo",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "summary": "Décrire une scène dans un open space (qui est où, qui fait quoi), faire des suppositions, puis dire où tu préfères travailler et pourquoi.",
+  "tags": ["Décrire une photo", "Travail", "Prépositions de lieu"],
+  "lesson": [
+    {
+      "type": "h",
+      "text": "La photo"
+    },
+    {
+      "type": "p",
+      "text": "Imagine la photo suivante : un **grand bureau moderne et lumineux** (un open space). **Au premier plan**, une jeune femme est assise à son bureau. Sur le bureau, il y a un ordinateur portable et une tasse de café ; à côté, quelques papiers. Elle porte un casque avec micro et elle téléphone. **Derrière elle**, deux collègues sont debout devant un tableau blanc : l'homme écrit quelque chose, la femme montre un graphique. **À gauche**, il y a une grande plante et une imprimante. **Au mur**, une horloge indique neuf heures. **À l'arrière-plan**, on voit une grande fenêtre avec vue sur la ville."
+    },
+    {
+      "type": "h",
+      "text": "Le vocabulaire du bureau"
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["das Büro, -s / das Großraumbüro, -s", "le bureau (pièce) / l'open space"],
+        ["der Schreibtisch, -e", "le bureau (meuble)"],
+        ["der Laptop, -s", "l'ordinateur portable"],
+        ["das Headset, -s", "le casque avec micro"],
+        ["das Whiteboard, -s", "le tableau blanc"],
+        ["der Drucker, -", "l'imprimante"],
+        ["die Besprechung, -en", "la réunion"],
+        ["zeigen auf (+ acc.)", "montrer du doigt, désigner"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Situer les personnes et les objets"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Im Vordergrund** sitzt eine junge Frau am Schreibtisch.", "fr": "Au premier plan, une jeune femme est assise à son bureau." },
+        { "de": "**Hinter ihr** stehen zwei Kollegen vor einem Whiteboard.", "fr": "Derrière elle, deux collègues sont debout devant un tableau blanc." },
+        { "de": "**An der Wand** hängt eine Uhr.", "fr": "Au mur, il y a une horloge." },
+        { "de": "**Im Hintergrund** sieht man ein großes Fenster.", "fr": "À l'arrière-plan, on voit une grande fenêtre." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Au lieu de toujours dire *Es gibt …*, utilise les verbes de position avec le **datif** : ***sitzen*** (personne assise), ***stehen*** (debout, ou objet posé droit : *Auf dem Tisch **steht** eine Tasse*), ***liegen*** (à plat : *Daneben **liegen** Papiere*), ***hängen*** (accroché : *An der Wand **hängt** eine Uhr*). Ta description devient tout de suite plus précise."
+    },
+    {
+      "type": "tip",
+      "text": "« Elle est **en train de** téléphoner » n'a pas de forme spéciale en allemand : on dit simplement *Sie telefoniert **gerade***. Le présent suffit, *gerade* (en ce moment) ajoute l'idée de « en train de »."
+    }
+  ],
+  "task": {
+    "prompt": "Décris la photo présentée dans la leçon (un open space) pendant environ **1 minute 30**, puis dis où tu préfères travailler : dans un bureau, dans un open space ou à la maison.",
+    "points": [
+      "Ce qu'on voit en général (lieu, ambiance)",
+      "Qui est où et qui fait quoi",
+      "Une supposition (heure, type d'entreprise, ce que font les personnes)",
+      "Toi : où préfères-tu travailler ou étudier ? Pourquoi ?"
+    ],
+    "prepSeconds": 60,
+    "speakSeconds": 90,
+    "phrases": [
+      { "de": "Auf dem Foto sieht man ein modernes Büro.", "fr": "Sur la photo, on voit un bureau moderne." },
+      { "de": "Im Vordergrund sitzt eine junge Frau am Schreibtisch.", "fr": "Au premier plan, une jeune femme est assise à son bureau." },
+      { "de": "Sie trägt ein Headset und telefoniert gerade.", "fr": "Elle porte un casque et elle est en train de téléphoner." },
+      { "de": "Hinter ihr stehen zwei Kollegen vor einem Whiteboard.", "fr": "Derrière elle, deux collègues sont debout devant un tableau blanc." },
+      { "de": "An der Wand hängt eine Uhr.", "fr": "Au mur, il y a une horloge." },
+      { "de": "Vielleicht haben sie gerade eine Besprechung.", "fr": "Ils sont peut-être en réunion." },
+      { "de": "Ich glaube, es ist Vormittag, denn …", "fr": "Je crois que c'est le matin, car…" },
+      { "de": "Ich arbeite lieber im Büro als zu Hause, weil …", "fr": "Je préfère travailler au bureau plutôt qu'à la maison, parce que…" }
+    ],
+    "model": "Auf dem Foto sieht man ein modernes, helles Büro. Mehrere Leute arbeiten hier zusammen in einem großen Raum.\nIm Vordergrund sitzt eine junge Frau am Schreibtisch. Auf dem Schreibtisch stehen ein Laptop und eine Tasse Kaffee, und daneben liegen ein paar Papiere. Die Frau trägt ein Headset und telefoniert gerade. Vielleicht spricht sie mit einem Kunden.\nHinter ihr stehen zwei Kollegen vor einem Whiteboard. Der Mann schreibt etwas, und die Frau zeigt auf eine Grafik. Vielleicht haben sie gerade eine Besprechung.\nLinks stehen eine große Pflanze und ein Drucker. An der Wand hängt eine Uhr: Es ist neun Uhr. Im Hintergrund sieht man ein großes Fenster mit Blick auf die Stadt. Ich glaube, das ist eine junge Firma, vielleicht ein Start-up.\nIch selbst habe im Praktikum in einem Großraumbüro gearbeitet. Das war manchmal ziemlich laut, aber ich konnte meine Kollegen immer schnell etwas fragen. Deshalb arbeite ich lieber im Büro als zu Hause.",
+    "modelFr": "Sur la photo, on voit un bureau moderne et lumineux. Plusieurs personnes travaillent ici ensemble dans une grande pièce. Au premier plan, une jeune femme est assise à son bureau. Sur le bureau, il y a un ordinateur portable et une tasse de café, et à côté, quelques papiers. La femme porte un casque et elle est en train de téléphoner. Elle parle peut-être avec un client. Derrière elle, deux collègues sont debout devant un tableau blanc. L'homme écrit quelque chose et la femme montre un graphique. Ils sont peut-être en réunion. À gauche, il y a une grande plante et une imprimante. Au mur, il y a une horloge : il est neuf heures. À l'arrière-plan, on voit une grande fenêtre avec vue sur la ville. Je crois que c'est une jeune entreprise, peut-être une start-up. Moi, pendant mon stage, j'ai travaillé dans un open space. C'était parfois assez bruyant, mais je pouvais toujours poser rapidement une question à mes collègues. C'est pourquoi je préfère travailler au bureau plutôt qu'à la maison.",
+    "criteria": [
+      "J'ai situé les personnes et les objets (im Vordergrund, hinter ihr, links, im Hintergrund)",
+      "J'ai utilisé sitzen, stehen, liegen ou hängen au lieu de toujours dire es gibt",
+      "J'ai dit ce que font au moins trois personnes",
+      "J'ai fait au moins une supposition (vielleicht, ich glaube, …)",
+      "J'ai donné ma préférence avec une raison (lieber … als …, weil …)"
+    ]
+  }
+}

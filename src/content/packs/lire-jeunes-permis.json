@@ -1,0 +1,151 @@
+{
+  "id": "lire-jeunes-permis",
+  "section": "lecture",
+  "title": "Article : les jeunes et le permis de conduire",
+  "level": "B1",
+  "topic": "Société",
+  "summary": "Un article de magazine : pourquoi beaucoup de jeunes citadins passent leur permis plus tard, alors qu'à la campagne il reste indispensable.",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "tags": ["Transports", "Société", "Article"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Un article B1 présente souvent **plusieurs points de vue** : des chiffres, puis deux ou trois personnes qui racontent leur expérience, et parfois un conseil d'expert à la fin. Pour chaque personne, demande-toi : **où vit-elle ?** et **pourquoi pense-t-elle cela ?** Les questions portent presque toujours sur ces raisons."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["den Führerschein machen", "passer le permis (de conduire)"],
+        ["die Fahrstunde, -n", "la leçon de conduite"],
+        ["die Prüfung bestehen", "réussir l'examen"],
+        ["in der Stadt / auf dem Land", "en ville / à la campagne"],
+        ["etwas verschieben", "repousser, reporter quelque chose"],
+        ["einer Sache schaden (+ dat.)", "nuire à quelque chose"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Passer le permis » ne se traduit pas avec *passieren* (qui veut dire « se produire ») : on dit *den Führerschein **machen***. Et « réussir » un examen se dit *eine Prüfung **bestehen***."
+    },
+    {
+      "type": "tip",
+      "text": "*das Land* a deux sens : « le pays » (*Deutschland ist ein großes Land*) et « la campagne » dans les expressions ***auf dem Land*** (à la campagne, où ?) et ***aufs Land*** (à la campagne, où vers ?)."
+    }
+  ],
+  "reading": {
+    "title": "Führerschein? Nein danke!",
+    "kind": "Article de magazine",
+    "paragraphs": [
+      "Früher war es für viele Jugendliche ein großer Tag: der 18. Geburtstag und kurz danach der Führerschein. Heute sieht das anders aus. Immer mehr junge Menschen in den Großstädten machen den Führerschein später oder gar nicht.",
+      "Ein Grund ist das Geld. Wer heute den Führerschein machen will, bezahlt oft mehr als 3000 Euro für Fahrstunden und Prüfungen. „Das ist für mich als Studentin einfach zu teuer“, sagt Jana, 21, aus Leipzig. „Mit dem Semesterticket fahre ich Bus und Bahn, und kurze Strecken mache ich mit dem Fahrrad.“",
+      "Auch die Umwelt spielt eine Rolle. Viele junge Leute wissen, dass Autos dem Klima schaden. Außerdem gibt es in den Städten Carsharing: Wenn man doch einmal ein Auto braucht, mietet man es einfach für ein paar Stunden per App. Aber auch dafür braucht man natürlich einen Führerschein. Manche machen ihn deshalb erst, wenn sie ihn wirklich brauchen.",
+      "Auf dem Land ist die Situation ganz anders. Dort fährt der Bus oft nur zweimal am Tag, und ohne Auto kommt man kaum zur Schule oder zur Arbeit. Deshalb machen viele Jugendliche auf dem Land schon mit 17 den Führerschein. Bis zum 18. Geburtstag dürfen sie dann nur mit einer erwachsenen Begleitperson fahren.",
+      "Tim, 19, wohnt in einem Dorf in Bayern. „Für mich war der Führerschein nach dem Abitur das Wichtigste“, erzählt er. „Mein Ausbildungsbetrieb ist 25 Kilometer entfernt, und es gibt keinen Bus dorthin.“",
+      "---",
+      "Und die Arbeitgeber? Für viele Berufe, zum Beispiel im Vertrieb oder in der Pflege, ist der Führerschein noch immer wichtig. Experten raten deshalb: Wer noch nicht weiß, was er später beruflich machen möchte, sollte den Führerschein nicht zu lange verschieben."
+    ],
+    "glossary": [
+      { "de": "der Führerschein, -e", "fr": "le permis de conduire" },
+      { "de": "gar nicht", "fr": "pas du tout" },
+      { "de": "das Semesterticket, -s", "fr": "l'abonnement de transport des étudiants" },
+      { "de": "die Strecke, -n", "fr": "le trajet, la distance" },
+      { "de": "eine Rolle spielen", "fr": "jouer un rôle" },
+      { "de": "die Begleitperson, -en", "fr": "l'accompagnateur, l'accompagnatrice" },
+      { "de": "der Ausbildungsbetrieb, -e", "fr": "l'entreprise où l'on fait son apprentissage" },
+      { "de": "entfernt", "fr": "éloigné, à … de distance" },
+      { "de": "der Vertrieb", "fr": "la vente, le service commercial" },
+      { "de": "die Pflege", "fr": "les soins (infirmiers, aux personnes âgées)" },
+      { "de": "raten (+ dat.)", "fr": "conseiller" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Was ist das Thema des Artikels?",
+      "options": ["Warum viele junge Leute in der Stadt den Führerschein später oder gar nicht machen", "Wie man die Führerscheinprüfung am besten besteht", "Warum Autos in den Großstädten verboten werden"],
+      "answer": 0,
+      "why": "Dès le premier paragraphe : *Immer mehr junge Menschen in den Großstädten machen den Führerschein später oder gar nicht.* Le reste de l'article en donne les raisons."
+    },
+    {
+      "type": "mcq",
+      "q": "Der Führerschein kostet heute oft mehr als 3000 Euro.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Wer heute den Führerschein machen will, bezahlt oft **mehr als 3000 Euro** für Fahrstunden und Prüfungen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie ist Jana in Leipzig meistens unterwegs?",
+      "options": ["Mit dem Auto ihrer Eltern", "Mit Bus, Bahn und Fahrrad", "Mit einem Carsharing-Auto"],
+      "answer": 1,
+      "why": "*Mit dem Semesterticket fahre ich Bus und Bahn, und kurze Strecken mache ich mit dem Fahrrad.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Für Carsharing braucht man keinen Führerschein.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Aber auch dafür braucht man natürlich einen Führerschein.* *dafür* renvoie à l'autopartage."
+    },
+    {
+      "type": "mcq",
+      "q": "Warum ist das Auto auf dem Land wichtiger als in der Stadt?",
+      "options": ["Weil das Benzin dort billiger ist", "Weil die Busse dort selten fahren", "Weil man dort nicht Fahrrad fahren darf"],
+      "answer": 1,
+      "why": "*Dort fährt der Bus oft nur zweimal am Tag, und ohne Auto kommt man kaum zur Schule oder zur Arbeit.*"
+    },
+    {
+      "type": "gap",
+      "q": "Mit 17 dürfen Jugendliche nur mit einer erwachsenen ___ fahren.",
+      "answers": ["Begleitperson"],
+      "hint": "la personne qui accompagne",
+      "why": "*Bis zum 18. Geburtstag dürfen sie dann nur mit einer erwachsenen **Begleitperson** fahren.* *mit* + datif : *einer erwachsenen Begleitperson*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wo wohnt Tim?",
+      "options": ["In Leipzig", "In einer Großstadt in Bayern", "In einem Dorf in Bayern"],
+      "answer": 2,
+      "why": "*Tim, 19, wohnt in einem **Dorf** in Bayern.* C'est Jana qui vit à Leipzig."
+    },
+    {
+      "type": "mcq",
+      "q": "Tim kann mit dem Bus zu seinem Ausbildungsbetrieb fahren.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Mein Ausbildungsbetrieb ist 25 Kilometer entfernt, und es gibt **keinen Bus** dorthin.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wann machen manche jungen Leute in der Stadt den Führerschein?",
+      "options": ["Schon mit 17", "Erst, wenn sie ihn wirklich brauchen", "Direkt nach dem 18. Geburtstag"],
+      "answer": 1,
+      "why": "*Manche machen ihn deshalb **erst, wenn sie ihn wirklich brauchen**.* Passer le permis à 17 ans, c'est ce que font beaucoup de jeunes **à la campagne**."
+    },
+    {
+      "type": "mcq",
+      "q": "In der Pflege ist der Führerschein für viele Stellen noch wichtig.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Für viele Berufe, zum Beispiel im Vertrieb oder **in der Pflege**, ist der Führerschein noch immer wichtig.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was raten die Experten?",
+      "options": ["Man sollte den Führerschein nicht zu lange verschieben.", "Man sollte den Führerschein erst nach dem Studium machen.", "Man sollte lieber ein Auto kaufen als mieten."],
+      "answer": 0,
+      "why": "*Wer noch nicht weiß, was er später beruflich machen möchte, sollte den Führerschein **nicht zu lange verschieben**.*"
+    },
+    {
+      "type": "gap",
+      "q": "Viele junge Leute wissen, dass Autos dem Klima ___.",
+      "answers": ["schaden"],
+      "hint": "nuire, à la fin de la subordonnée",
+      "why": "*schaden* + datif (*dem Klima*) ; après *dass*, le verbe conjugué va à la fin : *dass Autos dem Klima **schaden***."
+    }
+  ]
+}

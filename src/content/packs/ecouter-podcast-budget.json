@@ -1,0 +1,153 @@
+{
+  "id": "ecouter-podcast-budget",
+  "section": "ecoute",
+  "title": "Podcast : bien gérer son budget étudiant",
+  "level": "B1",
+  "topic": "Argent",
+  "summary": "Une conseillère du Studierendenwerk donne ses conseils dans un podcast étudiant : noter ses dépenses, loyer, petit boulot, réductions et aide gratuite.",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "tags": ["Argent", "Études", "Podcast"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Dans une interview de podcast, ce sont les **questions de l'animateur** qui annoncent chaque partie : *Was ist dein wichtigster Tipp?*, *Und wenn …?* Écoute-les bien : elles te disent de quoi la réponse va parler, et donc à quelle question de l'exercice elle correspond. Fais aussi attention aux **chiffres** (heures, prix, fractions)."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["Geld ausgeben für (+ acc.)", "dépenser de l'argent pour"],
+        ["sparen", "économiser, épargner"],
+        ["die Ausgaben (pluriel)", "les dépenses"],
+        ["Es ist kein Geld mehr übrig.", "Il ne reste plus d'argent."],
+        ["Das Geld reicht nicht.", "L'argent ne suffit pas."],
+        ["nebenbei jobben", "avoir un petit boulot à côté"],
+        ["ein Drittel / die Hälfte", "un tiers / la moitié"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« Dépenser » de l'argent = *Geld **ausgeben***, mais « passer » du temps = *Zeit **verbringen***. Ne dis pas ~~Ich verbringe viel Geld~~."
+    },
+    {
+      "type": "tip",
+      "text": "Le **Studierendenwerk** est l'équivalent du CROUS : il gère les résidences (*das Wohnheim*), les restaurants universitaires (*die Mensa*) et aide pour la bourse d'État, le ***BAföG***."
+    }
+  ],
+  "listening": {
+    "title": "Campus Talk: Wie komme ich mit meinem Geld aus?",
+    "situation": "Dans le podcast étudiant « Campus Talk », l'animateur Max interroge Sophie Berger, conseillère au Studierendenwerk.",
+    "lines": [
+      { "who": "Max", "de": "Herzlich willkommen bei „Campus Talk“! Heute geht es um ein Thema, das alle Studierenden kennen: das Geld. Bei mir ist Sophie Berger vom Studierendenwerk. Hallo, Sophie!" },
+      { "who": "Sophie", "de": "Hallo, Max! Ja, viele Studierende kommen zu uns, weil am Ende des Monats kein Geld mehr übrig ist." },
+      { "who": "Max", "de": "Was ist denn dein wichtigster Tipp?" },
+      { "who": "Sophie", "de": "Ganz einfach: Schreib einen Monat lang alle Ausgaben auf. Viele merken erst dann, wie viel sie für Kaffee, Essen zum Mitnehmen oder Streamingdienste ausgeben." },
+      { "who": "Max", "de": "Und wie viel Geld sollte man für die Miete einplanen?" },
+      { "who": "Sophie", "de": "Die Miete ist meistens der größte Posten. Am besten gibt man dafür nicht mehr als ein Drittel seines Budgets aus. Ein Zimmer im Wohnheim ist oft günstiger als eine eigene Wohnung." },
+      { "who": "Max", "de": "Viele Studierende jobben ja nebenbei. Ist das eine gute Idee?" },
+      { "who": "Sophie", "de": "Ja, aber nicht zu viel. Während des Semesters sollte man höchstens zwanzig Stunden pro Woche arbeiten, sonst leidet das Studium. In den Semesterferien kann man dafür mehr arbeiten." },
+      { "who": "Max", "de": "Gibt es noch andere Möglichkeiten zu sparen?" },
+      { "who": "Sophie", "de": "Auf jeden Fall! Mit dem Studierendenausweis bekommt man Rabatte im Kino, im Museum und im Theater. Und in der Mensa isst man schon für ungefähr drei Euro." },
+      { "who": "Max", "de": "Und was macht man, wenn das Geld trotzdem nicht reicht?" },
+      { "who": "Sophie", "de": "Dann sollte man nicht zu lange warten, sondern zu uns in die Beratung kommen. Wir helfen zum Beispiel beim BAföG-Antrag. Die Beratung ist kostenlos, und man braucht keinen Termin. Wir sind montags bis donnerstags von zehn bis vierzehn Uhr da." }
+    ],
+    "glossary": [
+      { "de": "auskommen mit (+ dat.)", "fr": "s'en sortir avec, joindre les deux bouts" },
+      { "de": "übrig sein", "fr": "rester (en reste)" },
+      { "de": "aufschreiben", "fr": "noter, écrire" },
+      { "de": "der Streamingdienst, -e", "fr": "le service de streaming" },
+      { "de": "einplanen", "fr": "prévoir (dans son budget)" },
+      { "de": "der Posten, -", "fr": "le poste (de dépense)" },
+      { "de": "leiden", "fr": "souffrir" },
+      { "de": "der Rabatt, -e", "fr": "la réduction" },
+      { "de": "die Beratung", "fr": "le conseil, le service de conseil" },
+      { "de": "der Antrag, die Anträge", "fr": "la demande (formulaire)" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Warum kommen viele Studierende zu Sophie?",
+      "options": ["Weil sie eine Wohnung suchen", "Weil sie am Monatsende kein Geld mehr haben", "Weil sie einen Nebenjob suchen"],
+      "answer": 1,
+      "why": "*… weil am Ende des Monats kein Geld mehr übrig ist.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was ist Sophies wichtigster Tipp?",
+      "options": ["Einen Monat lang alle Ausgaben aufschreiben", "Keinen Kaffee mehr kaufen", "Sofort einen Nebenjob suchen"],
+      "answer": 0,
+      "why": "*Schreib einen Monat lang alle Ausgaben auf.* Le café n'est qu'un exemple de dépense que l'on remarque ensuite."
+    },
+    {
+      "type": "mcq",
+      "q": "Für die Miete sollte man höchstens ein Drittel seines Budgets ausgeben.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Am besten gibt man dafür nicht mehr als **ein Drittel** seines Budgets aus.* *nicht mehr als* = *höchstens*."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie viele Stunden pro Woche sollte man während des Semesters höchstens arbeiten?",
+      "options": ["Zehn", "Zwanzig", "Dreißig"],
+      "answer": 1,
+      "why": "*Während des Semesters sollte man höchstens **zwanzig** Stunden pro Woche arbeiten.*"
+    },
+    {
+      "type": "dictation",
+      "text": "Ein Zimmer im Wohnheim ist oft günstiger als eine eigene Wohnung.",
+      "fr": "Une chambre en résidence est souvent moins chère qu'un appartement à soi.",
+      "why": "Comparatif : *günstig → günstig**er** als*. *eigen* prend *-e* après *eine* : *eine eigen**e** Wohnung*."
+    },
+    {
+      "type": "dictation",
+      "text": "Die Beratung ist kostenlos, und man braucht keinen Termin.",
+      "fr": "Le conseil est gratuit, et on n'a pas besoin de rendez-vous.",
+      "why": "*kostenlos* s'écrit en un mot. *der Termin* → accusatif négatif ***keinen** Termin*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wo arbeitet Sophie Berger?",
+      "options": ["Bei einer Bank", "Beim Studierendenwerk", "In der Mensa"],
+      "answer": 1,
+      "why": "*Bei mir ist Sophie Berger **vom Studierendenwerk**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "In der Mensa kostet ein Essen ungefähr drei Euro.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*In der Mensa isst man schon für **ungefähr drei Euro**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wo bekommt man mit dem Studierendenausweis Rabatte?",
+      "options": ["Im Kino, im Museum und im Theater", "In Kleidungsgeschäften", "Im Bus und im Taxi"],
+      "answer": 0,
+      "why": "*Mit dem Studierendenausweis bekommt man Rabatte **im Kino, im Museum und im Theater**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Für die Beratung muss man vorher einen Termin vereinbaren.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*… und man braucht **keinen Termin**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wann ist die Beratung geöffnet?",
+      "options": ["Montags bis freitags von 10 bis 14 Uhr", "Montags bis donnerstags von 10 bis 14 Uhr", "Montags bis donnerstags von 14 bis 18 Uhr"],
+      "answer": 1,
+      "why": "*Wir sind **montags bis donnerstags** von **zehn bis vierzehn Uhr** da.* Pas le vendredi."
+    },
+    {
+      "type": "dictation",
+      "text": "Schreib einen Monat lang alle Ausgaben auf.",
+      "fr": "Note toutes tes dépenses pendant un mois.",
+      "why": "Impératif de *aufschreiben* à la 2ᵉ personne : ***Schreib** … **auf***, la particule à la fin. *einen Monat lang* = pendant un mois."
+    }
+  ]
+}

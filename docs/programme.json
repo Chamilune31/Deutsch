@@ -19,13 +19,10 @@
       "gram-als-wenn-nachdem-bevor",
       "gram-connecteurs",
       "gram-passif-present-preterit",
-      "gram-genitiv-wegen-trotz"
+      "gram-genitiv-wegen-trotz",
+      "gram-plusquamperfekt"
     ],
     "a_venir": [
-      {
-        "topic": "Le Plusquamperfekt",
-        "level": "B1"
-      },
       {
         "topic": "Le Konjunktiv II au passé (hätte gemacht, wäre gegangen)",
         "level": "B1"
@@ -59,13 +56,10 @@
       "verb-emotions",
       "verb-voyage",
       "verb-prepositions",
-      "verb-forts-b1"
+      "verb-forts-b1",
+      "verb-travail-equipe"
     ],
     "a_venir": [
-      {
-        "topic": "Verbes du travail en équipe : vorschlagen, besprechen, entscheiden, lösen, planen, zustimmen",
-        "level": "B1"
-      },
       {
         "topic": "Verbes du changement : sich ändern, wachsen, sinken, sich entwickeln, verschwinden, entstehen",
         "level": "B1"
@@ -103,13 +97,10 @@
       "vocab-fetes-traditions",
       "vocab-marketing-commerce",
       "vocab-annonces-appartement",
-      "vocab-corps-apparence"
+      "vocab-corps-apparence",
+      "vocab-societe-politique"
     ],
     "a_venir": [
-      {
-        "topic": "Société et politique",
-        "level": "B1"
-      },
       {
         "topic": "Nature et animaux",
         "level": "A2"
@@ -133,13 +124,10 @@
       "lire-premier-appartement",
       "lire-courses-sans-emballage",
       "lire-stage-vienne",
-      "lire-reglement-bibliotheque"
+      "lire-reglement-bibliotheque",
+      "lire-jeunes-permis"
     ],
     "a_venir": [
-      {
-        "topic": "Article : les jeunes et le permis de conduire",
-        "level": "B1"
-      },
       {
         "topic": "Annonces : cours de langue et activités du semestre",
         "level": "A2"
@@ -167,13 +155,10 @@
       "ecouter-erasmus-berlin",
       "ecouter-reunion-equipe",
       "ecouter-annonces-aeroport",
-      "ecouter-reserver-restaurant"
+      "ecouter-reserver-restaurant",
+      "ecouter-podcast-budget"
     ],
     "a_venir": [
-      {
-        "topic": "Podcast : conseils pour gérer son budget étudiant",
-        "level": "B1"
-      },
       {
         "topic": "À la pharmacie : décrire ses symptômes",
         "level": "A2"
@@ -200,13 +185,10 @@
       "ecrire-forum-voitures-centre-ville",
       "ecrire-candidature-stage",
       "ecrire-premier-jour-stage",
-      "ecrire-forum-portable-cours"
+      "ecrire-forum-portable-cours",
+      "ecrire-report-examen"
     ],
     "a_venir": [
-      {
-        "topic": "Mail formel : demander le report d'un examen",
-        "level": "B1"
-      },
       {
         "topic": "Mail personnel : annuler un rendez-vous et proposer une autre date",
         "level": "A2"
@@ -233,13 +215,10 @@
       "parler-travailler-pendant-etudes",
       "parler-achats-en-ligne",
       "parler-pique-nique-semestre",
-      "parler-vacances-famille-amis"
+      "parler-vacances-famille-amis",
+      "parler-photo-bureau"
     ],
     "a_venir": [
-      {
-        "topic": "Décrire une photo : au bureau",
-        "level": "A2"
-      },
       {
         "topic": "Présenter : apprendre une langue avec une application ?",
         "level": "B1"

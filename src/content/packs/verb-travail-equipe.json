@@ -1,0 +1,135 @@
+{
+  "id": "verb-travail-equipe",
+  "section": "verbes",
+  "title": "Travailler en équipe : vorschlagen, besprechen, entscheiden, lösen, planen, zustimmen",
+  "level": "B1",
+  "topic": "Travail en équipe",
+  "summary": "Six verbes pour les réunions et les projets de groupe : proposer une idée, en discuter, décider, résoudre un problème, planifier et donner son accord.",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "tags": ["Travail", "Études", "Verbes séparables", "Datif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Projet de groupe à l'école, réunion de stage, organisation d'une soirée : ces six verbes reviennent partout. Le plus important est de retenir leur **construction**, parce qu'elle ne suit pas toujours le français."
+    },
+    {
+      "type": "table",
+      "head": ["Construction", "Sens"],
+      "rows": [
+        ["etwas vorschlagen / vorschlagen, dass …", "proposer quelque chose / proposer que…"],
+        ["etwas besprechen (+ acc.)", "discuter de quelque chose, en parler"],
+        ["etwas entscheiden / sich entscheiden für (+ acc.)", "décider quelque chose / se décider pour"],
+        ["ein Problem lösen", "résoudre un problème"],
+        ["etwas planen", "planifier, prévoir quelque chose"],
+        ["jemandem / einer Sache zustimmen (+ dat.)", "être d'accord avec quelqu'un, approuver quelque chose"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "***besprechen*** prend un **complément direct**, sans préposition : *Wir besprechen **das Projekt**.* C'est ***sprechen*** qui demande *über* : *Wir sprechen **über das** Projekt.* Ne mélange pas les deux : ~~Wir besprechen über das Projekt~~."
+    },
+    {
+      "type": "tip",
+      "text": "***zustimmen*** se construit avec le **datif**, comme *helfen* : *Ich stimme **dir** zu* (je suis d'accord avec toi), *Alle haben **dem Vorschlag** zugestimmt*. Pour dire simplement « je suis d'accord », sans complément : *Ich bin einverstanden.*"
+    },
+    {
+      "type": "tip",
+      "text": "*vorschlagen* se conjugue comme *schlagen* : ***du schlägst** vor, **er schlägt** vor* (a → ä), puis *schlug … vor*, *vorgeschlagen*. *besprechen* et *entscheiden* ont un préfixe inséparable : pas de *ge-* au participe (*besprochen*, *entschieden*)."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "vorschlagen",
+      "fr": "proposer",
+      "kinds": ["fort", "separable"],
+      "aux": "haben",
+      "partizip": "vorgeschlagen",
+      "sep": "vor",
+      "praesens": ["schlage", "schlägst", "schlägt", "schlagen", "schlagt", "schlagen"],
+      "praeteritum": ["schlug", "schlugst", "schlug", "schlugen", "schlugt", "schlugen"],
+      "example": { "de": "Ich schlage vor, dass wir die Präsentation zusammen vorbereiten.", "fr": "Je propose que nous préparions la présentation ensemble." },
+      "note": "a → ä à la 2ᵉ et à la 3ᵉ personne du singulier. Le nom : der Vorschlag, die Vorschläge.",
+      "ctx": [
+        { "t": "praesens", "de": "Die Chefin [schlägt] für das Meeting einen neuen Termin [vor].", "fr": "La cheffe propose une nouvelle date pour la réunion." },
+        { "t": "perfekt", "de": "Wer [hat] diese gute Idee [vorgeschlagen]?", "fr": "Qui a proposé cette bonne idée ?" }
+      ]
+    },
+    {
+      "inf": "besprechen",
+      "fr": "discuter de, parler de (qqch)",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "besprochen",
+      "praesens": ["bespreche", "besprichst", "bespricht", "besprechen", "besprecht", "besprechen"],
+      "praeteritum": ["besprach", "besprachst", "besprach", "besprachen", "bespracht", "besprachen"],
+      "example": { "de": "Das besprechen wir am besten in der nächsten Sitzung.", "fr": "Le mieux, c'est d'en discuter à la prochaine réunion." },
+      "note": "e → i au présent (du besprichst, er bespricht), comme sprechen. Complément à l'accusatif, sans über. Le nom : die Besprechung (la réunion).",
+      "ctx": [
+        { "t": "praesens", "de": "Morgen [besprechen] wir die Ergebnisse der Umfrage.", "fr": "Demain, nous discutons des résultats du sondage." },
+        { "t": "perfekt", "de": "[Habt] ihr das Problem schon mit eurem Professor [besprochen]?", "fr": "Vous avez déjà parlé du problème avec votre professeur ?" }
+      ]
+    },
+    {
+      "inf": "entscheiden",
+      "fr": "décider",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "entschieden",
+      "praesens": ["entscheide", "entscheidest", "entscheidet", "entscheiden", "entscheidet", "entscheiden"],
+      "praeteritum": ["entschied", "entschiedest", "entschied", "entschieden", "entschiedet", "entschieden"],
+      "example": { "de": "Das kann ich nicht allein entscheiden.", "fr": "Je ne peux pas décider ça toute seule." },
+      "note": "Famille ei – ie – ie, comme bleiben. Réfléchi pour « se décider » : Ich habe mich für den Master in Köln entschieden. Le nom : die Entscheidung.",
+      "ctx": [
+        { "t": "praeteritum", "de": "Am Ende [entschied] das Team, das Projekt um eine Woche zu verschieben.", "fr": "Finalement, l'équipe a décidé de repousser le projet d'une semaine." },
+        { "t": "perfekt", "de": "Wir [haben] noch nichts [entschieden].", "fr": "Nous n'avons encore rien décidé." }
+      ]
+    },
+    {
+      "inf": "lösen",
+      "fr": "résoudre",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gelöst",
+      "praesens": ["löse", "löst", "löst", "lösen", "löst", "lösen"],
+      "praeteritum": ["löste", "löstest", "löste", "lösten", "löstet", "lösten"],
+      "example": { "de": "Zusammen lösen wir jedes Problem.", "fr": "Ensemble, nous résolvons tous les problèmes." },
+      "note": "Après le s, du löst (pas de -st en plus). Le nom : die Lösung (la solution).",
+      "ctx": [
+        { "t": "praesens", "de": "Dieses Problem [lösen] wir nur gemeinsam.", "fr": "Ce problème, nous ne le résoudrons qu'ensemble." },
+        { "t": "perfekt", "de": "Der Techniker [hat] das Problem in zehn Minuten [gelöst].", "fr": "Le technicien a résolu le problème en dix minutes." }
+      ]
+    },
+    {
+      "inf": "planen",
+      "fr": "planifier, prévoir",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "geplant",
+      "praesens": ["plane", "planst", "plant", "planen", "plant", "planen"],
+      "praeteritum": ["plante", "plantest", "plante", "planten", "plantet", "planten"],
+      "example": { "de": "Wir planen ein Treffen mit dem Kunden.", "fr": "Nous prévoyons une rencontre avec le client." },
+      "note": "Verbe régulier. Le nom : der Plan, die Pläne. « Comme prévu » = wie geplant.",
+      "ctx": [
+        { "t": "praesens", "de": "Wie [plant] ihr den Workshop im Januar?", "fr": "Comment organisez-vous l'atelier de janvier ?" },
+        { "t": "futur", "de": "Nächste Woche [werden] wir das neue Projekt genauer [planen].", "fr": "La semaine prochaine, nous planifierons le nouveau projet plus en détail." }
+      ]
+    },
+    {
+      "inf": "zustimmen",
+      "fr": "être d'accord avec, approuver",
+      "kinds": ["regulier", "separable", "datif"],
+      "aux": "haben",
+      "partizip": "zugestimmt",
+      "sep": "zu",
+      "praesens": ["stimme", "stimmst", "stimmt", "stimmen", "stimmt", "stimmen"],
+      "praeteritum": ["stimmte", "stimmtest", "stimmte", "stimmten", "stimmtet", "stimmten"],
+      "example": { "de": "Ich stimme dir zu: Der Termin ist zu früh.", "fr": "Je suis d'accord avec toi : la date est trop tôt." },
+      "note": "Complément au datif : jemandem / einer Sache zustimmen. Le contraire : ablehnen (+ acc.).",
+      "ctx": [
+        { "t": "praesens", "de": "Da [stimme] ich dir völlig [zu].", "fr": "Là, je suis entièrement d'accord avec toi." },
+        { "t": "perfekt", "de": "Alle Kolleginnen [haben] dem Vorschlag [zugestimmt].", "fr": "Toutes les collègues ont approuvé la proposition." }
+      ]
+    }
+  ]
+}

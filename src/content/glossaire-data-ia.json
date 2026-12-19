@@ -17,6 +17,12 @@
   "en": "Azure Data Lake Storage Gen2"
  },
  {
+  "terme": "Affinage supervisé",
+  "def": "Entraînement d’un modèle pré-entraîné sur des paires instruction → réponse attendue, la perte étant calculée sur la réponse.",
+  "lecon": "ia-affinage-lora",
+  "en": "supervised fine-tuning (SFT)"
+ },
+ {
   "terme": "Agent",
   "def": "Système où un modèle planifie, appelle des outils, observe les résultats et recommence jusqu’à atteindre un objectif.",
   "lecon": "ia-agents-mcp"
@@ -113,6 +119,12 @@
   "en": "surrogate key"
  },
  {
+  "terme": "Clé naturelle",
+  "def": "Identifiant venant du système source (numéro client, code produit), commun à toutes les versions d’une ligne de dimension.",
+  "lecon": "de-scd-type2-sql",
+  "en": "natural key"
+ },
+ {
   "terme": "Compaction",
   "def": "Regroupement de nombreux petits fichiers en fichiers plus gros pour accélérer les lectures.",
   "lecon": "de-lakehouse"
@@ -160,6 +172,18 @@
   "terme": "Dimension",
   "def": "Table descriptive d’un modèle en étoile (client, produit, date), qui donne le contexte des faits.",
   "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Distillation",
+  "def": "Entraîner un petit modèle à reproduire les réponses d’un grand modèle, pour réduire le coût et la latence sur une tâche précise.",
+  "lecon": "ia-affinage-lora",
+  "en": "knowledge distillation"
+ },
+ {
+  "terme": "DPO",
+  "def": "Méthode d’alignement qui optimise directement le modèle sur des paires de réponses préférée / rejetée, sans modèle de récompense séparé.",
+  "lecon": "ia-affinage-lora",
+  "en": "Direct Preference Optimization"
  },
  {
   "terme": "Dropout",
@@ -222,6 +246,12 @@
   "terme": "Fait",
   "def": "Mesure numérique d’un processus métier (montant, quantité) stockée dans la table centrale d’un schéma en étoile.",
   "lecon": "de-modelisation-dimensionnelle"
+ },
+ {
+  "terme": "Fait arrivé en retard",
+  "def": "Événement chargé bien après sa date ; il doit être rattaché à la version de la dimension valide à la date de l’événement.",
+  "lecon": "de-scd-type2-sql",
+  "en": "late-arriving fact"
  },
  {
   "terme": "Feature",
@@ -361,6 +391,11 @@
   "en": "initial snapshot"
  },
  {
+  "terme": "IS DISTINCT FROM",
+  "def": "Comparaison qui traite NULL comme une valeur : vraie si les deux valeurs diffèrent, y compris quand une seule des deux est NULL.",
+  "lecon": "de-scd-type2-sql"
+ },
+ {
   "terme": "IVF",
   "def": "Index vectoriel qui répartit les vecteurs en paquets et ne fouille que les plus proches de la question.",
   "lecon": "ia-embeddings-recherche",
@@ -442,6 +477,12 @@
   "lecon": "de-cloud-azure"
  },
  {
+  "terme": "Oubli catastrophique",
+  "def": "Perte de capacités générales d’un modèle après un affinage trop spécialisé sur une nouvelle tâche.",
+  "lecon": "ia-affinage-lora",
+  "en": "catastrophic forgetting"
+ },
+ {
   "terme": "Parquet",
   "def": "Format de fichier ouvert, en colonnes, compressé et autodescriptif, standard de l’analytique.",
   "lecon": "de-stockage-olap"
@@ -463,6 +504,11 @@
   "def": "Part des prédictions positives qui sont justes : VP / (VP + FP).",
   "lecon": "ia-evaluer-modele",
   "en": "precision"
+ },
+ {
+  "terme": "QLoRA",
+  "def": "Variante de LoRA où le modèle de base gelé est chargé quantifié sur 4 bits, pour affiner de grands modèles avec peu de mémoire.",
+  "lecon": "ia-affinage-lora"
  },
  {
   "terme": "Quantification",
@@ -509,6 +555,12 @@
   "def": "Calcul des gradients de la perte par dérivation en chaîne, de la sortie vers l’entrée du réseau.",
   "lecon": "ia-reseaux-neurones",
   "en": "backpropagation"
+ },
+ {
+  "terme": "RLHF",
+  "def": "Alignement en deux temps : un modèle de récompense appris sur des préférences humaines, puis une optimisation du LLM par renforcement.",
+  "lecon": "ia-affinage-lora",
+  "en": "reinforcement learning from human feedback"
  },
  {
   "terme": "RRF",

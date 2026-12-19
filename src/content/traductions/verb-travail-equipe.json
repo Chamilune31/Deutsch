@@ -1,0 +1,25 @@
+{
+ "fragments": {
+  "besprechen": "discuter de, parler de",
+  "Wir besprechen das Projekt.": "Nous discutons du projet.",
+  "sprechen": "parler",
+  "über": "sur, de (au sujet de)",
+  "Wir sprechen über das Projekt.": "Nous parlons du projet.",
+  "zustimmen": "être d'accord avec, approuver",
+  "helfen": "aider (+ datif)",
+  "Ich stimme dir zu": "Je suis d'accord avec toi",
+  "Alle haben dem Vorschlag zugestimmt": "Tout le monde a approuvé la proposition",
+  "Ich bin einverstanden.": "Je suis d'accord.",
+  "vorschlagen": "proposer",
+  "schlagen": "frapper, battre",
+  "du schlägst vor, er schlägt vor": "tu proposes, il propose",
+  "schlug … vor": "proposait, a proposé",
+  "vorgeschlagen": "proposé",
+  "entscheiden": "décider",
+  "besprochen": "discuté",
+  "entschieden": "décidé"
+ },
+ "sans": [
+  "ge-"
+ ]
+}

@@ -1,17 +1,15 @@
 {
   "_note": "Leçons à venir de l'application Data & IA. La tâche planifiée en rédige au plus une par parcours et par passage, dans l'ordre, puis déplace l'entrée dans « faits ».",
   "de": {
-    "faits": ["de-cycle-de-vie", "de-stockage-olap", "de-modelisation-dimensionnelle", "de-sql-analytique", "de-encodage-schemas", "de-replication-partitionnement", "de-spark-batch", "de-streaming-kafka", "de-orchestration-qualite", "de-lakehouse", "de-index-btree-lsm", "de-cloud-azure", "de-cdc-ingestion", "de-dbt-transformation"],
+    "faits": ["de-cycle-de-vie", "de-stockage-olap", "de-modelisation-dimensionnelle", "de-sql-analytique", "de-encodage-schemas", "de-replication-partitionnement", "de-spark-batch", "de-streaming-kafka", "de-orchestration-qualite", "de-lakehouse", "de-index-btree-lsm", "de-cloud-azure", "de-cdc-ingestion", "de-dbt-transformation", "de-scd-type2-sql"],
     "a_venir": [
-      { "id": "de-scd-type2-sql", "titre": "Construire une dimension SCD de type 2 en SQL", "livres": ["kimball"], "sql": true },
       { "id": "de-gouvernance-rgpd", "titre": "Gouvernance, sécurité et RGPD pour le data engineer", "livres": ["fode", "ddia"] },
       { "id": "de-data-mesh-architecture", "titre": "Architectures : entrepôt, lac, lakehouse, data mesh", "livres": ["fode"] }
     ]
   },
   "ia": {
-    "faits": ["ia-panorama-ml", "ia-projet-bout-en-bout", "ia-evaluer-modele", "ia-reseaux-neurones", "ia-transformers-llm", "ia-rag", "ia-evaluation-genai", "ia-agents-mcp", "ia-ml-production", "ia-arbres-ensembles", "ia-features-donnees", "ia-embeddings-recherche"],
+    "faits": ["ia-panorama-ml", "ia-projet-bout-en-bout", "ia-evaluer-modele", "ia-reseaux-neurones", "ia-transformers-llm", "ia-rag", "ia-evaluation-genai", "ia-agents-mcp", "ia-ml-production", "ia-arbres-ensembles", "ia-features-donnees", "ia-embeddings-recherche", "ia-affinage-lora"],
     "a_venir": [
-      { "id": "ia-affinage-lora", "titre": "Affiner un LLM : SFT, LoRA, préférences", "livres": ["raschka", "aie"] },
       { "id": "ia-inference-couts", "titre": "Latence et coût de l’inférence : quantification, cache, routage", "livres": ["aie"] },
       { "id": "ia-securite-llm", "titre": "Sécurité des applications LLM : injection, fuites, garde-fous", "livres": ["aie"] },
       { "id": "ia-llmops", "titre": "LLMOps : traces, surveillance et amélioration continue", "livres": ["aie", "dmls"] }

@@ -1,0 +1,26 @@
+{
+ "fragments": {
+  "Was ist dein wichtigster Tipp?": "Quel est ton conseil le plus important ?",
+  "Und wenn …?": "Et si… ?",
+  "Geld ausgeben": "dépenser de l'argent",
+  "Zeit verbringen": "passer du temps",
+  "das Wohnheim": "la résidence étudiante",
+  "die Mensa": "le restaurant universitaire",
+  "BAföG": "la bourse d'État pour étudiants"
+ },
+ "sans": [],
+ "lines": [
+  "Bienvenue dans « Campus Talk » ! Aujourd'hui, nous parlons d'un sujet que tous les étudiants connaissent : l'argent. Avec moi, Sophie Berger du Studierendenwerk. Bonjour, Sophie !",
+  "Bonjour, Max ! Oui, beaucoup d'étudiants viennent nous voir parce qu'à la fin du mois, il ne leur reste plus d'argent.",
+  "Quel est donc ton conseil le plus important ?",
+  "C'est très simple : note toutes tes dépenses pendant un mois. Beaucoup ne remarquent qu'à ce moment-là combien ils dépensent pour le café, les plats à emporter ou les services de streaming.",
+  "Et combien d'argent faut-il prévoir pour le loyer ?",
+  "Le loyer est en général le poste le plus important. Le mieux est de ne pas y consacrer plus d'un tiers de son budget. Une chambre en résidence est souvent moins chère qu'un appartement à soi.",
+  "Beaucoup d'étudiants ont aussi un petit boulot à côté. Est-ce une bonne idée ?",
+  "Oui, mais pas trop. Pendant le semestre, on ne devrait pas travailler plus de vingt heures par semaine, sinon les études en souffrent. En revanche, pendant les vacances universitaires, on peut travailler davantage.",
+  "Y a-t-il d'autres façons d'économiser ?",
+  "Bien sûr ! Avec la carte d'étudiant, on obtient des réductions au cinéma, au musée et au théâtre. Et au restaurant universitaire, on mange déjà pour environ trois euros.",
+  "Et que faire si l'argent ne suffit quand même pas ?",
+  "Alors il ne faut pas attendre trop longtemps, mais venir nous voir au service de conseil. Nous aidons par exemple à remplir la demande de BAföG. Le conseil est gratuit, et on n'a pas besoin de rendez-vous. Nous sommes là du lundi au jeudi, de dix heures à quatorze heures."
+ ]
+}

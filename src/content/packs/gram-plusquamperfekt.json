@@ -1,0 +1,184 @@
+{
+  "id": "gram-plusquamperfekt",
+  "section": "grammaire",
+  "title": "Le Plusquamperfekt (plus-que-parfait)",
+  "level": "B1",
+  "topic": "Plusquamperfekt",
+  "summary": "Raconter ce qui s'était passé avant un autre moment du passé : hatte ou war + participe, et le bon temps après nachdem.",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "tags": ["Passé", "nachdem", "haben / sein"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Le **Plusquamperfekt** correspond au **plus-que-parfait** français (« j'avais mangé », « elle était partie »). Il sert à marquer qu'une action était **déjà terminée** avant un autre moment du passé. Bonne nouvelle : si tu sais former le Perfekt, tu sais former le Plusquamperfekt. On met simplement l'auxiliaire au **Präteritum** : *hatte* ou *war* + **participe**."
+    },
+    {
+      "type": "table",
+      "head": ["Personne", "avec haben", "avec sein"],
+      "rows": [
+        ["ich", "hatte … gemacht", "war … gegangen"],
+        ["du", "hattest … gemacht", "warst … gegangen"],
+        ["er / sie / es", "hatte … gemacht", "war … gegangen"],
+        ["wir", "hatten … gemacht", "waren … gegangen"],
+        ["ihr", "hattet … gemacht", "wart … gegangen"],
+        ["sie / Sie", "hatten … gemacht", "waren … gegangen"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Als ich am Bahnhof ankam, **war** der Zug schon **abgefahren**.", "fr": "Quand je suis arrivée à la gare, le train était déjà parti." },
+        { "de": "Ich **hatte** meinen Schlüssel **vergessen**, deshalb musste ich draußen warten.", "fr": "J'avais oublié ma clé, alors j'ai dû attendre dehors." },
+        { "de": "Vor dieser Reise **war** ich noch nie in Berlin **gewesen**.", "fr": "Avant ce voyage, je n'étais encore jamais allée à Berlin." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "L'auxiliaire se choisit **exactement comme au Perfekt** : déplacement ou changement d'état → *sein*, le reste → *haben*. *Ich **bin** gefahren* devient *Ich **war** gefahren*, jamais ~~ich hatte gefahren~~. *Sie **hat** gearbeitet* devient *Sie **hatte** gearbeitet*."
+    },
+    {
+      "type": "h",
+      "text": "Avec nachdem : décaler les temps"
+    },
+    {
+      "type": "p",
+      "text": "Après ***nachdem*** (après que), l'action de la subordonnée a lieu **avant** celle de la principale. On recule donc d'un temps dans la subordonnée :"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Récit au passé : **Plusquamperfekt** après *nachdem*, **Präteritum** ou **Perfekt** dans la principale : *Nachdem wir **gegessen hatten**, **gingen** wir spazieren.*",
+        "Habitude ou présent : **Perfekt** après *nachdem*, **Präsens** dans la principale : *Nachdem ich **gegessen habe**, **gehe** ich spazieren.*",
+        "Dans la subordonnée, l'auxiliaire conjugué va **à la fin**, après le participe : *nachdem er **angekommen war***."
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Nachdem** Lea ihr Studium **abgeschlossen hatte**, zog sie nach Wien.", "fr": "Après avoir terminé ses études, Lea s'est installée à Vienne." },
+        { "de": "**Nachdem** alle Gäste **gegangen waren**, haben wir aufgeräumt.", "fr": "Une fois tous les invités partis, nous avons rangé." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Le français dit souvent « **après avoir** mangé » : l'allemand n'a pas cette construction. Il faut une vraie subordonnée avec un sujet : *Nachdem **ich** gegessen hatte, …* et jamais ~~nach gegessen haben~~. Avec un nom, utilise *nach* + datif : *Nach dem Essen gingen wir spazieren.*"
+    },
+    {
+      "type": "tip",
+      "text": "À l'oral, beaucoup d'Allemands se contentent du Perfekt quand l'ordre des actions est clair (*Ich habe gegessen und bin dann gegangen*). Mais dans un récit écrit, et surtout après *nachdem*, le Plusquamperfekt est attendu au niveau B1."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Als wir ins Kino kamen, ___ der Film schon angefangen.",
+      "options": ["hatte", "war", "hat"],
+      "answer": 0,
+      "why": "*anfangen* forme son Perfekt avec *haben* (*Der Film hat angefangen*), donc au Plusquamperfekt : ***hatte** angefangen*. *hat* ne convient pas : le film avait commencé **avant** notre arrivée."
+    },
+    {
+      "type": "gap",
+      "q": "Nachdem sie den Brief geschrieben ___, ging sie zur Post.",
+      "answers": ["hatte"],
+      "hint": "schreiben → haben, au Präteritum",
+      "why": "Récit au passé (*ging*) : Plusquamperfekt après *nachdem*. *schreiben* prend *haben* → *geschrieben **hatte***, auxiliaire à la fin de la subordonnée."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich ___ den ganzen Tag nichts gegessen, deshalb hatte ich großen Hunger.",
+      "options": ["war", "hatte", "wurde"],
+      "answer": 1,
+      "why": "*essen* forme son Perfekt avec *haben* → Plusquamperfekt ***hatte** gegessen*. *wurde* sert au passif."
+    },
+    {
+      "type": "cloze",
+      "text": "Als ich nach Hause [kam], [hatte] mein Mitbewohner schon [gekocht].",
+      "hint": "kommen au Präteritum ; kochen au Plusquamperfekt",
+      "why": "Le repas était prêt **avant** mon arrivée : Plusquamperfekt ***hatte** … **gekocht***. Le moment de référence est au Präteritum : *als ich nach Hause **kam***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Le train était déjà parti.",
+      "answers": ["Der Zug war schon abgefahren.", "Der Zug war bereits abgefahren.", "Der Zug war schon losgefahren.", "Der Zug war bereits losgefahren."],
+      "why": "*abfahren* est un déplacement → *sein* : ***war** … **abgefahren***. La particule *ab* est collée au participe."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Nachdem ich die Prüfung bestanden hatte, habe ich mit meinen Freunden gefeiert.", "Ich habe mit meinen Freunden gefeiert, nachdem ich die Prüfung bestanden hatte."],
+      "why": "Dans la subordonnée, *hatte* est à la fin. Quand la subordonnée ouvre la phrase, elle occupe la position 1 : le verbe *habe* vient juste après la virgule."
+    },
+    {
+      "type": "mcq",
+      "q": "Nachdem er ___, rief er seine Eltern an.",
+      "options": ["angekommen war", "angekommen hatte", "ankommt"],
+      "answer": 0,
+      "why": "*ankommen* est un déplacement → *sein* : *nachdem er angekommen **war***. *ankommt* (présent) ne va pas avec le récit au passé (*rief … an*)."
+    },
+    {
+      "type": "gap",
+      "q": "Sie war am Morgen sehr müde, weil sie schlecht ___ hatte.",
+      "answers": ["geschlafen"],
+      "hint": "schlafen, participe",
+      "why": "Participe de *schlafen* : ***geschlafen***. La mauvaise nuit est **antérieure** à la fatigue du matin, d'où le Plusquamperfekt."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Nachdem wir ___ hatten, gingen wir ins Bett.",
+      "options": ["gegessen", "essen", "aßen"],
+      "answer": 0,
+      "why": "Plusquamperfekt = *hatten* + **participe** : *nachdem wir **gegessen** hatten*."
+    },
+    {
+      "type": "gap",
+      "q": "Als die Polizei kam, ___ der Dieb schon geflohen.",
+      "answers": ["war"],
+      "hint": "fliehen → haben ou sein ?",
+      "why": "*fliehen* (s'enfuir) est un déplacement → *sein* : *der Dieb **war** geflohen*."
+    },
+    {
+      "type": "mcq",
+      "q": "« Als ich anrief, war sie schon gegangen. » Was ist zuerst passiert?",
+      "options": ["Sie ist gegangen.", "Ich habe angerufen.", "Beides ist gleichzeitig passiert."],
+      "answer": 0,
+      "why": "Le Plusquamperfekt (*war … gegangen*) marque l'action la plus ancienne : elle était déjà partie quand j'ai appelé."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'avais oublié mon portable.",
+      "answers": ["Ich hatte mein Handy vergessen.", "Ich hatte mein Smartphone vergessen.", "Ich hatte mein Telefon vergessen."],
+      "why": "*vergessen* prend *haben* → ***hatte** … **vergessen***. Attention : le participe de *vergessen* n'a pas de *ge-* supplémentaire."
+    },
+    {
+      "type": "cloze",
+      "text": "Nachdem Lea ihr Studium [abgeschlossen] [hatte], zog sie nach Wien.",
+      "hint": "abschließen au Plusquamperfekt",
+      "why": "*abschließen* (terminer) → participe ***abgeschlossen***, auxiliaire *haben*. Dans la subordonnée, l'ordre est participe puis auxiliaire : *abgeschlossen **hatte***."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Vor dieser Reise war ich noch nie in Berlin gewesen.", "Ich war vor dieser Reise noch nie in Berlin gewesen."],
+      "why": "*sein* forme son Perfekt avec *sein* → Plusquamperfekt ***war** … **gewesen***. Le participe *gewesen* va à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz ist richtig?",
+      "options": ["Nachdem ich gegessen habe, ging ich spazieren.", "Nachdem ich gegessen hatte, ging ich spazieren.", "Nachdem ich gegessen, ging ich spazieren."],
+      "answer": 1,
+      "why": "Principale au Präteritum (*ging*) → Plusquamperfekt après *nachdem* : *gegessen **hatte***. La troisième phrase n'a pas d'auxiliaire."
+    },
+    {
+      "type": "gap",
+      "q": "Wir kamen zu spät zur Uni, weil wir den Bus ___ hatten.",
+      "answers": ["verpasst"],
+      "hint": "verpassen (rater), participe",
+      "why": "*verpassen* commence par *ver-* : pas de *ge-* au participe → ***verpasst***."
+    }
+  ]
+}

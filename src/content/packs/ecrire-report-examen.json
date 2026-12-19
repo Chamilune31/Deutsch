@@ -1,0 +1,79 @@
+{
+  "id": "ecrire-report-examen",
+  "section": "ecriture",
+  "title": "Mail formel : demander le report d'un examen",
+  "level": "B1",
+  "topic": "Mail formel",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "summary": "Écrire à un professeur pour reporter un examen oral : expliquer la raison, proposer un justificatif et des dates, poser une question pratique, avec les formules de politesse au Konjunktiv II.",
+  "tags": ["Mail formel", "Études", "Konjunktiv II", "Politesse"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Une demande de report doit être **courte, précise et polie**. Le professeur veut savoir trois choses : **quel examen**, **pourquoi** tu ne peux pas venir, et **quand** tu pourrais le passer. Montre aussi que tu es sérieuse en proposant un justificatif."
+    },
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formule d'appel** : *Sehr geehrter Herr Professor Hartmann,* / *Sehr geehrte Frau Professorin Weber,*",
+        "**Qui tu es, pourquoi tu écris** : *Ich bin Studentin in Ihrem Marketingkurs und wende mich mit einer Bitte an Sie.*",
+        "**Le problème et la raison** : *Leider kann ich an der Prüfung am 20. Januar nicht teilnehmen, weil …*",
+        "**Ta demande et tes disponibilités** : *Wäre es möglich, die Prüfung zu verschieben?*",
+        "**Une question pratique** : *Könnten Sie mir bitte mitteilen, ob …?*",
+        "**Remerciement et salutation** : *Vielen Dank im Voraus für Ihr Verständnis. Mit freundlichen Grüßen*"
+      ]
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["an einer Prüfung teilnehmen", "passer un examen, y participer"],
+        ["eine Prüfung verschieben", "reporter un examen"],
+        ["der Nachholtermin, -e", "la date de rattrapage"],
+        ["das ärztliche Attest, -e", "le certificat médical"],
+        ["einen Antrag stellen", "faire une demande (officielle)"],
+        ["das Prüfungsamt", "le service des examens"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour une demande polie, utilise le **Konjunktiv II** : ***Wäre** es möglich, …?* (Serait-il possible de… ?), ***Könnten** Sie mir bitte …?* (Pourriez-vous… ?), *Ich **würde** gern …* (J'aimerais…). C'est la marque d'un mail formel réussi au niveau B1."
+    },
+    {
+      "type": "tip",
+      "text": "Après la formule d'appel, on met une **virgule** et le mail continue **en minuscule** : *Sehr geehrter Herr Hartmann, **i**ch schreibe Ihnen, weil …* Les pronoms de politesse prennent toujours une majuscule : ***Sie**, **Ihnen**, **Ihr***."
+    },
+    {
+      "type": "tip",
+      "text": "« Passer un examen » se dit *an einer Prüfung **teilnehmen*** ou *eine Prüfung **machen*** ; « réussir » = *bestehen*. Ne traduis pas par ~~eine Prüfung passieren~~."
+    }
+  ],
+  "task": {
+    "prompt": "Le **20 janvier**, tu dois passer l'examen oral de marketing chez le **professeur Hartmann**. Mais tu dois te faire opérer du genou le 19 janvier et tu resteras trois jours à l'hôpital. Écris-lui un mail (environ **100 mots**).",
+    "points": [
+      "Présente-toi et dis pourquoi tu écris",
+      "Explique pourquoi tu ne peux pas passer l'examen et propose un justificatif",
+      "Demande s'il est possible de reporter l'examen",
+      "Indique quand tu es de nouveau disponible",
+      "Demande si tu dois faire une démarche auprès du service des examens"
+    ],
+    "minWords": 100,
+    "phrases": [
+      { "de": "Sehr geehrter Herr Professor Hartmann,", "fr": "Monsieur le Professeur," },
+      { "de": "ich wende mich mit einer Bitte an Sie.", "fr": "je m'adresse à vous pour vous faire une demande." },
+      { "de": "Leider kann ich an der Prüfung am 20. Januar nicht teilnehmen.", "fr": "Malheureusement, je ne peux pas passer l'examen du 20 janvier." },
+      { "de": "Ein ärztliches Attest schicke ich Ihnen gern zu.", "fr": "Je vous enverrai volontiers un certificat médical." },
+      { "de": "Wäre es möglich, die Prüfung zu verschieben?", "fr": "Serait-il possible de reporter l'examen ?" },
+      { "de": "Ab dem 2. Februar bin ich wieder an der Uni.", "fr": "À partir du 2 février, je serai de retour à l'université." },
+      { "de": "Könnten Sie mir bitte mitteilen, ob ich einen Antrag stellen muss?", "fr": "Pourriez-vous m'indiquer si je dois faire une demande ?" },
+      { "de": "Vielen Dank im Voraus für Ihr Verständnis.", "fr": "Merci d'avance pour votre compréhension." }
+    ],
+    "model": "Sehr geehrter Herr Professor Hartmann,\nich bin Studentin in Ihrem Marketingkurs und wende mich mit einer Bitte an Sie.\nLeider kann ich an der mündlichen Prüfung am 20. Januar nicht teilnehmen. Ich muss am 19. Januar am Knie operiert werden und bleibe danach drei Tage im Krankenhaus. Ein ärztliches Attest schicke ich Ihnen gern zu.\nWäre es möglich, die Prüfung zu verschieben? Ab dem 2. Februar bin ich wieder an der Uni und könnte jeden Tag außer mittwochs kommen.\nKönnten Sie mir bitte auch mitteilen, ob ich dafür einen Antrag beim Prüfungsamt stellen muss?\nVielen Dank im Voraus für Ihr Verständnis.\nMit freundlichen Grüßen\nCamille Martin",
+    "modelFr": "Monsieur le Professeur, je suis étudiante dans votre cours de marketing et je m'adresse à vous pour vous faire une demande. Malheureusement, je ne peux pas passer l'examen oral du 20 janvier. Je dois être opérée du genou le 19 janvier et je resterai ensuite trois jours à l'hôpital. Je vous enverrai volontiers un certificat médical. Serait-il possible de reporter l'examen ? À partir du 2 février, je serai de retour à l'université et je pourrais venir n'importe quel jour sauf le mercredi. Pourriez-vous aussi m'indiquer si je dois pour cela faire une demande auprès du service des examens ? Merci d'avance pour votre compréhension. Veuillez agréer mes salutations distinguées. Camille Martin"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "de-scd-type2-sql",
+  "track": "de",
+  "order": 15,
+  "title": "Construire une dimension SCD de type 2 en SQL",
+  "summary": "Garder l’historique d’une dimension pas à pas : structure de la table, détection des changements sans piège avec NULL, fermeture et insertion des versions, puis rattachement des faits à la bonne version.",
+  "level": "intermediaire",
+  "minutes": 30,
+  "books": [
+    {
+      "book": "kimball",
+      "where": "La vue d’ensemble des techniques : les dimensions à évolution lente (types 0 à 7) et les clés de substitution"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Dans la leçon sur la modélisation dimensionnelle, tu as vu le principe du **type 2** : quand un attribut suivi change, on ne l’écrase pas, on **ajoute une nouvelle version** de la ligne. Ici, on passe à la pratique : à quoi ressemble la table, et quelles requêtes exécuter à chaque chargement pour la tenir à jour sans casser l’historique."
+    },
+    {
+      "type": "h",
+      "text": "La structure d’une dimension de type 2"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Colonne",
+        "Rôle"
+      ],
+      "rows": [
+        [
+          "`client_sk`",
+          "**Clé de substitution** : un entier sans sens métier, unique par **version**. C’est elle que la table de faits référence"
+        ],
+        [
+          "`client_id`",
+          "**Clé naturelle** (ou clé métier) : l’identifiant du système source, identique pour toutes les versions d’un même client"
+        ],
+        [
+          "`ville`, `segment`",
+          "Attributs **suivis** : un changement crée une nouvelle version"
+        ],
+        [
+          "`date_debut`, `date_fin`",
+          "Période de validité de la version (bornes incluses)"
+        ],
+        [
+          "`est_courant`",
+          "1 pour la version en vigueur, 0 pour les anciennes : pratique pour lire l’état actuel"
+        ]
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Un client qui a déménagé de Metz à Luxembourg le 1er mars 2026 : deux versions",
+      "code": "client_sk | client_id | ville      | date_debut | date_fin   | est_courant\n----------+-----------+------------+------------+------------+------------\n        1 | C1        | Metz       | 2025-01-01 | 2026-02-28 | 0\n        3 | C1        | Luxembourg | 2026-03-01 | 9999-12-31 | 1"
+    },
+    {
+      "type": "tip",
+      "text": "Pour la version courante, on met souvent une **date de fin lointaine** (`9999-12-31`) plutôt que NULL : la condition `date BETWEEN date_debut AND date_fin` marche alors pour toutes les lignes, sans cas particulier. Et la fin d’une version est la **veille** du début de la suivante, pour que deux versions ne se chevauchent jamais."
+    },
+    {
+      "type": "tip",
+      "text": "Tous les attributs ne méritent pas un historique. On peut mélanger les types dans une même dimension : type 2 pour la ville ou le segment (utiles pour analyser les ventes passées), type 1 (simple écrasement) pour une faute de frappe dans le nom ou un numéro de téléphone."
+    },
+    {
+      "type": "h",
+      "text": "Le chargement en trois étapes"
+    },
+    {
+      "type": "p",
+      "text": "À chaque exécution, on reçoit un **instantané** de la source dans une table de staging (`stg_client`). On le compare aux versions **courantes** de la dimension, ce qui range chaque client dans une des trois catégories : **nouveau**, **modifié** ou **inchangé**."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "**Détecter** : jointure gauche du staging vers la dimension (`est_courant = 1`). Pas de correspondance → nouveau ; un attribut suivi différent → modifié.",
+        "**Fermer** les versions courantes des clients modifiés : `date_fin` = veille du chargement, `est_courant` = 0.",
+        "**Insérer** une nouvelle version, ouverte jusqu’au `9999-12-31`, pour les nouveaux **et** les modifiés."
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Étape 1 : détecter (syntaxe SQLite ; IS NOT compare aussi les NULL)",
+      "code": "select s.client_id,\n       case when d.client_id is null then 'nouveau' else 'modifié' end as statut\nfrom stg_client s\nleft join dim_client d\n       on d.client_id = s.client_id and d.est_courant = 1\nwhere d.client_id is null\n   or s.ville   is not d.ville\n   or s.segment is not d.segment;"
+    },
+    {
+      "type": "warn",
+      "text": "Le piège classique : `s.segment <> d.segment`. Si l’une des deux valeurs est NULL, la comparaison ne vaut ni vrai ni faux mais **inconnu**, et la ligne est ignorée : un segment qui passe de NULL à « pro » ne crée **aucune** version. Utilise une comparaison qui traite NULL comme une valeur : `IS DISTINCT FROM` en SQL standard, `IS NOT` en SQLite, ou à défaut `coalesce(a, '') <> coalesce(b, '')`."
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Étapes 2 et 3 : fermer, puis insérer (chargement du 1er juin 2026)",
+      "code": "-- 2. fermer les versions courantes qui ont changé\nupdate dim_client\nset date_fin = '2026-05-31', est_courant = 0\nwhere est_courant = 1\n  and exists (\n    select 1 from stg_client s\n    where s.client_id = dim_client.client_id\n      and (s.ville is not dim_client.ville or s.segment is not dim_client.segment)\n  );\n\n-- 3. insérer : après l’étape 2, un client modifié n’a plus de version courante,\n--    il est donc traité exactement comme un nouveau\ninsert into dim_client (client_id, nom, ville, segment, date_debut, date_fin, est_courant)\nselect s.client_id, s.nom, s.ville, s.segment, '2026-06-01', '9999-12-31', 1\nfrom stg_client s\nleft join dim_client d\n       on d.client_id = s.client_id and d.est_courant = 1\nwhere d.client_id is null;"
+    },
+    {
+      "type": "p",
+      "text": "L’**ordre** compte : en fermant d’abord, l’insertion n’a plus qu’un seul cas à gérer (« pas de version courante »). Les deux étapes doivent s’exécuter dans **une même transaction** : si l’insertion échoue après la fermeture, des clients se retrouvent sans version courante. Dans un entrepôt, on écrit souvent la même logique avec un `MERGE` ; avec dbt, les **snapshots** appliquent cet algorithme pour toi et ajoutent eux-mêmes les colonnes de validité."
+    },
+    {
+      "type": "tip",
+      "text": "Et un client qui **disparaît** de la source ? L’algorithme ci-dessus ne le voit pas : sa version reste courante. Selon le besoin métier, on la ferme aussi, ou on ajoute une colonne `est_supprime`. Décide-le explicitement plutôt que de le découvrir en production."
+    },
+    {
+      "type": "h",
+      "text": "Rattacher les faits à la bonne version"
+    },
+    {
+      "type": "p",
+      "text": "Quand on charge une vente, on cherche la clé de substitution de la version **valide à la date de la vente**, pas la version courante. Ainsi, une vente de février reste rattachée à Metz même après le déménagement."
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Recherche de la clé de substitution pendant le chargement des faits",
+      "code": "select v.vente_id, d.client_sk, v.montant\nfrom ventes v\njoin dim_client d\n  on d.client_id = v.client_id\n and v.date_vente between d.date_debut and d.date_fin;"
+    },
+    {
+      "type": "tip",
+      "text": "Cette jointure par dates gère aussi les **faits arrivés en retard** : une vente de mars reçue en juin trouve quand même la version de mars. Avec un simple `est_courant = 1`, elle serait rattachée à tort à la version de juin."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Question",
+        "Filtre sur la dimension"
+      ],
+      "rows": [
+        [
+          "Où habitent les clients aujourd’hui ?",
+          "`est_courant = 1`"
+        ],
+        [
+          "Où habitaient-ils le 15 mars ?",
+          "`'2026-03-15' between date_debut and date_fin`"
+        ],
+        [
+          "Quel est l’historique du client C1 ?",
+          "`client_id = 'C1' order by date_debut`"
+        ],
+        [
+          "Chiffre d’affaires par ville au moment de la vente",
+          "Jointure faits → dimension par `client_sk`"
+        ]
+      ]
+    },
+    {
+      "type": "key",
+      "items": [
+        "Type 2 = une ligne par version : clé de substitution par version, clé naturelle commune, dates de validité, indicateur de version courante.",
+        "Chargement : détecter (jointure gauche sur les versions courantes), fermer les versions modifiées, insérer les nouvelles versions, dans une même transaction.",
+        "Comparer les attributs avec une égalité qui gère NULL (IS DISTINCT FROM), sinon des changements passent inaperçus.",
+        "Les faits pointent vers la version valide à leur date, grâce à une jointure sur la clé naturelle et la période de validité.",
+        "Décider explicitement du sort des enregistrements supprimés à la source."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dans une dimension de type 2, quelle colonne la table de faits référence-t-elle ?",
+      "options": [
+        "La clé naturelle `client_id`",
+        "La clé de substitution `client_sk`",
+        "La colonne `est_courant`",
+        "La date de début"
+      ],
+      "answer": 1,
+      "why": "La clé de substitution identifie une **version** précise. La clé naturelle est partagée par toutes les versions d’un client : elle ne dirait pas à quelle version la vente se rattache."
+    },
+    {
+      "q": "Pourquoi utiliser `9999-12-31` comme date de fin de la version courante ?",
+      "options": [
+        "Parce que NULL est interdit dans une dimension",
+        "Pour que `date BETWEEN date_debut AND date_fin` fonctionne sur toutes les versions sans cas particulier",
+        "Pour accélérer les insertions",
+        "Parce que la norme SQL l’impose"
+      ],
+      "answer": 1,
+      "why": "Avec NULL, `BETWEEN` renverrait inconnu pour la version courante. Une date lointaine évite d’ajouter `OR date_fin IS NULL` partout."
+    },
+    {
+      "q": "La condition `s.segment <> d.segment` est utilisée pour détecter les changements. Un segment passe de NULL à « pro ». Que se passe-t-il ?",
+      "options": [
+        "Une nouvelle version est créée",
+        "Le changement est ignoré, car la comparaison avec NULL vaut « inconnu »",
+        "La requête échoue",
+        "L’ancienne version est supprimée"
+      ],
+      "answer": 1,
+      "why": "Toute comparaison ordinaire avec NULL donne « inconnu », et `WHERE` ne garde que le vrai. Il faut `IS DISTINCT FROM` (ou `IS NOT` en SQLite)."
+    },
+    {
+      "q": "Pourquoi fermer les versions modifiées **avant** d’insérer les nouvelles ?",
+      "options": [
+        "Parce que `UPDATE` est plus rapide que `INSERT`",
+        "Pour que l’insertion n’ait qu’un cas à traiter : les clients sans version courante",
+        "Parce que la clé de substitution l’exige",
+        "L’ordre n’a aucune importance"
+      ],
+      "answer": 1,
+      "why": "Après la fermeture, un client modifié n’a plus de version courante, comme un nouveau client. Dans l’autre ordre, il faudrait éviter de fermer la ligne que l’on vient d’insérer."
+    },
+    {
+      "q": "Une vente du 10 mars arrive seulement le 5 juin, après un déménagement du client le 1er avril. À quelle version doit-elle être rattachée ?",
+      "options": [
+        "À la version courante (après le déménagement)",
+        "À la version valide le 10 mars",
+        "À la première version du client",
+        "On la rejette"
+      ],
+      "answer": 1,
+      "why": "On rattache un fait à la version valide **à la date de l’événement**, d’où la jointure sur la période de validité plutôt que sur `est_courant = 1`."
+    },
+    {
+      "q": "Un numéro de téléphone corrigé doit-il créer une nouvelle version ?",
+      "options": [
+        "Oui, toujours : chaque colonne est suivie en type 2",
+        "Pas forcément : on peut le traiter en type 1 et simplement l’écraser",
+        "Non, une dimension ne peut pas être modifiée",
+        "Seulement si le client a déjà des ventes"
+      ],
+      "answer": 1,
+      "why": "On choisit le type colonne par colonne. L’historique n’a de valeur que pour les attributs utilisés dans l’analyse (ville, segment) ; une correction peut écraser l’ancienne valeur."
+    },
+    {
+      "q": "Un client présent hier dans la source n’y est plus aujourd’hui. Que fait l’algorithme en trois étapes de la leçon ?",
+      "options": [
+        "Il supprime toutes ses versions",
+        "Il ferme sa version courante",
+        "Rien : sa version reste courante, il faut décider d’une règle",
+        "Il crée une version vide"
+      ],
+      "answer": 2,
+      "why": "La détection part du staging : un client absent n’y apparaît pas. Le traitement des suppressions doit être ajouté explicitement (fermeture ou indicateur `est_supprime`)."
+    }
+  ],
+  "sql": [
+    {
+      "id": "scd-etat-a-date",
+      "prompt": "Donne la ville et le segment de chaque client **tels qu’ils étaient le 15 mars 2026** (colonnes `client_id`, `ville`, `segment`), triés par `client_id`. Les clients créés après cette date ne doivent pas apparaître.",
+      "setup": "CREATE TABLE dim_client (client_sk INTEGER PRIMARY KEY, client_id TEXT, nom TEXT, ville TEXT, segment TEXT, date_debut TEXT, date_fin TEXT, est_courant INTEGER);\nINSERT INTO dim_client VALUES\n(1,'C1','Amel','Metz','particulier','2025-01-01','2026-02-28',0),\n(2,'C2','Jonas','Lyon','pro','2025-01-01','9999-12-31',1),\n(3,'C1','Amel','Luxembourg','particulier','2026-03-01','9999-12-31',1),\n(4,'C3','Lena','Nantes',NULL,'2025-06-10','2026-04-14',0),\n(5,'C3','Lena','Nantes','pro','2026-04-15','9999-12-31',1),\n(6,'C4','Hugo','Lille','particulier','2026-05-02','9999-12-31',1),\n(7,'C6','Paul','Rennes',NULL,'2025-09-01','9999-12-31',1);",
+      "solution": "SELECT client_id, ville, segment FROM dim_client WHERE '2026-03-15' BETWEEN date_debut AND date_fin ORDER BY client_id",
+      "ordered": true,
+      "hint": "Une seule version de chaque client est valide à une date donnée : filtre avec BETWEEN date_debut AND date_fin."
+    },
+    {
+      "id": "scd-detecter-changements",
+      "prompt": "Compare l’instantané `stg_client` aux versions **courantes** de `dim_client`. Renvoie `client_id` et une colonne `statut` valant `'nouveau'` ou `'modifié'` (ville ou segment différents), triés par `client_id`. Les clients inchangés n’apparaissent pas. Attention aux NULL !",
+      "setup": "CREATE TABLE dim_client (client_sk INTEGER PRIMARY KEY, client_id TEXT, nom TEXT, ville TEXT, segment TEXT, date_debut TEXT, date_fin TEXT, est_courant INTEGER);\nINSERT INTO dim_client VALUES\n(1,'C1','Amel','Metz','particulier','2025-01-01','2026-02-28',0),\n(2,'C2','Jonas','Lyon','pro','2025-01-01','9999-12-31',1),\n(3,'C1','Amel','Luxembourg','particulier','2026-03-01','9999-12-31',1),\n(4,'C3','Lena','Nantes',NULL,'2025-06-10','2026-04-14',0),\n(5,'C3','Lena','Nantes','pro','2026-04-15','9999-12-31',1),\n(6,'C4','Hugo','Lille','particulier','2026-05-02','9999-12-31',1),\n(7,'C6','Paul','Rennes',NULL,'2025-09-01','9999-12-31',1);\nCREATE TABLE stg_client (client_id TEXT, nom TEXT, ville TEXT, segment TEXT);\nINSERT INTO stg_client VALUES\n('C1','Amel','Luxembourg','particulier'),\n('C2','Jonas','Grenoble','pro'),\n('C3','Lena','Nantes','pro'),\n('C4','Hugo','Lille','pro'),\n('C5','Sara','Bordeaux',NULL),\n('C6','Paul','Rennes','pro');",
+      "solution": "SELECT s.client_id, CASE WHEN d.client_id IS NULL THEN 'nouveau' ELSE 'modifié' END AS statut FROM stg_client s LEFT JOIN dim_client d ON d.client_id = s.client_id AND d.est_courant = 1 WHERE d.client_id IS NULL OR s.ville IS NOT d.ville OR s.segment IS NOT d.segment ORDER BY s.client_id",
+      "ordered": true,
+      "hint": "LEFT JOIN avec la condition est_courant = 1 dans le ON. En SQLite, « a IS NOT b » est vrai quand a et b diffèrent, NULL compris ; « a <> b » rate le client C6."
+    },
+    {
+      "id": "scd-appliquer-chargement",
+      "prompt": "Applique le chargement du **1er juin 2026** : ferme les versions courantes modifiées (`date_fin = '2026-05-31'`, `est_courant = 0`), puis insère une version (`'2026-06-01'` → `'9999-12-31'`, `est_courant = 1`) pour chaque client nouveau ou modifié. `client_sk` est attribuée automatiquement si tu ne la fournis pas. Termine par `SELECT client_id, ville, segment, date_debut, date_fin, est_courant FROM dim_client ORDER BY client_id, date_debut`.",
+      "setup": "CREATE TABLE dim_client (client_sk INTEGER PRIMARY KEY, client_id TEXT, nom TEXT, ville TEXT, segment TEXT, date_debut TEXT, date_fin TEXT, est_courant INTEGER);\nINSERT INTO dim_client VALUES\n(1,'C1','Amel','Metz','particulier','2025-01-01','2026-02-28',0),\n(2,'C2','Jonas','Lyon','pro','2025-01-01','9999-12-31',1),\n(3,'C1','Amel','Luxembourg','particulier','2026-03-01','9999-12-31',1),\n(4,'C3','Lena','Nantes',NULL,'2025-06-10','2026-04-14',0),\n(5,'C3','Lena','Nantes','pro','2026-04-15','9999-12-31',1),\n(6,'C4','Hugo','Lille','particulier','2026-05-02','9999-12-31',1),\n(7,'C6','Paul','Rennes',NULL,'2025-09-01','9999-12-31',1);\nCREATE TABLE stg_client (client_id TEXT, nom TEXT, ville TEXT, segment TEXT);\nINSERT INTO stg_client VALUES\n('C1','Amel','Luxembourg','particulier'),\n('C2','Jonas','Grenoble','pro'),\n('C3','Lena','Nantes','pro'),\n('C4','Hugo','Lille','pro'),\n('C5','Sara','Bordeaux',NULL),\n('C6','Paul','Rennes','pro');",
+      "solution": "UPDATE dim_client SET date_fin = '2026-05-31', est_courant = 0 WHERE est_courant = 1 AND EXISTS (SELECT 1 FROM stg_client s WHERE s.client_id = dim_client.client_id AND (s.ville IS NOT dim_client.ville OR s.segment IS NOT dim_client.segment));\nINSERT INTO dim_client (client_id, nom, ville, segment, date_debut, date_fin, est_courant) SELECT s.client_id, s.nom, s.ville, s.segment, '2026-06-01', '9999-12-31', 1 FROM stg_client s LEFT JOIN dim_client d ON d.client_id = s.client_id AND d.est_courant = 1 WHERE d.client_id IS NULL ORDER BY s.client_id;\nSELECT client_id, ville, segment, date_debut, date_fin, est_courant FROM dim_client ORDER BY client_id, date_debut",
+      "ordered": true,
+      "hint": "Trois instructions séparées par des points-virgules : UPDATE … WHERE est_courant = 1 AND EXISTS (…), puis INSERT … SELECT avec une jointure gauche sur les versions courantes, puis le SELECT final."
+    },
+    {
+      "id": "scd-rattacher-faits",
+      "prompt": "Pour chaque vente de `ventes`, trouve la version du client **valide à la date de la vente** : renvoie `vente_id`, `client_sk` et `ville`, triés par `vente_id`.",
+      "setup": "CREATE TABLE dim_client (client_sk INTEGER PRIMARY KEY, client_id TEXT, nom TEXT, ville TEXT, segment TEXT, date_debut TEXT, date_fin TEXT, est_courant INTEGER);\nINSERT INTO dim_client VALUES\n(1,'C1','Amel','Metz','particulier','2025-01-01','2026-02-28',0),\n(2,'C2','Jonas','Lyon','pro','2025-01-01','9999-12-31',1),\n(3,'C1','Amel','Luxembourg','particulier','2026-03-01','9999-12-31',1),\n(4,'C3','Lena','Nantes',NULL,'2025-06-10','2026-04-14',0),\n(5,'C3','Lena','Nantes','pro','2026-04-15','9999-12-31',1),\n(6,'C4','Hugo','Lille','particulier','2026-05-02','9999-12-31',1),\n(7,'C6','Paul','Rennes',NULL,'2025-09-01','9999-12-31',1);\nCREATE TABLE ventes (vente_id TEXT, client_id TEXT, date_vente TEXT, montant REAL);\nINSERT INTO ventes VALUES ('V1','C1','2026-02-10',40),('V2','C1','2026-03-01',25),('V3','C3','2026-04-14',60),('V4','C3','2026-04-20',15),('V5','C2','2026-05-05',80);",
+      "solution": "SELECT v.vente_id, d.client_sk, d.ville FROM ventes v JOIN dim_client d ON d.client_id = v.client_id AND v.date_vente BETWEEN d.date_debut AND d.date_fin ORDER BY v.vente_id",
+      "ordered": true,
+      "hint": "Fais la jointure sur la clé naturelle ET sur la période : v.date_vente BETWEEN d.date_debut AND d.date_fin. Les bornes sont incluses (regarde V2 et V3)."
+    }
+  ],
+  "updatedAt": "2026-12-19"
+}

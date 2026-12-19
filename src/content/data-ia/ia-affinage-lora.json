@@ -1,0 +1,271 @@
+{
+  "id": "ia-affinage-lora",
+  "track": "ia",
+  "order": 13,
+  "title": "Affiner un LLM : SFT, LoRA, préférences",
+  "summary": "Quand affiner un modèle plutôt que d’écrire un meilleur prompt ou d’ajouter du RAG ; l’affinage supervisé sur des instructions ; LoRA et QLoRA pour n’entraîner qu’une petite partie des poids ; l’alignement sur des préférences avec RLHF et DPO.",
+  "level": "avance",
+  "minutes": 30,
+  "books": [
+    {
+      "book": "raschka",
+      "where": "Les chapitres sur l’affinage (pour la classification, puis pour suivre des instructions) et l’annexe consacrée à LoRA"
+    },
+    {
+      "book": "aie",
+      "where": "Le chapitre sur l’affinage, puis celui sur la préparation des jeux de données"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un modèle pré-entraîné sait prédire le token suivant ; un modèle de discussion a ensuite été **affiné** pour suivre des instructions et répondre de façon utile. Toi aussi, tu peux affiner un modèle ouvert sur tes propres exemples. Mais c’est rarement la première chose à faire : affiner coûte des données, du calcul et de la maintenance."
+    },
+    {
+      "type": "h",
+      "text": "Prompt, RAG ou affinage ?"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Le problème",
+        "Première solution à essayer",
+        "Pourquoi"
+      ],
+      "rows": [
+        [
+          "Le modèle ne connaît pas tes documents, ou ils changent souvent",
+          "RAG",
+          "Les connaissances restent dans une base que l’on met à jour sans réentraîner, et l’on peut citer les sources"
+        ],
+        [
+          "La tâche est mal comprise",
+          "Un meilleur prompt, avec des exemples (few-shot)",
+          "Rapide à tester et gratuit à modifier"
+        ],
+        [
+          "Le format ou le style doit être toujours le même (JSON strict, ton maison, classification)",
+          "Affinage",
+          "Le comportement est appris une fois, au lieu d’être répété dans chaque prompt"
+        ],
+        [
+          "Un grand modèle convient mais coûte trop cher ou répond trop lentement",
+          "Affiner un petit modèle sur les réponses du grand (distillation)",
+          "Un petit modèle spécialisé peut égaler un grand modèle généraliste sur une tâche étroite"
+        ]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Règle pratique : **le RAG apporte des connaissances, l’affinage apporte un comportement**. Affiner pour « apprendre » des faits qui changent est une mauvaise idée : il faudrait réentraîner à chaque mise à jour, et le modèle les mélange avec ce qu’il savait déjà."
+    },
+    {
+      "type": "h",
+      "text": "L’affinage supervisé (SFT)"
+    },
+    {
+      "type": "p",
+      "text": "L’**affinage supervisé** (*supervised fine-tuning*) reprend l’entraînement du modèle sur des paires **instruction → réponse attendue**. La perte est la même qu’au pré-entraînement (entropie croisée sur le token suivant), mais on la calcule en général **seulement sur les tokens de la réponse** : on ne veut pas apprendre au modèle à recopier les questions."
+    },
+    {
+      "type": "code",
+      "lang": "json",
+      "caption": "Un exemple d’entraînement au format conversation (une ligne d’un fichier JSONL)",
+      "code": "{\"messages\": [\n  {\"role\": \"system\", \"content\": \"Tu classes les tickets du support.\"},\n  {\"role\": \"user\", \"content\": \"Ma facture de novembre est en double.\"},\n  {\"role\": \"assistant\", \"content\": \"{\\\"categorie\\\": \\\"facturation\\\", \\\"urgence\\\": \\\"moyenne\\\"}\"}\n]}"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Qualité avant quantité** : quelques centaines à quelques milliers d’exemples propres et variés valent mieux que cent mille exemples bruités. Chaque erreur dans les données est apprise.",
+        "**Même format qu’en production** : le modèle affiné attend exactement le gabarit de conversation vu à l’entraînement.",
+        "**Un jeu de test mis de côté** avant tout, et une comparaison avec le modèle de départ bien « prompté » : sans cela, on ne sait pas si l’affinage a servi à quelque chose."
+      ]
+    },
+    {
+      "type": "warn",
+      "text": "L’**oubli catastrophique** : en se spécialisant, le modèle peut perdre des capacités générales (raisonner, suivre d’autres consignes, refuser une demande dangereuse). Évalue aussi ce que tu ne veux pas perdre, pas seulement la nouvelle tâche."
+    },
+    {
+      "type": "h",
+      "text": "LoRA : n’entraîner qu’une petite partie"
+    },
+    {
+      "type": "p",
+      "text": "Mettre à jour **tous** les poids (affinage complet) demande de stocker en mémoire les poids, leurs gradients et l’état de l’optimiseur : plusieurs fois la taille du modèle. L’**affinage économe en paramètres** (PEFT) gèle le modèle et n’entraîne que quelques paramètres ajoutés. La méthode la plus utilisée est **LoRA** (*Low-Rank Adaptation*)."
+    },
+    {
+      "type": "p",
+      "text": "Pour une matrice de poids gelée **W** de taille d × k, LoRA ajoute deux petites matrices : **A** (r × k) et **B** (d × r), avec un **rang r** petit (4, 8, 16…). La couche calcule alors `W·x + (α / r) · B·A·x`. **B** est initialisée à zéro : au début, le modèle se comporte exactement comme l’original, puis seules A et B apprennent."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Matrice 4096 × 4096",
+        "Paramètres entraînés",
+        "Part de la matrice"
+      ],
+      "rows": [
+        [
+          "Affinage complet",
+          "16 777 216",
+          "100 %"
+        ],
+        [
+          "LoRA, r = 16",
+          "131 072",
+          "0,78 %"
+        ],
+        [
+          "LoRA, r = 8",
+          "65 536",
+          "0,39 %"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "**r** règle la capacité de l’adaptateur : plus grand, il peut apprendre davantage, mais coûte plus et risque le sur-apprentissage.",
+        "**α** (alpha) règle l’intensité de la correction ; le rapport α / r est le facteur d’échelle.",
+        "On choisit **quelles couches** adapter : souvent les projections de l’attention (requêtes, valeurs…), parfois aussi les couches denses.",
+        "Après l’entraînement, on peut **fusionner** B·A dans W (aucun coût à l’inférence) ou garder l’adaptateur à part : un seul modèle de base peut alors servir plusieurs adaptateurs de quelques mégaoctets, un par client ou par tâche."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "**QLoRA** pousse l’économie plus loin : le modèle de base gelé est chargé **quantifié sur 4 bits**, et seuls les adaptateurs LoRA sont entraînés en précision normale. C’est ce qui permet d’affiner des modèles de plusieurs milliards de paramètres sur un seul GPU."
+    },
+    {
+      "type": "h",
+      "text": "Aligner sur des préférences : RLHF et DPO"
+    },
+    {
+      "type": "p",
+      "text": "Le SFT montre **une** bonne réponse. Mais souvent, il est plus facile de dire laquelle de **deux** réponses est la meilleure que d’écrire la réponse parfaite. Les méthodes de préférences apprennent à partir de triplets **(prompt, réponse préférée, réponse rejetée)**."
+    },
+    {
+      "type": "table",
+      "head": [
+        "Méthode",
+        "Principe",
+        "En pratique"
+      ],
+      "rows": [
+        [
+          "RLHF",
+          "On entraîne un **modèle de récompense** qui note les réponses à partir des préférences humaines, puis on optimise le LLM par apprentissage par renforcement (souvent PPO) pour maximiser cette note",
+          "Puissant mais lourd : plusieurs modèles en mémoire, réglages délicats"
+        ],
+        [
+          "DPO",
+          "On optimise **directement** le LLM sur les paires : augmenter la probabilité de la réponse préférée par rapport à la rejetée, sans modèle de récompense séparé",
+          "Plus simple et plus stable ; très courant pour les modèles ouverts"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "L’enchaînement classique est donc : **pré-entraînement** (connaissances et langue) → **SFT** (suivre des instructions, format) → **préférences** (utilité, ton, sécurité). Dans un projet d’entreprise, on s’arrête le plus souvent au SFT avec LoRA."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Essayer d’abord le prompt et le RAG ; affiner pour un comportement stable (format, style, tâche étroite) ou pour réduire coût et latence avec un petit modèle.",
+        "SFT : paires instruction → réponse, perte calculée sur la réponse ; la qualité des données compte plus que leur nombre.",
+        "LoRA gèle W et apprend B·A de rang r : moins de 1 % des paramètres, adaptateurs légers, fusion possible ; QLoRA charge la base en 4 bits.",
+        "Préférences : RLHF passe par un modèle de récompense, DPO apprend directement sur les paires préférée / rejetée.",
+        "Toujours comparer au modèle de départ sur un jeu de test mis de côté, et vérifier l’oubli catastrophique."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Une entreprise veut que son assistant connaisse ses procédures internes, mises à jour chaque semaine. Que faut-il essayer d’abord ?",
+      "options": [
+        "Un affinage complet chaque semaine",
+        "Le RAG sur la base des procédures",
+        "Un affinage LoRA chaque semaine",
+        "Augmenter la température"
+      ],
+      "answer": 1,
+      "why": "Des connaissances qui changent souvent se gèrent avec le RAG : on met la base à jour, sans réentraîner, et on peut citer la source."
+    },
+    {
+      "q": "Pendant le SFT, sur quels tokens calcule-t-on en général la perte ?",
+      "options": [
+        "Sur tous les tokens, prompt compris",
+        "Seulement sur les tokens de la réponse attendue",
+        "Seulement sur le dernier token",
+        "Sur aucun : on ne calcule pas de perte"
+      ],
+      "answer": 1,
+      "why": "On veut apprendre à produire la réponse, pas à recopier la question : les tokens du prompt sont masqués dans la perte."
+    },
+    {
+      "q": "Avec LoRA, combien de paramètres entraîne-t-on pour une matrice de 1024 × 1024 avec r = 8 ?",
+      "options": [
+        "1 048 576",
+        "8 192",
+        "16 384",
+        "8"
+      ],
+      "answer": 2,
+      "why": "A a r × k = 8 × 1024 paramètres et B a d × r = 1024 × 8 : 8 192 + 8 192 = 16 384, soit environ 1,6 % de la matrice."
+    },
+    {
+      "q": "Pourquoi la matrice B est-elle initialisée à zéro ?",
+      "options": [
+        "Pour économiser de la mémoire",
+        "Pour qu’au départ le modèle adapté donne exactement les mêmes sorties que le modèle d’origine",
+        "Pour empêcher le sur-apprentissage",
+        "Parce que A est déjà nulle"
+      ],
+      "answer": 1,
+      "why": "Avec B = 0, le terme B·A·x est nul : l’entraînement part du modèle d’origine et s’en écarte progressivement."
+    },
+    {
+      "q": "Qu’apporte QLoRA par rapport à LoRA ?",
+      "options": [
+        "Il n’a plus besoin de données",
+        "Il charge le modèle de base gelé quantifié sur 4 bits, ce qui réduit fortement la mémoire nécessaire",
+        "Il remplace le SFT par DPO",
+        "Il entraîne tous les paramètres"
+      ],
+      "answer": 1,
+      "why": "Les adaptateurs sont les mêmes ; c’est la base gelée qui est stockée en 4 bits."
+    },
+    {
+      "q": "Quelle est la différence principale entre RLHF et DPO ?",
+      "options": [
+        "DPO n’utilise pas de données de préférences",
+        "RLHF entraîne un modèle de récompense puis optimise par renforcement ; DPO optimise directement sur les paires préférée / rejetée",
+        "RLHF ne fonctionne qu’avec LoRA",
+        "DPO sert uniquement au pré-entraînement"
+      ],
+      "answer": 1,
+      "why": "Les deux partent de préférences ; DPO supprime le modèle de récompense et la boucle de renforcement, d’où sa simplicité."
+    },
+    {
+      "q": "Après un affinage, le modèle classe parfaitement les tickets mais ne sait plus répondre poliment en anglais. Comment s’appelle ce phénomène ?",
+      "options": [
+        "La dérive de concept",
+        "L’oubli catastrophique",
+        "L’hallucination",
+        "La fuite de données"
+      ],
+      "answer": 1,
+      "why": "En se spécialisant, le modèle a perdu une capacité générale. D’où l’intérêt d’évaluer aussi ce qu’on ne veut pas perdre, et de garder des données variées."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-lora",
+      "prompt": "Écris `nb_parametres_lora(d, k, r)`, qui renvoie le nombre de paramètres entraînés par LoRA pour une matrice W de taille d × k (A : r × k, B : d × r), puis `sortie_lora(W, A, B, x, alpha, r)`, qui renvoie `W·x + (alpha / r) · B·(A·x)`. La fonction `produit(M, v)` (matrice × vecteur) est fournie.",
+      "starter": "def produit(M, v):\n    \"\"\"Produit matrice × vecteur (M est une liste de lignes).\"\"\"\n    return [sum(m * x for m, x in zip(ligne, v)) for ligne in M]\n\n\ndef nb_parametres_lora(d, k, r):\n    \"\"\"Paramètres entraînables ajoutés par LoRA à une matrice W de taille d × k, avec le rang r.\"\"\"\n    return d * k\n\n\ndef sortie_lora(W, A, B, x, alpha, r):\n    \"\"\"Sortie de la couche adaptée : W·x + (alpha / r) · B·(A·x).\"\"\"\n    return produit(W, x)\n\n\nprint(nb_parametres_lora(4096, 4096, 8))\nprint(sortie_lora([[1, 0], [0, 1]], [[1, 1]], [[1], [2]], [2, 3], alpha=2, r=1))\n",
+      "solution": "def produit(M, v):\n    return [sum(m * x for m, x in zip(ligne, v)) for ligne in M]\n\n\ndef nb_parametres_lora(d, k, r):\n    # A est de taille r × k, B de taille d × r\n    return r * k + d * r\n\n\ndef sortie_lora(W, A, B, x, alpha, r):\n    base = produit(W, x)\n    delta = produit(B, produit(A, x))\n    echelle = alpha / r\n    return [b + echelle * dlt for b, dlt in zip(base, delta)]\n",
+      "tests": "assert nb_parametres_lora(4096, 4096, 8) == 65536, \"Pour une matrice 4096 × 4096 et r = 8 : A a 8 × 4096 paramètres, B 4096 × 8, soit 65 536 en tout.\"\nassert nb_parametres_lora(768, 3072, 4) == 15360, \"Matrice 768 × 3072, r = 4 : 4 × 3072 + 768 × 4 = 15 360.\"\nW = [[1, 0], [0, 1]]\nx = [2, 3]\nassert sortie_lora(W, [[1, 1]], [[0], [0]], x, alpha=8, r=1) == [2, 3], \"Au départ, B vaut zéro : la couche adaptée doit donner exactement W·x.\"\ny = sortie_lora(W, [[1, 1]], [[1], [2]], x, alpha=2, r=1)\nassert all(abs(a - b) < 1e-9 for a, b in zip(y, [12, 23])), \"A·x = [5], B·(A·x) = [5, 10], multiplié par alpha / r = 2 → [10, 20], plus W·x = [2, 3] → [12, 23].\"\ny2 = sortie_lora(W, [[1, 0], [0, 1]], [[1, 0], [0, 1]], x, alpha=1, r=2)\nassert all(abs(a - b) < 1e-9 for a, b in zip(y2, [3, 4.5])), \"Avec r = 2 et alpha = 1, l'échelle vaut 0,5 : [2, 3] + 0,5 × [2, 3] = [3, 4.5].\"\n",
+      "hint": "nb : r * k + d * r. Sortie : calcule produit(W, x), puis produit(B, produit(A, x)), multiplie ce second vecteur par alpha / r et additionne les deux composante par composante."
+    }
+  ],
+  "updatedAt": "2026-12-19"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "vocab-societe-politique",
+  "section": "vocabulaire",
+  "title": "Société et politique",
+  "level": "B1",
+  "topic": "Société",
+  "summary": "Les mots pour comprendre un article de presse ou un débat B1 : élections, lois, droits, impôts, sondages et engagement.",
+  "release": 15,
+  "createdAt": "2026-12-19",
+  "tags": ["Société", "Politique", "Médias"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Les textes de l'examen B1 parlent souvent de **société** : un sondage sur les jeunes, une nouvelle loi, une manifestation d'étudiants. Tu n'as pas besoin d'opinions politiques compliquées, mais de quelques mots-clés pour comprendre de quoi parle le texte."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Laut einer Umfrage** interessieren sich junge Leute wieder mehr für Politik.", "fr": "Selon un sondage, les jeunes s'intéressent de nouveau davantage à la politique." },
+        { "de": "Das neue Gesetz **gilt ab** dem 1. Januar.", "fr": "La nouvelle loi s'applique à partir du 1ᵉʳ janvier." },
+        { "de": "Viele Studierende **demonstrieren gegen** die hohen Mieten.", "fr": "Beaucoup d'étudiants manifestent contre les loyers élevés." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "***die Wahl*** veut dire « l'élection » **et** « le choix » : *Ich habe keine Wahl* (je n'ai pas le choix). De même, ***wählen*** = « voter, élire » ou « choisir » : *Sie wählt ein Gericht.* (Elle choisit un plat.)"
+    },
+    {
+      "type": "tip",
+      "text": "Faux ami : ***die Steuer*** (féminin) = l'impôt, la taxe ; ***das Steuer*** (neutre) = le volant. *Er sitzt am Steuer* = il est au volant. Et ***das Recht*** (le droit) n'est pas ***rechts*** (à droite) ; « avoir raison » se dit *recht haben* ou *Recht haben*."
+    },
+    {
+      "type": "tip",
+      "text": "Pour citer une source, retiens ***laut*** + datif (ou génitif) : *laut einer Studie, laut der Zeitung* (selon une étude, selon le journal). C'est très fréquent dans les articles."
+    }
+  ],
+  "vocab": [
+    { "de": "Gesellschaft", "fr": "la société", "article": "die", "plural": "Gesellschaften", "ex": { "de": "Unsere Gesellschaft wird immer älter.", "fr": "Notre société vieillit de plus en plus." } },
+    { "de": "Regierung", "fr": "le gouvernement", "article": "die", "plural": "Regierungen", "ex": { "de": "Die neue Regierung will mehr Wohnungen bauen.", "fr": "Le nouveau gouvernement veut construire plus de logements." } },
+    { "de": "Gesetz", "fr": "la loi", "article": "das", "plural": "Gesetze", "ex": { "de": "Das neue Gesetz gilt ab Januar.", "fr": "La nouvelle loi s'applique à partir de janvier." } },
+    { "de": "Wahl", "fr": "l'élection ; le choix", "article": "die", "plural": "Wahlen", "ex": { "de": "Die nächste Wahl ist im September.", "fr": "La prochaine élection a lieu en septembre." } },
+    { "de": "wählen", "fr": "voter, élire ; choisir", "ex": { "de": "Mit 18 darf man in Deutschland den Bundestag wählen.", "fr": "À 18 ans, on a le droit d'élire le Bundestag en Allemagne." } },
+    { "de": "Partei", "fr": "le parti (politique)", "article": "die", "plural": "Parteien", "ex": { "de": "Welche Partei hat die Wahl gewonnen?", "fr": "Quel parti a gagné l'élection ?" } },
+    { "de": "Bürger", "fr": "le citoyen", "article": "der", "plural": "Bürger", "ex": { "de": "Viele Bürger sind mit der Politik unzufrieden.", "fr": "Beaucoup de citoyens sont mécontents de la politique." } },
+    { "de": "Demokratie", "fr": "la démocratie", "article": "die", "plural": "Demokratien", "ex": { "de": "In einer Demokratie darf jeder seine Meinung sagen.", "fr": "Dans une démocratie, chacun a le droit de dire son opinion." } },
+    { "de": "Recht", "fr": "le droit", "article": "das", "plural": "Rechte", "ex": { "de": "Jeder Mensch hat das Recht auf Bildung.", "fr": "Tout être humain a droit à l'éducation." } },
+    { "de": "Steuer", "fr": "l'impôt, la taxe", "article": "die", "plural": "Steuern", "ex": { "de": "Die Steuer auf Zigaretten steigt im nächsten Jahr.", "fr": "La taxe sur les cigarettes augmente l'année prochaine." } },
+    { "de": "Arbeitslosigkeit", "fr": "le chômage", "article": "die", "plural": "-", "ex": { "de": "Die Arbeitslosigkeit ist in diesem Jahr leicht gesunken.", "fr": "Le chômage a légèrement baissé cette année." } },
+    { "de": "Gleichberechtigung", "fr": "l'égalité des droits", "article": "die", "plural": "-", "ex": { "de": "Die Gleichberechtigung von Frauen und Männern steht im Grundgesetz.", "fr": "L'égalité des droits entre les femmes et les hommes est inscrite dans la Loi fondamentale." } },
+    { "de": "Umfrage", "fr": "le sondage, l'enquête", "article": "die", "plural": "Umfragen", "ex": { "de": "Laut einer Umfrage lesen junge Leute kaum noch Zeitung.", "fr": "Selon un sondage, les jeunes ne lisent presque plus le journal." } },
+    { "de": "demonstrieren", "fr": "manifester", "ex": { "de": "Am Samstag demonstrieren Tausende für mehr Klimaschutz.", "fr": "Samedi, des milliers de personnes manifestent pour davantage de protection du climat." } },
+    { "de": "ehrenamtlich", "fr": "bénévole, bénévolement", "ex": { "de": "Meine Schwester arbeitet ehrenamtlich in einem Tierheim.", "fr": "Ma sœur travaille bénévolement dans un refuge pour animaux." } },
+    { "de": "Meinungsfreiheit", "fr": "la liberté d'expression", "article": "die", "plural": "-", "ex": { "de": "Die Meinungsfreiheit ist ein wichtiges Grundrecht.", "fr": "La liberté d'expression est un droit fondamental important." } }
+  ]
+}

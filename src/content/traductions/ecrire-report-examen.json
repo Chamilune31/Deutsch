@@ -1,0 +1,20 @@
+{
+ "fragments": {
+  "Sehr geehrter Herr Professor Hartmann,": "Monsieur le Professeur,",
+  "Sehr geehrte Frau Professorin Weber,": "Madame la Professeure,",
+  "Ich bin Studentin in Ihrem Marketingkurs und wende mich mit einer Bitte an Sie.": "Je suis étudiante dans votre cours de marketing et je m'adresse à vous pour vous faire une demande.",
+  "Leider kann ich an der Prüfung am 20. Januar nicht teilnehmen, weil …": "Malheureusement, je ne peux pas passer l'examen du 20 janvier, parce que…",
+  "Wäre es möglich, die Prüfung zu verschieben?": "Serait-il possible de reporter l'examen ?",
+  "Könnten Sie mir bitte mitteilen, ob …?": "Pourriez-vous m'indiquer si… ?",
+  "Vielen Dank im Voraus für Ihr Verständnis. Mit freundlichen Grüßen": "Merci d'avance pour votre compréhension. Cordialement",
+  "Wäre es möglich, …?": "Serait-il possible de… ?",
+  "Könnten Sie mir bitte …?": "Pourriez-vous me… ?",
+  "Ich würde gern …": "J'aimerais…",
+  "Sehr geehrter Herr Hartmann, ich schreibe Ihnen, weil …": "Monsieur, je vous écris parce que…",
+  "Sie, Ihnen, Ihr": "vous (sujet / complément), votre",
+  "an einer Prüfung teilnehmen": "passer un examen",
+  "eine Prüfung machen": "passer un examen",
+  "bestehen": "réussir (un examen)"
+ },
+ "sans": []
+}
