@@ -1,0 +1,387 @@
+{
+  "id": "cours-brayan-passif-poste",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "Le passif présent à la poste : Das Paket wird gepackt",
+  "topic": "Passif",
+  "tags": ["Passif", "Poste", "Participe passé"],
+  "summary": "Former le passif présent avec werden + participe, transformer une phrase avec man, et le vocabulaire de la poste (Paket, Briefkasten, Absender, Porto…).",
+  "source": "Notes et support Brayan (5.2 Passiv Präsens, Übungen 1 und 2), reçus le 20/12/2026",
+  "createdAt": "2026-12-20",
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Au **passif**, on s'intéresse à **ce qui est fait** (l'action), pas à la personne qui le fait. À la poste, peu importe qui pèse le colis : *Das Paket **wird gewogen*** (le colis est pesé). Tu as déjà vu le passif à tous les temps avec Logan ; Brayan se concentre ici sur le **présent**, le plus fréquent."
+    },
+    {
+      "type": "h",
+      "text": "La formule : werden (position 2) + participe (à la fin)"
+    },
+    {
+      "type": "table",
+      "head": ["Sujet", "werden (pos. 2)", "Milieu de phrase", "Participe (fin)"],
+      "rows": [
+        ["Das Päckchen", "**wird**", "mit Geschenkpapier", "**beklebt**."],
+        ["Die Geschenke", "**werden**", "in den Karton", "**gelegt**."]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "*werden* se conjugue : *ich **werde**, du **wirst**, er/sie/es **wird**, wir **werden**, ihr **werdet**, sie/Sie **werden***.",
+        "Au passif, on emploie presque toujours ***wird*** (un sujet au singulier) ou ***werden*** (un sujet au pluriel).",
+        "Le participe passé ne change jamais et va **tout à la fin** de la phrase."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "De l'actif avec man au passif"
+    },
+    {
+      "type": "list",
+      "items": [
+        "1. Le **complément à l'accusatif** devient le **sujet** (au nominatif) : *Man bringt **den** Brief* → ***Der** Brief wird …*",
+        "2. ***man*** disparaît.",
+        "3. *werden* s'accorde avec le nouveau sujet : *das Paket* → ***wird*** ; *die Päckchen* → ***werden***.",
+        "4. Le verbe de départ devient un **participe**, à la fin : *bringt* → ***gebracht***."
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Man packt das Paket. → Das Paket **wird gepackt**.", "fr": "On fait le colis. → Le colis est fait." },
+        { "de": "Man bringt den Brief zur Post. → **Der** Brief **wird** zur Post **gebracht**.", "fr": "On apporte la lettre à la poste. → La lettre est apportée à la poste." },
+        { "de": "Man transportiert die Päckchen mit dem LKW. → Die Päckchen **werden** mit dem LKW **transportiert**.", "fr": "On transporte les petits colis en camion. → Les petits colis sont transportés en camion." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Attention au piège ***den* → *der*** : au masculin, l'article change, car le complément devient sujet. *Man wirft **den** Brief ein* → ***Der** Brief wird eingeworfen.* Au féminin, au neutre et au pluriel, l'article reste le même (*die, das, die*)."
+    },
+    {
+      "type": "tip",
+      "text": "Quand la phrase commence par un autre mot (*Zuerst, Dann, Im November, Nach zwei Tagen…*), *wird / werden* reste en **position 2** et le sujet passe juste après : *Im November **werden** in Deutschland fleißig Päckchen gepackt.* Et ne confonds pas avec ***werden* + adjectif** = « devenir » : *Das Paket **wird schwer*** (le colis devient lourd)."
+    },
+    {
+      "type": "h",
+      "text": "Les participes du cours"
+    },
+    {
+      "type": "table",
+      "head": ["Infinitif", "Participe", "Sens"],
+      "rows": [
+        ["packen", "gepackt", "emballer, faire (un colis)"],
+        ["legen", "gelegt", "mettre, poser (à plat)"],
+        ["aufkleben", "auf**ge**klebt", "coller (dessus)"],
+        ["ankreuzen", "an**ge**kreuzt", "cocher"],
+        ["bekleben", "beklebt", "recouvrir (en collant)"],
+        ["verschicken", "verschickt", "envoyer, expédier"],
+        ["verteilen", "verteilt", "distribuer"],
+        ["transportieren", "transportiert", "transporter"],
+        ["wiegen", "gewogen", "peser"],
+        ["werfen", "geworfen", "jeter, lancer"],
+        ["verschließen", "verschlossen", "fermer (solidement)"],
+        ["bringen", "gebracht", "apporter"],
+        ["schreiben", "geschrieben", "écrire"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Trois règles pour le participe : verbe **séparable** → *ge-* entre la particule et le verbe (*auf**ge**klebt*) ; préfixe ***be-, ver-*** → **pas** de *ge-* (*beklebt, verschickt*) ; verbe en ***-ieren*** → pas de *ge-* non plus (*transportiert*)."
+    },
+    {
+      "type": "h",
+      "text": "À corriger et à compléter dans tes notes"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**« gelegen => mettre / placer »** : attention, le tableau de Brayan dit ***gelegt***. *legen* (mettre, poser à plat) → ***gelegt***. ***gelegen*** est le participe de *liegen* (être posé, se trouver) : *Das Buch **hat** auf dem Tisch **gelegen*** = le livre était sur la table.",
+        "**« bekleben => coller »** : plus précisément « **recouvrir** en collant » : *den Karton mit Geschenkpapier bekleben* = recouvrir le carton de papier cadeau. Pour « coller **sur** », on dit *aufkleben* (*das Etikett aufkleben*), et « coller » tout court, *kleben*.",
+        "**« Briefkasten »** : ***der** Briefkasten, die Brief**kästen*** = la boîte aux lettres. On dit *einen Brief **in den** Briefkasten werfen* (accusatif : direction) ou simplement *einen Brief einwerfen*."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Le contexte des exercices : chaque automne, des familles allemandes remplissent des **boîtes à chaussures** (*Schuhkartons*) de cadeaux, que des associations envoient à des enfants en Europe de l'Est pour Noël. Et *Tatort* est la série policière la plus célèbre de la télévision allemande, diffusée le dimanche soir."
+    },
+    {
+      "type": "h",
+      "text": "Corrigé des exercices du support"
+    },
+    {
+      "type": "table",
+      "head": ["Übung 1", "Réponse"],
+      "rows": [
+        ["a) aufkleben", "Dann **wird** das Etikett mit dem Empfänger **aufgeklebt**."],
+        ["b) ankreuzen", "Geschlecht und Alter des Kindes **werden** auf dem Etikett **angekreuzt**."],
+        ["c) packen", "Im November **werden** in Deutschland fleißig Päckchen **gepackt**."],
+        ["d) wiegen / bezahlen", "Das Paket **wird** am Schalter **gewogen** und das Porto **wird bezahlt**."],
+        ["e) werfen", "Der Brief **wird** in den Briefkasten **geworfen**."],
+        ["f) verschicken", "Im Dezember **werden** die Geschenke an Kinder in Osteuropa **verschickt**."],
+        ["g) verschließen", "Zuletzt **wird** der Karton mit Gummibändern **verschlossen**."],
+        ["h) bringen", "Nach zwei Tagen **wird** das Paket zum Empfänger **gebracht**."]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "En b), il y a **deux** sujets (*Geschlecht und Alter*) : donc pluriel, ***werden***. En c), *Päckchen* est un pluriel (même forme qu'au singulier) : ***werden***. En d), chaque partie de la phrase a son propre *wird*."
+    },
+    {
+      "type": "table",
+      "head": ["Übung 2", "Réponse"],
+      "rows": [
+        ["a) Man schreibt Absender und Empfänger auf das Paket.", "Absender und Empfänger **werden** auf das Paket **geschrieben**."],
+        ["b) Man bringt den Brief zur Post.", "**Der** Brief **wird** zur Post **gebracht**."],
+        ["c) Man transportiert die Päckchen mit dem LKW.", "Die Päckchen **werden** mit dem LKW **transportiert**."],
+        ["d) Man verteilt tausende Geschenke an die Kinder.", "Tausende Geschenke **werden** an die Kinder **verteilt**."],
+        ["e) Man kauft am Schalter eine Briefmarke.", "Am Schalter **wird** eine Briefmarke **gekauft**. / Eine Briefmarke **wird** am Schalter **gekauft**."],
+        ["f) Man dreht heute drei Tatort-Folgen pro Monat.", "Heute **werden** drei Tatort-Folgen pro Monat **gedreht**."]
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "aufkleben",
+      "fr": "coller (sur quelque chose)",
+      "kinds": ["regulier", "separable"],
+      "aux": "haben",
+      "partizip": "aufgeklebt",
+      "sep": "auf",
+      "praesens": ["klebe", "klebst", "klebt", "kleben", "klebt", "kleben"],
+      "praeteritum": ["klebte", "klebtest", "klebte", "klebten", "klebtet", "klebten"],
+      "example": { "de": "Vergiss nicht, die Briefmarke aufzukleben!", "fr": "N'oublie pas de coller le timbre !" },
+      "note": "Passif : Das Etikett wird aufgeklebt.",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [klebe] die Briefmarke oben rechts [auf].", "fr": "Je colle le timbre en haut à droite." },
+        { "t": "perfekt", "de": "[Hast] du das Etikett schon [aufgeklebt]?", "fr": "Tu as déjà collé l'étiquette ?" }
+      ]
+    },
+    {
+      "inf": "wiegen",
+      "fr": "peser",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "gewogen",
+      "praesens": ["wiege", "wiegst", "wiegt", "wiegen", "wiegt", "wiegen"],
+      "praeteritum": ["wog", "wogst", "wog", "wogen", "wogt", "wogen"],
+      "example": { "de": "Das Paket wiegt drei Kilo.", "fr": "Le colis pèse trois kilos." },
+      "note": "Famille ie – o – o. Passif : Das Paket wird gewogen.",
+      "ctx": [
+        { "t": "praesens", "de": "Die Mitarbeiterin [wiegt] das Paket am Schalter.", "fr": "L'employée pèse le colis au guichet." },
+        { "t": "perfekt", "de": "Ich [habe] meinen Koffer vor dem Flug [gewogen].", "fr": "J'ai pesé ma valise avant le vol." }
+      ]
+    },
+    {
+      "inf": "werfen",
+      "fr": "jeter, lancer",
+      "kinds": ["fort"],
+      "aux": "haben",
+      "partizip": "geworfen",
+      "praesens": ["werfe", "wirfst", "wirft", "werfen", "werft", "werfen"],
+      "praeteritum": ["warf", "warfst", "warf", "warfen", "warft", "warfen"],
+      "example": { "de": "Er wirft den Brief in den Briefkasten.", "fr": "Il met la lettre dans la boîte aux lettres." },
+      "note": "e → i au présent (du wirfst, er wirft). Passif : Der Brief wird in den Briefkasten geworfen.",
+      "ctx": [
+        { "t": "praesens", "de": "[Wirfst] du den Brief bitte in den Briefkasten?", "fr": "Tu peux mettre la lettre dans la boîte aux lettres, s'il te plaît ?" },
+        { "t": "praeteritum", "de": "Das Kind [warf] den Ball über den Zaun.", "fr": "L'enfant a lancé le ballon par-dessus la clôture." }
+      ]
+    },
+    {
+      "inf": "verschicken",
+      "fr": "envoyer, expédier",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "verschickt",
+      "praesens": ["verschicke", "verschickst", "verschickt", "verschicken", "verschickt", "verschicken"],
+      "praeteritum": ["verschickte", "verschicktest", "verschickte", "verschickten", "verschicktet", "verschickten"],
+      "example": { "de": "Wir verschicken die Einladungen per Post.", "fr": "Nous envoyons les invitations par la poste." },
+      "note": "Préfixe ver- : pas de ge- au participe. Passif : Die Geschenke werden verschickt.",
+      "ctx": [
+        { "t": "praesens", "de": "Die Firma [verschickt] jeden Tag Hunderte Pakete.", "fr": "L'entreprise expédie des centaines de colis chaque jour." },
+        { "t": "perfekt", "de": "Der Shop [hat] meine Bestellung gestern [verschickt].", "fr": "La boutique a expédié ma commande hier." }
+      ]
+    },
+    {
+      "inf": "legen",
+      "fr": "mettre, poser (à plat)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "gelegt",
+      "praesens": ["lege", "legst", "legt", "legen", "legt", "legen"],
+      "praeteritum": ["legte", "legtest", "legte", "legten", "legtet", "legten"],
+      "example": { "de": "Ich lege die Geschenke in den Karton.", "fr": "Je mets les cadeaux dans le carton." },
+      "note": "legen (wohin? + accusatif) → gelegt. À ne pas confondre avec liegen (wo? + datif, être posé) → gelegen.",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [lege] die Schokolade ganz oben in den Karton.", "fr": "Je mets le chocolat tout en haut dans le carton." },
+        { "t": "perfekt", "de": "Wohin [hast] du meine Schlüssel [gelegt]?", "fr": "Où as-tu mis mes clés ?" }
+      ]
+    }
+  ],
+  "vocab": [
+    { "de": "Paket", "fr": "le colis", "article": "das", "plural": "Pakete", "ex": { "de": "Das Paket ist für meine Schwester.", "fr": "Le colis est pour ma sœur." } },
+    { "de": "Päckchen", "fr": "le petit colis", "article": "das", "plural": "Päckchen", "ex": { "de": "Ein Päckchen darf höchstens zwei Kilo wiegen.", "fr": "Un petit colis peut peser deux kilos au maximum." } },
+    { "de": "Brief", "fr": "la lettre", "article": "der", "plural": "Briefe", "ex": { "de": "Ich schreibe meiner Oma einen Brief.", "fr": "J'écris une lettre à ma grand-mère." } },
+    { "de": "Briefkasten", "fr": "la boîte aux lettres", "article": "der", "plural": "Briefkästen", "ex": { "de": "Der gelbe Briefkasten steht vor der Post.", "fr": "La boîte aux lettres jaune est devant la poste." } },
+    { "de": "Briefmarke", "fr": "le timbre", "article": "die", "plural": "Briefmarken", "ex": { "de": "Ich brauche eine Briefmarke für Frankreich.", "fr": "J'ai besoin d'un timbre pour la France." } },
+    { "de": "Absender", "fr": "l'expéditeur", "article": "der", "plural": "Absender", "ex": { "de": "Der Absender steht oben links.", "fr": "L'expéditeur est indiqué en haut à gauche." } },
+    { "de": "Empfänger", "fr": "le destinataire", "article": "der", "plural": "Empfänger", "ex": { "de": "Der Empfänger war leider nicht zu Hause.", "fr": "Le destinataire n'était malheureusement pas chez lui." } },
+    { "de": "Etikett", "fr": "l'étiquette", "article": "das", "plural": "Etiketten", "ex": { "de": "Auf dem Etikett steht die Adresse.", "fr": "L'adresse est écrite sur l'étiquette." } },
+    { "de": "Porto", "fr": "le tarif d'affranchissement, le port", "article": "das", "plural": "Portos", "ex": { "de": "Wie viel kostet das Porto nach Spanien?", "fr": "Combien coûte l'affranchissement pour l'Espagne ?" } },
+    { "de": "Schalter", "fr": "le guichet", "article": "der", "plural": "Schalter", "ex": { "de": "Am Schalter muss man oft lange warten.", "fr": "Au guichet, il faut souvent attendre longtemps." } },
+    { "de": "Geschenkpapier", "fr": "le papier cadeau", "article": "das", "plural": "-", "ex": { "de": "Hast du noch Geschenkpapier?", "fr": "Tu as encore du papier cadeau ?" } },
+    { "de": "Schuhkarton", "fr": "la boîte à chaussures", "article": "der", "plural": "Schuhkartons", "ex": { "de": "Die Kinder bekommen einen Schuhkarton voller Geschenke.", "fr": "Les enfants reçoivent une boîte à chaussures remplie de cadeaux." } },
+    { "de": "Gummiband", "fr": "l'élastique", "article": "das", "plural": "Gummibänder", "ex": { "de": "Ein Gummiband hält den Deckel fest.", "fr": "Un élastique maintient le couvercle." } }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Die Briefe ___ jeden Morgen abgeholt.",
+      "options": ["wird", "werden", "wirst"],
+      "answer": 1,
+      "why": "Le sujet *die Briefe* est au pluriel → ***werden***. *wird* est pour un sujet au singulier, *wirst* pour *du*."
+    },
+    {
+      "type": "gap",
+      "q": "Das Paket ___ am Schalter gewogen.",
+      "answers": ["wird"],
+      "hint": "werden, 3ᵉ personne du singulier",
+      "why": "*das Paket* = *es* → ***wird***, en position 2. Le participe *gewogen* est à la fin."
+    },
+    {
+      "type": "cloze",
+      "text": "Die Briefmarke [wird] auf den Umschlag [geklebt].",
+      "hint": "werden + participe de kleben (coller)",
+      "why": "Sujet singulier → ***wird*** ; *kleben* est régulier → ***geklebt***, à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Dann wird das Etikett mit dem Empfänger ___.",
+      "options": ["aufgeklebt", "geaufklebt", "aufklebt"],
+      "answer": 0,
+      "why": "*aufkleben* est séparable : le *ge-* se place **entre** la particule et le verbe → ***aufgeklebt***."
+    },
+    {
+      "type": "mcq",
+      "q": "Man bringt den Brief zur Post. → ?",
+      "options": ["Den Brief wird zur Post gebracht.", "Der Brief wird zur Post gebracht.", "Der Brief werden zur Post gebracht."],
+      "answer": 1,
+      "why": "Le complément *den Brief* devient sujet, donc nominatif : ***der** Brief*. Sujet singulier → ***wird***."
+    },
+    {
+      "type": "cloze",
+      "text": "Geschlecht und Alter des Kindes [werden] auf dem Etikett [angekreuzt].",
+      "hint": "ankreuzen ; attention, deux sujets",
+      "why": "Deux sujets reliés par *und* = pluriel → ***werden***. *ankreuzen* est séparable → ***angekreuzt***."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "La lettre est jetée dans la boîte aux lettres.",
+      "answers": ["Der Brief wird in den Briefkasten geworfen.", "Der Brief wird in den Briefkasten eingeworfen."],
+      "why": "Passif présent : ***wird** … **geworfen***. *in den Briefkasten* : accusatif, car il y a un mouvement (*wohin?*)."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Im Dezember werden die Geschenke verschickt.", "Die Geschenke werden im Dezember verschickt."],
+      "why": "*werden* reste en position 2, même quand *Im Dezember* ouvre la phrase ; le participe *verschickt* va à la fin."
+    },
+    {
+      "type": "match",
+      "q": "Associe l'infinitif et son participe",
+      "pairs": [["bekleben", "beklebt"], ["verschließen", "verschlossen"], ["wiegen", "gewogen"], ["bringen", "gebracht"]],
+      "why": "*be-* et *ver-* : pas de *ge-* (*beklebt, verschlossen*). *wiegen* et *bringen* ont un participe irrégulier : *gewogen, gebracht*."
+    },
+    {
+      "type": "gap",
+      "q": "Die Geschenke ___ in den Karton gelegt.",
+      "answers": ["werden"],
+      "hint": "die Geschenke = pluriel",
+      "why": "Sujet au pluriel → ***werden***. Et c'est bien ***gelegt*** (de *legen*, mettre), pas *gelegen*."
+    }
+  ],
+  "exam": [
+    {
+      "type": "cloze",
+      "text": "Man öffnet das Paket. → Das Paket [wird] [geöffnet].",
+      "hint": "passif présent de öffnen",
+      "why": "*das Paket* reste *das Paket* (neutre : même forme à l'accusatif et au nominatif). ***wird*** + ***geöffnet***."
+    },
+    {
+      "type": "cloze",
+      "text": "Man verteilt die Geschenke an die Kinder. → Die Geschenke [werden] an die Kinder [verteilt].",
+      "hint": "verteilen ; sujet au pluriel",
+      "why": "Pluriel → ***werden***. *verteilen* commence par *ver-* : pas de *ge-* → ***verteilt***."
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz ist im Passiv?",
+      "options": ["Das Paket wird schwer.", "Das Paket wird gewogen.", "Das Paket wiegt zwei Kilo."],
+      "answer": 1,
+      "why": "Passif = *werden* + **participe** : *wird gewogen* (est pesé). *wird schwer* = *werden* + adjectif = « devient lourd »."
+    },
+    {
+      "type": "gap",
+      "q": "Zuletzt ___ der Karton mit Gummibändern verschlossen.",
+      "answers": ["wird"],
+      "hint": "der Karton = singulier",
+      "why": "*Zuletzt* occupe la position 1, ***wird*** vient en position 2, puis le sujet *der Karton*."
+    },
+    {
+      "type": "mcq",
+      "q": "Der Karton wird mit Gummibändern ___.",
+      "options": ["verschließt", "verschlossen", "verschlosst"],
+      "answer": 1,
+      "why": "Participe de *verschließen* : ***verschlossen*** (verbe fort, ß → ss après la voyelle courte, pas de *ge-*)."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Les colis sont transportés en camion.",
+      "answers": ["Die Pakete werden mit dem LKW transportiert.", "Die Päckchen werden mit dem LKW transportiert.", "Die Pakete werden mit dem Lastwagen transportiert.", "Die Päckchen werden mit dem Lastwagen transportiert."],
+      "why": "Sujet pluriel → ***werden*** ; *transportieren* (en *-ieren*) → ***transportiert***, sans *ge-*. « en camion » = *mit dem LKW*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Am Schalter wird eine Briefmarke gekauft.", "Eine Briefmarke wird am Schalter gekauft."],
+      "why": "Corrigé de l'exercice 2 e : *eine Briefmarke* est féminin, l'article ne change pas. ***wird*** en position 2, ***gekauft*** à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Das Paket wird gewogen und das Porto ___ bezahlt.",
+      "options": ["werden", "wird", "wirst"],
+      "answer": 1,
+      "why": "Deuxième proposition, deuxième sujet (*das Porto*, singulier) : il lui faut son propre ***wird***."
+    },
+    {
+      "type": "cloze",
+      "text": "Nach zwei Tagen [wird] das Paket zum Empfänger [gebracht].",
+      "hint": "bringen",
+      "why": "***wird*** en position 2. *bringen* a un participe irrégulier : ***gebracht***."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich habe das Buch auf den Tisch ___.",
+      "options": ["gelegen", "gelegt", "geliegt"],
+      "answer": 1,
+      "why": "*legen* (mettre, poser) → ***gelegt***. *gelegen* vient de *liegen* (être posé) : *Das Buch hat auf dem Tisch gelegen.*"
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "La boîte à chaussures est recouverte de papier cadeau.",
+      "answers": ["Der Schuhkarton wird mit Geschenkpapier beklebt.", "Der Schuhkarton ist mit Geschenkpapier beklebt."],
+      "why": "*bekleben mit* = recouvrir (en collant) de. ***wird beklebt*** = on est en train de le faire ; *ist beklebt* = c'est fait (passif d'état, vu avec Logan)."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie heißt die Person, die das Paket bekommt?",
+      "options": ["der Absender", "der Empfänger", "der Schalter"],
+      "answer": 1,
+      "why": "*der Empfänger* (de *empfangen*, recevoir) = le destinataire. *der Absender* = l'expéditeur, *der Schalter* = le guichet."
+    }
+  ]
+}
