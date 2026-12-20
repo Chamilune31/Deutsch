@@ -1,0 +1,369 @@
+{
+  "id": "cours-brayan-konjunktiv-conseils",
+  "section": "cours",
+  "teacher": "brayan",
+  "level": "A2",
+  "title": "Conseiller et proposer : du solltest, wir könnten, montags, zwischen",
+  "topic": "Konjunktiv II",
+  "tags": ["Konjunktiv II", "Adverbes de temps", "Prépositions de temps", "Santé"],
+  "summary": "Donner un conseil avec sollte et faire une proposition avec könnte, dire « tous les lundis » avec montags, situer dans le temps avec zwischen + datif, et dire « avoir l'habitude » sans calque du français.",
+  "source": "Notes et support Brayan (Modul 3 — A2.1, 3.1 Konjunktiv II, zwischen & temporale Adverbien), reçus le 20/12/2026",
+  "createdAt": "2026-12-20",
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Le **Konjunktiv II** correspond au **conditionnel** français. Avec deux verbes de modalité, il sert à parler poliment : ***könnte*** (pourrais) pour une **proposition** (*Vorschlag*), ***sollte*** (devrais) pour un **conseil** (*Ratschlag*). Comme avec tous les modaux, le verbe conjugué est en **position 2** et l'infinitif **à la fin**."
+    },
+    {
+      "type": "table",
+      "head": ["Pronom", "können → proposition", "sollen → conseil", "Exemple"],
+      "rows": [
+        ["ich", "könnt**e**", "sollt**e**", "Ich **könnte** öfter Rad fahren."],
+        ["du", "könnt**est**", "sollt**est**", "Du **solltest** mehr Wasser trinken."],
+        ["er / sie / es", "könnt**e**", "sollt**e**", "Er **sollte** regelmäßig trainieren."],
+        ["wir", "könnt**en**", "sollt**en**", "Wir **könnten** montags joggen gehen."],
+        ["ihr", "könnt**et**", "sollt**et**", "Ihr **solltet** nicht so spät essen."],
+        ["sie / Sie", "könnt**en**", "sollt**en**", "Sie **sollten** Pausen machen."]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Le **Umlaut** change tout : *ich **konnte*** = je pouvais (passé) ; *ich **könnte*** = je pourrais (conditionnel). Pour *sollen*, la forme est la même qu'au Präteritum (*sollte*) : c'est le contexte qui indique le conseil."
+    },
+    {
+      "type": "tip",
+      "text": "***sollte*** ≠ ***soll*** : *Du **solltest** mehr schlafen* = c'est mon conseil (« tu devrais ») ; *Du **sollst** um acht da sein* = quelqu'un l'a demandé (« tu dois, on t'a dit de »). Et avec deux infinitifs, les deux vont à la fin : *Wir könnten montags **joggen gehen**.*"
+    },
+    {
+      "type": "h",
+      "text": "Tous les lundis : montags, abends…"
+    },
+    {
+      "type": "table",
+      "head": ["jeden … / jede …", "adverbe en -s"],
+      "rows": [
+        ["jeden Montag", "montags"],
+        ["jeden Dienstag", "dienstags"],
+        ["jeden Mittwoch", "mittwochs"],
+        ["jeden Morgen", "morgens"],
+        ["jeden Vormittag", "vormittags"],
+        ["jeden Mittag", "mittags"],
+        ["jeden Abend", "abends"],
+        ["jede Nacht", "nachts"]
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        "L'adverbe s'écrit **en minuscule** : *Ich gehe **m**ontags zum Yoga.* Seulement en début de phrase, il prend une majuscule : ***M**ontags gehe ich zum Yoga.*",
+        "*die Nacht* est féminin, mais l'adverbe est quand même ***nachts***.",
+        "***am** Montag* = ce lundi-là (une fois) ; ***montags*** = tous les lundis (habitude). C'est la différence entre « lundi » et « le lundi » en français."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "zwischen + datif : entre deux moments"
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Der Bus kommt **zwischen** 7:00 und 7:15 Uhr.", "fr": "Le bus passe entre 7 h et 7 h 15." },
+        { "de": "**Zwischen** 20 Uhr und 6 Uhr sollten Sie nichts mehr essen.", "fr": "Entre 20 h et 6 h, vous ne devriez plus rien manger." },
+        { "de": "**Zwischen den** Kursen habe ich eine Stunde Pause.", "fr": "Entre les cours, j'ai une heure de pause." },
+        { "de": "**Zwischen dem** 24. und **dem** 26. Dezember ist die Bibliothek geschlossen.", "fr": "Entre le 24 et le 26 décembre, la bibliothèque est fermée." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Avec les heures, on ne voit pas le datif. Il apparaît avec un article : *zwischen **den** Kursen, zwischen **dem** 24. und **dem** 26.* Pour une durée complète (un cours, des horaires d'ouverture), on dit aussi souvent *von … bis* : *Mein Kurs ist **von** 18 **bis** 19:30 Uhr.*"
+    },
+    {
+      "type": "h",
+      "text": "À corriger et à compléter dans tes notes"
+    },
+    {
+      "type": "list",
+      "items": [
+        "***Ich habe nicht genug gegessen.*** Parfait : « je n'ai pas assez mangé ». *genug* se place juste avant le participe.",
+        "*Ich habe wenig gegessen, weil ich ~~nicht die Gewohnheit habe~~, viel zu essen.* La structure avec *weil* est juste (verbe à la fin), mais « avoir l'habitude de » ne se traduit pas mot à mot. On dit : *…, weil ich **es nicht gewohnt bin**, viel zu essen* ou, plus simple, *…, weil ich **normalerweise nicht viel esse***.",
+        "Orthographe : ***die Gewohnheit*** (l'habitude) et ***gewohnt sein*** (avoir l'habitude) s'écrivent **sans** Umlaut. Le *ö* apparaît dans ***sich gewöhnen an*** (+ acc.) = s'habituer à : *Ich gewöhne mich langsam an das deutsche Essen.*"
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*die Gewohnheit* existe bien, mais plutôt avec un adjectif : *Das ist **eine gute / schlechte Gewohnheit**.* Pour dire « je n'ai pas l'habitude de… », pense toujours ***Ich bin es nicht gewohnt, … zu …***."
+    },
+    {
+      "type": "p",
+      "text": "Ta phrase rejoint la partie 3.2 du support, ***weil*** et ***deshalb*** : *weil* envoie le verbe **à la fin** (*…, weil ich normalerweise nicht viel **esse***), *deshalb* est suivi du verbe **tout de suite** (*Ich esse normalerweise nicht viel, deshalb **habe** ich wenig gegessen*). Tu retrouveras le détail dans la leçon de grammaire sur les connecteurs."
+    },
+    {
+      "type": "h",
+      "text": "Corrigé des exercices du support"
+    },
+    {
+      "type": "table",
+      "head": ["Übung 1", "Réponse"],
+      "rows": [
+        ["a) montags und mittwochs – wir – joggen gehen (können)", "Montags und mittwochs **könnten** wir joggen **gehen**."],
+        ["b) du – jeden Tag – 30 Minuten Sport machen (sollen)", "Du **solltest** jeden Tag 30 Minuten Sport **machen**."],
+        ["c) dienstags – wir – ins Schwimmbad gehen (können)", "Dienstags **könnten** wir ins Schwimmbad **gehen**."],
+        ["d) Sie – auf gesunde Ernährung achten (sollen)", "Sie **sollten** auf gesunde Ernährung **achten**."],
+        ["e) ihr – am Wochenende – gemeinsam rudern (können)", "Ihr **könntet** am Wochenende gemeinsam **rudern**."],
+        ["f) er – keine Diätgetränke kaufen (sollen)", "Er **sollte** keine Diätgetränke **kaufen**."]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "En a) et c), si l'adverbe ouvre la phrase, le verbe vient juste après et le sujet *wir* passe derrière. On peut aussi commencer par le sujet : *Wir könnten montags und mittwochs joggen gehen.*"
+    },
+    {
+      "type": "table",
+      "head": ["Übung 2", "Réponse"],
+      "rows": [
+        ["a) Herr Peters isst jeden Abend nur Salat.", "Herr Peters isst **abends** nur Salat."],
+        ["b) Wir treffen uns jeden Donnerstag zum Lauftreff.", "Wir treffen uns **donnerstags** zum Lauftreff."],
+        ["c) Amelie trainiert jeden Morgen um sieben Uhr.", "Amelie trainiert **morgens** um sieben Uhr."],
+        ["d) … 20 Uhr und 6 Uhr sollten Sie nichts mehr essen.", "**Zwischen** 20 Uhr und 6 Uhr sollten Sie nichts mehr essen."],
+        ["e) Mein Kurs findet … 18:00 und 19:30 Uhr statt.", "Mein Kurs findet **zwischen** 18:00 und 19:30 Uhr statt."],
+        ["f) Jeden Freitag spiele ich mit Freunden Badminton.", "**Freitags** spiele ich mit Freunden Badminton."]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "En f), *Freitags* prend une majuscule uniquement parce qu'il est en début de phrase."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "achten",
+      "fr": "faire attention à (auf + acc.)",
+      "kinds": ["regulier"],
+      "aux": "haben",
+      "partizip": "geachtet",
+      "praesens": ["achte", "achtest", "achtet", "achten", "achtet", "achten"],
+      "praeteritum": ["achtete", "achtetest", "achtete", "achteten", "achtetet", "achteten"],
+      "example": { "de": "Sie sollten auf gesunde Ernährung achten.", "fr": "Vous devriez faire attention à avoir une alimentation saine." },
+      "note": "Toujours avec auf + accusatif. Radical en -t : du achtest, er achtet.",
+      "ctx": [
+        { "t": "praesens", "de": "Ich [achte] sehr auf meine Ernährung.", "fr": "Je fais très attention à mon alimentation." },
+        { "t": "perfekt", "de": "Wir [haben] nicht auf die Zeit [geachtet].", "fr": "Nous n'avons pas fait attention à l'heure." }
+      ]
+    },
+    {
+      "inf": "ernähren",
+      "fr": "se nourrir, s'alimenter",
+      "kinds": ["regulier", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "ernährt",
+      "praesens": ["ernähre", "ernährst", "ernährt", "ernähren", "ernährt", "ernähren"],
+      "praeteritum": ["ernährte", "ernährtest", "ernährte", "ernährten", "ernährtet", "ernährten"],
+      "example": { "de": "Du solltest dich gesünder ernähren.", "fr": "Tu devrais manger plus sainement." },
+      "note": "Préfixe er- : pas de ge- au participe. Le nom : die Ernährung (l'alimentation).",
+      "ctx": [
+        { "t": "praesens", "de": "Meine Schwester [ernährt sich] vegetarisch.", "fr": "Ma sœur a une alimentation végétarienne." },
+        { "t": "perfekt", "de": "Während der Prüfungen [habe] ich [mich] schlecht [ernährt].", "fr": "Pendant les examens, je me suis mal nourrie." }
+      ]
+    },
+    {
+      "inf": "treffen",
+      "fr": "se retrouver, se rencontrer (sich treffen)",
+      "kinds": ["fort", "reflechi"],
+      "refl": true,
+      "aux": "haben",
+      "partizip": "getroffen",
+      "praesens": ["treffe", "triffst", "trifft", "treffen", "trefft", "treffen"],
+      "praeteritum": ["traf", "trafst", "traf", "trafen", "traft", "trafen"],
+      "example": { "de": "Wir treffen uns donnerstags zum Lauftreff.", "fr": "Nous nous retrouvons le jeudi pour le groupe de course." },
+      "note": "e → i au présent (du triffst, er trifft). Sans sich : jemanden treffen = rencontrer quelqu'un.",
+      "ctx": [
+        { "t": "praesens", "de": "Wir [treffen uns] jeden Donnerstag vor dem Park.", "fr": "Nous nous retrouvons tous les jeudis devant le parc." },
+        { "t": "perfekt", "de": "Lea und ich [haben uns] gestern im Café [getroffen].", "fr": "Lea et moi, nous nous sommes retrouvées au café hier." }
+      ]
+    },
+    {
+      "inf": "stattfinden",
+      "fr": "avoir lieu",
+      "kinds": ["fort", "separable"],
+      "aux": "haben",
+      "partizip": "stattgefunden",
+      "sep": "statt",
+      "praesens": ["finde", "findest", "findet", "finden", "findet", "finden"],
+      "praeteritum": ["fand", "fandest", "fand", "fanden", "fandet", "fanden"],
+      "example": { "de": "Mein Kurs findet zwischen 18 und 19:30 Uhr statt.", "fr": "Mon cours a lieu entre 18 h et 19 h 30." },
+      "note": "Presque toujours à la 3ᵉ personne. Perfekt avec haben : Das Konzert hat stattgefunden.",
+      "ctx": [
+        { "t": "praesens", "de": "Der Yogakurs [findet] montags im Sportzentrum [statt].", "fr": "Le cours de yoga a lieu le lundi au centre sportif." },
+        { "t": "perfekt", "de": "Wegen des Regens [hat] das Spiel nicht [stattgefunden].", "fr": "À cause de la pluie, le match n'a pas eu lieu." }
+      ]
+    }
+  ],
+  "vocab": [
+    { "de": "Ratschlag", "fr": "le conseil", "article": "der", "plural": "Ratschläge", "ex": { "de": "Kannst du mir einen Ratschlag geben?", "fr": "Tu peux me donner un conseil ?" } },
+    { "de": "Vorschlag", "fr": "la proposition", "article": "der", "plural": "Vorschläge", "ex": { "de": "Ich habe einen Vorschlag: Wir könnten zusammen kochen.", "fr": "J'ai une proposition : nous pourrions cuisiner ensemble." } },
+    { "de": "Ernährung", "fr": "l'alimentation", "article": "die", "plural": "-", "ex": { "de": "Eine gesunde Ernährung ist sehr wichtig.", "fr": "Une alimentation saine est très importante." } },
+    { "de": "Mahlzeit", "fr": "le repas", "article": "die", "plural": "Mahlzeiten", "ex": { "de": "Das Frühstück ist meine wichtigste Mahlzeit.", "fr": "Le petit-déjeuner est mon repas le plus important." } },
+    { "de": "Gewohnheit", "fr": "l'habitude", "article": "die", "plural": "Gewohnheiten", "ex": { "de": "Früh aufstehen ist eine gute Gewohnheit.", "fr": "Se lever tôt est une bonne habitude." } },
+    { "de": "gewohnt", "fr": "habitué (es gewohnt sein = avoir l'habitude)", "ex": { "de": "Ich bin es nicht gewohnt, so früh aufzustehen.", "fr": "Je n'ai pas l'habitude de me lever si tôt." } },
+    { "de": "Schwimmbad", "fr": "la piscine", "article": "das", "plural": "Schwimmbäder", "ex": { "de": "Das Schwimmbad ist sonntags geschlossen.", "fr": "La piscine est fermée le dimanche." } },
+    { "de": "Lauftreff", "fr": "le groupe de course à pied", "article": "der", "plural": "Lauftreffs", "ex": { "de": "Der Lauftreff beginnt um 18 Uhr im Park.", "fr": "Le groupe de course commence à 18 h au parc." } },
+    { "de": "Pause", "fr": "la pause", "article": "die", "plural": "Pausen", "ex": { "de": "Sie sollten öfter eine Pause machen.", "fr": "Vous devriez faire plus souvent une pause." } },
+    { "de": "regelmäßig", "fr": "régulièrement, régulier", "ex": { "de": "Er sollte regelmäßig trainieren.", "fr": "Il devrait s'entraîner régulièrement." } },
+    { "de": "genug", "fr": "assez", "ex": { "de": "Hast du heute genug getrunken?", "fr": "Tu as assez bu aujourd'hui ?" } },
+    { "de": "morgens", "fr": "le matin (tous les matins)", "ex": { "de": "Ich trinke morgens nur einen Tee.", "fr": "Le matin, je ne bois qu'un thé." } },
+    { "de": "nachts", "fr": "la nuit (toutes les nuits)", "ex": { "de": "Er arbeitet oft nachts.", "fr": "Il travaille souvent la nuit." } }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Du bist oft müde. Du ___ früher ins Bett gehen.",
+      "options": ["solltest", "sollte", "solltet"],
+      "answer": 0,
+      "why": "Un conseil à *du* : ***solltest*** (terminaison *-est*, comme au Präteritum). *sollte* = ich / er ; *solltet* = ihr."
+    },
+    {
+      "type": "gap",
+      "q": "Wir ___ am Samstag zusammen kochen. Hast du Lust?",
+      "answers": ["könnten"],
+      "hint": "une proposition : können au Konjunktiv II",
+      "why": "Proposition → ***könnten*** (avec Umlaut). *konnten* sans Umlaut voudrait dire « nous pouvions »."
+    },
+    {
+      "type": "mcq",
+      "q": "« Je pourrais faire du vélo plus souvent. » Ich ___ öfter Rad fahren.",
+      "options": ["konnte", "könnte", "könnten"],
+      "answer": 1,
+      "why": "« pourrais » = conditionnel → ***könnte***, avec Umlaut. *konnte* = je pouvais (passé). *könnten* = wir / sie."
+    },
+    {
+      "type": "cloze",
+      "text": "Ihr [solltet] nicht so spät [essen].",
+      "hint": "sollen, conseil, à ihr",
+      "why": "*ihr* → ***solltet***, en position 2 ; l'infinitif ***essen*** va à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich gehe jeden Montag zum Yoga. = ?",
+      "options": ["Ich gehe am Montag zum Yoga.", "Ich gehe montags zum Yoga.", "Ich gehe Montags zum Yoga."],
+      "answer": 1,
+      "why": "« tous les lundis » = ***montags***, en minuscule. *am Montag* = un lundi précis."
+    },
+    {
+      "type": "gap",
+      "q": "Der Bus kommt ___ 7:00 und 7:15 Uhr.",
+      "answers": ["zwischen"],
+      "hint": "entre",
+      "why": "Un moment situé dans un intervalle : ***zwischen** … **und** …*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Abends sollten Sie keine Kohlenhydrate essen.", "Sie sollten abends keine Kohlenhydrate essen."],
+      "why": "*sollten* reste en position 2, que la phrase commence par *Abends* ou par *Sie* ; l'infinitif *essen* est à la fin."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Nous pourrions aller à la piscine le mardi.",
+      "answers": ["Wir könnten dienstags ins Schwimmbad gehen.", "Dienstags könnten wir ins Schwimmbad gehen.", "Wir könnten dienstags schwimmen gehen.", "Dienstags könnten wir schwimmen gehen."],
+      "why": "Proposition → ***könnten*** ; « le mardi » (tous les mardis) → ***dienstags*** ; *ins Schwimmbad* (accusatif : direction)."
+    },
+    {
+      "type": "mcq",
+      "q": "« Je n'ai pas l'habitude de manger beaucoup. »",
+      "options": ["Ich habe nicht die Gewohnheit, viel zu essen.", "Ich bin es nicht gewohnt, viel zu essen.", "Ich habe keine Gewohnheit viel essen."],
+      "answer": 1,
+      "why": "« avoir l'habitude de » = ***es gewohnt sein**, … zu …*. La première phrase est un calque du français qu'un Allemand ne dirait pas."
+    },
+    {
+      "type": "gap",
+      "q": "Zwischen ___ Kursen habe ich eine Stunde Pause.",
+      "answers": ["den"],
+      "hint": "die Kurse, au datif pluriel",
+      "why": "*zwischen* (sans mouvement) + **datif** : *die Kurse* → ***den** Kursen*, avec le *-n* du datif pluriel."
+    }
+  ],
+  "exam": [
+    {
+      "type": "cloze",
+      "text": "montags und mittwochs – wir – joggen gehen (können) → Montags und mittwochs [könnten] wir joggen [gehen].",
+      "hint": "proposition",
+      "why": "***könnten*** en position 2, juste après *Montags und mittwochs* ; les deux infinitifs à la fin : *joggen **gehen***."
+    },
+    {
+      "type": "cloze",
+      "text": "du – jeden Tag – 30 Minuten Sport machen (sollen) → Du [solltest] jeden Tag 30 Minuten Sport [machen].",
+      "hint": "conseil",
+      "why": "Conseil à *du* : ***solltest*** ; l'infinitif ***machen*** à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Er ___ keine Diätgetränke kaufen.",
+      "options": ["sollte", "solltet", "sollten"],
+      "answer": 0,
+      "why": "*er* → ***sollte***, sans terminaison, comme *ich*."
+    },
+    {
+      "type": "gap",
+      "q": "Herr Peters isst jeden Abend nur Salat. → Herr Peters isst ___ nur Salat.",
+      "answers": ["abends"],
+      "hint": "adverbe en -s",
+      "why": "*jeden Abend* → ***abends***, en minuscule au milieu de la phrase."
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz ist richtig geschrieben?",
+      "options": ["Donnerstags treffen wir uns zum Lauftreff.", "Wir treffen uns Donnerstags zum Lauftreff.", "Wir treffen uns donnerstag zum Lauftreff."],
+      "answer": 0,
+      "why": "*donnerstags* s'écrit en minuscule, sauf en **début de phrase** : ***D**onnerstags treffen wir uns …* La 3ᵉ phrase oublie le *-s*."
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz ist ein Ratschlag (ein Tipp)?",
+      "options": ["Sie sollten mehr Pausen machen.", "Sie konnten keine Pause machen.", "Sie haben eine Pause gemacht."],
+      "answer": 0,
+      "why": "***sollten*** + infinitif = « vous devriez » : un conseil. *konnten* (sans Umlaut) = « vous ne pouviez pas », un fait passé."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Tu devrais boire plus d'eau.",
+      "answers": ["Du solltest mehr Wasser trinken."],
+      "why": "« tu devrais » = ***du solltest*** ; « plus de » = *mehr* ; l'infinitif *trinken* à la fin."
+    },
+    {
+      "type": "gap",
+      "q": "Mein Kurs findet ___ 18:00 und 19:30 Uhr statt.",
+      "answers": ["zwischen"],
+      "hint": "entre … et …",
+      "why": "***zwischen** 18:00 **und** 19:30 Uhr*. On pourrait aussi dire *von 18:00 bis 19:30 Uhr*, mais pas « von … und »."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Zwischen 20 Uhr und 6 Uhr sollten Sie nichts mehr essen.", "Sie sollten zwischen 20 Uhr und 6 Uhr nichts mehr essen."],
+      "why": "Tout le groupe *zwischen 20 Uhr und 6 Uhr* compte comme **une** position : *sollten* vient juste après."
+    },
+    {
+      "type": "mcq",
+      "q": "jede Nacht = ?",
+      "options": ["nachts", "nächts", "nachtes"],
+      "answer": 0,
+      "why": "*die Nacht* est féminin, mais l'adverbe est bien ***nachts***, sans Umlaut."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Je n'ai pas assez mangé.",
+      "answers": ["Ich habe nicht genug gegessen.", "Ich habe nicht genügend gegessen."],
+      "why": "C'était ta phrase, et elle est juste : ***nicht genug*** juste avant le participe *gegessen*."
+    },
+    {
+      "type": "cloze",
+      "text": "Ich habe wenig gegessen, weil ich es nicht [gewohnt] [bin], viel zu essen.",
+      "hint": "avoir l'habitude = es gewohnt sein",
+      "why": "La version naturelle de ta phrase : *weil ich es nicht **gewohnt bin**, …* Après *weil*, le verbe conjugué (*bin*) va à la fin de la subordonnée."
+    }
+  ]
+}
