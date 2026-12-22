@@ -1,0 +1,84 @@
+{
+  "id": "parler-appli-langue",
+  "section": "oral",
+  "title": "Présenter : apprendre une langue avec une application ?",
+  "level": "B1",
+  "topic": "Présentation",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "summary": "Une présentation en cinq parties, comme à l'oral du B1 : ton expérience avec les applis de langue, la situation en France, avantages, inconvénients et ton avis.",
+  "tags": ["Présentation", "Apprendre une langue", "Numérique"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À l'oral du B1, tu présentes un sujet pendant environ **3 minutes** à partir de cinq diapositives. L'examinateur évalue surtout la **structure** : annonce le plan, passe clairement d'une partie à l'autre et termine par **ton avis**. Les connecteurs sont plus importants que des phrases compliquées."
+    },
+    {
+      "type": "h",
+      "text": "Le plan en cinq parties"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Présenter le sujet et le plan",
+        "Ton expérience personnelle avec les applications",
+        "La situation en France",
+        "Avantages et inconvénients",
+        "Ton avis et la conclusion"
+      ]
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["die Sprach-App, -s", "l'application pour apprendre une langue"],
+        ["eine Sprache lernen", "apprendre une langue"],
+        ["Fortschritte machen", "faire des progrès"],
+        ["üben", "s'entraîner, pratiquer"],
+        ["die Motivation", "la motivation"],
+        ["der Sprachkurs, -e", "le cours de langue"],
+        ["sich unterhalten (mit + dat.)", "discuter, converser (avec)"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour opposer deux idées, varie les connecteurs : ***Einerseits** … , **andererseits** …* (d'un côté…, de l'autre…), ***Auf der anderen Seite** …*, ***Allerdings** …* (cependant). Après ces mots en tête de phrase, le **verbe** vient tout de suite : *Andererseits **kann** man mit einer App nicht frei sprechen.*"
+    },
+    {
+      "type": "tip",
+      "text": "« Apprendre » se dit *lernen*, mais « apprendre une nouvelle » = *erfahren*. Et pour dire que tu progresses : *Ich **mache** Fortschritte*, jamais ~~ich mache Progresse~~."
+    }
+  ],
+  "task": {
+    "prompt": "Présente le sujet « **Sprachen lernen mit einer App – eine gute Idee?** » pendant environ **3 minutes**.",
+    "points": [
+      "Présente le sujet et le plan",
+      "Ton expérience personnelle avec les applis de langue",
+      "La situation en France",
+      "Avantages et inconvénients",
+      "Ton avis pour conclure"
+    ],
+    "prepSeconds": 120,
+    "speakSeconds": 180,
+    "phrases": [
+      { "de": "Mein Thema heute ist: Sprachen lernen mit einer App.", "fr": "Mon sujet aujourd'hui : apprendre des langues avec une appli." },
+      { "de": "Zuerst erzähle ich von meinen Erfahrungen, danach …", "fr": "D'abord je parle de mon expérience, ensuite…" },
+      { "de": "Ich benutze seit einem Jahr eine App, um Deutsch zu üben.", "fr": "J'utilise une appli depuis un an pour pratiquer l'allemand." },
+      { "de": "In Frankreich lernen viele junge Leute mit dem Handy.", "fr": "En France, beaucoup de jeunes apprennent avec leur portable." },
+      { "de": "Ein großer Vorteil ist, dass man überall üben kann.", "fr": "Un grand avantage, c'est qu'on peut s'entraîner partout." },
+      { "de": "Andererseits lernt man mit einer App kaum frei sprechen.", "fr": "D'un autre côté, avec une appli, on n'apprend presque pas à parler librement." },
+      { "de": "Meiner Meinung nach ist eine App eine gute Ergänzung, aber kein Ersatz für einen Kurs.", "fr": "À mon avis, une appli est un bon complément, mais elle ne remplace pas un cours." },
+      { "de": "Vielen Dank fürs Zuhören!", "fr": "Merci de m'avoir écoutée !" }
+    ],
+    "model": "Mein Thema heute ist: Sprachen lernen mit einer App – eine gute Idee? Zuerst erzähle ich von meinen Erfahrungen, danach spreche ich über die Situation in Frankreich. Dann nenne ich Vor- und Nachteile, und zum Schluss sage ich meine Meinung.\nIch benutze seit einem Jahr eine App, um Deutsch zu üben. Jeden Morgen mache ich in der U-Bahn zehn Minuten Übungen, vor allem Vokabeln. Das macht Spaß, und ich habe schon viele neue Wörter gelernt.\nIn Frankreich lernen viele junge Leute mit dem Handy. Die Apps sind oft kostenlos, und man braucht nur ein paar Minuten am Tag. Aber die meisten Studierenden besuchen trotzdem einen Sprachkurs an der Uni.\nEin großer Vorteil ist, dass man überall und zu jeder Zeit üben kann. Außerdem bleibt man motiviert, weil man jeden Tag seine Fortschritte sieht. Andererseits lernt man mit einer App kaum frei sprechen. Man unterhält sich ja nicht mit echten Menschen, und die Grammatik wird oft nicht richtig erklärt.\nMeiner Meinung nach ist eine App eine gute Ergänzung, aber kein Ersatz für einen Kurs oder für Gespräche mit Muttersprachlern. Ich empfehle deshalb: jeden Tag ein bisschen mit der App, und einmal pro Woche ein Tandem oder ein Sprachcafé. Vielen Dank fürs Zuhören!",
+    "modelFr": "Mon sujet aujourd'hui : apprendre des langues avec une appli, est-ce une bonne idée ? D'abord, je parle de mon expérience, ensuite de la situation en France. Puis je cite des avantages et des inconvénients, et pour finir je donne mon avis. J'utilise une appli depuis un an pour pratiquer l'allemand. Tous les matins, je fais dix minutes d'exercices dans le métro, surtout du vocabulaire. C'est amusant, et j'ai déjà appris beaucoup de nouveaux mots. En France, beaucoup de jeunes apprennent avec leur portable. Les applis sont souvent gratuites et on n'a besoin que de quelques minutes par jour. Mais la plupart des étudiants suivent quand même un cours de langue à l'université. Un grand avantage, c'est qu'on peut s'entraîner partout et à toute heure. De plus, on reste motivé parce qu'on voit ses progrès chaque jour. D'un autre côté, avec une appli, on n'apprend presque pas à parler librement. On ne discute pas avec de vraies personnes, et la grammaire n'est souvent pas bien expliquée. À mon avis, une appli est un bon complément, mais elle ne remplace pas un cours ni des conversations avec des personnes de langue maternelle. C'est pourquoi je conseille : un peu d'appli chaque jour, et une fois par semaine un tandem ou un café des langues. Merci de m'avoir écoutée !",
+    "criteria": [
+      "J'ai annoncé le plan au début (zuerst, danach, zum Schluss)",
+      "J'ai parlé de mon expérience personnelle avec un exemple concret",
+      "J'ai décrit la situation en France",
+      "J'ai donné au moins deux avantages et deux inconvénients (einerseits / andererseits)",
+      "J'ai donné mon avis avec une raison (meiner Meinung nach …, weil …)",
+      "J'ai remercié le public à la fin"
+    ]
+  }
+}

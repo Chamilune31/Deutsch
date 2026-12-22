@@ -1,0 +1,156 @@
+{
+  "id": "verb-changement",
+  "section": "verbes",
+  "title": "Le changement : sich ändern, wachsen, sinken, sich entwickeln, verschwinden, entstehen",
+  "level": "B1",
+  "topic": "Changement",
+  "summary": "Six verbes pour décrire une évolution : dans la vie, en ville ou sur un graphique de chiffre d'affaires. Attention aux paires « faire changer / changer » et au Perfekt avec sein.",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "tags": ["Changement", "Entreprise", "Verbes réfléchis", "haben / sein"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Pour parler d'une évolution (une ville qui change, des prix qui baissent, une entreprise qui grandit), il faut surtout savoir **qui change** : le sujet lui-même, ou quelque chose que l'on fait changer. L'allemand distingue souvent les deux par un **verbe réfléchi** ou par **deux verbes différents**."
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["etwas ändern", "changer, modifier quelque chose"],
+        ["sich ändern", "changer, se modifier (tout seul)"],
+        ["etwas entwickeln", "développer, mettre au point quelque chose"],
+        ["sich entwickeln", "se développer, évoluer"],
+        ["wachsen (ist gewachsen)", "grandir, croître, pousser"],
+        ["sinken (ist gesunken)", "baisser, diminuer ; couler (un bateau)"],
+        ["verschwinden (ist verschwunden)", "disparaître"],
+        ["entstehen (ist entstanden)", "naître, apparaître, se créer"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Wir **ändern** den Plan. – Der Plan **ändert sich**.", "fr": "Nous changeons le plan. – Le plan change." },
+        { "de": "Die Firma **entwickelt** eine neue App. – Die Firma **entwickelt sich** gut.", "fr": "L'entreprise développe une nouvelle appli. – L'entreprise se développe bien." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*wachsen*, *sinken*, *verschwinden* et *entstehen* décrivent un **changement d'état** : leur Perfekt se fait avec ***sein*** : *Die Preise **sind** gesunken.* *Die Stadt **ist** gewachsen.* En revanche, *sich ändern* et *sich entwickeln* prennent ***haben*** : *Das Wetter **hat sich** geändert.*"
+    },
+    {
+      "type": "h",
+      "text": "Décrire un graphique (utile en école de commerce)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "*um* + chiffre = **de combien** : *Der Umsatz ist **um** 5 % gewachsen.* (a augmenté de 5 %)",
+        "*auf* + chiffre = **jusqu'à quel niveau** : *Die Zahl der Kunden ist **auf** 2000 gesunken.* (est tombé à 2000)",
+        "Pour « augmenter », on dit aussi *steigen* (*ist gestiegen*) ; pour « faire baisser » quelque chose : *senken* (*Wir senken die Preise.*)"
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "*wachsen* a un **Umlaut** au présent : *du **wächst**, er **wächst***. Et ne confonds pas ***sinken*** (baisser tout seul, *ist gesunken*) avec ***senken*** (faire baisser quelque chose, *hat gesenkt*)."
+    },
+    {
+      "type": "tip",
+      "text": "*entwickeln*, *verschwinden* et *entstehen* commencent par un **préfixe inséparable** (*ent-*, *ver-*) : pas de *ge-* au participe → *entwickelt*, *verschwunden*, *entstanden*."
+    }
+  ],
+  "verbs": [
+    {
+      "inf": "ändern",
+      "fr": "changer, se modifier",
+      "kinds": ["regulier", "reflechi"],
+      "aux": "haben",
+      "partizip": "geändert",
+      "refl": true,
+      "praesens": ["ändere", "änderst", "ändert", "ändern", "ändert", "ändern"],
+      "praeteritum": ["änderte", "ändertest", "änderte", "änderten", "ändertet", "änderten"],
+      "example": { "de": "Seit dem Umzug hat sich mein Leben sehr geändert.", "fr": "Depuis le déménagement, ma vie a beaucoup changé." },
+      "note": "Sans « sich », ändern veut dire « changer quelque chose » : Ich ändere meine Meinung. Le nom : die Änderung, -en.",
+      "ctx": [
+        { "t": "praesens", "de": "Im April [ändert sich] das Wetter sehr schnell.", "fr": "En avril, le temps change très vite." },
+        { "t": "perfekt", "de": "Seit dem Praktikum [hat sich] meine Meinung über Start-ups [geändert].", "fr": "Depuis mon stage, mon opinion sur les start-up a changé." }
+      ]
+    },
+    {
+      "inf": "wachsen",
+      "fr": "grandir, croître, pousser",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "gewachsen",
+      "praesens": ["wachse", "wächst", "wächst", "wachsen", "wachst", "wachsen"],
+      "praeteritum": ["wuchs", "wuchsest", "wuchs", "wuchsen", "wuchst", "wuchsen"],
+      "example": { "de": "Die Stadt wächst jedes Jahr.", "fr": "La ville s'agrandit chaque année." },
+      "note": "a → ä aux 2ᵉ et 3ᵉ personnes du singulier. Le nom : das Wachstum (la croissance).",
+      "ctx": [
+        { "t": "praesens", "de": "Im Garten meiner Oma [wächst] fast alles: Tomaten, Salat und Erdbeeren.", "fr": "Dans le jardin de ma grand-mère, presque tout pousse : tomates, salade et fraises." },
+        { "t": "perfekt", "de": "Unser Start-up [ist] im letzten Jahr stark [gewachsen].", "fr": "Notre start-up a beaucoup grandi l'année dernière." }
+      ]
+    },
+    {
+      "inf": "sinken",
+      "fr": "baisser, diminuer",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "gesunken",
+      "praesens": ["sinke", "sinkst", "sinkt", "sinken", "sinkt", "sinken"],
+      "praeteritum": ["sank", "sankst", "sank", "sanken", "sankt", "sanken"],
+      "example": { "de": "Im Winter sinken die Temperaturen oft unter null.", "fr": "En hiver, les températures descendent souvent en dessous de zéro." },
+      "note": "Le contraire : steigen (ist gestiegen). Ne pas confondre avec senken (faire baisser, hat gesenkt).",
+      "ctx": [
+        { "t": "praeteritum", "de": "In der Nacht [sank] die Temperatur auf minus zehn Grad.", "fr": "Pendant la nuit, la température est descendue à moins dix degrés." },
+        { "t": "perfekt", "de": "Die Preise für Laptops [sind] im Herbst [gesunken].", "fr": "Les prix des ordinateurs portables ont baissé en automne." }
+      ]
+    },
+    {
+      "inf": "entwickeln",
+      "fr": "se développer, évoluer",
+      "kinds": ["regulier", "reflechi"],
+      "aux": "haben",
+      "partizip": "entwickelt",
+      "refl": true,
+      "praesens": ["entwickle", "entwickelst", "entwickelt", "entwickeln", "entwickelt", "entwickeln"],
+      "praeteritum": ["entwickelte", "entwickeltest", "entwickelte", "entwickelten", "entwickeltet", "entwickelten"],
+      "example": { "de": "Die Stadt hat sich in den letzten Jahren stark entwickelt.", "fr": "La ville s'est beaucoup développée ces dernières années." },
+      "note": "Sans « sich » : développer quelque chose (ein Produkt entwickeln). À la 1ʳᵉ personne : ich entwickle (le e de -el- tombe). Le nom : die Entwicklung, -en.",
+      "ctx": [
+        { "t": "praesens", "de": "Mein Deutsch [entwickelt sich] langsam, aber sicher.", "fr": "Mon allemand progresse lentement mais sûrement." },
+        { "t": "perfekt", "de": "Das Projekt [hat sich] in den letzten Monaten sehr gut [entwickelt].", "fr": "Le projet a très bien évolué ces derniers mois." }
+      ]
+    },
+    {
+      "inf": "verschwinden",
+      "fr": "disparaître",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "verschwunden",
+      "praesens": ["verschwinde", "verschwindest", "verschwindet", "verschwinden", "verschwindet", "verschwinden"],
+      "praeteritum": ["verschwand", "verschwandest", "verschwand", "verschwanden", "verschwandet", "verschwanden"],
+      "example": { "de": "Viele kleine Geschäfte verschwinden aus der Innenstadt.", "fr": "Beaucoup de petits commerces disparaissent du centre-ville." },
+      "note": "Se conjugue comme finden : verschwand, verschwunden.",
+      "ctx": [
+        { "t": "praeteritum", "de": "Plötzlich [verschwand] die Sonne hinter den Wolken.", "fr": "Soudain, le soleil a disparu derrière les nuages." },
+        { "t": "perfekt", "de": "Seit gestern [ist] mein Fahrradschlüssel [verschwunden].", "fr": "Depuis hier, la clé de mon vélo a disparu." }
+      ]
+    },
+    {
+      "inf": "entstehen",
+      "fr": "naître, apparaître, se créer",
+      "kinds": ["fort"],
+      "aux": "sein",
+      "partizip": "entstanden",
+      "praesens": ["entstehe", "entstehst", "entsteht", "entstehen", "entsteht", "entstehen"],
+      "praeteritum": ["entstand", "entstandest", "entstand", "entstanden", "entstandet", "entstanden"],
+      "example": { "de": "Hier entsteht ein neues Wohnviertel.", "fr": "Un nouveau quartier d'habitation est en train de naître ici." },
+      "note": "Se conjugue comme stehen : entstand, entstanden. On le voit souvent sur les panneaux de chantier : Hier entsteht …",
+      "ctx": [
+        { "t": "praesens", "de": "In der Mittagspause [entstehen] oft die besten Ideen.", "fr": "C'est souvent pendant la pause déjeuner que naissent les meilleures idées." },
+        { "t": "perfekt", "de": "Die Idee für unser Projekt [ist] in der Mensa [entstanden].", "fr": "L'idée de notre projet est née au restaurant universitaire." }
+      ]
+    }
+  ]
+}

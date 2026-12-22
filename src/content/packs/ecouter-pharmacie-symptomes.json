@@ -1,0 +1,152 @@
+{
+  "id": "ecouter-pharmacie-symptomes",
+  "section": "ecoute",
+  "title": "À la pharmacie : décrire ses symptômes",
+  "level": "A2",
+  "topic": "Santé",
+  "summary": "Une étudiante enrhumée explique ses symptômes à la pharmacienne : conseils, médicaments sans ordonnance, prix et quand aller chez le médecin.",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "tags": ["Santé", "Pharmacie", "Dialogue"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À la pharmacie, la conversation suit presque toujours le même ordre : tu **décris tes symptômes**, la pharmacienne pose des **questions** (fièvre ? autres médicaments ?), puis elle te **conseille** un produit et explique **comment le prendre**. Écoute bien les chiffres : depuis combien de jours, combien de fois par jour, et le prix."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["Ich habe Halsschmerzen / Kopfschmerzen.", "J'ai mal à la gorge / à la tête."],
+        ["Mein Hals tut weh.", "J'ai mal à la gorge."],
+        ["Ich habe Schnupfen / Husten / Fieber.", "J'ai le nez qui coule / de la toux / de la fièvre."],
+        ["Ich habe mich erkältet.", "J'ai attrapé un rhume."],
+        ["Mir ist schlecht.", "J'ai mal au cœur, je me sens mal."],
+        ["Haben Sie etwas gegen …?", "Vous avez quelque chose contre… ?"],
+        ["dreimal am Tag", "trois fois par jour"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour dire « depuis », on utilise ***seit*** + **datif** avec le verbe au **présent** : *Ich habe **seit** zwei Tag**en** Fieber* (j'ai de la fièvre depuis deux jours). Pas de passé composé comme en anglais !"
+    },
+    {
+      "type": "tip",
+      "text": "En Allemagne, les médicaments se vendent seulement en ***Apotheke*** (pharmacie). La ***Drogerie*** (comme dm ou Rossmann) vend des produits d'hygiène et de beauté, mais pas de médicaments. Et ***das Rezept*** veut dire « l'ordonnance » (et aussi « la recette de cuisine »)."
+    }
+  ],
+  "listening": {
+    "title": "In der Apotheke",
+    "situation": "Camille, étudiante, entre dans une pharmacie près de l'université. Elle est enrhumée depuis deux jours.",
+    "lines": [
+      { "who": "Apothekerin", "de": "Guten Tag! Was kann ich für Sie tun?" },
+      { "who": "Camille", "de": "Guten Tag. Ich habe seit zwei Tagen Halsschmerzen und Schnupfen. Haben Sie etwas dagegen?" },
+      { "who": "Apothekerin", "de": "Haben Sie auch Fieber?" },
+      { "who": "Camille", "de": "Nein, Fieber habe ich nicht. Aber ich huste viel, vor allem in der Nacht." },
+      { "who": "Apothekerin", "de": "Dann empfehle ich Ihnen diese Lutschtabletten für den Hals und einen Hustensaft. Nehmen Sie im Moment andere Medikamente?" },
+      { "who": "Camille", "de": "Nein, keine. Wie oft muss ich den Saft nehmen?" },
+      { "who": "Apothekerin", "de": "Dreimal am Tag einen Löffel, immer nach dem Essen. Das steht auch auf der Packung." },
+      { "who": "Camille", "de": "Okay. Brauche ich dafür ein Rezept?" },
+      { "who": "Apothekerin", "de": "Nein, das bekommen Sie ohne Rezept. Zusammen macht das zwölf Euro fünfzig." },
+      { "who": "Camille", "de": "Kann ich mit Karte bezahlen?" },
+      { "who": "Apothekerin", "de": "Natürlich. Und trinken Sie viel Tee! Wenn es in drei Tagen nicht besser ist, gehen Sie bitte zum Arzt." },
+      { "who": "Camille", "de": "Das mache ich. Vielen Dank und auf Wiedersehen!" }
+    ],
+    "glossary": [
+      { "de": "die Halsschmerzen (pluriel)", "fr": "le mal de gorge" },
+      { "de": "der Schnupfen", "fr": "le rhume (nez qui coule)" },
+      { "de": "husten", "fr": "tousser" },
+      { "de": "empfehlen", "fr": "conseiller, recommander" },
+      { "de": "die Lutschtablette, -n", "fr": "la pastille à sucer" },
+      { "de": "der Hustensaft", "fr": "le sirop contre la toux" },
+      { "de": "der Löffel, -", "fr": "la cuillère" },
+      { "de": "die Packung, -en", "fr": "la boîte, l'emballage" },
+      { "de": "das Rezept, -e", "fr": "l'ordonnance" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Seit wann hat Camille Halsschmerzen?",
+      "options": ["Seit gestern", "Seit zwei Tagen", "Seit einer Woche"],
+      "answer": 1,
+      "why": "*Ich habe **seit zwei Tagen** Halsschmerzen und Schnupfen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Camille hat Fieber.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Nein, Fieber habe ich **nicht**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wann hustet Camille besonders viel?",
+      "options": ["Am Morgen", "Nach dem Essen", "In der Nacht"],
+      "answer": 2,
+      "why": "*Ich huste viel, **vor allem in der Nacht**.* « Nach dem Essen » concerne le sirop."
+    },
+    {
+      "type": "mcq",
+      "q": "Was empfiehlt die Apothekerin?",
+      "options": ["Lutschtabletten und einen Hustensaft", "Ein Nasenspray und Tabletten gegen Fieber", "Nur Tee und Ruhe"],
+      "answer": 0,
+      "why": "*Dann empfehle ich Ihnen diese **Lutschtabletten** für den Hals und einen **Hustensaft**.* Le thé n'est qu'un conseil en plus."
+    },
+    {
+      "type": "dictation",
+      "text": "Ich habe seit zwei Tagen Halsschmerzen.",
+      "fr": "J'ai mal à la gorge depuis deux jours.",
+      "why": "*seit* + datif pluriel : *zwei Tag**en***. *Halsschmerzen* s'écrit en un mot (*der Hals* + *die Schmerzen*)."
+    },
+    {
+      "type": "dictation",
+      "text": "Brauche ich dafür ein Rezept?",
+      "fr": "J'ai besoin d'une ordonnance pour ça ?",
+      "why": "Question fermée : le verbe *brauche* en première position. *dafür* = pour cela."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wie oft soll Camille den Hustensaft nehmen?",
+      "options": ["Einmal am Tag", "Alle drei Stunden", "Dreimal am Tag"],
+      "answer": 2,
+      "why": "*Dreimal am Tag einen Löffel, immer nach dem Essen.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Für die Medikamente braucht Camille ein Rezept.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Nein, das bekommen Sie **ohne Rezept**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie viel kostet alles zusammen?",
+      "options": ["2,50 Euro", "12,50 Euro", "20,50 Euro"],
+      "answer": 1,
+      "why": "*Zusammen macht das **zwölf** Euro fünfzig.* *zwölf* = 12, *zwanzig* = 20."
+    },
+    {
+      "type": "mcq",
+      "q": "Wie bezahlt Camille?",
+      "options": ["Mit Karte", "Bar", "Sie bezahlt später"],
+      "answer": 0,
+      "why": "*Kann ich mit **Karte** bezahlen? – Natürlich.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Was soll Camille tun, wenn es in drei Tagen nicht besser ist?",
+      "options": ["Wieder in die Apotheke kommen", "Zum Arzt gehen", "Mehr Hustensaft nehmen"],
+      "answer": 1,
+      "why": "*Wenn es in drei Tagen nicht besser ist, **gehen Sie bitte zum Arzt**.*"
+    },
+    {
+      "type": "dictation",
+      "text": "Wenn es nicht besser ist, gehen Sie bitte zum Arzt.",
+      "fr": "Si ça ne va pas mieux, allez chez le médecin, s'il vous plaît.",
+      "why": "Après la subordonnée avec *wenn*, la principale commence par le verbe : *…, **gehen** Sie*. *zum Arzt* = *zu dem Arzt*."
+    }
+  ]
+}

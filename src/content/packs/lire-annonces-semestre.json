@@ -1,0 +1,156 @@
+{
+  "id": "lire-annonces-semestre",
+  "section": "lecture",
+  "title": "Annonces : cours de langue et activités du semestre",
+  "level": "A2",
+  "topic": "Annonces",
+  "summary": "Cinq annonces du tableau d'affichage de l'école : un cours intensif, un café des langues, une recherche de tandem, de l'escalade et une chorale. Trouver la bonne annonce pour chaque personne.",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "tags": ["Études", "Loisirs", "Annonces"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "À l'examen, tu lis souvent plusieurs **petites annonces** et tu dois trouver celle qui convient à une personne. Ne lis pas tout en détail : cherche d'abord les **informations clés** de chaque annonce : **quand ?** (jour, heure), **combien ?** (prix, gratuit ?), **faut-il s'inscrire ?** Puis compare avec ce que la personne veut."
+    },
+    {
+      "type": "table",
+      "head": ["Expression", "Sens"],
+      "rows": [
+        ["die Anmeldung / sich anmelden", "l'inscription / s'inscrire"],
+        ["Eine Anmeldung ist nicht nötig.", "Pas besoin de s'inscrire."],
+        ["Der Eintritt ist frei.", "L'entrée est gratuite."],
+        ["kostenlos / gratis", "gratuit"],
+        ["Die Plätze sind begrenzt.", "Les places sont limitées."],
+        ["vor Ort", "sur place"],
+        ["die Semesterferien (pluriel)", "les vacances universitaires"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les jours de la semaine avec un **-s** indiquent une habitude : ***dienstags*** = tous les mardis, comme *jeden Dienstag*. *Am Dienstag* désigne en général **un** mardi précis."
+    },
+    {
+      "type": "tip",
+      "text": "Attention aux pièges : une annonce peut contenir **le bon mot** (par exemple *Deutsch*) sans correspondre à la personne. Vérifie toujours **toutes** les conditions : le jour, le prix et le niveau."
+    }
+  ],
+  "reading": {
+    "title": "Schwarzes Brett – Wintersemester",
+    "kind": "Petites annonces",
+    "paragraphs": [
+      "**A – Sprachenzentrum: Deutsch B1 – Intensivkurs in den Semesterferien**\nVom 15. bis 26. Februar, Montag bis Freitag von 9 bis 13 Uhr. Kleine Gruppen mit höchstens 12 Personen. Preis: 180 Euro, für Studierende unserer Hochschule nur 90 Euro. Anmeldung bis zum 31. Januar online.",
+      "---",
+      "**B – Sprachcafé international**\nJeden Donnerstag ab 18 Uhr im Café „Campus“. Hier kannst du in entspannter Atmosphäre Deutsch, Englisch, Spanisch oder Französisch sprechen und neue Leute kennenlernen. Der Eintritt ist frei, eine Anmeldung ist nicht nötig. Das erste Getränk ist gratis!",
+      "---",
+      "**C – Tandempartnerin gesucht!**\nIch heiße Marie, studiere BWL im dritten Semester und möchte mein Französisch verbessern. Dafür helfe ich dir gern beim Deutschlernen, zum Beispiel bei den Hausaufgaben oder bei der Vorbereitung auf Prüfungen. Am liebsten treffen wir uns einmal pro Woche am Abend. Schreib mir einfach eine Nachricht über die Campus-App.",
+      "---",
+      "**D – Hochschulsport: Klettern für Anfänger**\nNeu in diesem Semester! Dienstags von 19 bis 21 Uhr in der Kletterhalle „Nordwand“. Schuhe und Ausrüstung kann man vor Ort ausleihen. Kosten: 25 Euro für das ganze Semester. Achtung: Die Plätze sind begrenzt!",
+      "---",
+      "**E – Der Hochschulchor sucht neue Stimmen**\nDu singst gern? Dann komm zu uns! Wir proben jeden Mittwoch um 19:30 Uhr in Raum A 104. Du musst keine Noten lesen können. Im Juni geben wir ein großes Konzert in der Stadthalle."
+    ],
+    "glossary": [
+      { "de": "das Schwarze Brett", "fr": "le tableau d'affichage" },
+      { "de": "das Sprachenzentrum", "fr": "le centre de langues" },
+      { "de": "höchstens", "fr": "au maximum" },
+      { "de": "entspannt", "fr": "détendu" },
+      { "de": "BWL (Betriebswirtschaftslehre)", "fr": "la gestion, les études de commerce" },
+      { "de": "verbessern", "fr": "améliorer" },
+      { "de": "die Vorbereitung auf (+ acc.)", "fr": "la préparation à" },
+      { "de": "klettern", "fr": "faire de l'escalade" },
+      { "de": "die Ausrüstung", "fr": "l'équipement" },
+      { "de": "ausleihen", "fr": "emprunter, louer" },
+      { "de": "die Stimme, -n", "fr": "la voix" },
+      { "de": "proben", "fr": "répéter (une pièce, un concert)" },
+      { "de": "die Noten (pluriel)", "fr": "les partitions ; les notes de musique" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wann findet der Intensivkurs statt?",
+      "options": ["Im Februar, in den Semesterferien", "Jeden Donnerstagabend", "Im Juni"],
+      "answer": 0,
+      "why": "Annonce A : *Intensivkurs in den Semesterferien – vom 15. bis 26. Februar.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Für das Sprachcafé muss man sich vorher anmelden.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "Annonce B : *Der Eintritt ist frei, eine Anmeldung ist **nicht nötig**.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Wie viel bezahlt eine Studentin dieser Hochschule für den Intensivkurs?",
+      "options": ["180 Euro", "90 Euro", "25 Euro"],
+      "answer": 1,
+      "why": "*Preis: 180 Euro, für Studierende **unserer Hochschule nur 90 Euro**.* Les 25 euros concernent l'escalade."
+    },
+    {
+      "type": "mcq",
+      "q": "Was möchte Marie?",
+      "options": ["Deutsch lernen", "Ihr Französisch verbessern", "Eine Wohnung finden"],
+      "answer": 1,
+      "why": "Annonce C : *Ich … möchte mein **Französisch verbessern**.* En échange, elle aide pour l'allemand."
+    },
+    {
+      "type": "gap",
+      "q": "Beim Klettern kann man Schuhe und Ausrüstung vor Ort ___.",
+      "answers": ["ausleihen"],
+      "hint": "emprunter, louer",
+      "why": "Annonce D : *Schuhe und Ausrüstung kann man vor Ort **ausleihen**.* Avec le modal *kann*, le verbe séparable reste entier à l'infinitif, à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Für den Chor muss man Noten lesen können.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "Annonce E : *Du **musst keine** Noten lesen können.* (*nicht müssen* = ne pas être obligé)"
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Paul hat am Dienstagabend Zeit und möchte etwas Sportliches machen. Welche Anzeige passt?",
+      "options": ["D – Klettern", "B – Sprachcafé", "E – Hochschulchor"],
+      "answer": 0,
+      "why": "*Klettern … **dienstags** von 19 bis 21 Uhr.* C'est la seule annonce de sport."
+    },
+    {
+      "type": "mcq",
+      "q": "Lena möchte kostenlos und ohne Anmeldung Englisch sprechen. Welche Anzeige passt?",
+      "options": ["A – Intensivkurs", "C – Tandempartnerin", "B – Sprachcafé"],
+      "answer": 2,
+      "why": "Sprachcafé : on y parle aussi anglais, *der Eintritt ist frei* et *eine Anmeldung ist nicht nötig*. Marie (C) cherche à pratiquer le français, pas l'anglais."
+    },
+    {
+      "type": "mcq",
+      "q": "Im Intensivkurs sind höchstens zwölf Personen.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 0,
+      "why": "*Kleine Gruppen mit **höchstens 12** Personen.*"
+    },
+    {
+      "type": "gap",
+      "q": "Für den Intensivkurs kann man sich bis zum 31. ___ online anmelden.",
+      "answers": ["Januar"],
+      "hint": "un mois",
+      "why": "*Anmeldung bis zum **31. Januar** online.* Le cours lui-même a lieu en février."
+    },
+    {
+      "type": "mcq",
+      "q": "Wann probt der Chor?",
+      "options": ["Dienstags um 19 Uhr", "Donnerstags ab 18 Uhr", "Mittwochs um 19:30 Uhr"],
+      "answer": 2,
+      "why": "*Wir proben **jeden Mittwoch um 19:30 Uhr** in Raum A 104.*"
+    },
+    {
+      "type": "mcq",
+      "q": "Beim Klettern kann jeder mitmachen, denn es gibt sehr viele Plätze.",
+      "options": ["Richtig", "Falsch"],
+      "answer": 1,
+      "why": "*Achtung: Die Plätze sind **begrenzt**!* = il y a peu de places."
+    }
+  ]
+}

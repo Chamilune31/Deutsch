@@ -1,0 +1,80 @@
+{
+  "id": "ecrire-annuler-rendez-vous",
+  "section": "ecriture",
+  "title": "Mail personnel : annuler un rendez-vous et proposer une autre date",
+  "level": "A2",
+  "topic": "Mail personnel",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "summary": "Écrire à une amie pour annuler une sortie : s'excuser, donner la raison, proposer deux autres dates et une activité, demander une réponse.",
+  "tags": ["Mail personnel", "Rendez-vous", "Dates", "Datif"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Annuler un rendez-vous, c'est un sujet classique de l'examen. Ton amie doit comprendre **tout de suite** que tu ne viens pas, **pourquoi**, et **quand** vous pourriez vous voir à la place. Reste amicale et termine par une question pour qu'elle te réponde."
+    },
+    {
+      "type": "h",
+      "text": "Le plan du mail"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formule d'appel** : *Liebe Lena,* / *Lieber Jonas,* / *Hallo Lena,*",
+        "**L'annulation et l'excuse** : *Es tut mir wirklich leid, aber ich muss unser Treffen am Samstag absagen.*",
+        "**La raison** : *Meine Eltern kommen nämlich überraschend nach Berlin.*",
+        "**Deux autres dates** : *Hättest du nächste Woche Zeit? Mittwoch oder Freitag würde mir gut passen.*",
+        "**Une activité** : *Wir könnten ins Kino gehen oder zusammen essen.*",
+        "**Une question et la salutation** : *Welcher Tag passt dir am besten? Viele Grüße*"
+      ]
+    },
+    {
+      "type": "table",
+      "head": ["Allemand", "Sens"],
+      "rows": [
+        ["einen Termin absagen", "annuler un rendez-vous"],
+        ["ein Treffen verschieben", "reporter une rencontre"],
+        ["Es tut mir leid, dass …", "Je suis désolée que…"],
+        ["Ich habe leider keine Zeit.", "Je n'ai malheureusement pas le temps."],
+        ["Passt dir Freitag?", "Vendredi, ça te va ?"],
+        ["nächste Woche / nächsten Montag", "la semaine prochaine / lundi prochain"],
+        ["Was meinst du?", "Qu'en penses-tu ?"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "***passen*** se construit avec le **datif** : *Passt **dir** Freitag?* (ça te va ?), *Montag passt **mir** leider nicht.* Ne dis pas ~~Passt du Freitag?~~."
+    },
+    {
+      "type": "tip",
+      "text": "*absagen* = annuler (on ne vient pas du tout) ; *verschieben* = reporter (on change la date). Les deux prennent un complément à l'**accusatif** : *Ich sage **den** Termin ab. Wir verschieben **das** Treffen.*"
+    },
+    {
+      "type": "tip",
+      "text": "Pour une date sans préposition, on met l'**accusatif** : ***nächste** Woche*, ***nächsten** Montag*, ***jeden** Tag*. Avec un jour précis, on dit ***am** Mittwoch*, ***am** 3. Januar*."
+    }
+  ],
+  "task": {
+    "prompt": "Samedi, tu devais aller au cinéma avec ton amie **Lena**. Mais tes parents viennent te rendre visite ce week-end sans prévenir. Écris un mail à Lena (environ **80 mots**).",
+    "points": [
+      "Excuse-toi et annule le rendez-vous",
+      "Explique pourquoi tu ne peux pas venir",
+      "Propose deux autres dates",
+      "Propose une activité",
+      "Demande-lui de te répondre"
+    ],
+    "minWords": 80,
+    "phrases": [
+      { "de": "Liebe Lena,", "fr": "Chère Lena," },
+      { "de": "es tut mir wirklich leid, aber ich muss unser Treffen am Samstag absagen.", "fr": "je suis vraiment désolée, mais je dois annuler notre rendez-vous de samedi." },
+      { "de": "Meine Eltern kommen nämlich überraschend nach Berlin.", "fr": "En fait, mes parents viennent à Berlin sans prévenir." },
+      { "de": "Hast du nächste Woche Zeit?", "fr": "Tu as le temps la semaine prochaine ?" },
+      { "de": "Ich hätte am Mittwoch oder am Freitag nach 17 Uhr Zeit.", "fr": "Je serais libre mercredi ou vendredi après 17 h." },
+      { "de": "Wir könnten ins Kino gehen oder zusammen essen.", "fr": "Nous pourrions aller au cinéma ou manger ensemble." },
+      { "de": "Welcher Tag passt dir am besten?", "fr": "Quel jour te convient le mieux ?" },
+      { "de": "Noch einmal Entschuldigung!", "fr": "Encore une fois, désolée !" }
+    ],
+    "model": "Liebe Lena,\nes tut mir wirklich leid, aber ich muss unser Treffen am Samstag absagen. Meine Eltern kommen nämlich überraschend für das Wochenende nach Berlin, und ich möchte ihnen die Stadt zeigen.\nHast du vielleicht nächste Woche Zeit? Ich hätte am Mittwoch oder am Freitag nach 17 Uhr Zeit. Wir könnten dann den Film zusammen sehen oder vorher in dem neuen vietnamesischen Restaurant essen. Was meinst du?\nNoch einmal Entschuldigung! Schreib mir bitte, welcher Tag dir am besten passt.\nViele Grüße\nCamille",
+    "modelFr": "Chère Lena, je suis vraiment désolée, mais je dois annuler notre rendez-vous de samedi. En fait, mes parents viennent à Berlin pour le week-end sans prévenir, et je voudrais leur montrer la ville. Tu as peut-être le temps la semaine prochaine ? Je serais libre mercredi ou vendredi après 17 h. Nous pourrions alors voir le film ensemble ou manger avant dans le nouveau restaurant vietnamien. Qu'en penses-tu ? Encore une fois, désolée ! Écris-moi pour me dire quel jour te convient le mieux. Bises, Camille"
+  }
+}

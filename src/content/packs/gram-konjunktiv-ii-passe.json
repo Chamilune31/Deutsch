@@ -1,0 +1,209 @@
+{
+  "id": "gram-konjunktiv-ii-passe",
+  "section": "grammaire",
+  "title": "Le Konjunktiv II au passé (hätte gemacht, wäre gegangen)",
+  "level": "B1",
+  "topic": "Konjunktiv II",
+  "summary": "Exprimer un regret, un reproche ou une situation imaginaire dans le passé : hätte ou wäre + participe, et « j'aurais dû » avec hätte … sollen.",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "tags": ["Konjunktiv II", "Irréel", "Passé", "haben / sein"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Le **Konjunktiv II au passé** correspond au **conditionnel passé** français : « j'aurais fait », « je serais allée ». Il sert à parler de ce qui **ne s'est pas passé** : un regret, un reproche, une condition qui n'a pas été remplie. On le forme comme le Plusquamperfekt, mais avec l'auxiliaire au Konjunktiv II : ***hätte*** ou ***wäre*** + **participe**."
+    },
+    {
+      "type": "table",
+      "head": ["Personne", "avec haben", "avec sein"],
+      "rows": [
+        ["ich", "hätte … gemacht", "wäre … gegangen"],
+        ["du", "hättest … gemacht", "wärst … gegangen"],
+        ["er / sie / es", "hätte … gemacht", "wäre … gegangen"],
+        ["wir", "hätten … gemacht", "wären … gegangen"],
+        ["ihr", "hättet … gemacht", "wärt … gegangen"],
+        ["sie / Sie", "hätten … gemacht", "wären … gegangen"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **hätte** gern mehr Zeit in Berlin **verbracht**.", "fr": "J'aurais aimé passer plus de temps à Berlin." },
+        { "de": "Ohne dich **wäre** ich nie zu der Party **gegangen**.", "fr": "Sans toi, je ne serais jamais allée à la fête." },
+        { "de": "Das **wäre** wirklich schön **gewesen**!", "fr": "Ça aurait vraiment été bien !" }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "L'auxiliaire se choisit **comme au Perfekt** : *Ich **bin** gefahren* → *Ich **wäre** gefahren* ; *Ich **habe** gearbeitet* → *Ich **hätte** gearbeitet*. Le participe ne change pas et va **à la fin** de la phrase."
+    },
+    {
+      "type": "tip",
+      "text": "Attention au **Umlaut** : il fait toute la différence. *Ich **hatte** gegessen* = j'avais mangé (c'est arrivé). *Ich **hätte** gegessen* = j'aurais mangé (ce n'est pas arrivé). De même *ich **war** gekommen* (j'étais venue) ≠ *ich **wäre** gekommen* (je serais venue)."
+    },
+    {
+      "type": "h",
+      "text": "Avec wenn : l'irréel du passé"
+    },
+    {
+      "type": "p",
+      "text": "Le français dit « **si j'avais** su, **je serais** restée ». En allemand, on met le **Konjunktiv II passé dans les deux parties** de la phrase : il n'y a pas de « plus-que-parfait après si » comme en français."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dans la subordonnée avec *wenn*, l'auxiliaire va **tout à la fin**, après le participe : *wenn ich das **gewusst hätte***.",
+        "Dans la principale qui suit, l'auxiliaire vient **juste après la virgule** : *…, **wäre** ich zu Hause **geblieben***.",
+        "On peut aussi supprimer *wenn* et commencer par l'auxiliaire : ***Hätte** ich das gewusst, wäre ich zu Hause geblieben.* C'est fréquent à l'écrit."
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "**Wenn** ich früher **aufgestanden wäre**, **hätte** ich den Bus nicht **verpasst**.", "fr": "Si je m'étais levée plus tôt, je n'aurais pas raté le bus." },
+        { "de": "**Wenn** du mich **gefragt hättest**, **hätte** ich dir **geholfen**.", "fr": "Si tu m'avais demandé, je t'aurais aidé." }
+      ]
+    },
+    {
+      "type": "h",
+      "text": "« J'aurais dû », « tu aurais pu » : avec un modal"
+    },
+    {
+      "type": "p",
+      "text": "Avec un verbe de modalité, on utilise *hätte* + **deux infinitifs** à la fin : le verbe principal, puis le modal. On ne met **pas** de participe *gesollt* ou *gekonnt*."
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Ich **hätte** mehr **lernen sollen**.", "fr": "J'aurais dû travailler davantage." },
+        { "de": "Du **hättest** mich **anrufen können**!", "fr": "Tu aurais pu m'appeler !" },
+        { "de": "Wir **hätten** nicht so lange **warten müssen**.", "fr": "Nous n'aurions pas eu besoin d'attendre aussi longtemps." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "« J'aurais dû » se dit *ich hätte … **sollen*** (conseil, reproche) et jamais ~~ich hätte gesollt~~ devant un autre verbe. Avec un modal, l'auxiliaire est **toujours *hätte***, même si le verbe principal prend *sein* : *Ich **hätte** früher **gehen** sollen* (et non ~~ich wäre früher gehen sollen~~)."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "mcq",
+      "q": "Wenn ich das gewusst ___, wäre ich nicht gekommen.",
+      "options": ["hätte", "wäre", "hatte"],
+      "answer": 0,
+      "why": "*wissen* forme son Perfekt avec *haben* → ***hätte** gewusst*. *hatte* (sans Umlaut) serait un Plusquamperfekt réel, qui ne va pas avec une condition imaginaire."
+    },
+    {
+      "type": "gap",
+      "q": "Wenn du früher losgefahren ___, hättest du den Zug noch bekommen.",
+      "answers": ["wärst", "wärest"],
+      "hint": "losfahren → haben ou sein ? (forme de du)",
+      "why": "*losfahren* est un déplacement → *sein* : *du **wärst** losgefahren*. Dans la subordonnée avec *wenn*, l'auxiliaire est à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Ich ___ dich gern besucht, aber ich hatte keine Zeit.",
+      "options": ["wäre", "hätte", "würde"],
+      "answer": 1,
+      "why": "*besuchen* prend *haben* au Perfekt (*ich habe dich besucht*) → ***hätte** … besucht*. *würde* + participe ne s'emploie pas ici."
+    },
+    {
+      "type": "cloze",
+      "text": "Wenn es nicht [geregnet] [hätte], [wären] wir an den See gefahren.",
+      "hint": "regnen, puis fahren (haben ou sein ?)",
+      "why": "Subordonnée : participe ***geregnet*** puis auxiliaire ***hätte*** à la fin. Principale : *fahren* est un déplacement → ***wären** … gefahren*, l'auxiliaire juste après la virgule."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "J'aurais dû travailler davantage.",
+      "answers": ["Ich hätte mehr lernen sollen.", "Ich hätte mehr arbeiten sollen.", "Ich hätte mehr lernen müssen.", "Ich hätte mehr arbeiten müssen."],
+      "why": "« J'aurais dû » = *ich hätte* + infinitif + ***sollen*** (ou *müssen*) à la fin : deux infinitifs, pas de participe *gesollt*."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Ohne deine Hilfe hätte ich die Prüfung nicht bestanden.", "Ich hätte die Prüfung ohne deine Hilfe nicht bestanden."],
+      "why": "*hätte* est le verbe conjugué, en position 2 (après *Ohne deine Hilfe* ou après *Ich*). Le participe *bestanden* va à la fin."
+    },
+    {
+      "type": "mcq",
+      "q": "Comment dit-on : « Elle serait venue volontiers. » ?",
+      "options": ["Sie war gern gekommen.", "Sie wäre gern gekommen.", "Sie hätte gern gekommen."],
+      "answer": 1,
+      "why": "*kommen* prend *sein* → ***wäre** … gekommen*. *war gekommen* (sans Umlaut) = elle était venue. *hätte gekommen* : mauvais auxiliaire."
+    },
+    {
+      "type": "gap",
+      "q": "Du hättest mich wenigstens anrufen ___!",
+      "answers": ["können"],
+      "hint": "« tu aurais pu… » : le modal à l'infinitif",
+      "why": "Avec un modal, on met **deux infinitifs** à la fin : *anrufen **können***. Jamais ~~anrufen gekonnt~~."
+    }
+  ],
+  "exam": [
+    {
+      "type": "mcq",
+      "q": "Wenn wir den Bus nicht verpasst ___, wären wir pünktlich gewesen.",
+      "options": ["haben", "wären", "hätten"],
+      "answer": 2,
+      "why": "*verpassen* prend *haben* → *wenn wir … verpasst **hätten***. *haben* (présent) ne permet pas d'exprimer l'irréel du passé."
+    },
+    {
+      "type": "gap",
+      "q": "Das ___ wirklich schön gewesen!",
+      "answers": ["wäre"],
+      "hint": "sein au Konjunktiv II",
+      "why": "*sein* forme son Perfekt avec *sein* → *das **wäre** … gewesen* (ça aurait été)."
+    },
+    {
+      "type": "mcq",
+      "q": "Que signifie : « Ich hätte keine Zeit gehabt. » ?",
+      "options": ["Je n'avais pas le temps.", "Je n'aurais pas eu le temps.", "Je n'ai pas eu le temps."],
+      "answer": 1,
+      "why": "*hätte … gehabt* (avec Umlaut) = conditionnel passé : « je n'aurais pas eu ». « Je n'avais pas le temps » se dit *Ich hatte keine Zeit*."
+    },
+    {
+      "type": "translate",
+      "dir": "fr-de",
+      "q": "Si je l'avais su, je serais restée à la maison.",
+      "answers": [
+        "Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.",
+        "Wenn ich es gewusst hätte, wäre ich zu Hause geblieben.",
+        "Hätte ich das gewusst, wäre ich zu Hause geblieben.",
+        "Hätte ich es gewusst, wäre ich zu Hause geblieben.",
+        "Wenn ich das gewusst hätte, dann wäre ich zu Hause geblieben.",
+        "Wenn ich das gewusst hätte, wäre ich daheim geblieben.",
+        "Ich wäre zu Hause geblieben, wenn ich das gewusst hätte.",
+        "Ich wäre zu Hause geblieben, wenn ich es gewusst hätte."
+      ],
+      "why": "Konjunktiv II passé **des deux côtés** : *wenn ich das gewusst **hätte*** (auxiliaire à la fin), puis *wäre ich … geblieben* (*bleiben* → *sein*)."
+    },
+    {
+      "type": "cloze",
+      "text": "Ich [hätte] dir [geholfen], wenn du mich [gefragt] hättest.",
+      "hint": "helfen et fragen prennent haben",
+      "why": "Principale : ***hätte** … **geholfen***. Subordonnée : participe ***gefragt*** puis *hättest* à la fin."
+    },
+    {
+      "type": "order",
+      "q": "Remets dans l'ordre",
+      "answers": ["Wir hätten früher losfahren sollen."],
+      "why": "*hätten* en position 2, puis à la fin les deux infinitifs : le verbe *losfahren*, puis le modal *sollen*."
+    },
+    {
+      "type": "mcq",
+      "q": "Welcher Satz ist richtig?",
+      "options": ["Ich hätte das nicht sagen sollen.", "Ich hätte das nicht sagen gesollt.", "Ich wäre das nicht sagen sollen."],
+      "answer": 0,
+      "why": "Avec un modal : *hätte* + deux infinitifs (*sagen sollen*). Pas de participe *gesollt*, et pas de *wäre* avec un modal."
+    },
+    {
+      "type": "gap",
+      "q": "Wenn sie mehr gelernt hätte, ___ sie die Prüfung bestanden.",
+      "answers": ["hätte"],
+      "hint": "bestehen → haben",
+      "why": "*bestehen* (réussir) prend *haben* → *…, **hätte** sie die Prüfung bestanden*. L'auxiliaire suit directement la virgule."
+    }
+  ]
+}

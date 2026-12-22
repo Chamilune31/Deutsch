@@ -1,0 +1,35 @@
+{
+ "fragments": {
+  "wachsen": "grandir, croître",
+  "sinken": "baisser, diminuer",
+  "verschwinden": "disparaître",
+  "entstehen": "naître, apparaître",
+  "sein": "être",
+  "haben": "avoir",
+  "Die Preise sind gesunken.": "Les prix ont baissé.",
+  "Die Stadt ist gewachsen.": "La ville s'est agrandie.",
+  "sich ändern": "changer, se modifier",
+  "sich entwickeln": "se développer, évoluer",
+  "Das Wetter hat sich geändert.": "Le temps a changé.",
+  "um": "de (écart chiffré)",
+  "Der Umsatz ist um 5 % gewachsen.": "Le chiffre d'affaires a augmenté de 5 %.",
+  "auf": "à (niveau atteint)",
+  "Die Zahl der Kunden ist auf 2000 gesunken.": "Le nombre de clients est tombé à 2000.",
+  "steigen": "monter, augmenter",
+  "ist gestiegen": "a augmenté",
+  "senken": "faire baisser, réduire",
+  "Wir senken die Preise.": "Nous baissons les prix.",
+  "du wächst, er wächst": "tu grandis, il grandit",
+  "ist gesunken": "a baissé",
+  "hat gesenkt": "a fait baisser",
+  "entwickeln": "développer",
+  "entwickelt": "développé",
+  "verschwunden": "disparu",
+  "entstanden": "né, apparu"
+ },
+ "sans": [
+  "ent-",
+  "ver-",
+  "ge-"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "vocab-nature-animaux",
+  "section": "vocabulaire",
+  "title": "Nature et animaux",
+  "level": "A2",
+  "topic": "Nature",
+  "summary": "Les mots pour parler d'une sortie à la campagne, de paysages et d'animaux : forêt, lac, montagne, animaux de compagnie et de la ferme.",
+  "release": 16,
+  "createdAt": "2026-12-22",
+  "tags": ["Nature", "Animaux", "Loisirs"],
+  "lesson": [
+    {
+      "type": "p",
+      "text": "Un week-end à la campagne, des vacances à la montagne, un animal de compagnie : ces mots reviennent souvent dans les mails personnels et les petites annonces de l'examen. Apprends aussi la **préposition** qui va avec chaque lieu, car elle change selon le lieu."
+    },
+    {
+      "type": "table",
+      "head": ["Où ? (datif)", "Où vers ? (accusatif)", "Sens"],
+      "rows": [
+        ["im Wald", "in den Wald", "dans la forêt"],
+        ["in den Bergen", "in die Berge", "à la montagne"],
+        ["am Meer", "ans Meer", "à la mer"],
+        ["am See", "an den See", "au bord du lac"],
+        ["auf dem Land", "aufs Land", "à la campagne"]
+      ]
+    },
+    {
+      "type": "examples",
+      "items": [
+        { "de": "Am Wochenende fahren wir **in die Berge**.", "fr": "Ce week-end, nous allons à la montagne." },
+        { "de": "Meine Großeltern wohnen **auf dem Land** und haben zwei Katzen.", "fr": "Mes grands-parents vivent à la campagne et ont deux chats." }
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "***der See*** (masculin) = le lac ; ***die See*** (féminin) = la mer, surtout dans *an der See* ou *die Nordsee*. Dans la vie de tous les jours, « la mer » se dit le plus souvent ***das Meer***."
+    },
+    {
+      "type": "tip",
+      "text": "Pour un animal, on ne dit pas *essen* mais ***fressen*** : *Der Hund **frisst** sein Futter.* Dire d'une personne qu'elle *frisst* est très familier, voire insultant !"
+    },
+    {
+      "type": "tip",
+      "text": "Un animal de compagnie = ***ein Haustier*** (*das Haus* + *das Tier*). Le genre d'un mot composé est celui du **dernier** mot : *das Haus + **das** Tier → **das** Haustier*."
+    }
+  ],
+  "vocab": [
+    { "de": "Wald", "fr": "la forêt", "article": "der", "plural": "Wälder", "ex": { "de": "Am Sonntag gehen wir im Wald spazieren.", "fr": "Le dimanche, nous allons nous promener en forêt." } },
+    { "de": "Berg", "fr": "la montagne, le mont", "article": "der", "plural": "Berge", "ex": { "de": "Dieser Berg ist über 2000 Meter hoch.", "fr": "Cette montagne fait plus de 2000 mètres de haut." } },
+    { "de": "See", "fr": "le lac", "article": "der", "plural": "Seen", "ex": { "de": "Im Sommer schwimmen wir oft im See.", "fr": "En été, nous nageons souvent dans le lac." } },
+    { "de": "Meer", "fr": "la mer", "article": "das", "plural": "Meere", "ex": { "de": "Meine Familie fährt jedes Jahr ans Meer.", "fr": "Ma famille va à la mer chaque année." } },
+    { "de": "Fluss", "fr": "le fleuve, la rivière", "article": "der", "plural": "Flüsse", "ex": { "de": "Der Rhein ist ein sehr langer Fluss.", "fr": "Le Rhin est un très long fleuve." } },
+    { "de": "Wiese", "fr": "le pré, la prairie", "article": "die", "plural": "Wiesen", "ex": { "de": "Nach der Vorlesung liegen viele Studenten auf der Wiese.", "fr": "Après le cours, beaucoup d'étudiants sont allongés sur la pelouse." } },
+    { "de": "Landschaft", "fr": "le paysage", "article": "die", "plural": "Landschaften", "ex": { "de": "Die Landschaft in den Alpen ist wunderschön.", "fr": "Le paysage dans les Alpes est magnifique." } },
+    { "de": "Baum", "fr": "l'arbre", "article": "der", "plural": "Bäume", "ex": { "de": "Vor unserem Haus steht ein alter Baum.", "fr": "Devant notre maison, il y a un vieil arbre." } },
+    { "de": "Blume", "fr": "la fleur", "article": "die", "plural": "Blumen", "ex": { "de": "Diese Blume riecht sehr gut.", "fr": "Cette fleur sent très bon." } },
+    { "de": "Tier", "fr": "l'animal", "article": "das", "plural": "Tiere", "ex": { "de": "Welches Tier magst du am liebsten?", "fr": "Quel animal préfères-tu ?" } },
+    { "de": "Hund", "fr": "le chien", "article": "der", "plural": "Hunde", "ex": { "de": "Unser Hund schläft am liebsten auf dem Sofa.", "fr": "Notre chien préfère dormir sur le canapé." } },
+    { "de": "Katze", "fr": "le chat", "article": "die", "plural": "Katzen", "ex": { "de": "Die Katze sitzt den ganzen Tag am Fenster.", "fr": "Le chat est assis toute la journée à la fenêtre." } },
+    { "de": "Vogel", "fr": "l'oiseau", "article": "der", "plural": "Vögel", "ex": { "de": "Jeden Morgen singt ein Vogel vor meinem Fenster.", "fr": "Chaque matin, un oiseau chante devant ma fenêtre." } },
+    { "de": "Pferd", "fr": "le cheval", "article": "das", "plural": "Pferde", "ex": { "de": "Meine Schwester reitet jeden Samstag auf einem Pferd.", "fr": "Ma sœur monte à cheval tous les samedis." } },
+    { "de": "Kuh", "fr": "la vache", "article": "die", "plural": "Kühe", "ex": { "de": "Eine Kuh frisst jeden Tag viel Gras.", "fr": "Une vache mange beaucoup d'herbe chaque jour." } },
+    { "de": "füttern", "fr": "nourrir (un animal)", "ex": { "de": "Kannst du am Wochenende meine Katze füttern?", "fr": "Tu peux nourrir mon chat ce week-end ?" } }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "fragments": {
+  "Liebe Lena,": "Chère Lena,",
+  "Lieber Jonas,": "Cher Jonas,",
+  "Hallo Lena,": "Salut Lena,",
+  "Es tut mir wirklich leid, aber ich muss unser Treffen am Samstag absagen.": "Je suis vraiment désolée, mais je dois annuler notre rendez-vous de samedi.",
+  "Meine Eltern kommen nämlich überraschend nach Berlin.": "En fait, mes parents viennent à Berlin sans prévenir.",
+  "Hättest du nächste Woche Zeit? Mittwoch oder Freitag würde mir gut passen.": "Tu aurais le temps la semaine prochaine ? Mercredi ou vendredi m'iraient bien.",
+  "Wir könnten ins Kino gehen oder zusammen essen.": "Nous pourrions aller au cinéma ou manger ensemble.",
+  "Welcher Tag passt dir am besten? Viele Grüße": "Quel jour te convient le mieux ? Bises",
+  "passen": "convenir, aller (+ datif)",
+  "Passt dir Freitag?": "Vendredi, ça te va ?",
+  "Montag passt mir leider nicht.": "Lundi ne me va malheureusement pas.",
+  "absagen": "annuler",
+  "verschieben": "reporter",
+  "Ich sage den Termin ab. Wir verschieben das Treffen.": "J'annule le rendez-vous. Nous reportons la rencontre.",
+  "nächste Woche": "la semaine prochaine",
+  "nächsten Montag": "lundi prochain",
+  "jeden Tag": "chaque jour",
+  "am Mittwoch": "mercredi",
+  "am 3. Januar": "le 3 janvier"
+ },
+ "sans": []
+}

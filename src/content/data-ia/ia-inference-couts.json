@@ -1,0 +1,161 @@
+{
+  "id": "ia-inference-couts",
+  "track": "ia",
+  "order": 14,
+  "title": "Latence et coût de l’inférence : quantification, cache, routage",
+  "summary": "Mesurer ce que coûte une réponse de LLM (temps jusqu’au premier token, temps par token, prix des tokens d’entrée et de sortie), comprendre le pré-remplissage et le décodage, puis réduire latence et facture : quantification, cache KV, cache de prompt, batching, décodage spéculatif et routage entre modèles.",
+  "level": "intermediaire",
+  "minutes": 30,
+  "books": [
+    { "book": "aie", "where": "Le chapitre sur l’optimisation de l’inférence (métriques, optimisations du modèle et du service), puis celui sur l’architecture des applications (cache, routage)" }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un prototype d’assistant qui répond en huit secondes et coûte quelques centimes par question peut sembler acceptable. Avec 50 000 questions par jour, il devient trop lent pour les utilisateurs et trop cher pour l’entreprise. Optimiser l’inférence, c’est d’abord **mesurer** les bonnes grandeurs, puis choisir les leviers dans le bon ordre."
+    },
+    {
+      "type": "h",
+      "text": "Ce que l’on mesure"
+    },
+    {
+      "type": "table",
+      "head": ["Mesure", "Définition", "Ce qu’elle reflète"],
+      "rows": [
+        ["TTFT (time to first token)", "Temps entre l’envoi de la requête et l’arrivée du premier token", "L’attente perçue avant que la réponse commence ; dépend surtout de la longueur du prompt"],
+        ["TPOT (time per output token)", "Temps moyen pour produire chaque token suivant", "La vitesse de « frappe » de la réponse"],
+        ["Latence totale", "TTFT + TPOT × nombre de tokens de sortie", "Le temps d’une réponse complète"],
+        ["Débit (throughput)", "Tokens produits par seconde pour tout le serveur", "Le nombre d’utilisateurs servis avec le même matériel"],
+        ["Coût par requête", "Tokens d’entrée × prix d’entrée + tokens de sortie × prix de sortie", "La facture ; les tokens de sortie sont généralement plusieurs fois plus chers"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Regarde les **percentiles** (p50, p95, p99) plutôt que la moyenne : une latence moyenne de 2 s peut cacher 5 % de requêtes à 15 s, et ce sont celles dont les utilisateurs se souviennent."
+    },
+    {
+      "type": "h",
+      "text": "Pré-remplissage et décodage : deux phases très différentes"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Pré-remplissage** (*prefill*) : le modèle lit tout le prompt d’un coup. Les tokens sont traités **en parallèle**, la carte graphique calcule à plein régime. Un prompt plus long augmente surtout le TTFT.",
+        "**Décodage** (*decode*) : le modèle produit la réponse **un token à la fois**, chaque token dépendant des précédents. Cette phase est limitée par la **mémoire** (il faut relire les poids à chaque pas) plus que par le calcul. Une réponse deux fois plus longue prend environ deux fois plus de temps.",
+        "Conséquence pratique : demander une réponse **courte** (format imposé, longueur maximale) est souvent le levier le plus simple pour gagner en latence et en coût."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Les leviers, du modèle à l’application"
+    },
+    {
+      "type": "table",
+      "head": ["Levier", "Principe", "Gain typique", "Prix à payer"],
+      "rows": [
+        ["Modèle plus petit ou distillé", "Un petit modèle spécialisé à la place d’un grand modèle généraliste", "Latence et coût fortement réduits", "Qualité à vérifier sur ton propre jeu d’évaluation"],
+        ["Quantification", "Stocker les poids sur 8 ou 4 bits au lieu de 16", "Mémoire divisée par 2 ou 4, décodage plus rapide", "Légère perte de qualité, à mesurer"],
+        ["Cache KV", "Garder les clés et valeurs d’attention des tokens déjà traités pour ne pas les recalculer", "Indispensable : sans lui, chaque token coûterait de plus en plus cher", "Mémoire qui grandit avec la longueur du contexte et le nombre d’utilisateurs"],
+        ["Cache de prompt", "Réutiliser le calcul d’un début de prompt identique (instructions système, documents fixes)", "TTFT et prix réduits sur la partie en cache", "Mettre les parties fixes au début du prompt, les parties variables à la fin"],
+        ["Batching continu", "Le serveur regroupe les requêtes de plusieurs utilisateurs et en ajoute dès qu’une place se libère", "Débit bien plus élevé", "Un peu de latence en plus par requête"],
+        ["Décodage spéculatif", "Un petit modèle propose plusieurs tokens, le grand modèle les vérifie en une seule passe", "Décodage plus rapide, même qualité", "Deux modèles à faire tourner"],
+        ["Cache de réponses", "Renvoyer la réponse déjà calculée pour une question identique (ou très proche)", "Coût nul pour les questions répétées", "Risque de réponse périmée ou mal adaptée si la question n’est pas vraiment la même"],
+        ["Routage", "Envoyer les questions simples à un petit modèle et les difficiles à un grand", "Coût moyen réduit sans perdre la qualité sur les cas difficiles", "Un classifieur de routage à construire et à évaluer"]
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "text",
+      "caption": "Ordre de grandeur de la mémoire des poids (sans compter le cache KV)",
+      "code": "mémoire ≈ nombre de paramètres × bits par poids / 8\n\nModèle de 7 milliards de paramètres :\n  16 bits → 7e9 × 16 / 8 = 14 Go\n   8 bits → 7 Go\n   4 bits → 3,5 Go   (tient sur une carte graphique grand public)"
+    },
+    {
+      "type": "warn",
+      "text": "Les prix et les remises (tokens en cache, traitement par lots différé) changent souvent et diffèrent d’un fournisseur à l’autre. Recalcule le coût avec la grille tarifaire officielle du moment au lieu de te fier à un chiffre retenu il y a six mois."
+    },
+    {
+      "type": "h",
+      "text": "Une démarche dans le bon ordre"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Instrumenter : enregistrer pour chaque requête les tokens d’entrée et de sortie, le TTFT, la latence totale et le modèle utilisé.",
+        "Raccourcir : enlever du prompt ce qui ne sert pas, limiter la longueur de la réponse, afficher la réponse en flux (*streaming*) pour réduire l’attente perçue.",
+        "Mettre en cache : parties fixes du prompt au début, cache de réponses pour les questions vraiment répétées.",
+        "Router ou réduire le modèle : petit modèle pour les cas simples, en vérifiant la qualité sur un jeu d’évaluation.",
+        "Optimiser le service (quantification, batching, décodage spéculatif) si tu héberges toi-même le modèle."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Pour estimer le gain d’un routage : si 70 % des questions partent vers un modèle 10 fois moins cher, le coût moyen devient 0,7 × 0,1 + 0,3 × 1 = 0,37 fois le coût de départ, soit **63 % d’économie**, à condition que la qualité tienne sur les questions routées."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Mesurer TTFT, TPOT, latence totale (percentiles p95 et p99), débit et coût par requête, séparément pour l’entrée et la sortie.",
+        "Le pré-remplissage traite le prompt en parallèle ; le décodage produit un token à la fois et dépend de la mémoire : les réponses longues coûtent cher en temps et en argent.",
+        "Quantifier sur 8 ou 4 bits divise la mémoire des poids par 2 ou 4 ; la qualité doit être revérifiée.",
+        "Cache KV (dans le serveur), cache de prompt (préfixe identique au début), cache de réponses (questions répétées) : trois caches différents.",
+        "Routage et petits modèles réduisent le coût moyen ; toujours valider la qualité sur un jeu d’évaluation avant de basculer."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Les utilisateurs se plaignent d’attendre longtemps avant que la réponse ne commence à s’afficher. Quelle mesure faut-il regarder en premier ?",
+      "options": ["Le débit du serveur", "Le TTFT (temps jusqu’au premier token)", "Le nombre de paramètres", "Le TPOT"],
+      "answer": 1,
+      "why": "Le temps avant le début de l’affichage, c’est le TTFT. Il dépend surtout de la longueur du prompt (pré-remplissage) et de la file d’attente du serveur."
+    },
+    {
+      "q": "Pourquoi une réponse deux fois plus longue prend-elle environ deux fois plus de temps ?",
+      "options": ["Parce que le prompt est relu deux fois", "Parce que le décodage produit les tokens un par un, chacun dépendant des précédents", "Parce que la quantification est désactivée", "Parce que le cache KV est vidé à chaque token"],
+      "answer": 1,
+      "why": "Le décodage est séquentiel : chaque nouveau token demande une passe du modèle. Le temps total croît donc à peu près linéairement avec le nombre de tokens de sortie."
+    },
+    {
+      "q": "Un modèle de 7 milliards de paramètres est quantifié sur 4 bits. Quelle mémoire faut-il environ pour ses poids ?",
+      "options": ["28 Go", "14 Go", "7 Go", "3,5 Go"],
+      "answer": 3,
+      "why": "7e9 × 4 bits / 8 = 3,5e9 octets, soit environ 3,5 Go. Sur 16 bits, il en faudrait 14."
+    },
+    {
+      "q": "Pour profiter au mieux d’un cache de prompt, comment organiser le prompt ?",
+      "options": ["Mettre la question de l’utilisateur au début", "Mettre les instructions et documents fixes au début, les parties variables à la fin", "Changer l’ordre des instructions à chaque requête", "Supprimer les instructions système"],
+      "answer": 1,
+      "why": "Le cache de prompt réutilise un préfixe identique. Tout ce qui est fixe doit donc venir en premier ; une partie variable au début empêcherait toute réutilisation."
+    },
+    {
+      "q": "60 % des questions sont routées vers un modèle 5 fois moins cher, les autres restent sur le grand modèle. Quel est le nouveau coût moyen, en fraction du coût initial ?",
+      "options": ["0,40", "0,52", "0,60", "0,20"],
+      "answer": 1,
+      "why": "0,6 × (1/5) + 0,4 × 1 = 0,12 + 0,40 = 0,52 : on paie 52 % du coût initial, soit 48 % d’économie."
+    },
+    {
+      "q": "Quel est le principal risque d’un cache de réponses fondé sur la similarité des questions ?",
+      "options": ["Il augmente le TTFT", "Il peut renvoyer une réponse qui ne correspond pas vraiment à la nouvelle question, ou qui est périmée", "Il double le coût des tokens de sortie", "Il empêche le streaming"],
+      "answer": 1,
+      "why": "Deux questions proches ne sont pas forcément identiques (« ouvert le dimanche ? » / « ouvert le samedi ? »). Il faut un seuil strict et une durée de validité."
+    },
+    {
+      "q": "Que fait le batching continu ?",
+      "options": ["Il compresse les poids du modèle", "Il regroupe les requêtes de plusieurs utilisateurs et en insère de nouvelles dès qu’une place se libère", "Il envoie les questions faciles à un petit modèle", "Il garde en mémoire les réponses déjà calculées"],
+      "answer": 1,
+      "why": "Le batching continu augmente le débit du serveur en partageant chaque passe du modèle entre plusieurs requêtes, sans attendre que tout le lot soit terminé."
+    }
+  ],
+  "python": [
+    {
+      "id": "py-cout-inference",
+      "prompt": "Écris `memoire_poids_go(nb_parametres, bits)`, qui renvoie la mémoire des poids en Go (1 Go = 1e9 octets), puis `cout_requete(tokens_entree, tokens_sortie, prix_entree, prix_sortie)`, qui renvoie le coût d’une requête en euros, les prix étant donnés **par million de tokens**. Enfin, `cout_moyen_routage(part_petit, cout_petit, cout_grand)` renvoie le coût moyen par requête quand une fraction `part_petit` des requêtes va au petit modèle.",
+      "starter": "def memoire_poids_go(nb_parametres, bits):\n    \"\"\"Mémoire des poids en Go : paramètres × bits / 8, divisé par 1e9.\"\"\"\n    return 0\n\n\ndef cout_requete(tokens_entree, tokens_sortie, prix_entree, prix_sortie):\n    \"\"\"Coût en euros ; prix_entree et prix_sortie sont en euros par million de tokens.\"\"\"\n    return 0\n\n\ndef cout_moyen_routage(part_petit, cout_petit, cout_grand):\n    \"\"\"Coût moyen quand une fraction part_petit des requêtes va au petit modèle.\"\"\"\n    return cout_grand\n\n\nprint(memoire_poids_go(7e9, 16))\nprint(cout_requete(2000, 500, 3, 15))\nprint(cout_moyen_routage(0.7, 0.001, 0.01))\n",
+      "solution": "def memoire_poids_go(nb_parametres, bits):\n    return nb_parametres * bits / 8 / 1e9\n\n\ndef cout_requete(tokens_entree, tokens_sortie, prix_entree, prix_sortie):\n    return tokens_entree * prix_entree / 1e6 + tokens_sortie * prix_sortie / 1e6\n\n\ndef cout_moyen_routage(part_petit, cout_petit, cout_grand):\n    return part_petit * cout_petit + (1 - part_petit) * cout_grand\n",
+      "tests": "assert abs(memoire_poids_go(7e9, 16) - 14) < 1e-9, \"7 milliards de paramètres sur 16 bits : 7e9 × 16 / 8 = 14e9 octets, soit 14 Go.\"\nassert abs(memoire_poids_go(7e9, 4) - 3.5) < 1e-9, \"Sur 4 bits, la mémoire est divisée par 4 : 3,5 Go.\"\nassert abs(memoire_poids_go(70e9, 8) - 70) < 1e-9, \"70 milliards de paramètres sur 8 bits : 70 Go.\"\nassert abs(cout_requete(2000, 500, 3, 15) - 0.0135) < 1e-12, \"2000 tokens à 3 €/M = 0,006 € ; 500 tokens à 15 €/M = 0,0075 € ; total 0,0135 €.\"\nassert abs(cout_requete(0, 1000000, 3, 15) - 15) < 1e-9, \"Un million de tokens de sortie à 15 €/M coûtent 15 €.\"\nassert abs(cout_moyen_routage(0.7, 0.001, 0.01) - 0.0037) < 1e-12, \"0,7 × 0,001 + 0,3 × 0,01 = 0,0037 €.\"\nassert abs(cout_moyen_routage(0, 0.001, 0.01) - 0.01) < 1e-12, \"Sans routage (part_petit = 0), on paie le coût du grand modèle.\"\n",
+      "hint": "Mémoire : nb_parametres * bits / 8 / 1e9. Coût : chaque nombre de tokens × son prix / 1e6, puis la somme. Routage : moyenne pondérée part_petit * cout_petit + (1 - part_petit) * cout_grand."
+    }
+  ],
+  "updatedAt": "2026-12-22"
+}

@@ -102,9 +102,27 @@
   "lecon": "de-cycle-de-vie"
  },
  {
+  "terme": "Batching continu",
+  "def": "Technique de service des LLM : les requêtes de plusieurs utilisateurs partagent chaque passe du modèle, et une nouvelle requête entre dès qu’une place se libère.",
+  "lecon": "ia-inference-couts",
+  "en": "continuous batching"
+ },
+ {
   "terme": "BM25",
   "def": "Méthode classique de recherche par mots-clés qui pondère les termes communs selon leur fréquence et leur rareté.",
   "lecon": "ia-rag"
+ },
+ {
+  "terme": "Cache de prompt",
+  "def": "Réutilisation du calcul d’un début de prompt identique d’une requête à l’autre ; réduit le TTFT et le prix des tokens en cache.",
+  "lecon": "ia-inference-couts",
+  "en": "prompt caching"
+ },
+ {
+  "terme": "Cache KV",
+  "def": "Mémoire des clés et valeurs d’attention des tokens déjà traités, réutilisée à chaque pas du décodage ; sa taille grandit avec le contexte et le nombre d’utilisateurs.",
+  "lecon": "ia-inference-couts",
+  "en": "KV cache"
  },
  {
   "terme": "Capture des changements",
@@ -163,6 +181,12 @@
   "lecon": "de-dbt-transformation"
  },
  {
+  "terme": "Décodage spéculatif",
+  "def": "Un petit modèle propose plusieurs tokens que le grand modèle vérifie en une seule passe : décodage plus rapide, même qualité de sortie.",
+  "lecon": "ia-inference-couts",
+  "en": "speculative decoding"
+ },
+ {
   "terme": "Dérive de concept",
   "def": "Changement de la relation entre les entrées et la sortie : les mêmes profils ne se comportent plus pareil.",
   "lecon": "ia-ml-production",
@@ -189,6 +213,12 @@
   "terme": "Dropout",
   "def": "Régularisation qui éteint au hasard des neurones pendant l’entraînement.",
   "lecon": "ia-reseaux-neurones"
+ },
+ {
+  "terme": "Effacement cryptographique",
+  "def": "Chiffrer les données de chaque personne avec sa propre clé, puis détruire la clé pour rendre illisibles toutes les copies, sauvegardes comprises.",
+  "lecon": "de-gouvernance-rgpd",
+  "en": "crypto-shredding"
  },
  {
   "terme": "Élagage de partitions",
@@ -451,10 +481,22 @@
   "lecon": "de-lakehouse"
  },
  {
+  "terme": "Minimisation des données",
+  "def": "Principe du RGPD : ne collecter et ne conserver que les données nécessaires au but annoncé ; en pratique, filtrer les colonnes dès l’ingestion.",
+  "lecon": "de-gouvernance-rgpd",
+  "en": "data minimization"
+ },
+ {
   "terme": "Modèle incrémental",
   "def": "Table mise à jour en ne traitant que les lignes nouvelles ou modifiées, au lieu d’être reconstruite.",
   "lecon": "de-dbt-transformation",
   "en": "incremental model"
+ },
+ {
+  "terme": "Moindre privilège",
+  "def": "Règle de sécurité : chaque personne ou service ne reçoit que les droits strictement nécessaires à sa tâche, de préférence par rôles et par groupes.",
+  "lecon": "de-gouvernance-rgpd",
+  "en": "least privilege"
  },
  {
   "terme": "Offset",
@@ -504,6 +546,12 @@
   "def": "Part des prédictions positives qui sont justes : VP / (VP + FP).",
   "lecon": "ia-evaluer-modele",
   "en": "precision"
+ },
+ {
+  "terme": "Pseudonymisation",
+  "def": "Remplacement d’un identifiant direct par un code (hachage salé, jeton) ; le lien peut encore être refait avec la clé, donc les données restent personnelles au sens du RGPD.",
+  "lecon": "de-gouvernance-rgpd",
+  "en": "pseudonymization"
  },
  {
   "terme": "QLoRA",
@@ -561,6 +609,12 @@
   "def": "Alignement en deux temps : un modèle de récompense appris sur des préférences humaines, puis une optimisation du LLM par renforcement.",
   "lecon": "ia-affinage-lora",
   "en": "reinforcement learning from human feedback"
+ },
+ {
+  "terme": "Routage de modèles",
+  "def": "Envoyer chaque requête au modèle le moins cher capable d’y répondre (petit modèle pour les cas simples, grand pour les difficiles).",
+  "lecon": "ia-inference-couts",
+  "en": "model routing"
  },
  {
   "terme": "RRF",
@@ -644,6 +698,12 @@
   "terme": "Training-serving skew",
   "def": "Écart entre la façon dont les features sont calculées à l’entraînement et en production.",
   "lecon": "ia-ml-production"
+ },
+ {
+  "terme": "TTFT",
+  "def": "Temps jusqu’au premier token : délai entre l’envoi d’une requête à un LLM et l’arrivée du premier token de la réponse ; dépend surtout de la longueur du prompt.",
+  "lecon": "ia-inference-couts",
+  "en": "time to first token"
  },
  {
   "terme": "Validation croisée",

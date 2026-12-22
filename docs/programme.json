@@ -20,13 +20,10 @@
       "gram-connecteurs",
       "gram-passif-present-preterit",
       "gram-genitiv-wegen-trotz",
-      "gram-plusquamperfekt"
+      "gram-plusquamperfekt",
+      "gram-konjunktiv-ii-passe"
     ],
     "a_venir": [
-      {
-        "topic": "Le Konjunktiv II au passé (hätte gemacht, wäre gegangen)",
-        "level": "B1"
-      },
       {
         "topic": "La déclinaison faible des noms (der Kunde → den Kunden)",
         "level": "B1"
@@ -57,13 +54,10 @@
       "verb-voyage",
       "verb-prepositions",
       "verb-forts-b1",
-      "verb-travail-equipe"
+      "verb-travail-equipe",
+      "verb-changement"
     ],
     "a_venir": [
-      {
-        "topic": "Verbes du changement : sich ändern, wachsen, sinken, sich entwickeln, verschwinden, entstehen",
-        "level": "B1"
-      },
       {
         "topic": "Verbes de l'opinion : meinen, glauben, behaupten, überzeugen, ablehnen, diskutieren",
         "level": "B1"
@@ -98,12 +92,29 @@
       "vocab-marketing-commerce",
       "vocab-annonces-appartement",
       "vocab-corps-apparence",
-      "vocab-societe-politique"
+      "vocab-societe-politique",
+      "vocab-nature-animaux"
     ],
     "a_venir": [
       {
-        "topic": "Nature et animaux",
+        "topic": "Métiers et candidature : profession, CV, entretien, contrat",
+        "level": "B1"
+      },
+      {
+        "topic": "Sport et forme",
         "level": "A2"
+      },
+      {
+        "topic": "Culture : cinéma, théâtre, musique et livres",
+        "level": "A2"
+      },
+      {
+        "topic": "Démarches administratives : mairie, formulaire, papiers d'identité",
+        "level": "B1"
+      },
+      {
+        "topic": "Commandes et réclamations : livraison, garantie, remboursement",
+        "level": "B1"
       }
     ]
   },
@@ -125,13 +136,10 @@
       "lire-courses-sans-emballage",
       "lire-stage-vienne",
       "lire-reglement-bibliotheque",
-      "lire-jeunes-permis"
+      "lire-jeunes-permis",
+      "lire-annonces-semestre"
     ],
     "a_venir": [
-      {
-        "topic": "Annonces : cours de langue et activités du semestre",
-        "level": "A2"
-      },
       {
         "topic": "Article : la pause déjeuner au bureau en Allemagne",
         "level": "B1"
@@ -156,13 +164,10 @@
       "ecouter-reunion-equipe",
       "ecouter-annonces-aeroport",
       "ecouter-reserver-restaurant",
-      "ecouter-podcast-budget"
+      "ecouter-podcast-budget",
+      "ecouter-pharmacie-symptomes"
     ],
     "a_venir": [
-      {
-        "topic": "À la pharmacie : décrire ses symptômes",
-        "level": "A2"
-      },
       {
         "topic": "Visite guidée : une journée à Hambourg",
         "level": "B1"
@@ -186,13 +191,10 @@
       "ecrire-candidature-stage",
       "ecrire-premier-jour-stage",
       "ecrire-forum-portable-cours",
-      "ecrire-report-examen"
+      "ecrire-report-examen",
+      "ecrire-annuler-rendez-vous"
     ],
     "a_venir": [
-      {
-        "topic": "Mail personnel : annuler un rendez-vous et proposer une autre date",
-        "level": "A2"
-      },
       {
         "topic": "Mail formel : réclamation après une commande en ligne",
         "level": "B1"
@@ -216,13 +218,10 @@
       "parler-achats-en-ligne",
       "parler-pique-nique-semestre",
       "parler-vacances-famille-amis",
-      "parler-photo-bureau"
+      "parler-photo-bureau",
+      "parler-appli-langue"
     ],
     "a_venir": [
-      {
-        "topic": "Présenter : apprendre une langue avec une application ?",
-        "level": "B1"
-      },
       {
         "topic": "Planifier ensemble : accueillir une étudiante étrangère",
         "level": "B1"

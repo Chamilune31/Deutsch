@@ -1,0 +1,24 @@
+{
+ "fragments": {
+  "seit": "depuis (+ datif)",
+  "Ich habe seit zwei Tagen Fieber": "J'ai de la fièvre depuis deux jours",
+  "Apotheke": "pharmacie",
+  "Drogerie": "droguerie (hygiène, beauté)",
+  "das Rezept": "l'ordonnance ; la recette"
+ },
+ "sans": [],
+ "lines": [
+  "Bonjour ! Que puis-je faire pour vous ?",
+  "Bonjour. J'ai mal à la gorge et le nez qui coule depuis deux jours. Vous avez quelque chose pour ça ?",
+  "Vous avez aussi de la fièvre ?",
+  "Non, je n'ai pas de fièvre. Mais je tousse beaucoup, surtout la nuit.",
+  "Alors je vous conseille ces pastilles pour la gorge et un sirop contre la toux. Vous prenez d'autres médicaments en ce moment ?",
+  "Non, aucun. Je dois prendre le sirop combien de fois ?",
+  "Trois fois par jour une cuillère, toujours après le repas. C'est aussi écrit sur la boîte.",
+  "D'accord. Il me faut une ordonnance ?",
+  "Non, vous pouvez l'avoir sans ordonnance. Ça fait douze euros cinquante en tout.",
+  "Je peux payer par carte ?",
+  "Bien sûr. Et buvez beaucoup de thé ! Si ça ne va pas mieux dans trois jours, allez chez le médecin, s'il vous plaît.",
+  "Je le ferai. Merci beaucoup et au revoir !"
+ ]
+}

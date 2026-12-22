@@ -1,0 +1,165 @@
+{
+  "id": "de-gouvernance-rgpd",
+  "track": "de",
+  "order": 16,
+  "title": "Gouvernance, sécurité et RGPD pour le data engineer",
+  "summary": "Ce que le RGPD change concrètement dans un pipeline : principes, données personnelles et pseudonymisées, durée de conservation, droit à l’effacement dans un lac de données ; puis la gouvernance au quotidien : catalogue, propriétaires, classification, droits minimaux et chiffrement.",
+  "level": "intermediaire",
+  "minutes": 30,
+  "books": [
+    { "book": "fode", "where": "Les courants sous-jacents (sécurité, gestion des données : gouvernance, qualité, lignage) puis le chapitre sur la sécurité et la vie privée" },
+    { "book": "ddia", "where": "Les passages du premier chapitre sur le droit et la société, et le dernier chapitre, sur l’éthique et la vie privée" }
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un pipeline qui marche ne suffit pas : il doit aussi être **autorisé**. Dès qu’une table contient un e-mail, un numéro de client ou une adresse IP, elle tombe sous le **RGPD** (règlement général sur la protection des données, en vigueur dans l’Union européenne depuis 2018). Le data engineer n’est pas juriste, mais c’est lui qui construit les tables, les copies et les sauvegardes : beaucoup d’obligations se traduisent directement en choix techniques."
+    },
+    {
+      "type": "h",
+      "text": "Les principes du RGPD, traduits en pratique"
+    },
+    {
+      "type": "table",
+      "head": ["Principe", "Ce que cela veut dire", "Conséquence pour le pipeline"],
+      "rows": [
+        ["Finalité déterminée", "Chaque traitement a un but précis, annoncé à la personne", "On ne réutilise pas une table « parce qu’elle existe » pour un autre usage sans vérifier que c’est permis"],
+        ["Minimisation", "Ne collecter que ce qui est nécessaire au but", "Ne pas ingérer toutes les colonnes de la source « au cas où » ; filtrer dès l’ingestion"],
+        ["Exactitude", "Les données doivent être justes et tenues à jour", "Tests de qualité, propagation des corrections jusqu’aux tables dérivées"],
+        ["Limitation de la conservation", "Garder les données le temps nécessaire, pas plus", "Durée de rétention par table, purge automatique, y compris dans les copies et l’historique"],
+        ["Intégrité et confidentialité", "Protéger contre l’accès non autorisé et la perte", "Chiffrement, droits minimaux, journalisation des accès"],
+        ["Responsabilité", "Pouvoir démontrer que l’on respecte les règles", "Documentation, registre des traitements, lignage traçable"]
+      ]
+    },
+    {
+      "type": "h",
+      "text": "Personnelle, pseudonymisée ou anonyme ?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Donnée personnelle** : toute information qui permet d’identifier une personne, directement (nom, e-mail) ou indirectement (identifiant client, adresse IP, combinaison âge + code postal + profession).",
+        "**Donnée pseudonymisée** : l’identifiant direct est remplacé par un code (un hachage salé, un jeton), mais quelqu’un peut encore refaire le lien avec une table de correspondance ou la clé. Elle **reste une donnée personnelle** : le RGPD s’applique toujours, mais le risque est réduit.",
+        "**Donnée anonymisée** : il est devenu impossible, de façon raisonnable, de retrouver la personne. Le RGPD ne s’applique plus. C’est beaucoup plus difficile qu’il n’y paraît : des agrégats sur de très petits groupes permettent souvent de réidentifier quelqu’un."
+      ]
+    },
+    {
+      "type": "code",
+      "lang": "sql",
+      "caption": "Pseudonymiser un identifiant dans la couche analytique (syntaxe indicative : la fonction de hachage dépend du moteur)",
+      "code": "-- La clé secrète (« sel ») est stockée dans un coffre de secrets, jamais dans le code.\nCREATE VIEW analytique.commandes AS\nSELECT\n  sha2(concat(client_id, :sel_secret), 256) AS client_pseudo,\n  date_commande,\n  montant,\n  substr(code_postal, 1, 2)               AS departement  -- on généralise au lieu de copier\nFROM brut.commandes;"
+    },
+    {
+      "type": "warn",
+      "text": "Un hachage **sans sel secret** d’un e-mail n’est pas une protection : il suffit de hacher une liste d’adresses connues pour retrouver les correspondances. Et si le sel fuit, toute la pseudonymisation tombe."
+    },
+    {
+      "type": "h",
+      "text": "Le droit à l’effacement dans un lac de données"
+    },
+    {
+      "type": "p",
+      "text": "Une personne peut demander que ses données soient effacées (avec des exceptions, par exemple les factures que la loi oblige à conserver). Dans une base transactionnelle, c’est un `DELETE`. Dans un lac de fichiers Parquet **immuables**, avec des dizaines de copies dérivées et des sauvegardes, c’est un vrai sujet d’architecture."
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Formats de table ouverts** (Iceberg, Delta Lake, Hudi) : ils permettent un `DELETE` qui réécrit les fichiers concernés. Attention : les anciennes versions restent lisibles par le **voyage dans le temps** tant qu’on n’a pas expiré les instantanés et supprimé les vieux fichiers.",
+        "**Lignage** : il faut savoir dans quelles tables dérivées la personne apparaît pour effacer partout, pas seulement dans la source.",
+        "**Effacement cryptographique** (*crypto-shredding*) : on chiffre les données de chaque personne avec sa propre clé ; détruire la clé rend illisibles toutes les copies d’un coup, sauvegardes comprises.",
+        "**Séparer les identifiants** : garder les données identifiantes dans une petite table à part, et des pseudonymes partout ailleurs. Effacer la ligne de correspondance suffit alors souvent à couper le lien."
+      ]
+    },
+    {
+      "type": "h",
+      "text": "La gouvernance au quotidien"
+    },
+    {
+      "type": "table",
+      "head": ["Pratique", "À quoi elle sert"],
+      "rows": [
+        ["Catalogue de données", "Savoir quelles tables existent, ce que veut dire chaque colonne, qui l’utilise"],
+        ["Propriétaire de données (data owner)", "Une personne responsable de chaque jeu de données : elle décide des accès et répond aux questions"],
+        ["Classification", "Étiqueter les colonnes (publique, interne, confidentielle, personnelle, sensible) pour appliquer automatiquement les bonnes règles"],
+        ["Lignage", "Suivre d’où vient chaque table et où elle va : indispensable pour l’effacement et pour l’analyse d’impact d’un changement"],
+        ["Moindre privilège", "Chaque personne ou service n’a que les droits nécessaires ; accès par rôles et par groupes, pas par personne"],
+        ["Masquage et sécurité par ligne", "Montrer une colonne masquée (`j***@mail.fr`) ou seulement les lignes de son périmètre, sans copier la table"],
+        ["Chiffrement", "Au repos (disques, fichiers) et en transit (TLS) ; les clés sont gérées par un service dédié"],
+        ["Journal d’audit", "Qui a lu ou modifié quoi, et quand : c’est la preuve demandée en cas de contrôle"]
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Les **données sensibles** au sens du RGPD (santé, opinions politiques, religion, orientation sexuelle, données biométriques…) sont en principe interdites de traitement, sauf exceptions encadrées. Si tu en vois passer dans une source, signale-le avant de les ingérer."
+    },
+    {
+      "type": "p",
+      "text": "En cas de **violation de données** (fuite, accès non autorisé, perte), l’entreprise doit en principe prévenir l’autorité de contrôle (la **CNIL** en France) dans les **72 heures** après en avoir pris connaissance, et parfois les personnes concernées. Les sanctions peuvent atteindre 20 millions d’euros ou 4 % du chiffre d’affaires annuel mondial. Un journal d’audit et un lignage à jour font gagner un temps précieux à ce moment-là."
+    },
+    {
+      "type": "key",
+      "items": [
+        "Le RGPD se traduit en choix techniques : minimisation à l’ingestion, durée de rétention par table, purge automatique, droits minimaux, chiffrement, audit.",
+        "Une donnée pseudonymisée reste une donnée personnelle ; seule une vraie anonymisation sort du RGPD, et elle est difficile.",
+        "Un hachage sans sel secret ne protège pas un e-mail ; le sel se garde dans un coffre de secrets.",
+        "Effacer dans un lac : DELETE sur un format de table ouvert, puis expiration des instantanés ; lignage pour trouver toutes les copies ; effacement cryptographique pour les sauvegardes.",
+        "Gouvernance : catalogue, propriétaire par jeu de données, classification des colonnes, lignage, moindre privilège, masquage, journal d’audit."
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Dans une table analytique, l’e-mail des clients a été remplacé par un hachage salé, et la clé est conservée par l’équipe sécurité. Ces données sont :",
+      "options": ["Anonymes : le RGPD ne s’applique plus", "Pseudonymisées : elles restent des données personnelles", "Publiques", "Sensibles au sens du RGPD"],
+      "answer": 1,
+      "why": "Le lien avec la personne peut être refait par quelqu’un qui détient la clé : c’est une pseudonymisation. Le risque baisse, mais le RGPD s’applique toujours."
+    },
+    {
+      "q": "Quel principe est respecté quand on n’ingère que les colonnes nécessaires au tableau de bord, au lieu de copier toute la table source ?",
+      "options": ["L’exactitude", "La minimisation", "La portabilité", "La disponibilité"],
+      "answer": 1,
+      "why": "La minimisation demande de ne collecter et de ne garder que ce qui sert au but annoncé. Le plus simple est de filtrer dès l’ingestion."
+    },
+    {
+      "q": "Après un DELETE sur une table Iceberg, les données d’un client sont encore lisibles. Pourquoi est-ce possible ?",
+      "options": ["Iceberg ne permet pas de supprimer des lignes", "Les anciens instantanés restent accessibles par le voyage dans le temps tant qu’on ne les a pas expirés", "Le DELETE ne fonctionne que sur les fichiers CSV", "Les données sont en cache dans le navigateur"],
+      "answer": 1,
+      "why": "Le DELETE crée un nouvel instantané sans ces lignes, mais les anciens fichiers restent référencés par les instantanés précédents. Il faut expirer les instantanés et nettoyer les fichiers orphelins."
+    },
+    {
+      "q": "Pourquoi le hachage SHA-256 d’un e-mail, sans sel secret, n’est-il pas une protection suffisante ?",
+      "options": ["Parce que SHA-256 est trop lent", "Parce qu’on peut hacher une liste d’e-mails connus et comparer les résultats", "Parce que le résultat est trop long pour être stocké", "Parce que le hachage change à chaque exécution"],
+      "answer": 1,
+      "why": "Le hachage est déterministe : avec une liste d’adresses probables, un attaquant retrouve les correspondances. Un sel secret empêche cette attaque par dictionnaire."
+    },
+    {
+      "q": "Quelle technique permet de rendre illisibles d’un coup toutes les copies des données d’une personne, sauvegardes comprises ?",
+      "options": ["La sécurité par ligne", "L’effacement cryptographique (une clé par personne, que l’on détruit)", "Le partitionnement par date", "La compression"],
+      "answer": 1,
+      "why": "Si les données de chaque personne sont chiffrées avec sa propre clé, détruire la clé suffit à rendre toutes les copies inutilisables, même dans des sauvegardes que l’on ne peut pas réécrire."
+    },
+    {
+      "q": "À quoi sert surtout le lignage des données lors d’une demande d’effacement ?",
+      "options": ["À accélérer les requêtes", "À retrouver toutes les tables dérivées où la personne apparaît", "À chiffrer les fichiers", "À choisir le format de stockage"],
+      "answer": 1,
+      "why": "Effacer seulement la source ne suffit pas : le lignage montre où les données ont été copiées ou transformées, pour effacer partout."
+    },
+    {
+      "q": "En cas de fuite de données personnelles, dans quel délai faut-il en principe prévenir l’autorité de contrôle ?",
+      "options": ["24 heures", "72 heures après en avoir pris connaissance", "Un mois", "Il n’y a pas de délai"],
+      "answer": 1,
+      "why": "Le RGPD prévoit une notification à l’autorité (la CNIL en France) dans les 72 heures après la découverte de la violation, sauf si elle ne présente pas de risque pour les personnes."
+    }
+  ],
+  "sql": [
+    {
+      "id": "rgpd-a-purger",
+      "prompt": "La politique de rétention impose de supprimer les clients **sans activité depuis plus de 3 ans**. Au **22 décembre 2026**, liste les clients à purger (colonnes `client_id`, `derniere_activite`), triés par `derniere_activite`. Les clients qui ont une **obligation légale de conservation** en cours (`conservation_legale = 1`) ne doivent pas être purgés.",
+      "setup": "CREATE TABLE clients (client_id TEXT PRIMARY KEY, email TEXT, derniere_activite TEXT, conservation_legale INTEGER);\nINSERT INTO clients VALUES\n('C1','amel@exemple.fr','2026-11-30',0),\n('C2','jonas@exemple.fr','2023-06-01',0),\n('C3','lena@exemple.fr','2021-02-14',0),\n('C4','hugo@exemple.fr','2022-09-10',1),\n('C5','paul@exemple.fr','2023-12-23',0),\n('C6','ines@exemple.fr','2019-05-05',0);",
+      "solution": "SELECT client_id, derniere_activite FROM clients WHERE derniere_activite < date('2026-12-22', '-3 years') AND conservation_legale = 0 ORDER BY derniere_activite",
+      "ordered": true,
+      "hint": "date('2026-12-22', '-3 years') donne la date limite ; garde les lignes plus anciennes et sans conservation légale."
+    }
+  ],
+  "updatedAt": "2026-12-22"
+}

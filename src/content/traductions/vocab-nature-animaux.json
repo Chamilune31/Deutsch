@@ -1,0 +1,18 @@
+{
+ "fragments": {
+  "der See": "le lac",
+  "die See": "la mer",
+  "an der See": "au bord de la mer",
+  "die Nordsee": "la mer du Nord",
+  "das Meer": "la mer",
+  "essen": "manger (personnes)",
+  "fressen": "manger (animaux)",
+  "Der Hund frisst sein Futter.": "Le chien mange sa nourriture.",
+  "frisst": "mange (animal)",
+  "ein Haustier": "un animal de compagnie",
+  "das Haus": "la maison",
+  "das Tier": "l'animal",
+  "das Haus + das Tier → das Haustier": "la maison + l'animal → l'animal de compagnie"
+ },
+ "sans": []
+}
